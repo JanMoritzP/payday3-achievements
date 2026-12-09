@@ -4,7 +4,13 @@ local UE = {}
 
 function UE.log(msg) print("[PD3Ach] " .. tostring(msg)) end
 
-function UE.registerHook(path, pre, post) return RegisterHook(path, pre, post) end  -- returns preId, postId
+-- UE4SS requires the first callback ("No overload found for function 'RegisterHook'" when it is nil, seen in-game),
+-- so post-only hooks get a no-op pre callback.
+local function noop() end
+function UE.registerHook(path, pre, post)
+    if post then return RegisterHook(path, pre or noop, post) end
+    return RegisterHook(path, pre or noop)
+end  -- returns preId, postId
 function UE.unregisterHook(path, preId, postId) return UnregisterHook(path, preId, postId) end
 
 -- Calls fn(fullName, object) for every UObject. fullName like "Function /Script/Mod.Class:Func".
