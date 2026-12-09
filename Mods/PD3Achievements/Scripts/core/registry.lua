@@ -12,6 +12,8 @@
 --               { heist = "dirty_ice", stealth = true, difficulty = {"hard","overkill"} }
 --               every key must equal the payload value (a list means "any of these").
 --   amountFrom  optional payload field name to add instead of 1, e.g. "value"
+--   format      how numbers are shown: "number" (default) | "money" | "duration" (value in seconds)
+--   unit        optional label shown after the numbers, e.g. "kills"
 --   hidden      optional bool, hide description until completed
 --   requires    optional list of ids that must be COMPLETED before this one can complete
 --               (chains/tiers). Until then it is "locked".
@@ -50,6 +52,7 @@ function Registry.define(def, namespace)
     assert(type(def.event) == "string", def.id .. ": event required")
     assert(not Registry._defs[def.id], "duplicate achievement id: " .. def.id)
     def.mode = def.mode or "add"
+    def.format = def.format or "number"
     def.category = def.category or namespace or "General"
     def.requires, def.excludes = def.requires or {}, def.excludes or {}
     Registry._defs[def.id] = def

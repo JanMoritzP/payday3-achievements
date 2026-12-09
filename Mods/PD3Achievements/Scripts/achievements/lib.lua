@@ -19,7 +19,7 @@ function Lib.ladder(R, spec)
             id = id, category = spec.category, event = spec.event, goal = goal,
             name = (spec.names and spec.names[i]) or (spec.title .. " " .. ({"I","II","III","IV","V","VI","VII","VIII"})[i]),
             description = spec.describe(goal),
-            filter = spec.filter, amount = spec.amount, mode = spec.mode,
+            filter = spec.filter, amount = spec.amount, mode = spec.mode, format = spec.format, unit = spec.unit,
             requires = prev and { prev } or nil, progressWhileLocked = true,
         }
         prev = id

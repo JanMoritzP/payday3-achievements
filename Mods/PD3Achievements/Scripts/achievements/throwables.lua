@@ -20,14 +20,14 @@ return function(R)
                          { id = "smoke_grenade", name = "Smoke Grenade", title = "Smoke Screen Assassin" } }) do
         local id = "throwable_" .. t.id .. "_kills20"
         ids[id], count = true, count + 1
-        R.define{ id = id, category = "Throwables", event = "enemy.killed", goal = 20, name = t.title,
+        R.define{ id = id, category = "Throwables", event = "enemy.killed", goal = 20, unit = "kills", name = t.title,
             description = "Kill 20 enemies with the " .. t.name .. ".",
             filter = function(p) return p.weapon == t.id end }
     end
     for _, t in ipairs(LETHAL) do
         local id = "throwable_" .. t.id
         ids[id], count = true, count + 1
-        R.define{ id = id, category = "Throwables", event = "enemy.killed", goal = GOAL,
+        R.define{ id = id, category = "Throwables", event = "enemy.killed", goal = GOAL, unit = "kills",
             name = t.name .. " Specialist", description = "Kill " .. GOAL .. " enemies with the " .. t.name .. ".",
             filter = function(p) return p.weapon == t.id end,
             -- the shock grenade's 100-kill tier builds on its 20-kill one (counts from the start)
@@ -37,7 +37,7 @@ return function(R)
     for _, t in ipairs(NONLETHAL) do
         local id = "throwable_" .. t.id
         ids[id], count = true, count + 1
-        R.define{ id = id, category = "Throwables", event = "throwable.affected", goal = GOAL,
+        R.define{ id = id, category = "Throwables", event = "throwable.affected", goal = GOAL, unit = "enemies",
             name = t.name .. " Specialist",
             description = t.verb .. " " .. GOAL .. " enemies" .. (t.tail or "") .. " with the " .. t.name .. ".",
             filter = function(p) return p.throwable == t.id end,

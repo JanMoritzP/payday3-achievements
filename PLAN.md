@@ -42,10 +42,10 @@ Core is plain Lua and unit-tested outside the game (`python3 tests/run.py`, uses
    Find classes/functions for: enemy death (+headshot flag, enemy type), heist start/complete/fail, loot secured/value,
    downs/revives, weapon usage, mask/skill info as needed. Fill `game/hooks.lua`; verify with the F9 simulate key first, then real events.
    Decide how to attribute events to the *local player* only (check owning controller).
-3. **Menu UI** — hook into main menu / pause menu to add an "Achievements" entry (or fallback hotkey F7, already bound).
+3. **Menu UI** (progress-bar layout + widget backend written, UNVERIFIED in game; click/input handling still TODO) — hook into main menu / pause menu to add an "Achievements" entry (or fallback hotkey F7, already bound).
    Render category list, progress bars, track/untrack button, filters. Choose route A (pak widget) vs B (Lua-built widgets).
    Handle input mode/cursor and ESC to close.
-4. **Tab-menu HUD** — find the tab/objectives widget (or its open/close function), attach a panel under it showing the
+4. **Tab-menu HUD** (tracked panel with bars + progress popups written; hooking the real tab menu open/close still TODO; F8 toggles it meanwhile) — find the tab/objectives widget (or its open/close function), attach a panel under it showing the
    tracked list (name, bar, n/goal). Fallback: own overlay widget shown while Tab held.
 5. **Polish** — unlock toast, per-profile save (Steam ID), achievement categories/hidden/tiers, reset/debug commands,
    handle save corruption, rate-limited saving on heist end, localisation.
@@ -55,3 +55,10 @@ Core is plain Lua and unit-tested outside the game (`python3 tests/run.py`, uses
 - Exact PD3 class/function names (Phase 2). All hook paths in the repo are placeholders.
 - Whether the tab menu is UMG we can extend or needs an overlay.
 - Online/host-client event availability (clients may not see all kills).
+
+## Progress bars (UI rules)
+- Every achievement with goal > 1 gets a bar (menu + HUD); single-step ones show Completed/Incomplete instead.
+- Text: `37 / 100 kills`, money as `$150,000 / $500,000`, HUD uses compact numbers (`$150k / $500k`). Fields: `format` (number|money|duration), `unit`.
+- Bar colour by state: active blue, completed gold, locked grey, blocked red.
+- In-game popups (`ui/toast.lua`): tracked achievements pop on every change (max 1/s), untracked ones only at 25/50/75 %, completion always.
+- Rendering is backend-independent (`ui/render.lua`); `ui/umg.lua` is the UE4SS widget backend, `USE_WIDGETS=false` in main.lua falls back to console.

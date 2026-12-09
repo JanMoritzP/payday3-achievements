@@ -75,7 +75,7 @@ local function apply(def, payload, status)
         -- dispatch (after the snapshot), in which case the banked progress completes right now.
         if Progress.status(def.id) == "active" then complete(def) end
     else
-        Events.emit("achievement.progress", { id = def.id, value = e.value, goal = def.goal })
+        Events.emit("achievement.progress", { id = def.id, value = e.value, goal = def.goal, old = old })
     end
 end
 

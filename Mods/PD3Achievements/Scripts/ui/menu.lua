@@ -1,46 +1,42 @@
--- Achievement menu renderer (UE4SS / UMG). SKELETON: the view-model is real,
--- widget construction is the part that must be finished against the live game.
--- See PLAN.md phase 3.
-local VM = require("ui.viewmodel")
+-- Achievement menu. Layout/progress-bar logic lives in ui/render.lua; this file owns open/close + filter state.
+-- Menu.backend is set from main.lua (ui/umg.lua in game). Without a backend it prints to the UE4SS console.
+local VM     = require("ui.viewmodel")
+local Render = require("ui.render")
+local Format = require("core.format")
 
-local Menu = { open = false, filter = "all", _widget = nil }
+local Menu = { open = false, filter = "all", backend = nil, _root = nil }
 
-function Menu.build()
-    -- TODO(phase 3): construct the widget tree. Two viable routes:
-    --  A) Spawn a pre-made UMG widget blueprint (shipped as a .pak) via
-    --     StaticFindObject/LoadAsset + WidgetBlueprintLibrary:Create(), then
-    --     fill rows through exposed variables/functions.
-    --  B) Build widgets in Lua: StaticConstructObject(UserWidget / CanvasPanel /
-    --     TextBlock / ProgressBar...) and assemble the tree. No pak needed, more code.
-    -- Add the widget with :AddToViewport(zOrder) and set input mode to UI-only.
-    return nil
+local FILTERS = { "all", "inprogress", "completed", "blocked" }
+function Menu.nextFilter()
+    for i, f in ipairs(FILTERS) do
+        if f == Menu.filter then Menu.filter = FILTERS[i % #FILTERS + 1]; break end
+    end
+    Menu.refresh()
 end
 
 function Menu.refresh()
     local model = VM.menu(Menu.filter)
-    if not Menu._widget then
-        -- Fallback until UI exists: dump to UE4SS console so logic is verifiable in-game.
-        print(string.format("[PD3Ach] menu: %d/%d done, tracking %d/%d",
-            model.completed, model.total, model.trackedCount, model.trackedMax))
-        for _, c in ipairs(model.categories) do
-            print("  == " .. c.category)
-            for _, r in ipairs(c.rows) do
-                print(string.format("  [%s]%s %s (%s)%s", r.completed and "x" or " ", r.tracked and "*" or " ", r.name, r.text, r.note and (" - " .. r.note) or ""))
-            end
+    if Menu.backend and Menu._root then return Render.menu(Menu.backend, Menu._root, model) end
+    -- console fallback (also handy for verifying logic in game before widgets work)
+    print(string.format("[PD3Ach] menu[%s]: %d/%d done, tracking %d/%d",
+        Menu.filter, model.completed, model.total, model.trackedCount, model.trackedMax))
+    for _, c in ipairs(model.categories) do
+        print("  == " .. c.category)
+        for _, r in ipairs(c.rows) do
+            print(string.format("  [%s]%s %-32s %s %s%s", r.completed and "x" or " ", r.tracked and "*" or " ", r.name,
+                r.barText or "          ", r.text, r.note and (" - " .. r.note) or ""))
         end
-        return
     end
-    -- TODO(phase 3): push `model` into the widget.
 end
 
 function Menu.toggle()
     Menu.open = not Menu.open
-    if Menu.open then
-        Menu._widget = Menu._widget or Menu.build()
-        Menu.refresh()
-    else
-        -- TODO(phase 3): RemoveFromParent + restore game input mode.
+    if Menu.backend then
+        Menu._root = Menu._root or Menu.backend.root("menu")
+        Menu.backend.setVisible(Menu._root, Menu.open)
     end
+    if Menu.open then Menu.refresh() end
+    -- TODO(phase 3): switch input mode to UI-only / restore it; wire click -> Tracker.toggle(id) -> Menu.refresh()
 end
 
 return Menu

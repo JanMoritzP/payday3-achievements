@@ -54,7 +54,7 @@ return function(R)
     for _, w in ipairs(WEAPONS) do
         local id = "weapon_" .. w.id
         ids[id] = true
-        R.define{ id = id, category = "Weapons", event = "enemy.killed", goal = KILLS_NEEDED,
+        R.define{ id = id, category = "Weapons", event = "enemy.killed", goal = KILLS_NEEDED, unit = "kills",
             name = w.name .. " Specialist", description = "Kill " .. KILLS_NEEDED .. " enemies with the " .. w.name .. ".",
             filter = function(p) return p.weapon == w.id end }
     end

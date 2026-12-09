@@ -10,6 +10,8 @@ local Discover = require("game.discover")
 local Derived  = require("game.derived")
 local Menu   = require("ui.menu")
 local Hud    = require("ui.hud")
+local Toast  = require("ui.toast")
+local Umg    = require("ui.umg")
 
 Core.init{
     savePath = modDir .. "save.lua",
@@ -31,12 +33,24 @@ LoopAsync(250, function()
     return false
 end)
 
+-- UI backend. Set USE_WIDGETS = false to fall back to console output if the (unverified) UMG code misbehaves.
+local USE_WIDGETS = true
+if USE_WIDGETS then
+    local ok, UEHelpers = pcall(require, "UEHelpers")
+    local getOuter = function() return ok and UEHelpers.GetPlayerController() or nil end
+    local umg = Umg.new(getOuter, 50)
+    Menu.backend, Hud.backend = umg, umg
+end
+Toast.start()
+LoopAsync(250, function() ExecuteInGameThread(function() Hud.update() end); return false end)
+
 Derived.start()
 Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000)
 
 -- Keybinds (adjust; verify no clash with PD3 defaults).
 RegisterKeyBind(Key.F7, function() Menu.toggle() end)                -- open achievement menu
-RegisterKeyBind(Key.F8, function() Hud.show() end)                   -- debug: show tracked panel
+RegisterKeyBind(Key.F8, function() if Hud.visible then Hud.hide() else Hud.show() end end)  -- debug: toggle tracked panel (later: bind to tab menu)
+RegisterKeyBind(Key.F5, function() Menu.nextFilter() end)            -- cycle menu filter
 -- Debug: F9 fakes a kill so progress/tracking can be tested without hooks.
 RegisterKeyBind(Key.F9, function() Hooks.simulate("enemy.killed", { headshot = true }) end)
 

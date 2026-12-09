@@ -1,0 +1,70 @@
+-- Backend-independent renderer: turns view-models into widget calls.
+-- A backend implements (all handles opaque):
+--   root(name) -> container          clear(container)
+--   addBox(parent, kind) -> h        kind: "column" | "row" | "card"
+--   addText(parent, text, style) -> h    style: "header" | "title" | "value" | "note" | "category"
+--   addBar(parent, fraction, state) -> h state: "active"|"completed"|"locked"|"blocked"|"toast"
+--   setText(h, text)  setBar(h, fraction, state)  setVisible(h, bool)
+-- UE4SS implementation: ui/umg.lua.  Test double: tests/ui_test.lua.
+local Render = {}
+
+local function buildRow(b, parent, r)
+    local h = { id = r.id }
+    h.box   = b.addBox(parent, "card")
+    h.title = b.addText(h.box, r.name, "title")
+    h.bar   = b.addBar(h.box, r.fraction, r.status)   -- always created so pooled rows can reuse it
+    h.text  = b.addText(h.box, r.text, "value")
+    h.note  = b.addText(h.box, r.note or "", "note")
+    return h
+end
+
+local function updateRow(b, h, r)
+    h.id = r.id
+    b.setText(h.title, r.name)
+    b.setVisible(h.bar, r.showBar)                       -- no bar for one-step achievements
+    if r.showBar then b.setBar(h.bar, r.fraction, r.completed and "completed" or r.status) end
+    b.setText(h.text, r.text)
+    b.setText(h.note, r.note or "")
+    b.setVisible(h.note, r.note ~= nil)
+end
+
+-- Full menu (rebuilt on open / filter change / track click).
+function Render.menu(b, root, model)
+    b.clear(root)
+    b.addText(root, string.format("Achievements  %d / %d   Tracked %d / %d",
+        model.completed, model.total, model.trackedCount, model.trackedMax), "header")
+    for _, c in ipairs(model.categories) do
+        b.addText(root, c.category, "category")
+        for _, r in ipairs(c.rows) do
+            local h = buildRow(b, root, r)
+            updateRow(b, h, r)
+            b.addText(h.box, r.description, "note")
+        end
+    end
+end
+
+-- Pooled panel: `state` keeps up to `max` rows; extra slots are hidden. Updates in place (cheap, per tick).
+local function pooled(b, panel, state, rows, max)
+    state.rows = state.rows or {}
+    for i = 1, max do
+        local r = rows[i]
+        if r then
+            if not state.rows[i] then state.rows[i] = buildRow(b, panel, r) end
+            updateRow(b, state.rows[i], r)
+            b.setVisible(state.rows[i].box, true)
+        elseif state.rows[i] then
+            b.setVisible(state.rows[i].box, false)
+        end
+    end
+end
+
+-- Tracked achievements, shown while the tab menu is held (max 3 rows).
+function Render.hud(b, panel, state, rows) pooled(b, panel, state, rows, 3) end
+
+-- Progress popups; a completed one is rendered as a full gold bar.
+function Render.toasts(b, panel, state, rows)
+    for _, r in ipairs(rows) do if r.kind == "completed" then r.text = "Unlocked!  " .. r.name end end
+    pooled(b, panel, state, rows, 3)
+end
+
+return Render

@@ -27,16 +27,16 @@ end
 
 return function(R)
     -- Totals
-    Lib.ladder(R, { prefix = "heists", category = "Heists", event = "heist.completed", title = "Pro",
+    Lib.ladder(R, { prefix = "heists", unit = "heists", category = "Heists", event = "heist.completed", title = "Pro",
         thresholds = { 1, 5, 10, 25, 50, 100, 250 },
         names = { "First Job", "Getting the Hang of It", "Seasoned Crook", "Career Criminal", "Crime Boss", "Legend of the Underworld", "Heist Machine" },
         describe = function(g) return "Complete " .. Lib.fmt(g) .. (g == 1 and " heist." or " heists.") end })
-    Lib.ladder(R, { prefix = "stealth_total", category = "Heists", event = "heist.completed", title = "Ghost",
+    Lib.ladder(R, { prefix = "stealth_total", unit = "heists", category = "Heists", event = "heist.completed", title = "Ghost",
         thresholds = { 1, 5, 10, 25, 50 },
         names = { "Quiet Entrance", "Shadow", "Ghost", "Phantom", "Unseen" },
         filter = function(p) return p.stealth == true end,
         describe = function(g) return "Complete " .. g .. " heists without raising the alarm." end })
-    Lib.ladder(R, { prefix = "loud_total", category = "Heists", event = "heist.completed", title = "Loud",
+    Lib.ladder(R, { prefix = "loud_total", unit = "heists", category = "Heists", event = "heist.completed", title = "Loud",
         thresholds = { 1, 5, 10, 25, 50 },
         names = { "Door Kicker", "Noise Complaint", "Guns Blazing", "Shock and Awe", "Wrecking Crew" },
         filter = function(p) return p.stealth == false end,
@@ -59,7 +59,7 @@ return function(R)
         R.define{ id = "solo_" .. h.id, category = cat, event = "heist.completed", goal = 1,
             name = h.name .. ": Lone Wolf", description = "Complete " .. h.name .. " solo.",
             filter = is(h.id, function(p) return p.solo == true end) }
-        Lib.ladder(R, { prefix = "runs_" .. h.id, category = cat, event = "heist.completed", title = h.name,
+        Lib.ladder(R, { prefix = "runs_" .. h.id, unit = "runs", category = cat, event = "heist.completed", title = h.name,
             thresholds = { 5, 15, 50 },
             names = { h.name .. ": Regular", h.name .. ": Veteran", h.name .. ": Master" },
             filter = is(h.id),
@@ -74,7 +74,7 @@ return function(R)
             set["clear_" .. h.id .. "_" .. d.id] = true
             all["clear_" .. h.id .. "_" .. d.id] = true
         end
-        R.define{ id = "all_" .. d.id, category = "Heist Master", event = "achievement.completed", goal = #HEISTS,
+        R.define{ id = "all_" .. d.id, category = "Heist Master", event = "achievement.completed", goal = #HEISTS, unit = "heists",
             name = "Master of " .. d.name, description = "Complete every heist on " .. d.name .. ".",
             filter = function(p) return set[p.id] end }
     end
