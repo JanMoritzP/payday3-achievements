@@ -38,7 +38,7 @@ Core is plain Lua and unit-tested outside the game (`python3 tests/run.py`, uses
 
 ## Phases
 1. **Core (DONE)** — registry, progress, tracker, persistence, view-models, tests, example achievements.
-2. **Discover game hooks (TOOLING DONE, in-game session pending)** — hook framework, F10 scan / F11 trace tools, retry-while-loading resolver, derived kill streak are implemented and unit-tested with a fake UE API. Real paths still need ONE in-game session (workflow in `game/hookdefs.lua`). Original scope: — install UE4SS (experimental-latest), enable console + object dump/Live View.
+2. **Discover game hooks (TOOLING DONE, in-game session pending)** — hook framework, F2 scan / F3 trace tools, retry-while-loading resolver, derived kill streak are implemented and unit-tested with a fake UE API. Real paths still need ONE in-game session (workflow in `game/hookdefs.lua`). Original scope: — install UE4SS (experimental-latest), enable console + object dump/Live View.
    Find classes/functions for: enemy death (+headshot flag, enemy type), heist start/complete/fail, loot secured/value,
    downs/revives, weapon usage, mask/skill info as needed. Fill `game/hooks.lua`; verify with the F9 simulate key first, then real events.
    Decide how to attribute events to the *local player* only (check owning controller).

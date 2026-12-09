@@ -42,7 +42,13 @@ if USE_WIDGETS then
     Menu.backend, Hud.backend = umg, umg
 end
 Toast.start()
-LoopAsync(250, function() ExecuteInGameThread(function() Hud.update() end); return false end)
+-- The community PD3 UE5 setup disables UE4SS's engine-tick hook (HookEngineTick = 0). ExecuteInGameThread may then
+-- never run. If widgets/popups never update, set USE_GAME_THREAD = false (calls from the LoopAsync thread instead).
+local USE_GAME_THREAD = true
+LoopAsync(250, function()
+    if USE_GAME_THREAD then ExecuteInGameThread(function() Hud.update() end) else Hud.update() end
+    return false
+end)
 
 Derived.start()
 Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000)
@@ -55,9 +61,9 @@ RegisterKeyBind(Key.F5, function() Menu.nextFilter() end)            -- cycle me
 RegisterKeyBind(Key.F9, function() Hooks.simulate("enemy.killed", { headshot = true }) end)
 
 -- Phase 2 tools (see game/hookdefs.lua for the workflow)
-RegisterKeyBind(Key.F10, function() Discover.scan(UE, HookDefs.keywords, modDir .. "discovery.txt") end)
+RegisterKeyBind(Key.F2, function() Discover.scan(UE, HookDefs.keywords, modDir .. "discovery.txt") end)
 local tracing = false
-RegisterKeyBind(Key.F11, function()
+RegisterKeyBind(Key.F3, function()
     tracing = not tracing
     if tracing then Discover.startTrace(UE, HookDefs.keywords)
     else Discover.stopTrace(UE, modDir .. "trace.txt") end

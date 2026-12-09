@@ -9,8 +9,8 @@
 --               Params are already unwrapped. Must not throw (it is pcall'd; errors are logged).
 --
 -- Status: NO candidates verified yet. Workflow to fill them in:
---   1. In game press F10 (scan) -> Mods/PD3Achievements/discovery.txt lists candidate functions per keyword.
---   2. Press F11 to start tracing those, do the thing (kill an enemy, finish a heist...), press F11 again:
+--   1. In game press F2 (scan) -> Mods/PD3Achievements/discovery.txt lists candidate functions per keyword.
+--   2. Press F3 to start tracing those, do the thing (kill an enemy, finish a heist...), press F3 again:
 --      trace.txt shows which functions fired, how often and with which argument types.
 --   3. Copy the right path into `candidates` below and write `extract`.
 local H = {}
