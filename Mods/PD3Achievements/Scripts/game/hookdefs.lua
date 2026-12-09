@@ -25,8 +25,70 @@ H.defs = {
     { event = "loot.secured",    candidates = {} },
 }
 
--- Keywords used by discover/trace to find relevant classes & functions.
+-- PROBES: exact functions to trace (F3) with their arguments. Taken from the first discovery run (heist, UE5 build).
+-- Goal of the next trace: see which of these fire when you kill / secure a bag / finish / go down, and with what arguments.
+H.probes = {
+    -- kills
+    "/Script/Starbreeze.SBZPlayerState:Multicast_OnKill",
+    "/Script/Starbreeze.SBZPlayerState:OnRep_OnKillNetID",
+    "/Script/Starbreeze.SBZCharacter:Multicast_OnKill",
+    "/Script/Starbreeze.SBZCharacter:BP_OnKill",
+    "/Script/Starbreeze.SBZAIController:OnEnemyKilled",
+    "/Script/Starbreeze.SBZAISquad:OnMemberKilled",
+    "/Script/Starbreeze.SBZSpawnWaveManager:OnPawnKilled",
+    "/Script/Starbreeze.PD3ActionNotificationWidget:OnAICharacterKilled",
+    "/Script/Starbreeze.SBZCharacterVoiceComponent:OnDeath",
+    -- mission end / result
+    "/Script/Starbreeze.SBZMissionState:Multicast_MissionEnd",
+    "/Script/Starbreeze.SBZMissionState:Multicast_MissionResult",
+    "/Script/Starbreeze.SBZMissionState:GetMissionResult",
+    "/Script/Starbreeze.SBZMissionState:GetMissionResultData",
+    "/Script/Starbreeze.SBZStateMachineStateActionPhase:HandleMissionEnd",
+    "/Script/Starbreeze.SBZStateMachineStateOutro:HandleMissionResultReady",
+    "/Script/Starbreeze.SBZResultsScreenBaseWidget:OnMissionResultReady",
+    "/Script/Starbreeze.SBZMissionResultLibrary:GetAllPlayersHaveKilledCount",
+    "/Script/Starbreeze.SBZMissionResultLibrary:GetAllPlayersHaveSpecialKilledCount",
+    "/Script/Starbreeze.SBZMissionResultLibrary:GetAllPlayersBeenKilledCount",
+    "/Script/Starbreeze.SBZMissionResultLibrary:GetAllPlayersBeenRevivedCount",
+    "/Script/Starbreeze.SBZMissionResultLibrary:GetTotalNumberOfSecuredBags",
+    -- heist state / stealth (HandleHeistGoneLoud already fired once when going loud)
+    "/Script/Starbreeze.PD3HeistGameState:Multicast_SetHeistState",
+    "/Script/Starbreeze.PD3HeistGameState:OnRep_CurrentHeistState",
+    "/Script/Starbreeze.PD3HUDRoomStatusWidget:HandleHeistGoneLoud",
+    "/Script/Starbreeze.PD3DetectionMeterContainer:HandleHeistGoneLoud",
+    -- bags / loot
+    "/Script/Starbreeze.SBZBagManager:SecureBag",
+    "/Script/Starbreeze.SBZBagManager:Multicast_SecureBag",
+    "/Script/Starbreeze.SBZLevelScriptActor:OnBagSecured",
+    "/Script/Starbreeze.SBZLevelScriptActor:OnAllBagSecured",
+    "/Script/Starbreeze.SBZHUDLootSecureNotification:OnBagSecured",
+    "/Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue",
+    "/Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayName",
+    "/Script/Starbreeze.PD3GameIntensityAnalyzer:HandleBagSecured",
+    "/Script/Starbreeze.SBZLevelScriptActor:OnPlayerPickedUpBag",
+    "/Script/Starbreeze.SBZInstantLoot:OnLooted",
+    "/Script/Starbreeze.SBZMissionState:OnInstantLootTaken",
+    -- downs / revives
+    "/Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetDownedCount",
+    "/Script/Starbreeze.SBZPlayerAttributeSet:OnRep_DownedCount",
+    "/Script/Starbreeze.SBZPlayerCharacter:Multicast_ReviveInteractionStarted",
+    "/Script/Starbreeze.PD3ReviveInteractionWidget:OnReviveInteractionEnded",
+    "/Script/Starbreeze.PD3ActionNotificationWidget:OnRevive",
+    -- the game's own challenge/achievement system (may be a better source for some stats)
+    "/Script/Starbreeze.SBZAchievementManager:OnChallengeCompleted",
+    "/Script/Starbreeze.SBZPlayerState:Client_ChallengeCompleted",
+    "/Script/Starbreeze.SBZObjective:Complete",
+}
+
+-- Classes whose full function list we want (F4 -> classes.txt): where weapons / damage / local player live.
+H.classPatterns = { "SBZPlayerState", "SBZPlayerCharacter", "SBZCharacter", "SBZMissionState", "SBZMissionResultLibrary",
+                    "SBZWeapon", "SBZThrowable", "SBZHealth", "SBZDamage", "SBZBagManager", "PD3HeistGameState",
+                    "SBZAchievementManager", "SBZChallengeManager", "SBZPlayerController", "PD3ActionNotificationWidget" }
+
+-- Keywords for F2 / keyword part of F3. Second discovery pass adds the weapon / damage vocabulary.
 H.keywords = { "Death", "Kill", "Die", "Heist", "Mission", "Objective", "Loot", "Secure", "Bag",
-               "Payout", "Complete", "Success", "Fail", "Down", "Revive", "Headshot" }
+               "Payout", "Complete", "Success", "Fail", "Down", "Revive", "Headshot",
+               "Damage", "Weapon", "Fire", "Shoot", "Hit", "Throw", "Grenade", "Explo", "Stun", "Smoke", "Flash",
+               "Shock", "Melee", "Knife", "Projectile", "Equip", "Health", "Hurt", "Stealth", "Detect", "Alarm" }
 
 return H

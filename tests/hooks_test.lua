@@ -56,10 +56,30 @@ local objs = { "Function /Script/Starbreeze.Health:OnDeath", "Function /Script/E
 local ue2 = fakeUE(objs, { ["/Script/Starbreeze.Health:OnDeath"] = true, ["/Script/Game.Mission:OnHeistComplete"] = true })
 check(Discover.scan(ue2, { "Death", "Heist", "Kill" }, "d.txt") == 2, "scan finds 2, filters engine noise")
 check(ue2.files["d.txt"]:find("OnHeistComplete") and not ue2.files["d.txt"]:find("KillMe"), "output content")
-check(Discover.startTrace(ue2, { "Death", "Heist" }) == 2, "trace hooks matches")
-ue2.hooks["/Script/Game.Mission:OnHeistComplete"].pre({})
+check(Discover.startTrace(ue2, { "Death", "Heist" }) == 2, "trace hooks keyword matches")
+ue2.hooks["/Script/Game.Mission:OnHeistComplete"].pre({ v = "selfobj" }, { v = 7 }, { v = "x" })
 ue2.hooks["/Script/Starbreeze.Health:OnDeath"].pre({}); ue2.hooks["/Script/Starbreeze.Health:OnDeath"].pre({})
 check(Discover.stopTrace(ue2, "t.txt") == 2 and ue2.files["t.txt"]:find("2 calls"), "trace summary")
+check(ue2.files["t.txt"]:find("a1=number:7") and ue2.files["t.txt"]:find("a2=string:x"), "trace records argument values")
+
+-- probes: always hooked (uncapped, even if noisy), failures reported, EXCLUDE only applies to keyword matches
+local objs3 = { "Function /Script/Starbreeze.SBZCheatManager:KillAllAI", "Function /Script/Starbreeze.SBZCharacter:Multicast_OnKill",
+  "Function /Game/UI/HUD:UpdateCooldownValue_Kill", "Function /Script/Starbreeze.X:OnHeistDone" }
+local loaded3 = { ["/Script/Starbreeze.SBZCharacter:Multicast_OnKill"] = true, ["/Script/Starbreeze.X:OnHeistDone"] = true,
+  ["/Script/Starbreeze.SBZCheatManager:KillAllAI"] = true }
+local ue3 = fakeUE(objs3, loaded3)
+local n3 = Discover.startTrace(ue3, { "Kill", "Heist" }, { "/Script/Starbreeze.SBZCheatManager:KillAllAI", "/Script/Nope.Missing:Fn" })
+check(n3 == 3, "probe (cheat manager, explicitly requested) + 2 keyword hits; got " .. n3)
+check(ue3.hooks["/Script/Starbreeze.SBZCheatManager:KillAllAI"] ~= nil, "excluded names still hooked when listed as a probe")
+check(ue3.hooks["/Game/UI/HUD:UpdateCooldownValue_Kill"] == nil, "spammy keyword match skipped")
+Discover.stopTrace(ue3, "t3.txt")
+check(ue3.files["t3.txt"]:find("COULD NOT BE HOOKED") and ue3.files["t3.txt"]:find("Nope.Missing"), "unhookable probes listed")
+
+-- class dump
+local ue4 = fakeUE({ "Function /Script/Starbreeze.SBZPlayerState:Multicast_OnKill", "Function /Script/Starbreeze.SBZPlayerState:GetX",
+  "Function /Script/Starbreeze.SBZOther:Foo", "Class /Script/Starbreeze.SBZPlayerState" }, {})
+check(Discover.classDump(ue4, { "PlayerState" }, "c.txt") == 1, "class dump matches one class")
+check(ue4.files["c.txt"]:find("## /Script/Starbreeze.SBZPlayerState") and ue4.files["c.txt"]:find("  Multicast_OnKill") and not ue4.files["c.txt"]:find("Foo"), "class dump content")
 
 -- derived kill streak
 E = Events; E.reset(); Derived.reset()

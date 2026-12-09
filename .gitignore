@@ -1,4 +1,5 @@
 Mods/**/save.lua
 Mods/**/discovery.txt
 Mods/**/trace.txt
+Mods/**/classes.txt
 __pycache__/

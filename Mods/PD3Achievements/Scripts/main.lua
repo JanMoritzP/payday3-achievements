@@ -65,9 +65,10 @@ RegisterKeyBind(Key.F2, function() Discover.scan(UE, HookDefs.keywords, modDir .
 local tracing = false
 RegisterKeyBind(Key.F3, function()
     tracing = not tracing
-    if tracing then Discover.startTrace(UE, HookDefs.keywords)
+    if tracing then Discover.startTrace(UE, HookDefs.keywords, HookDefs.probes)
     else Discover.stopTrace(UE, modDir .. "trace.txt") end
 end)
+RegisterKeyBind(Key.F4, function() Discover.classDump(UE, HookDefs.classPatterns, modDir .. "classes.txt") end)
 RegisterKeyBind(Key.F6, function() for _, l in ipairs(Hooks.report(HookDefs.defs)) do UE.log(l) end end)
 
 -- TODO(phase 4): hook the real tab-menu open/close -> Hud.show()/Hud.hide().

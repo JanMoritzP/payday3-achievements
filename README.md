@@ -13,6 +13,7 @@ Tests: `pip install lupa && python3 tests/run.py`.
 ## Phase 2: finding the real game hooks (needs the game)
 No Payday 3 function names are verified yet, so `game/hookdefs.lua` has no candidates. In game (offline):
 1. **F2** writes `discovery.txt`: functions matching kill/heist/loot keywords.
-2. **F3** starts a trace, do the action (kill, finish a heist, secure loot), **F3** again writes `trace.txt` (what fired, how often).
+2. **F4** writes `classes.txt` (all functions of player/mission/weapon classes).
+3. **F3** starts a trace (curated probe list in `hookdefs.lua` + keyword matches, records the arguments of the first calls), do the action (kill, finish a heist, secure loot), **F3** again writes `trace.txt` (what fired, how often).
 3. Put the right paths + an `extract` function in `hookdefs.lua`; **F6** shows which events are OK/UNMAPPED.
 Send me `discovery.txt` / `trace.txt` and I'll write the entries.
