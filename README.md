@@ -8,3 +8,10 @@ Install (once finished): put `Mods/PD3Achievements` into `<PD3>/PAYDAY3/Binaries
 Keys: F7 menu (currently prints to the UE4SS console), F8 tracked panel, F9 fake kill (debug).
 Add achievements in `Scripts/achievements/*.lua` and register them in `main.lua`.
 Tests: `pip install lupa && python3 tests/run.py`.
+
+## Phase 2: finding the real game hooks (needs the game)
+No Payday 3 function names are verified yet, so `game/hookdefs.lua` has no candidates. In game (offline):
+1. **F10** writes `discovery.txt`: functions matching kill/heist/loot keywords.
+2. **F11** starts a trace, do the action (kill, finish a heist, secure loot), **F11** again writes `trace.txt` (what fired, how often).
+3. Put the right paths + an `extract` function in `hookdefs.lua`; **F6** shows which events are OK/UNMAPPED.
+Send me `discovery.txt` / `trace.txt` and I'll write the entries.

@@ -1,2 +1,4 @@
 Mods/**/save.lua
+Mods/**/discovery.txt
+Mods/**/trace.txt
 __pycache__/
