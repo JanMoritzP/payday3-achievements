@@ -74,9 +74,40 @@ local function classify(cn)
     return "enemy", lower
 end
 
+-- Weapon: the local pawn's CurrentEquippable is e.g. "BP_RangedWeapon_Revolver_Bison_C" (verified in player dumps).
+-- The part between "BP_RangedWeapon_" and "_C" is mapped to the ids in achievements/weapons.lua.
+-- Unmapped classes are logged once ("unmapped weapon class ...") - add them here.
+local WEAPON_BY_CLASS = {
+    Revolver_Bison = "sforza_bison",   -- verified (secondary in test loadout)
+    LMG_PFLK       = "blyspruta_mx63", -- probably: the only LMG in the list (verify the in-game name)
+}
+H.WEAPON_BY_CLASS = WEAPON_BY_CLASS
+local unmappedLogged = {}
+local function currentWeapon(controller)
+    local pawn = (function() local ok, v = pcall(function() return controller.Pawn end); if ok then return v end end)()
+    if not pawn then return nil end
+    local ok, eq = pcall(function() return pawn.CurrentEquippable end)
+    local cn = ok and className(eq) or nil
+    if not cn then return nil end
+    local tail = cn:match("^BP_RangedWeapon_(.+)_C$") or cn:match("^BP_(.+)_C$") or cn
+    local id = WEAPON_BY_CLASS[tail]
+    if not id and not unmappedLogged[tail] then
+        unmappedLogged[tail] = true
+        log("unmapped weapon class '" .. tail .. "' (" .. cn .. ") - add it to WEAPON_BY_CLASS in hookdefs.lua")
+    end
+    return id, tail
+end
+
 H.assumeMissionSuccess = true   -- result struct unreadable yet => count every finished mission (see MissionResult below)
 
 local function readMissionSuccess(res)
+    -- verified: SBZEndMissionResultData.MissionResult = 1 (and GetMissionResult() = 1) after a successful heist.
+    -- Other values are treated as failure and logged so we learn them.
+    local okR, r = pcall(function() return res.MissionResult end)
+    if okR and type(r) == "number" then
+        if r ~= 1 then log("MissionResult = " .. r .. " (not 1: counted as NOT completed)") end
+        return r == 1, "MissionResult=" .. r
+    end
     for _, k in ipairs({ "bSuccess", "bSuccessful", "Success", "bMissionSuccess", "bCompleted", "bWon", "bVictory", "bFailed" }) do
         local ok, v = pcall(function() return res[k] end)
         if ok and v ~= nil then
@@ -128,8 +159,10 @@ local function recordHit(victim, damage, controller, bone, radial)
     if Ctx.hitN > 4000 then Ctx.lastHit = {}; Ctx.hitN = 0 end   -- bounded memory
     local head = boneName(bone):lower():find("head", 1, true) ~= nil
     local prev = Ctx.lastHit[key]
+    local weapon, weaponClass
+    if not radial then weapon, weaponClass = currentWeapon(controller) end
     Ctx.lastHit[key] = { t = os.clock(), head = head or (prev and prev.head and os.clock() - prev.t < 1) or false,
-                         radial = radial or false }
+                         radial = radial or false, weapon = weapon, weaponClass = weaponClass }
     return { victim = key, damage = num(damage) or 0, headshot = head, radial = radial or false }
 end
 
@@ -147,7 +180,7 @@ H.defs = {
               if not hit or os.clock() - hit.t > 10 then return nil end
               Ctx.lastHit[full] = nil
               Ctx.killedSeen[full] = true; Ctx.killedN = Ctx.killedN + 1
-              return { headshot = hit.head, enemyType = etype, explosive = hit.radial }
+              return { headshot = hit.head, enemyType = etype, explosive = hit.radial, weapon = hit.weapon, weaponClass = hit.weaponClass }
           end },
     } },
     -- bookkeeping only (no achievement listens): remembers who damaged whom, hit location, explosion or bullet
@@ -195,6 +228,11 @@ H.defs = {
                   stealth = not Ctx.loud, solo = (countPlayers() or 1) <= 1,
                   downs = Ctx.downs, duration = num(call(self, "GetMissionTime")) or 0,
               }
+              local okC, civ = pcall(function() return res.bAllCiviliansAlive end)
+              if okC and type(civ) == "boolean" then payload.civiliansAlive = civ end
+              local okT, mt = pcall(function() return res.MissionTime end)
+              if okT and type(mt) == "number" then payload.duration = mt end
+              log("difficulty idx raw = " .. tostring(idx))
               log(string.format("mission result: success=%s (%s) heist=%s diff=%s stealth=%s downs=%d kills=%d",
                   tostring(success), tostring(key), heist, tostring(payload.difficulty), tostring(payload.stealth),
                   Ctx.downs, Ctx.killedN))
@@ -208,9 +246,19 @@ H.defs = {
     -- the post-hook's last parameter should be the return value (UNVERIFIED: raw value is logged).
     { event = "loot.secured", candidates = {
         { path = "/Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue", when = "post",
-          extract = function(self, bagType, ret)
+          extract = function(self, bagType, ret, ...)
               local v = num(ret)
               local bag = (fullName(bagType) or ""):match("%.([%w_]+)$") or "?"
+              -- diagnostics (value not readable yet: ret came back as a bare UObject): describe every argument once
+              if not H._lootDiag then
+                  H._lootDiag = true
+                  local all = { bagType, ret, ... }
+                  for i = 1, #all do
+                      local a = all[i]
+                      log(string.format("loot arg%d: type=%s name=%s str=%s", i, type(a), tostring(fullName(a)),
+                          tostring((function() local ok, x = pcall(function() return a:ToString() end); return ok and x or nil end)())))
+                  end
+              end
               log("loot display value raw=" .. tostring(ret) .. " parsed=" .. tostring(v) .. " bag=" .. bag)
               if not v then return nil end
               return { value = v, bag = bag }
