@@ -42,9 +42,9 @@ local function num(v)
 end
 
 -- Per-session state (reset after each mission result).
-local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0 }
+local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0, lastHit = {}, hitN = 0 }
 H.Ctx = Ctx
-local function resetMission() Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN = false, 0, {}, {}, 0 end
+local function resetMission() Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN, Ctx.lastHit, Ctx.hitN = false, 0, {}, {}, 0, {}, 0 end
 
 -- Verified from trace: the heist's map folder is in the game state's path (".../Maps/JewelryStore/..." = Dirty Ice).
 -- Unknown folders fall back to the lower-cased folder name and are logged: tell me the mapping and I add it here.
@@ -69,6 +69,8 @@ local function classify(cn)
     if HEISTERS[base:match("^[^_]+")] then return "player", base end
     for _, s in ipairs(SPECIAL) do if lower:find(s[1]) then return "enemy", s[2] end end
     if lower:find("guard") then return "enemy", "guard" end
+    if lower:find("armedcop") or lower:find("cop") then return "enemy", "cop" end
+    if lower:find("swat") then return "enemy", "swat" end
     return "enemy", lower
 end
 
@@ -105,18 +107,55 @@ local function countPlayers()
     if ok and type(list) == "table" then return #list end
 end
 
+
+-- Damage dealt BY THE LOCAL PLAYER: HandleTakePointDamage / HandleTakeRadialDamage run on the victim
+-- (verified: a1 = victim, a2 = damage, a3 = instigator controller "BP_PlayerController_C", a6 = bone name for point damage).
+local function isLocalPlayer(controller)
+    if (className(controller) or "") ~= "BP_PlayerController_C" then return false end
+    local l = call(controller, "IsLocalController")
+    if type(l) == "userdata" then local ok, g = pcall(function() return l:get() end); if ok then l = g end end
+    return l ~= false
+end
+local function boneName(b)
+    if type(b) == "string" then return b end
+    if b ~= nil then local ok, s = pcall(function() return b:ToString() end); if ok and type(s) == "string" then return s end end
+    return ""
+end
+local function recordHit(victim, damage, controller, bone, radial)
+    if not isLocalPlayer(controller) then return nil end
+    local key = fullName(victim); if not key then return nil end
+    Ctx.hitN = Ctx.hitN + 1
+    if Ctx.hitN > 4000 then Ctx.lastHit = {}; Ctx.hitN = 0 end   -- bounded memory
+    local head = boneName(bone):lower():find("head", 1, true) ~= nil
+    local prev = Ctx.lastHit[key]
+    Ctx.lastHit[key] = { t = os.clock(), head = head or (prev and prev.head and os.clock() - prev.t < 1) or false,
+                         radial = radial or false }
+    return { victim = key, damage = num(damage) or 0, headshot = head, radial = radial or false }
+end
+
 H.defs = {
     -- Every death of a character fires SBZCharacter:Multicast_OnKill on the DEAD character (verified: self = victim).
-    -- Killer attribution / headshot / weapon are NOT known from this hook: every enemy death counts for now.
+    -- Killer + headshot come from the damage hooks below; the weapon is still unknown.
     { event = "enemy.killed", candidates = {
         { path = "/Script/Starbreeze.SBZCharacter:Multicast_OnKill", when = "post",
           extract = function(self)
               local full = fullName(self); if not full or Ctx.killedSeen[full] then return nil end
               local kind, etype = classify(className(self) or "")
               if kind ~= "enemy" then return nil end
+              -- only kills whose last damage came from the local player (verified source of the instigator, see recordHit)
+              local hit = Ctx.lastHit[full]
+              if not hit or os.clock() - hit.t > 10 then return nil end
+              Ctx.lastHit[full] = nil
               Ctx.killedSeen[full] = true; Ctx.killedN = Ctx.killedN + 1
-              return { headshot = false, enemyType = etype }
+              return { headshot = hit.head, enemyType = etype, explosive = hit.radial }
           end },
+    } },
+    -- bookkeeping only (no achievement listens): remembers who damaged whom, hit location, explosion or bullet
+    { event = "damage.dealt", candidates = {
+        { path = "/Script/Starbreeze.SBZCharacter:HandleTakePointDamage", when = "pre",
+          extract = function(self, victim, dmg, ctrl, _loc, _comp, bone) return recordHit(self, dmg, ctrl, bone, false) end },
+        { path = "/Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage", when = "pre",
+          extract = function(self, victim, dmg, ctrl) return recordHit(self, dmg, ctrl, nil, true) end },
     } },
     { event = "kill.streak", candidates = {} },  -- derived from enemy.killed (derived.lua)
 

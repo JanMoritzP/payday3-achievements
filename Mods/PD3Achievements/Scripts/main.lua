@@ -74,6 +74,16 @@ RegisterKeyBind(Key.F4, { ModifierKey.CONTROL }, function()
     local ok, err = pcall(function() require("game.widgets").dump(UE, modDir .. "widgets.txt") end)
     if not ok then UE.log("widget dump failed: " .. tostring(err)) end
 end)
+-- Ctrl+F5: inspect local player (controller / pawn / state / equipped items) -> player.txt
+RegisterKeyBind(Key.F5, { ModifierKey.CONTROL }, function()
+    local ok, err = pcall(function() require("game.inspect").player(UE, modDir .. "player.txt") end)
+    if not ok then UE.log("player inspect failed: " .. tostring(err)) end
+end)
+-- Ctrl+F6: widget tree of the tab-menu overlay (open the tab menu first) -> overlay.txt
+RegisterKeyBind(Key.F6, { ModifierKey.CONTROL }, function()
+    local ok, err = pcall(function() require("game.inspect").overlay(UE, modDir .. "overlay.txt") end)
+    if not ok then UE.log("overlay inspect failed: " .. tostring(err)) end
+end)
 RegisterKeyBind(Key.F6, function() for _, l in ipairs(Hooks.report(HookDefs.defs)) do UE.log(l) end end)
 
 -- TODO(phase 4): hook the real tab-menu open/close -> Hud.show()/Hud.hide().

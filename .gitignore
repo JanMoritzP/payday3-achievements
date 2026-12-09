@@ -4,3 +4,5 @@ Mods/**/trace.txt
 Mods/**/classes.txt
 __pycache__/
 widgets.txt
+player.txt
+overlay.txt
