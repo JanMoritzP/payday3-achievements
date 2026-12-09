@@ -69,6 +69,11 @@ RegisterKeyBind(Key.F3, function()
     else Discover.stopTrace(UE, modDir .. "trace.txt") end
 end)
 RegisterKeyBind(Key.F4, function() Discover.classDump(UE, HookDefs.classPatterns, modDir .. "classes.txt") end)
+-- Ctrl+F4: widget discovery (UMG classes, WBP_* screens, fonts, live widgets) -> widgets.txt
+RegisterKeyBind(Key.F4, { ModifierKey.CONTROL }, function()
+    local ok, err = pcall(function() require("game.widgets").dump(UE, modDir .. "widgets.txt") end)
+    if not ok then UE.log("widget dump failed: " .. tostring(err)) end
+end)
 RegisterKeyBind(Key.F6, function() for _, l in ipairs(Hooks.report(HookDefs.defs)) do UE.log(l) end end)
 
 -- TODO(phase 4): hook the real tab-menu open/close -> Hud.show()/Hud.hide().
