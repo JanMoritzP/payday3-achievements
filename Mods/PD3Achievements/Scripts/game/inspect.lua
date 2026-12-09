@@ -43,7 +43,9 @@ end
 -- because reading those through Lua is what can crash the game.
 local PLAIN = { BoolProperty = 1, IntProperty = 1, Int64Property = 1, UInt32Property = 1, FloatProperty = 1,
                 DoubleProperty = 1, StrProperty = 1, NameProperty = 1, ByteProperty = 1, EnumProperty = 1 }
-local OBJECT = { ObjectProperty = 1, ClassProperty = 1, WeakObjectProperty = 1, SoftObjectProperty = 1 }
+-- Soft/Weak references are NOT read: UE4SS crashes (null FSoftObjectPath copy, EXCEPTION_ACCESS_VIOLATION) when
+-- reading an empty SoftObjectProperty (seen in-game on CharacterData.BaseSkeletalMesh).
+local OBJECT = { ObjectProperty = 1, ClassProperty = 1 }
 
 local function show(v)
     local t = type(v)
@@ -71,7 +73,9 @@ function Inspect.object(obj, depth, sink, seen, indent)
             local v = try(function() return obj[n] end)
             local f = v ~= nil and fullName(v) or nil
             sink:add(indent .. "  " .. n .. " -> " .. (f or "nil"))
-            if f and depth > 0 then Inspect.object(v, depth - 1, sink, seen, indent .. "    ") end
+            local follow = f and depth > 0 and t == "ObjectProperty"
+                and not f:find("^BlueprintGeneratedClass") and not f:find("^SceneComponent")
+            if follow then Inspect.object(v, depth - 1, sink, seen, indent .. "    ") end
         end
     end
 end
@@ -92,12 +96,10 @@ function Inspect.runIfArmed(asc)
     Inspect.armedPath = nil
     local sink, seen = Sink.new(path), {}
     print("[PD3Ach] player inspect running -> " .. path .. " (if the game crashes, send this file: its last line names the culprit)")
+    -- ASC and player state were dumped successfully already (no weapon there); the pawn is what we need now.
     local roots = {}
-    roots[#roots + 1] = { asc, 0 }
-    local state = try(function() return asc:GetOuter() end)
-    if state then roots[#roots + 1] = { state, 1 } end
-    local pawn = state and (try(function() return state.PawnPrivate end) or try(function() return state:GetPawn() end))
-    if pawn then roots[#roots + 1] = { pawn, 2 } end
+    local pawn = try(function() return asc.AvatarActor end) or try(function() return asc.Pawn end)
+    if pawn then roots[#roots + 1] = { pawn, 1 } end
     for _, r in ipairs(roots) do Inspect.object(r[1], r[2], sink, seen) end
     sink:close()
     print("[PD3Ach] player inspect done: " .. sink.n .. " lines")
