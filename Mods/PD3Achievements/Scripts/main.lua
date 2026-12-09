@@ -13,7 +13,10 @@ local Hud    = require("ui.hud")
 
 Core.init{
     savePath = modDir .. "save.lua",
-    definitions = { (require("achievements.example")) },
+    definitions = {
+        (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")),
+        -- require("achievements.example"),  -- demo of requires/excludes/meta mechanics
+    },
 }
 Derived.start()
 Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000)

@@ -71,7 +71,9 @@ local function apply(def, payload, status)
     if e.value == old then return end
     Progress._dirty = true
     if e.value >= def.goal then
-        if status == "active" then complete(def) end  -- locked: banked, completes on unlock
+        -- Completion uses the LIVE status: a prerequisite may have completed earlier in this same
+        -- dispatch (after the snapshot), in which case the banked progress completes right now.
+        if Progress.status(def.id) == "active" then complete(def) end
     else
         Events.emit("achievement.progress", { id = def.id, value = e.value, goal = def.goal })
     end
