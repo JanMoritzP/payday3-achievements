@@ -25,7 +25,7 @@ function Menu.refresh()
         for _, c in ipairs(model.categories) do
             print("  == " .. c.category)
             for _, r in ipairs(c.rows) do
-                print(string.format("  [%s]%s %s (%s)", r.completed and "x" or " ", r.tracked and "*" or " ", r.name, r.text))
+                print(string.format("  [%s]%s %s (%s)%s", r.completed and "x" or " ", r.tracked and "*" or " ", r.name, r.text, r.note and (" - " .. r.note) or ""))
             end
         end
         return

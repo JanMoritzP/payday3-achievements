@@ -5,9 +5,20 @@ local Tracker  = require("core.tracker")
 
 local VM = {}
 
+local function names(ids)
+    local out = {}
+    for _, id in ipairs(ids) do out[#out + 1] = Registry.get(id).name end
+    return out
+end
+
 local function row(def)
     local v, g, done = Progress.get(def.id)
+    local status, who = Progress.status(def.id)
+    local note
+    if status == "locked" then note = "Requires: " .. table.concat(names(who), ", ")
+    elseif status == "blocked" then note = "Unavailable (blocked by: " .. table.concat(names(who), ", ") .. ")" end
     return {
+        status = status, note = note, canTrack = status == "active" or status == "locked",
         id = def.id, name = def.name, category = def.category,
         description = (def.hidden and not done) and "???" or def.description,
         value = v, goal = g, completed = done, fraction = Progress.fraction(def.id),
@@ -26,7 +37,8 @@ function VM.menu(filter)
         total = total + 1
         if r.completed then done = done + 1 end
         local show = filter == "all" or (filter == "completed" and r.completed)
-            or (filter == "inprogress" and not r.completed)
+            or (filter == "inprogress" and (r.status == "active" or r.status == "locked"))
+            or (filter == "blocked" and r.status == "blocked")
         if show then
             if not cats[r.category] then cats[r.category] = {}; order[#order + 1] = r.category end
             table.insert(cats[r.category], r)

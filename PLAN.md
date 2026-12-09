@@ -23,6 +23,19 @@ achievements/*   custom achievement definitions (data only)
 ```
 Core is plain Lua and unit-tested outside the game (`python3 tests/run.py`, uses `lupa`).
 
+## Dependencies between achievements
+- `requires = {ids}`: chain/tier. Locked until all prerequisites are completed. Default: a locked achievement
+  collects nothing (tier II = "100 more"). `progressWhileLocked = true`: banks progress (capped at goal) and
+  completes the moment it unlocks (cumulative tier).
+- `excludes = {ids}`: mutually exclusive (symmetric). First to complete permanently blocks the others; blocked
+  state propagates to anything that requires a blocked achievement.
+- Status (`completed | blocked | locked | active`) is derived from completions, never saved separately.
+- An event is evaluated against statuses from *before* it was applied, so the event that finishes a prerequisite
+  doesn't count toward its dependents (independent of definition order).
+- Definitions are validated at startup (unknown ids, self-reference, requires cycles, requires+excludes conflict).
+- Locked achievements can be tracked; blocked/completed cannot, and are dropped from the tracker automatically.
+- Events `achievement.completed/unlocked/blocked/progress` are emitted, so achievements can listen to them (meta achievements).
+
 ## Phases
 1. **Core (DONE)** — registry, progress, tracker, persistence, view-models, tests, example achievements.
 2. **Discover game hooks (NEXT, in-game)** — install UE4SS (experimental-latest), enable console + object dump/Live View.

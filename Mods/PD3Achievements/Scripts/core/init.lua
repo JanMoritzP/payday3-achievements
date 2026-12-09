@@ -10,6 +10,8 @@ local Core = { savePath = nil }
 function Core.init(opts)
     Core.savePath = opts.savePath
     for _, loader in ipairs(opts.definitions or {}) do loader(Registry) end
+    local ok, err = Registry.finalize()
+    if not ok then error("[PD3Ach] invalid achievement definitions: " .. err) end
     local saved = Core.savePath and Storage.load(Core.savePath) or {}
     Progress.import(saved.progress)
     Tracker.import(saved.tracked)

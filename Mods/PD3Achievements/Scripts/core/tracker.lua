@@ -16,7 +16,8 @@ end
 function Tracker.track(id)
     if not Registry.get(id) then return false, "unknown" end
     if Tracker.isTracked(id) then return true end
-    if select(3, Progress.get(id)) then return false, "completed" end
+    local status = Progress.status(id)
+    if status == "completed" or status == "blocked" then return false, status end
     if #Tracker._ids >= Tracker.MAX then return false, "full" end
     Tracker._ids[#Tracker._ids + 1] = id
     Tracker._dirty = true
@@ -43,14 +44,22 @@ end
 
 -- Completed achievements drop off the tracker automatically.
 function Tracker.start()
-    Events.on("achievement.completed", function(p) Tracker.untrack(p.id) end)
+    -- completed or newly blocked achievements leave the tracker, freeing the slot
+    local function prune()
+        for _, id in ipairs(Tracker.list()) do
+            local st = Progress.status(id)
+            if st == "completed" or st == "blocked" then Tracker.untrack(id) end
+        end
+    end
+    Events.on("achievement.completed", prune)
 end
 
 function Tracker.export() return { table.unpack(Tracker._ids) } end
 function Tracker.import(ids)
     Tracker._ids = {}
     for _, id in ipairs(ids or {}) do
-        if Registry.get(id) and #Tracker._ids < Tracker.MAX then Tracker._ids[#Tracker._ids + 1] = id end
+        local st = Registry.get(id) and Progress.status(id)
+        if st and st ~= "completed" and st ~= "blocked" and #Tracker._ids < Tracker.MAX then Tracker._ids[#Tracker._ids + 1] = id end
     end
     Tracker._dirty = false
 end
