@@ -14,6 +14,8 @@ Heists/difficulties: 8 launch heists x Normal/Hard/Very Hard/Overkill. **Add new
 | player.revived / player.downed | - |
 Every new idea below needs one of these or a new event; the ones marked (new event) need an extra hook.
 
+Weapons: 100 kills with each of 34 weapons + Arsenal meta (`weapons.lua`; weapons marked `-- check` are listed by only some sources).
+
 ## Ideas to pick from
 **Heist challenges (per heist, mostly filters on heist.completed)**
 - Speedrun: finish under N minutes (duration) per heist, per difficulty
@@ -25,7 +27,7 @@ Every new idea below needs one of these or a new event; the ones marked (new eve
 - Complete a heist N times in one session (needs session counter)
 
 **Combat**
-- Weapon mastery: kills per weapon class (pistol, SMG, shotgun, AR, LMG, sniper, melee) with ladders
+- Weapon mastery: 100 kills per weapon is done; still open: higher tiers per weapon, per weapon class ladders, melee
 - Melee/takedown kills, throwable kills, explosive/environment kills
 - Kill N enemies in one heist; kill N with a single magazine / without reloading
 - Headshot streak (new derived event), long-range kills (new field: distance)

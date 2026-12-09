@@ -3,7 +3,7 @@ local E, P, T, R = Core.Events, Core.Progress, Core.Tracker, Core.Registry
 local fails = 0
 local function check(c, m) if not c then fails = fails + 1; print("FAIL: " .. m) end end
 E.reset(); P.reset(); T.reset(); R.reset()
-Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")) } }
+Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")) } }
 local n = #R.list()
 print("achievements defined: " .. n)
 check(n > 150, "plenty of content")
@@ -31,5 +31,8 @@ check(P.get("headshots_1") == 1, "headshot filter")
 check(P.status("streak_1") == "completed" and P.status("streak_2") == "completed" and P.status("streak_3") == "active", "streak chain resolves from one 12-streak")
 E.emit("loot.secured", { value = 150000 })
 check(P.status("cash_1") == "completed", "cash tier")
+for _ = 1, 100 do E.emit("enemy.killed", { weapon = "car4" }) end
+check(P.status("weapon_car4") == "completed" and P.status("weapon_ku59") == "active", "per-weapon kills")
+check(P.get("weapon_all") == 1, "arsenal meta counts")
 print(fails == 0 and "content tests passed" or (fails .. " content failures"))
 return fails == 0
