@@ -76,16 +76,31 @@ function Inspect.object(obj, depth, sink, seen, indent)
     end
 end
 
-function Inspect.player(ue, outPath)
-    local sink, seen = Sink.new(outPath), {}
-    local pc = try(function() return FindFirstOf("BP_PlayerController_C") end)
-    if not pc then ue.log("inspect: no BP_PlayerController_C (are you in a heist?)"); sink:close(); return end
-    ue.log("player inspect started -> " .. outPath .. " (if the game crashes, send this file: its last line names the culprit)")
-    local pawn = try(function() return pc:GetPawn() end)
-    -- follow object references one level so equipped weapons show up
-    for _, o in ipairs({ pawn, pc }) do if o then Inspect.object(o, 1, sink, seen) end end
+-- IMPORTANT (learned from a crash at the key press): calling UFunctions or touching live objects from the key-bind
+-- thread is unsafe. Ctrl+1 therefore only ARMS the inspector; the dump runs on the GAME thread, inside a hook callback,
+-- the next time you fire your weapon (so the weapon you want identified is in your hands).
+Inspect.armedPath = nil
+function Inspect.arm(ue, outPath)
+    Inspect.armedPath = outPath
+    ue.log("player inspect ARMED: fire your weapon once -> " .. outPath)
+end
+
+-- Called from a hook callback (game thread) with the local player's ability system component as `asc`.
+function Inspect.runIfArmed(asc)
+    local path = Inspect.armedPath
+    if not path then return end
+    Inspect.armedPath = nil
+    local sink, seen = Sink.new(path), {}
+    print("[PD3Ach] player inspect running -> " .. path .. " (if the game crashes, send this file: its last line names the culprit)")
+    local roots = {}
+    roots[#roots + 1] = { asc, 0 }
+    local state = try(function() return asc:GetOuter() end)
+    if state then roots[#roots + 1] = { state, 1 } end
+    local pawn = state and (try(function() return state.PawnPrivate end) or try(function() return state:GetPawn() end))
+    if pawn then roots[#roots + 1] = { pawn, 2 } end
+    for _, r in ipairs(roots) do Inspect.object(r[1], r[2], sink, seen) end
     sink:close()
-    ue.log("player inspect done: " .. sink.n .. " lines")
+    print("[PD3Ach] player inspect done: " .. sink.n .. " lines")
 end
 
 -- Recursive widget tree (class | visibility | name) of the HUD overlay that is the tab menu.

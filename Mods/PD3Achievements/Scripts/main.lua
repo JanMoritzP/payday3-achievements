@@ -74,9 +74,9 @@ RegisterKeyBind(Key.TWO, { ModifierKey.CONTROL }, function()
     local ok, err = pcall(function() require("game.widgets").dump(UE, modDir .. "widgets.txt") end)
     if not ok then UE.log("widget dump failed: " .. tostring(err)) end
 end)
--- Ctrl+1: inspect local player (controller / pawn / state / equipped items) -> player.txt
+-- Ctrl+1: arm the player inspector; it runs on the game thread when you next fire your weapon -> player.txt
 RegisterKeyBind(Key.ONE, { ModifierKey.CONTROL }, function()
-    local ok, err = pcall(function() require("game.inspect").player(UE, modDir .. "player.txt") end)
+    local ok, err = pcall(function() require("game.inspect").arm(UE, modDir .. "player.txt") end)
     if not ok then UE.log("player inspect failed: " .. tostring(err)) end
 end)
 -- Ctrl+3: widget tree of the tab-menu overlay (open the tab menu first) -> overlay.txt

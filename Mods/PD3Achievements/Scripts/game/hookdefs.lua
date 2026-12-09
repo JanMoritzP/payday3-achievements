@@ -157,6 +157,15 @@ H.defs = {
         { path = "/Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage", when = "pre",
           extract = function(self, victim, dmg, ctrl) return recordHit(self, dmg, ctrl, nil, true) end },
     } },
+    -- Local player fired a shot. Currently only hosts the game-thread player inspector (Ctrl+1); later: weapon id.
+    { event = "player.fired", candidates = {
+        { path = "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile", when = "post",
+          extract = function(self)
+              if (className(self) or "") ~= "SBZPlayerAbilitySystemComponent" then return nil end
+              pcall(function() require("game.inspect").runIfArmed(self) end)
+              return nil
+          end },
+    } },
     { event = "kill.streak", candidates = {} },  -- derived from enemy.killed (derived.lua)
 
     -- Going loud: fires once on the local HUD (verified at 101.5s).
