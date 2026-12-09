@@ -38,5 +38,9 @@ for _ = 1, 100 do E.emit("enemy.killed", { weapon = "frag_grenade" }) end
 check(P.status("throwable_frag_grenade") == "completed", "frag kills")
 E.emit("throwable.affected", { throwable = "flashbang", count = 4 })
 check(P.get("throwable_flashbang") == 4 and P.get("throwable_all") == 1, "flashbang counts per enemy, meta counts")
+for _ = 1, 20 do E.emit("enemy.killed", { weapon = "smoke_grenade" }) end
+check(P.status("throwable_smoke_grenade_kills20") == "completed", "smoke 20 kills")
+for _ = 1, 20 do E.emit("enemy.killed", { weapon = "shock_grenade" }) end
+check(P.status("throwable_shock_grenade_kills20") == "completed" and P.get("throwable_shock_grenade") == 20, "shock 20 done, 100 tier counts from start")
 print(fails == 0 and "content tests passed" or (fails .. " content failures"))
 return fails == 0

@@ -17,7 +17,7 @@ Every new idea below needs one of these or a new event; the ones marked (new eve
 
 Weapons: 100 kills with each of 34 weapons + Arsenal meta (`weapons.lua`; weapons marked `-- check` are listed by only some sources).
 
-Throwables: Frag, Throwing Knife, Shock (100 kills each); Flashbang, Smoke (100 enemies affected) + Gadget Guru meta (`throwables.lua`).
+Throwables: 20 kills each with Shock and Smoke (skills let them kill), Frag, Throwing Knife, Shock (100 kills each); Flashbang, Smoke (100 enemies affected) + Gadget Guru meta (`throwables.lua`).
 
 ## Ideas to pick from
 **Heist challenges (per heist, mostly filters on heist.completed)**
