@@ -52,6 +52,14 @@ end)
 
 Derived.start()
 Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000)
+-- The mod starts in the main menu, where the heist classes are not loaded yet, so most hooks wait. The LoopAsync retry
+-- above did NOT pick them up in-game (log of the 7f9d1f9 session), so also retry when a level starts: ClientRestart is
+-- an engine function (always loaded) that runs on the game thread whenever the local player spawns into a map.
+pcall(function()
+    RegisterHook("/Script/Engine.PlayerController:ClientRestart", function()
+        pcall(Hooks.retry, HookDefs.defs, UE, "level start")
+    end)
+end)
 
 -- Keybinds (adjust; verify no clash with PD3 defaults).
 RegisterKeyBind(Key.F7, function() Menu.toggle() end)                -- open achievement menu
@@ -84,7 +92,11 @@ RegisterKeyBind(Key.THREE, { ModifierKey.CONTROL }, function()
     local ok, err = pcall(function() require("game.inspect").overlay(UE, modDir .. "overlay.txt") end)
     if not ok then UE.log("overlay inspect failed: " .. tostring(err)) end
 end)
-RegisterKeyBind(Key.F6, function() for _, l in ipairs(Hooks.report(HookDefs.defs)) do UE.log(l) end end)
+RegisterKeyBind(Key.F6, function()   -- retry pending hooks now (works from the key thread, like the F3 trace) + report
+    Hooks.retry(HookDefs.defs, UE, "F6")
+    for _, l in ipairs(Hooks.report(HookDefs.defs)) do UE.log(l) end
+    for _, p in ipairs(Hooks.pending) do UE.log("  pending " .. p.path .. ": " .. p.err) end
+end)
 
 -- TODO(phase 4): hook the real tab-menu open/close -> Hud.show()/Hud.hide().
 Core.Events.on("achievement.completed", function(p)

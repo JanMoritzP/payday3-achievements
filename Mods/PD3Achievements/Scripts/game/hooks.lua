@@ -55,14 +55,28 @@ end
 function Hooks.install(defs, ue, loopAsync, interval, timeout)
     Hooks.tryInstall(defs, ue)
     if loopAsync and #Hooks.pending > 0 then
-        local elapsed = 0
+        local elapsed, ticks = 0, 0
         loopAsync(interval or 5000, function()
-            elapsed = elapsed + (interval or 5000)
-            Hooks.tryInstall(defs, ue)
+            elapsed, ticks = elapsed + (interval or 5000), ticks + 1
+            local n = Hooks.tryInstall(defs, ue)
+            if n > 0 then for _, l in ipairs(Hooks.report(defs)) do ue.log(l) end end
+            if ticks % 12 == 1 and #Hooks.pending > 0 then   -- about once a minute: say why it is still waiting
+                ue.log(string.format("hook retry #%d: %d still pending, e.g. %s: %s", ticks, #Hooks.pending,
+                    Hooks.pending[1].path, Hooks.pending[1].err))
+            end
             return #Hooks.pending == 0 or elapsed >= (timeout or 600000)  -- true stops the loop
         end)
     end
     for _, l in ipairs(Hooks.report(defs)) do ue.log(l) end
+end
+
+-- Retry from any thread that is known to work (key press, level-load hook). Logs only when something changed.
+function Hooks.retry(defs, ue, why)
+    if #Hooks.pending == 0 and #Hooks.registered > 0 then return 0 end
+    local n = Hooks.tryInstall(defs, ue)
+    ue.log(string.format("hook retry (%s): %d newly hooked, %d pending", why or "?", n, #Hooks.pending))
+    if n > 0 then for _, l in ipairs(Hooks.report(defs)) do ue.log(l) end end
+    return n
 end
 
 -- Debug helper: simulate game events from hotkeys / console.
