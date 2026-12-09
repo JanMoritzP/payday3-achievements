@@ -1,0 +1,61 @@
+-- Tracks up to MAX achievements for display on the HUD (tab menu).
+local Events   = require("core.events")
+local Registry = require("core.registry")
+local Progress = require("core.progress")
+
+local Tracker = { MAX = 3, _ids = {}, _dirty = false }
+
+function Tracker.list() return { table.unpack(Tracker._ids) } end
+
+function Tracker.isTracked(id)
+    for _, v in ipairs(Tracker._ids) do if v == id then return true end end
+    return false
+end
+
+-- returns ok, reason
+function Tracker.track(id)
+    if not Registry.get(id) then return false, "unknown" end
+    if Tracker.isTracked(id) then return true end
+    if select(3, Progress.get(id)) then return false, "completed" end
+    if #Tracker._ids >= Tracker.MAX then return false, "full" end
+    Tracker._ids[#Tracker._ids + 1] = id
+    Tracker._dirty = true
+    Events.emit("tracker.changed", {})
+    return true
+end
+
+function Tracker.untrack(id)
+    for i, v in ipairs(Tracker._ids) do
+        if v == id then
+            table.remove(Tracker._ids, i)
+            Tracker._dirty = true
+            Events.emit("tracker.changed", {})
+            return true
+        end
+    end
+    return false
+end
+
+function Tracker.toggle(id)
+    if Tracker.isTracked(id) then Tracker.untrack(id); return true end
+    return Tracker.track(id)
+end
+
+-- Completed achievements drop off the tracker automatically.
+function Tracker.start()
+    Events.on("achievement.completed", function(p) Tracker.untrack(p.id) end)
+end
+
+function Tracker.export() return { table.unpack(Tracker._ids) } end
+function Tracker.import(ids)
+    Tracker._ids = {}
+    for _, id in ipairs(ids or {}) do
+        if Registry.get(id) and #Tracker._ids < Tracker.MAX then Tracker._ids[#Tracker._ids + 1] = id end
+    end
+    Tracker._dirty = false
+end
+function Tracker.isDirty() return Tracker._dirty end
+function Tracker.clearDirty() Tracker._dirty = false end
+function Tracker.reset() Tracker._ids, Tracker._dirty = {}, false end
+
+return Tracker

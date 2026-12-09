@@ -1,0 +1,44 @@
+# PD3 Achievements Mod — Plan
+
+Goal: a custom achievement menu for Payday 3 where I can add my own achievements; up to **3 tracked**
+achievements shown in the **tab menu**; **all** achievements collect progress, tracked or not.
+
+## Tech choice
+Payday 3 is Unreal Engine 5. Using **UE4SS** (Lua mods): no recompiling, hot reload, can hook UFunctions,
+create widgets, and bind keys. Alternative (Blueprint/pak mod) is kept open for the menu UI only (Phase 3, route A).
+Risk: game updates change class/function names; Payday 3 anti-cheat/online features — test **offline only**, and
+don't use this for online play without checking Starbreeze's mod policy.
+
+## Architecture
+```
+game/hooks.lua   game-specific: UE hooks -> Events.emit("enemy.killed", {...})   [only layer that knows PD3]
+core/events      pub/sub
+core/registry    static achievement definitions (id, goal, event, filter, amount, mode)
+core/progress    ALL achievements listen to events and accrue progress (tracking irrelevant)
+core/tracker     max 3 tracked ids; completed ones auto-untrack
+core/storage     save/load progress + tracked ids (save.lua)
+ui/viewmodel     pure data for menu & HUD (testable)
+ui/menu, ui/hud  UMG renderers (skeleton)
+achievements/*   custom achievement definitions (data only)
+```
+Core is plain Lua and unit-tested outside the game (`python3 tests/run.py`, uses `lupa`).
+
+## Phases
+1. **Core (DONE)** — registry, progress, tracker, persistence, view-models, tests, example achievements.
+2. **Discover game hooks (NEXT, in-game)** — install UE4SS (experimental-latest), enable console + object dump/Live View.
+   Find classes/functions for: enemy death (+headshot flag, enemy type), heist start/complete/fail, loot secured/value,
+   downs/revives, weapon usage, mask/skill info as needed. Fill `game/hooks.lua`; verify with the F9 simulate key first, then real events.
+   Decide how to attribute events to the *local player* only (check owning controller).
+3. **Menu UI** — hook into main menu / pause menu to add an "Achievements" entry (or fallback hotkey F7, already bound).
+   Render category list, progress bars, track/untrack button, filters. Choose route A (pak widget) vs B (Lua-built widgets).
+   Handle input mode/cursor and ESC to close.
+4. **Tab-menu HUD** — find the tab/objectives widget (or its open/close function), attach a panel under it showing the
+   tracked list (name, bar, n/goal). Fallback: own overlay widget shown while Tab held.
+5. **Polish** — unlock toast, per-profile save (Steam ID), achievement categories/hidden/tiers, reset/debug commands,
+   handle save corruption, rate-limited saving on heist end, localisation.
+6. **Distribution** — package `Mods/PD3Achievements`, README install steps, version/compat notes, test on game updates.
+
+## Known unknowns
+- Exact PD3 class/function names (Phase 2). All hook paths in the repo are placeholders.
+- Whether the tab menu is UMG we can extend or needs an overlay.
+- Online/host-client event availability (clients may not see all kills).
