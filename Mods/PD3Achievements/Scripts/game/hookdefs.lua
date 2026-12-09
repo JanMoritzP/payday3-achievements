@@ -15,14 +15,180 @@
 --   3. Copy the right path into `candidates` below and write `extract`.
 local H = {}
 
+-- ===== helpers used by the extractors (all defensive: any failure just means "no payload") =====
+local function log(m) print("[PD3Ach] " .. tostring(m)) end
+local function fullName(o)
+    if o == nil then return nil end
+    local ok, n = pcall(function() return o:GetFullName() end)
+    return ok and type(n) == "string" and n or nil
+end
+local function className(o) local n = fullName(o); return n and n:match("^(%S+)") or nil end
+local function call(o, fn, ...)
+    local args = { ... }
+    local ok, v = pcall(function() return o[fn](o, table.unpack(args)) end)
+    if ok then return v end
+end
+local function num(v)
+    if type(v) == "userdata" then
+        local ok, g = pcall(function() return v:get() end)
+        if ok then v = g end
+    end
+    if type(v) == "number" then return v end
+    if type(v) == "string" then return tonumber((v:gsub("[^%d%.]", ""))) end
+    if v ~= nil then
+        local ok, s = pcall(function() return v:ToString() end)
+        if ok and type(s) == "string" then return tonumber((s:gsub("[^%d%.]", ""))) end
+    end
+end
+
+-- Per-session state (reset after each mission result).
+local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0 }
+H.Ctx = Ctx
+local function resetMission() Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN = false, 0, {}, {}, 0 end
+
+-- Verified from trace: the heist's map folder is in the game state's path (".../Maps/JewelryStore/..." = Dirty Ice).
+-- Unknown folders fall back to the lower-cased folder name and are logged: tell me the mapping and I add it here.
+local HEIST_BY_MAP = {
+    JewelryStore = "dirty_ice",
+}
+-- difficulty: GetDifficultyIdx() (0-based, UNVERIFIED order) -> id
+local DIFF_BY_IDX = { [0] = "normal", [1] = "hard", [2] = "veryhard", [3] = "overkill" }
+
+-- Playable heisters (a dead heister is not an enemy kill).
+local HEISTERS = { Chains = 1, Dallas = 1, Hoxton = 1, Wolf = 1, Joy = 1, Pearl = 1, Sokol = 1, Rust = 1, Sydney = 1,
+                   Bodhi = 1, Jacket = 1, Houston = 1, Dragan = 1, Clover = 1, Evan = 1, Scarface = 1, Ethan = 1 }
+local SPECIAL = { { "sniper", "sniper" }, { "shield", "shield" }, { "taser", "taser" }, { "tazer", "taser" },
+                  { "cloaker", "cloaker" }, { "dozer", "dozer" }, { "medic", "medic" } }
+
+-- Class name like "CH_SecurityGuard_C" -> kind ("civilian" | "enemy" | "player") and enemyType.
+local function classify(cn)
+    local base = cn:match("^CH_(.-)_C$") or cn:match("^CH_(.+)$")
+    if not base then return nil end
+    local lower = base:lower()
+    if lower:find("civilian") then return "civilian", "civilian" end
+    if HEISTERS[base:match("^[^_]+")] then return "player", base end
+    for _, s in ipairs(SPECIAL) do if lower:find(s[1]) then return "enemy", s[2] end end
+    if lower:find("guard") then return "enemy", "guard" end
+    return "enemy", lower
+end
+
+H.assumeMissionSuccess = true   -- result struct unreadable yet => count every finished mission (see MissionResult below)
+
+local function readMissionSuccess(res)
+    for _, k in ipairs({ "bSuccess", "bSuccessful", "Success", "bMissionSuccess", "bCompleted", "bWon", "bVictory", "bFailed" }) do
+        local ok, v = pcall(function() return res[k] end)
+        if ok and v ~= nil then
+            if type(v) == "userdata" then local g, x = pcall(function() return v:get() end); if g then v = x end end
+            if type(v) == "boolean" then
+                if k == "bFailed" then return not v, k end
+                return v, k
+            end
+        end
+    end
+end
+
+local dumped = false
+local function dumpStructOnce(res)
+    if dumped then return end
+    dumped = true
+    local names = {}
+    pcall(function() res:ForEachProperty(function(p) names[#names + 1] = p:GetFName():ToString() end) end)
+    log("MissionResult struct props: " .. (#names > 0 and table.concat(names, ", ") or "(unreadable)"))
+    for _, k in ipairs(names) do
+        local ok, v = pcall(function() return res[k] end)
+        if ok then log("  " .. k .. " = " .. tostring(num(v) or v)) end
+    end
+end
+
+local function countPlayers()
+    local ok, list = pcall(function() return FindAllOf("BP_PlayerState_C") end)
+    if ok and type(list) == "table" then return #list end
+end
+
 H.defs = {
-    { event = "enemy.killed",    candidates = {
-        -- { path = "/Script/???.???:OnDeath", when = "post",
-        --   extract = function(self, ...) return { headshot = false } end },
+    -- Every death of a character fires SBZCharacter:Multicast_OnKill on the DEAD character (verified: self = victim).
+    -- Killer attribution / headshot / weapon are NOT known from this hook: every enemy death counts for now.
+    { event = "enemy.killed", candidates = {
+        { path = "/Script/Starbreeze.SBZCharacter:Multicast_OnKill", when = "post",
+          extract = function(self)
+              local full = fullName(self); if not full or Ctx.killedSeen[full] then return nil end
+              local kind, etype = classify(className(self) or "")
+              if kind ~= "enemy" then return nil end
+              Ctx.killedSeen[full] = true; Ctx.killedN = Ctx.killedN + 1
+              return { headshot = false, enemyType = etype }
+          end },
     } },
-    { event = "kill.streak",     candidates = {} },  -- usually derived in Lua from enemy.killed, see derived.lua
-    { event = "heist.completed", candidates = {} },
-    { event = "loot.secured",    candidates = {} },
+    { event = "kill.streak", candidates = {} },  -- derived from enemy.killed (derived.lua)
+
+    -- Going loud: fires once on the local HUD (verified at 101.5s).
+    { event = "heist.loud", candidates = {
+        { path = "/Script/Starbreeze.PD3HUDRoomStatusWidget:HandleHeistGoneLoud", when = "post",
+          extract = function() Ctx.loud = true; return {} end },
+    } },
+
+    -- Mission end. Fires once on the game state (verified): self = BP_HeistGameState_C, a1 = SBZEndMissionResultData.
+    { event = "heist.completed", candidates = {
+        { path = "/Script/Starbreeze.SBZMissionState:Multicast_MissionResult", when = "post",
+          extract = function(self, res)
+              dumpStructOnce(res)
+              local success, key = readMissionSuccess(res)
+              if success == nil then
+                  local r = call(self, "GetMissionResult")
+                  if r ~= nil then log("GetMissionResult() = " .. tostring(num(r) or r)) end
+                  success = H.assumeMissionSuccess
+              end
+              local full = fullName(self) or ""
+              local map = full:match("/Maps/([^/%.]+)")
+              local heist = map and (HEIST_BY_MAP[map] or map:lower()) or "unknown"
+              if map and not HEIST_BY_MAP[map] then log("unknown heist map folder '" .. map .. "' - add it to HEIST_BY_MAP") end
+              local idx = num(call(self, "GetDifficultyIdx"))
+              local payload = {
+                  heist = heist, difficulty = DIFF_BY_IDX[idx] or "normal",
+                  stealth = not Ctx.loud, solo = (countPlayers() or 1) <= 1,
+                  downs = Ctx.downs, duration = num(call(self, "GetMissionTime")) or 0,
+              }
+              log(string.format("mission result: success=%s (%s) heist=%s diff=%s stealth=%s downs=%d kills=%d",
+                  tostring(success), tostring(key), heist, tostring(payload.difficulty), tostring(payload.stealth),
+                  Ctx.downs, Ctx.killedN))
+              resetMission()
+              if not success then return nil end
+              return payload
+          end },
+    } },
+
+    -- One display-value query per secured bag on the local HUD (verified: 7 calls for 7 notifications);
+    -- the post-hook's last parameter should be the return value (UNVERIFIED: raw value is logged).
+    { event = "loot.secured", candidates = {
+        { path = "/Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue", when = "post",
+          extract = function(self, bagType, ret)
+              local v = num(ret)
+              local bag = (fullName(bagType) or ""):match("%.([%w_]+)$") or "?"
+              log("loot display value raw=" .. tostring(ret) .. " parsed=" .. tostring(v) .. " bag=" .. bag)
+              if not v then return nil end
+              return { value = v, bag = bag }
+          end },
+    } },
+    { event = "bag.secured", candidates = {
+        { path = "/Script/Starbreeze.SBZBagManager:Multicast_SecureBag", when = "post",
+          extract = function() return {} end },
+    } },
+
+    -- Downed count: a1 = new downed count of that player's attribute set (verified 1.0 after the first down).
+    { event = "player.downed", candidates = {
+        { path = "/Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetDownedCount", when = "post",
+          extract = function(self, count)
+              local c, key = num(count) or 0, fullName(self) or "?"
+              if c > (Ctx.downedSeen[key] or 0) then
+                  Ctx.downedSeen[key] = c; Ctx.downs = Ctx.downs + 1
+                  return {}
+              end
+          end },
+    } },
+    -- Revive finished: shown on the HUD (verified once). Not yet checked who revived whom.
+    { event = "player.revived", candidates = {
+        { path = "/Script/Starbreeze.PD3ActionNotificationWidget:OnRevive", when = "post",
+          extract = function() return {} end },
+    } },
 }
 
 -- PROBES: exact functions to trace (F3) with their arguments. Taken from the first discovery run (heist, UE5 build).
@@ -50,7 +216,18 @@ H.probes = {
     "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_Melee",
     "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireGrenadeProjectile",
     "/Script/Starbreeze.PD3DetectionMeter:OnPlayerDetected",
-    "/Script/Starbreeze.PD3HeistGameState:StealthBranch",
+    -- weapons / who dealt the damage (next round: shoot with primary AND secondary, headshot, melee, throw a grenade)
+    "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireWeaponEnd",
+    "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireWeaponBuildup",
+    "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile",
+    "/Script/Starbreeze.SBZCharacter:Multicast_SetEquipStateAndIndex",
+    "/Script/Starbreeze.SBZCharacter:Multicast_SetCurrentThrowableIndex",
+    "/Script/Starbreeze.SBZCharacter:Multicast_ActivateMelee",
+    "/Script/Starbreeze.SBZCharacter:HandleTakePointDamage",
+    "/Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage",
+    "/Script/Starbreeze.SBZPlayerState:Multicast_SetEquipStateAndIndex",
+    "/Script/Starbreeze.SBZPlayerState:Multicast_SetLoadout",
+    "/Script/Starbreeze.SBZMissionState:PostOnTakenDamageEvent",
     -- kills
     "/Script/Starbreeze.SBZPlayerState:Multicast_OnKill",
     "/Script/Starbreeze.SBZPlayerState:OnRep_OnKillNetID",
