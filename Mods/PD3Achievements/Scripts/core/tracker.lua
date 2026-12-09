@@ -54,8 +54,26 @@ function Tracker.start()
     Events.on("achievement.completed", prune)
 end
 
-function Tracker.export() return { table.unpack(Tracker._ids) } end
+function Tracker.export()
+    local out = { table.unpack(Tracker._ids) }
+    for _, id in ipairs(Tracker._saved or {}) do  -- keep ids whose extension hasn't loaded (yet)
+        if not Registry.get(id) and #out < 16 then out[#out + 1] = id end
+    end
+    return out
+end
+-- Re-attach saved tracked ids that became valid (call after loading a late extension).
+function Tracker.restore()
+    for _, id in ipairs(Tracker._saved or {}) do
+        local st = Registry.get(id) and Progress.status(id)
+        if st and st ~= "completed" and st ~= "blocked" and not Tracker.isTracked(id) and #Tracker._ids < Tracker.MAX then
+            Tracker._ids[#Tracker._ids + 1] = id
+            Events.emit("tracker.changed", {})
+        end
+    end
+end
+
 function Tracker.import(ids)
+    Tracker._saved = { table.unpack(ids or {}) }
     Tracker._ids = {}
     for _, id in ipairs(ids or {}) do
         local st = Registry.get(id) and Progress.status(id)
@@ -65,6 +83,6 @@ function Tracker.import(ids)
 end
 function Tracker.isDirty() return Tracker._dirty end
 function Tracker.clearDirty() Tracker._dirty = false end
-function Tracker.reset() Tracker._ids, Tracker._dirty = {}, false end
+function Tracker.reset() Tracker._ids, Tracker._dirty, Tracker._saved = {}, false, nil end
 
 return Tracker

@@ -4,6 +4,7 @@ local Progress = require("core.progress")
 local Tracker  = require("core.tracker")
 local Storage  = require("core.storage")
 local Events   = require("core.events")
+local Extensions = require("core.extensions")
 
 local Core = { savePath = nil }
 
@@ -31,5 +32,6 @@ function Core.saveIfDirty()
     if Progress.isDirty() or Tracker.isDirty() then return Core.save() end
 end
 
+Core.Extensions = Extensions
 Core.Events, Core.Registry, Core.Progress, Core.Tracker = Events, Registry, Progress, Tracker
 return Core

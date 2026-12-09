@@ -18,6 +18,19 @@ Core.init{
         -- require("achievements.example"),  -- demo of requires/excludes/meta mechanics
     },
 }
+-- Extensions from other mods: scan now and a few more times (other mods may load after us).
+local modsDir, ownName = modDir:gsub("[^/\\]+[/\\]$", ""), modDir:match("([^/\\]+)[/\\]$")
+local scans = 0
+local function scan() Core.Extensions.scan(modDir, modsDir, ownName) end
+scan()
+LoopAsync(10000, function() scans = scans + 1; scan(); return scans >= 6 end)
+-- Events sent by other mods from their own Lua state (sdk/PD3AchClient.lua), polled 4x per second.
+LoopAsync(250, function()
+    local get = GetSharedVariable or (ModRef and function(k) return ModRef:GetSharedVariable(k) end)
+    if get then pcall(Core.Extensions.pollMailbox, get) end
+    return false
+end)
+
 Derived.start()
 Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000)
 
