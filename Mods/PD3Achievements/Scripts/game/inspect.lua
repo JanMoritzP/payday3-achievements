@@ -8,9 +8,20 @@ local function try(f, ...) local ok, v = pcall(f, ...); if ok then return v end 
 local function fullName(o) return try(function() return o:GetFullName() end) end
 local function isObj(v) return type(v) == "userdata" and fullName(v) ~= nil end
 
+-- Writes every line to disk immediately (flushed): if the game dies inside a native property read, the LAST line of
+-- the file names the property that did it.
+local Sink = {}
+Sink.__index = Sink
+function Sink.new(path) local f = io.open(path, "w"); return setmetatable({ f = f, n = 0 }, Sink) end
+function Sink:add(line)
+    self.n = self.n + 1
+    if self.f then self.f:write(line, "\n"); self.f:flush() end
+end
+function Sink:close() if self.f then self.f:close() end end
+
+-- Property = { name, type } for the whole class chain (own class first).
 local function properties(obj)
-    local list, cls = {}, try(function() return obj:GetClass() end)
-    local guard = 0
+    local list, cls, guard = {}, try(function() return obj:GetClass() end), 0
     while cls and guard < 12 do
         guard = guard + 1
         local cname = try(function() return cls:GetFullName() end) or "?"
@@ -19,7 +30,8 @@ local function properties(obj)
         pcall(function()
             cls:ForEachProperty(function(p)
                 local n = try(function() return p:GetFName():ToString() end)
-                if n then list[#list + 1] = n end
+                local t = try(function() return p:GetClass():GetFName():ToString() end) or "?"
+                if n then list[#list + 1] = { n, t } end
             end)
         end)
         cls = try(function() return cls:GetSuperStruct() end)
@@ -27,54 +39,53 @@ local function properties(obj)
     return list
 end
 
+-- Only plain value types are READ; everything else (structs, arrays, delegates, maps...) is listed by type only,
+-- because reading those through Lua is what can crash the game.
+local PLAIN = { BoolProperty = 1, IntProperty = 1, Int64Property = 1, UInt32Property = 1, FloatProperty = 1,
+                DoubleProperty = 1, StrProperty = 1, NameProperty = 1, ByteProperty = 1, EnumProperty = 1 }
+local OBJECT = { ObjectProperty = 1, ClassProperty = 1, WeakObjectProperty = 1, SoftObjectProperty = 1 }
+
 local function show(v)
     local t = type(v)
     if t == "number" or t == "boolean" or t == "string" then return tostring(v) end
     if v == nil then return "nil" end
     local g = try(function() return v:get() end)
-    if g ~= nil and g ~= v and type(g) ~= "userdata" then return tostring(g) end
+    if g ~= nil and type(g) ~= "userdata" then return tostring(g) end
     local s = try(function() return v:ToString() end)
-    if type(s) == "string" then return s end
-    local f = fullName(v)
-    return f or t
+    return type(s) == "string" and s or t
 end
 
-function Inspect.object(obj, depth, out, seen, indent)
+-- depth 0 = this object's own values only (object-valued properties are shown by name, not followed).
+function Inspect.object(obj, depth, sink, seen, indent)
     indent = indent or ""
     local full = fullName(obj) or "?"
-    if seen[full] or #out > Inspect.MAX_LINES then return end
+    if seen[full] or sink.n > Inspect.MAX_LINES then return end
     seen[full] = true
-    out[#out + 1] = indent .. "== " .. full
-    for _, n in ipairs(properties(obj)) do
-        local v = try(function() return obj[n] end)
-        if v ~= nil and isObj(v) then
-            out[#out + 1] = indent .. "  " .. n .. " -> " .. (fullName(v) or "?")
-            if depth > 0 then Inspect.object(v, depth - 1, out, seen, indent .. "    ") end
-        elseif v ~= nil and type(v) == "userdata" and try(function() return v:GetArrayNum() end) then
-            local count = try(function() return v:GetArrayNum() end) or 0
-            out[#out + 1] = indent .. "  " .. n .. " = array[" .. count .. "]"
-            for i = 1, math.min(count, Inspect.MAX_ARRAY) do
-                local el = try(function() return v[i] end)
-                if el ~= nil and isObj(el) then
-                    out[#out + 1] = indent .. "    [" .. i .. "] " .. (fullName(el) or "?")
-                    if depth > 0 then Inspect.object(el, depth - 1, out, seen, indent .. "      ") end
-                elseif el ~= nil then out[#out + 1] = indent .. "    [" .. i .. "] " .. show(el) end
-            end
-        else
-            out[#out + 1] = indent .. "  " .. n .. " = " .. show(v)
+    sink:add(indent .. "== " .. full)
+    for _, pr in ipairs(properties(obj)) do
+        local n, t = pr[1], pr[2]
+        sink:add(indent .. "  .. " .. n .. " : " .. t)          -- written BEFORE the read (crash marker)
+        if PLAIN[t] then
+            sink:add(indent .. "  " .. n .. " = " .. show(try(function() return obj[n] end)))
+        elseif OBJECT[t] then
+            local v = try(function() return obj[n] end)
+            local f = v ~= nil and fullName(v) or nil
+            sink:add(indent .. "  " .. n .. " -> " .. (f or "nil"))
+            if f and depth > 0 then Inspect.object(v, depth - 1, sink, seen, indent .. "    ") end
         end
     end
 end
 
 function Inspect.player(ue, outPath)
-    local out, seen = {}, {}
+    local sink, seen = Sink.new(outPath), {}
     local pc = try(function() return FindFirstOf("BP_PlayerController_C") end)
-    if not pc then ue.log("inspect: no BP_PlayerController_C (are you in a heist?)"); return end
-    local pawn = try(function() return pc:GetPawn() end) or try(function() return pc.Pawn end)
-    local ps = try(function() return pc.PlayerState end)
-    for _, o in ipairs({ pawn, ps, pc }) do if o then Inspect.object(o, 2, out, seen) end end
-    ue.writeFile(outPath, table.concat(out, "\n") .. "\n")
-    ue.log("player inspect: " .. #out .. " lines -> " .. outPath)
+    if not pc then ue.log("inspect: no BP_PlayerController_C (are you in a heist?)"); sink:close(); return end
+    ue.log("player inspect started -> " .. outPath .. " (if the game crashes, send this file: its last line names the culprit)")
+    local pawn = try(function() return pc:GetPawn() end)
+    -- follow object references one level so equipped weapons show up
+    for _, o in ipairs({ pawn, pc }) do if o then Inspect.object(o, 1, sink, seen) end end
+    sink:close()
+    ue.log("player inspect done: " .. sink.n .. " lines")
 end
 
 -- Recursive widget tree (class | visibility | name) of the HUD overlay that is the tab menu.

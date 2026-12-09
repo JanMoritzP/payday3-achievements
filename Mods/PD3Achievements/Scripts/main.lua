@@ -69,18 +69,18 @@ RegisterKeyBind(Key.F3, function()
     else Discover.stopTrace(UE, modDir .. "trace.txt") end
 end)
 RegisterKeyBind(Key.F4, function() Discover.classDump(UE, HookDefs.classPatterns, modDir .. "classes.txt") end)
--- Ctrl+F4: widget discovery (UMG classes, WBP_* screens, fonts, live widgets) -> widgets.txt
-RegisterKeyBind(Key.F4, { ModifierKey.CONTROL }, function()
+-- Ctrl+2: widget discovery (UMG classes, WBP_* screens, fonts, live widgets) -> widgets.txt
+RegisterKeyBind(Key.TWO, { ModifierKey.CONTROL }, function()
     local ok, err = pcall(function() require("game.widgets").dump(UE, modDir .. "widgets.txt") end)
     if not ok then UE.log("widget dump failed: " .. tostring(err)) end
 end)
--- Ctrl+F5: inspect local player (controller / pawn / state / equipped items) -> player.txt
-RegisterKeyBind(Key.F5, { ModifierKey.CONTROL }, function()
+-- Ctrl+1: inspect local player (controller / pawn / state / equipped items) -> player.txt
+RegisterKeyBind(Key.ONE, { ModifierKey.CONTROL }, function()
     local ok, err = pcall(function() require("game.inspect").player(UE, modDir .. "player.txt") end)
     if not ok then UE.log("player inspect failed: " .. tostring(err)) end
 end)
--- Ctrl+F6: widget tree of the tab-menu overlay (open the tab menu first) -> overlay.txt
-RegisterKeyBind(Key.F6, { ModifierKey.CONTROL }, function()
+-- Ctrl+3: widget tree of the tab-menu overlay (open the tab menu first) -> overlay.txt
+RegisterKeyBind(Key.THREE, { ModifierKey.CONTROL }, function()
     local ok, err = pcall(function() require("game.inspect").overlay(UE, modDir .. "overlay.txt") end)
     if not ok then UE.log("overlay inspect failed: " .. tostring(err)) end
 end)
