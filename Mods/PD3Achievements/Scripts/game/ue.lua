@@ -4,7 +4,8 @@ local UE = {}
 
 function UE.log(msg) print("[PD3Ach] " .. tostring(msg)) end
 
-function UE.registerHook(path, pre, post) return RegisterHook(path, pre, post) end
+function UE.registerHook(path, pre, post) return RegisterHook(path, pre, post) end  -- returns preId, postId
+function UE.unregisterHook(path, preId, postId) return UnregisterHook(path, preId, postId) end
 
 -- Calls fn(fullName, object) for every UObject. fullName like "Function /Script/Mod.Class:Func".
 function UE.forEachObject(fn)

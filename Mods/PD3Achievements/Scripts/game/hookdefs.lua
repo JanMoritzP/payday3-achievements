@@ -27,7 +27,30 @@ H.defs = {
 
 -- PROBES: exact functions to trace (F3) with their arguments. Taken from the first discovery run (heist, UE5 build).
 -- Goal of the next trace: see which of these fire when you kill / secure a bag / finish / go down, and with what arguments.
+-- Trace the keyword matches too? OFF: hooking ~500 functions (some run on worker threads) is the prime suspect for a
+-- hard crash (EXCEPTION_ACCESS_VIOLATION in lua_rawgeti while building hook arguments). Probes only.
+H.traceKeywords = false
+
 H.probes = {
+    -- the game's OWN statistics counters (Client_* only runs for the local player: ideal for per-player achievements)
+    "/Script/Starbreeze.SBZPlayerState:Client_IncrementPlayerStatistics",
+    "/Script/Starbreeze.SBZPlayerState:Client_IncrementPlayerStatisticsShared",
+    "/Script/Starbreeze.SBZPlayerState:Client_IncrementStat",
+    "/Script/Starbreeze.SBZPlayerState:Client_IncrementStatsArray",
+    "/Script/Starbreeze.SBZMissionState:Multicast_IncrementPlayerStatistics",
+    -- damage feed (what you deal, with type / critical flag) and the game's event broker
+    "/Script/Starbreeze.SBZDamageFeedBridge:OnGameDamageEvent",
+    "/Script/Starbreeze.SBZDamageFeedContainer:OnDamageDealt",
+    "/Script/Starbreeze.SBZGameEventBroker:PostOnLoudNoiseInStealth",
+    -- throwables / melee / stealth
+    "/Script/Starbreeze.SBZThrowable:OnThrow",
+    "/Script/Starbreeze.SBZThrowableKnife:Multicast_FireKnife",
+    "/Script/Starbreeze.SBZGrenade:OnExplosion",
+    "/Script/Starbreeze.SBZGrenadeProjectile:Multicast_ReplicateExplosion",
+    "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_Melee",
+    "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireGrenadeProjectile",
+    "/Script/Starbreeze.PD3DetectionMeter:OnPlayerDetected",
+    "/Script/Starbreeze.PD3HeistGameState:StealthBranch",
     -- kills
     "/Script/Starbreeze.SBZPlayerState:Multicast_OnKill",
     "/Script/Starbreeze.SBZPlayerState:OnRep_OnKillNetID",
@@ -81,7 +104,9 @@ H.probes = {
 }
 
 -- Classes whose full function list we want (F4 -> classes.txt): where weapons / damage / local player live.
-H.classPatterns = { "SBZPlayerState", "SBZPlayerCharacter", "SBZCharacter", "SBZMissionState", "SBZMissionResultLibrary",
+H.classPatterns = { "SBZGameEventBroker", "SBZDamageFeed", "SBZEquippable", "SBZRangedWeapon", "SBZMeleeComponent",
+                    "SBZGrenade", "SBZAbilitySystemComponent", "SBZPawnAttributeSet", "PD3DetectionMeter",
+                    "SBZPlayerState", "SBZPlayerCharacter", "SBZCharacter", "SBZMissionState", "SBZMissionResultLibrary",
                     "SBZWeapon", "SBZThrowable", "SBZHealth", "SBZDamage", "SBZBagManager", "PD3HeistGameState",
                     "SBZAchievementManager", "SBZChallengeManager", "SBZPlayerController", "PD3ActionNotificationWidget" }
 

@@ -8,7 +8,11 @@ local function fakeUE(objects, loadedPaths)
     ue.registerHook = function(path, pre, post)
         if not loadedPaths[path] then error("function not found: " .. path) end
         ue.hooks[path] = { pre = pre, post = post }
+        ue.nextId = (ue.nextId or 0) + 1
+        return ue.nextId, ue.nextId + 1000
     end
+    ue.unregistered = {}
+    ue.unregisterHook = function(path, a, b) ue.unregistered[#ue.unregistered + 1] = path end
     ue.forEachObject = function(fn) for _, o in ipairs(objects) do fn(o) end end
     ue.writeFile = function(p, t) ue.files[p] = t; return true end
     ue.now = function() ue.t = ue.t + 1; return ue.t end
@@ -59,8 +63,29 @@ check(ue2.files["d.txt"]:find("OnHeistComplete") and not ue2.files["d.txt"]:find
 check(Discover.startTrace(ue2, { "Death", "Heist" }) == 2, "trace hooks keyword matches")
 ue2.hooks["/Script/Game.Mission:OnHeistComplete"].pre({ v = "selfobj" }, { v = 7 }, { v = "x" })
 ue2.hooks["/Script/Starbreeze.Health:OnDeath"].pre({}); ue2.hooks["/Script/Starbreeze.Health:OnDeath"].pre({})
+check(#ue2.unregistered == 0, "hooks stay until stop")
 check(Discover.stopTrace(ue2, "t.txt") == 2 and ue2.files["t.txt"]:find("2 calls"), "trace summary")
+check(#ue2.unregistered == 2, "stop removes the trace hooks")
 check(ue2.files["t.txt"]:find("a1=number:7") and ue2.files["t.txt"]:find("a2=string:x"), "trace records argument values")
+
+-- periodic flush happens from inside the hook callback (no other thread), and the hooked list is written up front
+do
+    local ue5 = fakeUE({}, { ["/Script/A.B:C"] = true })
+    Discover.FLUSH_EVERY = 5
+    Discover.startTrace(ue5, {}, { "/Script/A.B:C" }, "live.txt", "hooked.txt")
+    check(ue5.files["hooked.txt"] and ue5.files["hooked.txt"]:find("A.B:C"), "hooked list written at start")
+    check(ue5.files["live.txt"] == nil, "nothing flushed before first call")
+    ue5.hooks["/Script/A.B:C"].pre({ v = "s" })
+    check(ue5.files["live.txt"] and ue5.files["live.txt"]:find("trace still running"), "first call flushes while running")
+    ue5.files["live.txt"] = nil; ue5.t = ue5.t + 1
+    ue5.hooks["/Script/A.B:C"].pre({ v = "s" })
+    check(ue5.files["live.txt"] == nil, "flush is rate limited")
+    ue5.t = ue5.t + 10
+    ue5.hooks["/Script/A.B:C"].pre({ v = "s" })
+    check(ue5.files["live.txt"] ~= nil, "flushes again after the interval")
+    Discover.stopTrace(ue5)
+    check(not ue5.files["live.txt"]:find("still running"), "final file marks the trace as finished")
+end
 
 -- probes: always hooked (uncapped, even if noisy), failures reported, EXCLUDE only applies to keyword matches
 local objs3 = { "Function /Script/Starbreeze.SBZCheatManager:KillAllAI", "Function /Script/Starbreeze.SBZCharacter:Multicast_OnKill",

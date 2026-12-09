@@ -65,7 +65,7 @@ RegisterKeyBind(Key.F2, function() Discover.scan(UE, HookDefs.keywords, modDir .
 local tracing = false
 RegisterKeyBind(Key.F3, function()
     tracing = not tracing
-    if tracing then Discover.startTrace(UE, HookDefs.keywords, HookDefs.probes)
+    if tracing then Discover.startTrace(UE, HookDefs.traceKeywords and HookDefs.keywords or {}, HookDefs.probes, modDir .. "trace.txt", modDir .. "trace_hooked.txt")
     else Discover.stopTrace(UE, modDir .. "trace.txt") end
 end)
 RegisterKeyBind(Key.F4, function() Discover.classDump(UE, HookDefs.classPatterns, modDir .. "classes.txt") end)

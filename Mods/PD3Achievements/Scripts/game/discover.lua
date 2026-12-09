@@ -45,10 +45,11 @@ function Discover.scan(ue, keywords, outPath)
     return total
 end
 
--- Never auto-hook these keyword matches: huge, menu-only or spammy (UpdateCooldownValue fired ~15,000x/heist).
+-- Never auto-hook these keyword matches: huge, menu-only, spammy, or run on worker threads (animation graphs).
 Discover.EXCLUDE = { "CheatManager", "MainMenu", "ServerBrowser", "BndEvt__", "ExecuteUbergraph", "SequenceEvent",
                      "UpdateCooldownValue", "OnCooldownProgressChanged", "/Game/DLCs/", "Social", "Lobby", "Party",
-                     "Purchase", "Blackmarket", "Skills", "Overskill", "Overkill" }
+                     "Purchase", "Blackmarket", "Skills", "Overskill", "Overkill",
+                     "ABP_", "EvaluateGraph", "AnimGraph", "Anim", "Tick", "Async", "Thread" }
 
 local function excluded(path)
     for _, e in ipairs(Discover.EXCLUDE) do if path:find(e, 1, true) then return true end end
@@ -66,8 +67,35 @@ function Discover.describe(ue, v)
     return t
 end
 
+local function render(ue)
+    local out = {}
+    if #Discover._failed > 0 then
+        out[#out + 1] = "### PROBES THAT COULD NOT BE HOOKED (" .. #Discover._failed .. ")"
+        for _, p in ipairs(Discover._failed) do out[#out + 1] = "   " .. p end
+        out[#out + 1] = ""
+    end
+    out[#out + 1] = "### FIRED (in order of first call)" .. (Discover.tracing and "   [trace still running]" or "")
+    for _, p in ipairs(Discover._order) do
+        local c = Discover._counts[p]
+        out[#out + 1] = string.format("%6d calls  t=%.1fs  %s", c.n, c.first, p)
+        for _, smp in ipairs(c.samples) do out[#out + 1] = "          " .. smp end
+    end
+    return table.concat(out, "\n") .. "\n"
+end
+
+-- Called from INSIDE hook callbacks (game thread) at most every FLUSH_EVERY seconds, so a crash keeps the data and no
+-- second thread ever touches the Lua state while hooks are firing (likely cause of an in-engine crash on F3-stop).
+Discover.FLUSH_EVERY = 5
+local function maybeFlush(ue)
+    local now = ue.now()
+    if Discover._out and now - (Discover._lastFlush or -1e9) >= Discover.FLUSH_EVERY then
+        Discover._lastFlush = now
+        ue.writeFile(Discover._out, render(ue))
+    end
+end
+
 local function installTrace(ue, path, maxSamples)
-    return pcall(ue.registerHook, path, function(self, ...)
+    local ok, pre, post = pcall(ue.registerHook, path, function(self, ...)
         if not Discover.tracing then return end
         local c = Discover._counts[path]
         if not c then c = { n = 0, first = ue.now(), samples = {} }; Discover._counts[path] = c; Discover._order[#Discover._order + 1] = path end
@@ -78,49 +106,52 @@ local function installTrace(ue, path, maxSamples)
             for i = 1, math.min(select("#", ...), 6) do parts[#parts + 1] = "a" .. i .. "=" .. Discover.describe(ue, args[i]) end
             c.samples[#c.samples + 1] = string.format("t=%.1fs  %s", ue.now(), table.concat(parts, "  "))
         end
+        maybeFlush(ue)
     end)
+    if ok then Discover._ids[#Discover._ids + 1] = { path = path, pre = pre, post = post } end
+    return ok
 end
 
--- Trace in two tiers: `probes` (a curated list of exact paths, always hooked, failures are reported) and keyword
--- matches (up to MAX_TRACE, minus EXCLUDE). Records call counts and the arguments of the first calls.
-function Discover.startTrace(ue, keywords, probes)
-    Discover._counts, Discover._order, Discover._failed = {}, {}, {}
+-- Trace in two tiers: `probes` (a curated list of exact paths, always hooked, failures are reported) and optional
+-- keyword matches (up to MAX_TRACE, minus EXCLUDE; pass keywords = {} to skip). Records call counts and the
+-- arguments of the first calls. outPath: trace file, rewritten every few seconds while running.
+function Discover.startTrace(ue, keywords, probes, outPath, hookedPath)
+    Discover._counts, Discover._order, Discover._failed, Discover._ids = {}, {}, {}, {}
+    Discover._out, Discover._lastFlush = outPath, nil
     local hooked, seen = 0, {}
     for _, path in ipairs(probes or {}) do
         seen[path] = true
         if installTrace(ue, path, 3) then hooked = hooked + 1 else Discover._failed[#Discover._failed + 1] = path end
     end
-    local kw, n = Discover.collect(ue, keywords), 0
-    local flat = {}
-    for _, list in pairs(kw) do for _, path in ipairs(list) do if not seen[path] and not excluded(path) then flat[#flat + 1] = path end end end
-    table.sort(flat)  -- deterministic
-    for _, path in ipairs(flat) do
-        if n >= Discover.MAX_TRACE then break end
-        if installTrace(ue, path, 2) then n = n + 1 end
+    local n = 0
+    if keywords and #keywords > 0 then
+        local kw, flat = Discover.collect(ue, keywords), {}
+        for _, list in pairs(kw) do for _, path in ipairs(list) do if not seen[path] and not excluded(path) then flat[#flat + 1] = path end end end
+        table.sort(flat)
+        for _, path in ipairs(flat) do
+            if n >= Discover.MAX_TRACE then break end
+            if installTrace(ue, path, 2) then n = n + 1 end
+        end
+    end
+    if hookedPath then  -- what was hooked, written BEFORE anything can crash
+        local lines = {}
+        for _, h in ipairs(Discover._ids) do lines[#lines + 1] = h.path end
+        ue.writeFile(hookedPath, table.concat(lines, "\n") .. "\n")
     end
     Discover.tracing = true
-    ue.log(string.format("trace started: %d probes (%d not hookable), %d keyword functions (of %d candidates)",
-        hooked, #Discover._failed, n, #flat))
+    ue.log(string.format("trace started: %d probes (%d not hookable), %d keyword functions", hooked, #Discover._failed, n))
     return hooked + n
 end
 
--- Functions in the order they FIRST fired, with counts and sample arguments.
+-- Stop: ignore further calls, remove the hooks (so nothing fires while we work), write the final file.
 function Discover.stopTrace(ue, outPath)
     Discover.tracing = false
-    local out = {}
-    if #Discover._failed > 0 then
-        out[#out + 1] = "### PROBES THAT COULD NOT BE HOOKED (" .. #Discover._failed .. ")"
-        for _, p in ipairs(Discover._failed) do out[#out + 1] = "   " .. p end
-        out[#out + 1] = ""
+    if ue.unregisterHook then
+        for _, h in ipairs(Discover._ids or {}) do pcall(ue.unregisterHook, h.path, h.pre, h.post) end
     end
-    out[#out + 1] = "### FIRED (in order of first call)"
-    for _, p in ipairs(Discover._order) do
-        local c = Discover._counts[p]
-        out[#out + 1] = string.format("%6d calls  t=%.1fs  %s", c.n, c.first, p)
-        for _, smp in ipairs(c.samples) do out[#out + 1] = "          " .. smp end
-    end
-    ue.writeFile(outPath, table.concat(out, "\n") .. "\n")
-    ue.log("trace: " .. #Discover._order .. " functions fired -> " .. outPath)
+    Discover._ids = {}
+    ue.writeFile(outPath or Discover._out, render(ue))
+    ue.log("trace: " .. #Discover._order .. " functions fired -> " .. (outPath or Discover._out))
     return #Discover._order
 end
 
