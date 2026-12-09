@@ -14,7 +14,7 @@ local Hud    = require("ui.hud")
 Core.init{
     savePath = modDir .. "save.lua",
     definitions = {
-        (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")),
+        (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")),
         -- require("achievements.example"),  -- demo of requires/excludes/meta mechanics
     },
 }

@@ -12,9 +12,12 @@ Heists/difficulties: 8 launch heists x Normal/Hard/Very Hard/Overkill. **Add new
 | heist.completed | heist, difficulty, stealth, solo, downs, duration |
 | loot.secured / bag.secured | value / - |
 | player.revived / player.downed | - |
+| throwable.affected (new) | throwable, count |
 Every new idea below needs one of these or a new event; the ones marked (new event) need an extra hook.
 
 Weapons: 100 kills with each of 34 weapons + Arsenal meta (`weapons.lua`; weapons marked `-- check` are listed by only some sources).
+
+Throwables: Frag, Throwing Knife, Shock (100 kills each); Flashbang, Smoke (100 enemies affected) + Gadget Guru meta (`throwables.lua`).
 
 ## Ideas to pick from
 **Heist challenges (per heist, mostly filters on heist.completed)**
