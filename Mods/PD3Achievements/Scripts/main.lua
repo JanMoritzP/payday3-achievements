@@ -34,7 +34,7 @@ LoopAsync(250, function()
 end)
 
 -- UI backend. Set USE_WIDGETS = false to fall back to console output if the (unverified) UMG code misbehaves.
-local USE_WIDGETS = true
+local USE_WIDGETS = false   -- unverified UMG code: keep OFF during discovery sessions (a crash on a key press was suspected)
 if USE_WIDGETS then
     local ok, UEHelpers = pcall(require, "UEHelpers")
     local getOuter = function() return ok and UEHelpers.GetPlayerController() or nil end
