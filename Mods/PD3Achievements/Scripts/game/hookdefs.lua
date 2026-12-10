@@ -14,6 +14,7 @@
 --      trace.txt shows which functions fired, how often and with which argument types.
 --   3. Copy the right path into `candidates` below and write `extract`.
 local H = {}
+local Collect = require("game.collect")
 
 -- ===== helpers used by the extractors (all defensive: any failure just means "no payload") =====
 local function log(m) print("[PD3Ach] " .. tostring(m)) end
@@ -46,7 +47,7 @@ local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN
 H.Ctx = Ctx
 local function resetMission()
     Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN, Ctx.lastHit, Ctx.hitN = false, 0, {}, {}, 0, {}, 0
-    Ctx.bags, Ctx.heist = 0, nil
+    Ctx.bags, Ctx.heist, Ctx.doorsShot = 0, nil, {}
 end
 
 -- Verified from trace: the heist's map folder is in the game state's path (".../Maps/JewelryStore/..." = Dirty Ice).
@@ -58,6 +59,7 @@ local function heistFromPath(full)
     local map = tostring(full or ""):match("/Maps/([^/%.]+)")
     if not map then return nil end
     local id = Heists.heistForMap(map)
+    pcall(Collect.value, "map", map, { heist = id or "?" })
     if not id and not unknownMapLogged[map] then
         unknownMapLogged[map] = true
         log("unknown heist map folder '" .. map .. "' - add it to the heist's maps in achievements/heists.lua")
@@ -115,11 +117,16 @@ local function currentWeapon(controller)
     if not cn then return nil end
     local tail = cn:match("^BP_RangedWeapon_(.+)_C$") or cn:match("^BP_(.+)_C$") or cn
     local id = WEAPON_BY_CLASS[tail]
+    -- Overkill weapon: UNVERIFIED guess = "Overkill" somewhere in the weapon's class or asset path (debug page shows
+    -- every weapon class seen with its path, so this can be corrected)
+    local full = (fullName(eq) or ""):lower()
+    local overkill = full:find("overkill", 1, true) ~= nil
+    pcall(Collect.value, "weapon", tail, { id = id or "?", overkill = overkill, path = (fullName(eq) or ""):sub(1, 160) })
     if not id and not unmappedLogged[tail] then
         unmappedLogged[tail] = true
         log("unmapped weapon class '" .. tail .. "' (" .. cn .. ") - add it to WEAPON_BY_CLASS in hookdefs.lua")
     end
-    return id, tail
+    return id, tail, overkill
 end
 
 H.assumeMissionSuccess = true   -- result struct unreadable yet => count every finished mission (see MissionResult below)
@@ -183,11 +190,50 @@ local function recordHit(victim, damage, controller, bone, radial)
     if Ctx.hitN > 4000 then Ctx.lastHit = {}; Ctx.hitN = 0 end   -- bounded memory
     local head = boneName(bone):lower():find("head", 1, true) ~= nil
     local prev = Ctx.lastHit[key]
-    local weapon, weaponClass
-    if not radial then weapon, weaponClass = currentWeapon(controller) end
+    local weapon, weaponClass, overkill
+    if not radial then weapon, weaponClass, overkill = currentWeapon(controller) end
     Ctx.lastHit[key] = { t = os.clock(), head = head or (prev and prev.head and os.clock() - prev.t < 1) or false,
-                         radial = radial or false, weapon = weapon, weaponClass = weaponClass }
+                         radial = radial or false, weapon = weapon, weaponClass = weaponClass, overkill = overkill or false }
     return { victim = key, damage = num(damage) or 0, headshot = head, radial = radial or false }
+end
+
+-- ===== Interactions (drills, hacking, lockpicks, pagers, safes, hostage trades) =====
+-- One generic game RPC fires when ANY interaction completes: SBZInteractorComponent:Multicast_CompletedInteraction
+-- (name from the discovery scan; arguments UNVERIFIED). The interacted object's class decides the kind.
+-- Every class seen is listed on the DEBUG page (Interactions) with the kind it was given, so this table can be fixed.
+H.INTERACTIONS = {
+    { kind = "drill",    match = { "drill" } },                          -- UNVERIFIED: may also count placing a drill
+    { kind = "hack",     match = { "hack", "computer", "laptop", "terminal", "keypad" } },
+    { kind = "pager",    match = { "pager" } },
+    { kind = "trade",    match = { "trade", "hostage" } },
+    { kind = "safe",     match = { "safe", "deposit", "lockbox" } },
+    { kind = "lockpick", match = { "lockpick", "door", "gate" } },       -- UNVERIFIED: any door interaction counts
+}
+local function interactionKind(cls, obj)
+    local l = (cls or ""):lower()
+    for _, k in ipairs(H.INTERACTIONS) do
+        for _, m in ipairs(k.match) do if l:find(m, 1, true) then return k.kind end end
+    end
+    -- interacting with a dead guard = answering his pager (UNVERIFIED: alive check)
+    if l:match("^ch_") and (l:find("guard", 1, true) or l:find("cop", 1, true)) then
+        local alive = call(obj, "IsAlive")
+        if type(alive) == "userdata" then local ok, g = pcall(function() return alive:get() end); if ok then alive = g end end
+        if alive == false then return "pager" end
+        return "tie"
+    end
+    return "other"
+end
+local function isLocallyOwned(component)
+    local owner = call(component, "GetOwner")
+    if not owner then return true end            -- unknown: count it (solo play is the common case)
+    local lc = call(owner, "IsLocallyControlled")
+    if type(lc) == "userdata" then local ok, g = pcall(function() return lc:get() end); if ok then lc = g end end
+    if lc == nil then
+        local ctrl = call(owner, "GetController") or (function() local ok, v = pcall(function() return owner.Controller end); if ok then return v end end)()
+        if ctrl then return isLocalPlayer(ctrl) end
+        return true
+    end
+    return lc ~= false, owner
 end
 
 H.defs = {
@@ -204,7 +250,8 @@ H.defs = {
               if not hit or os.clock() - hit.t > 10 then return nil end
               Ctx.lastHit[full] = nil
               Ctx.killedSeen[full] = true; Ctx.killedN = Ctx.killedN + 1
-              return { headshot = hit.head, enemyType = etype, explosive = hit.radial, weapon = hit.weapon, weaponClass = hit.weaponClass }
+              return { headshot = hit.head, enemyType = etype, explosive = hit.radial, weapon = hit.weapon, weaponClass = hit.weaponClass,
+                       overkill = hit.overkill }
           end },
     } },
     -- bookkeeping only (no achievement listens): remembers who damaged whom, hit location, explosion or bullet
@@ -224,6 +271,36 @@ H.defs = {
           end },
     } },
     { event = "kill.streak", candidates = {} },  -- derived from enemy.killed (derived.lua)
+
+    -- Interaction finished (any kind, see H.INTERACTIONS). Local player only.
+    { event = "interaction.completed", candidates = {
+        { path = "/Script/Starbreeze.SBZInteractorComponent:Multicast_CompletedInteraction", when = "post",
+          extract = function(self, ...)
+              local isLocal, owner = isLocallyOwned(self)
+              if not isLocal then return nil end
+              local target
+              for _, a in ipairs({ ... }) do
+                  if type(a) ~= "number" and type(a) ~= "boolean" and type(a) ~= "string" and className(a) and a ~= owner then target = a; break end
+              end
+              local cls = className(target) or "?"
+              local kind = interactionKind(cls, target)
+              local heist = currentHeist() or "unknown"
+              pcall(Collect.value, "interaction", cls, { kind = kind, heist = heist })
+              return { kind = kind, class = cls, heist = heist }
+          end },
+    } },
+    -- Door hit by gunfire / explosives (breach props). Each door counts once per mission. UNVERIFIED: who shot it.
+    { event = "door.shot", candidates = {
+        { path = "/Script/Starbreeze.SBZInteractableDoor:HandleBreachPropDamageHits", when = "post",
+          extract = function(self)
+              local key = fullName(self); if not key then return nil end
+              Ctx.doorsShot = Ctx.doorsShot or {}
+              if Ctx.doorsShot[key] then return nil end
+              Ctx.doorsShot[key] = true
+              pcall(Collect.value, "door", className(self) or "?", { heist = currentHeist() or "unknown" })
+              return { door = className(self), heist = currentHeist() or "unknown" }
+          end },
+    } },
 
     -- Going loud: fires once on the local HUD (verified at 101.5s).
     { event = "heist.loud", candidates = {
@@ -254,6 +331,7 @@ H.defs = {
               local okT, mt = pcall(function() return res.MissionTime end)
               if okT and type(mt) == "number" then payload.duration = mt end
               log("difficulty idx raw = " .. tostring(idx))
+              pcall(Collect.value, "difficulty", tostring(idx), { heist = heist, assumed = payload.difficulty })
               log(string.format("mission result: success=%s (%s) heist=%s diff=%s stealth=%s downs=%d kills=%d bags=%d",
                   tostring(success), tostring(key), heist, tostring(payload.difficulty), tostring(payload.stealth),
                   Ctx.downs, Ctx.killedN, Ctx.bags))
@@ -282,6 +360,7 @@ H.defs = {
               end
               local heist = currentHeist() or "unknown"
               H._bagTypes = H._bagTypes or {}
+              pcall(Collect.value, "bag", heist .. "/" .. bag, { heist = heist, bag = bag })
               if not H._bagTypes[heist .. "/" .. bag] then   -- needed to verify the bag patterns in achievements/heists.lua
                   H._bagTypes[heist .. "/" .. bag] = true
                   log("loot bag type '" .. bag .. "' on heist " .. heist .. " (value raw=" .. tostring(ret) .. ")")
@@ -320,6 +399,16 @@ H.defs = {
 H.traceKeywords = false
 
 H.probes = {
+    -- heist tasks: interactions (drill, hack, pager, lockpick, safe, trade), shot doors, Overkill weapon
+    "/Script/Starbreeze.SBZInteractorComponent:Multicast_CompletedInteraction",
+    "/Script/Starbreeze.SBZInteractorComponent:Server_CompleteInteraction",
+    "/Script/Starbreeze.SBZInteractableDoor:HandleBreachPropDamageHits",
+    "/Script/Starbreeze.SBZPlaceableToolBase:OnServerCompleteInteraction",
+    "/Script/Starbreeze.SBZHackableActor:OnAckCompleteInteraction",
+    "/Script/Starbreeze.SBZToolHackableInterface:OnHackingSyncCompleted",
+    "/Script/Starbreeze.SBZCarriedHackableKey:Multicast_OnHackComplete",
+    "/Script/Starbreeze.SBZLevelScriptActor:OnOverkillWeaponRequested",
+    "/Script/Starbreeze.SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip",
     -- the game's OWN statistics counters (Client_* only runs for the local player: ideal for per-player achievements)
     "/Script/Starbreeze.SBZPlayerState:Client_IncrementPlayerStatistics",
     "/Script/Starbreeze.SBZPlayerState:Client_IncrementPlayerStatisticsShared",
@@ -413,6 +502,7 @@ H.classPatterns = { "SBZGameEventBroker", "SBZDamageFeed", "SBZEquippable", "SBZ
 H.keywords = { "Death", "Kill", "Die", "Heist", "Mission", "Objective", "Loot", "Secure", "Bag",
                "Payout", "Complete", "Success", "Fail", "Down", "Revive", "Headshot",
                "Damage", "Weapon", "Fire", "Shoot", "Hit", "Throw", "Grenade", "Explo", "Stun", "Smoke", "Flash",
-               "Shock", "Melee", "Knife", "Projectile", "Equip", "Health", "Hurt", "Stealth", "Detect", "Alarm" }
+               "Shock", "Melee", "Knife", "Projectile", "Equip", "Health", "Hurt", "Stealth", "Detect", "Alarm",
+               "Trade", "Hostage", "Pager", "Drill", "Hack", "Lockpick", "Safe", "Door", "Interact", "Overkill" }
 
 return H

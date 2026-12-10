@@ -66,7 +66,7 @@ local WEAPONS = {
     { id = "sociopath",         name = "Sociopath" },
 }
 
-return function(R)
+local function define(R)
     local ids = {}
     for _, w in ipairs(WEAPONS) do
         local id = "weapon_" .. w.id
@@ -79,3 +79,5 @@ return function(R)
         name = "Arsenal", description = "Earn every weapon specialist achievement.",
         filter = function(p) return ids[p.id] end }
 end
+
+return setmetatable({ WEAPONS = WEAPONS }, { __call = function(_, R) return define(R) end })

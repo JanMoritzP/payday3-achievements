@@ -60,6 +60,7 @@ local COLS, ROWS, TILE_H, GAP = 2, 4, 92, 10
 
 -- Status label in a tile's top-right corner (kept as a handle so a track click can update it in place).
 local function status(r, category)
+    if r.label then return r.label, r.labelStyle or "tileCat" end   -- DEBUG rows bring their own corner label
     if r.completed then return "UNLOCKED", "unlocked" end
     if r.tracked then return "TRACKED", "unlocked" end
     if category then return string.upper((category:gsub("^Heist: ", ""))), "tileCat" end
@@ -69,7 +70,7 @@ end
 local function tile(b, parent, r, category)
     local F = b.F
     local sel = r.tracked
-    local t = b.addFrame(parent, { action = "track:" .. r.id, color = F.tile, hover = F.tileHover,
+    local t = b.addFrame(parent, { action = r.action or ("track:" .. r.id), color = F.tile, hover = F.tileHover,
         outline = sel and F.outlineSel or F.outline, outlineWidth = sel and 2 or 1, pad = { 14, 8, 14, 8 },
         height = TILE_H, fill = true, slotPad = { 0, 0, GAP, 0 } })
     if not t then return end
@@ -165,7 +166,7 @@ local function loadoutMenu(b, root, model)
     local prev = b.addFrame(bar, { action = "prev", color = F.nav, hover = F.navHover, outline = F.outline, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 8, 0, 0 } })
     b.addText(prev, "<  PREV", "tabSel")
     local pg = b.addFrame(bar, { width = 130, valign = 2, slotPad = { 0, 8, 0, 0 } })
-    b.addText(pg, string.format("%s %d / %d", model.layout == "heist" and "HEIST" or "PAGE", model.page or 1, model.pages or 1), "progress", "center")
+    b.addText(pg, string.format("%s %d / %d", (model.layout == "heist" and not model.debug) and "HEIST" or "PAGE", model.page or 1, model.pages or 1), "progress", "center")
     local nxt = b.addFrame(bar, { action = "next", color = F.nav, hover = F.navHover, outline = F.outline, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 8, 0, 0 } })
     b.addText(nxt, "NEXT  >", "tabSel")
     b.addBox(bar, "fill")

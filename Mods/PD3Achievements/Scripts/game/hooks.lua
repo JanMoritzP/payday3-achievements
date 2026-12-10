@@ -2,6 +2,7 @@
 local Events = require("core.events")
 local HookLog = require("game.hooklog")
 local GT = require("game.gamethread")
+local Collect = require("game.collect")
 
 local Hooks = { registered = {}, pending = {}, _installed = {} }
 
@@ -9,11 +10,16 @@ local function wrap(ue, def, cand)
     return function(self, ...)
         pcall(HookLog.fired, def.event, cand.path)   -- first fire ever -> "hook collected" popup
         pcall(GT.pump)                               -- we are on the game thread: let the UI tick if it is due
-        local args = { ue.unwrap(self) }
-        for _, a in ipairs({ ... }) do args[#args + 1] = ue.unwrap(a) end
-        local ok, payload = pcall(cand.extract or function() return {} end, table.unpack(args))
+        local args, n = { ue.unwrap(self) }, select("#", ...)
+        local raw = { ... }
+        for i = 1, n do args[i + 1] = ue.unwrap(raw[i]) end
+        pcall(Collect.args, cand.path, table.unpack(args, 1, n + 1))   -- debug page: arguments of the first calls
+        local ok, payload = pcall(cand.extract or function() return {} end, table.unpack(args, 1, n + 1))
         if not ok then ue.log("extract error for " .. def.event .. ": " .. tostring(payload)); return end
-        if payload then Events.emit(def.event, payload) end
+        if payload then
+            pcall(Collect.fields, def.event, payload)
+            Events.emit(def.event, payload)
+        end
     end
 end
 

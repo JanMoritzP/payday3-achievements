@@ -3,6 +3,7 @@
 local VM     = require("ui.viewmodel")
 local Render = require("ui.render")
 local Tracker = require("core.tracker")
+local DebugModel = require("ui.debugmodel")
 
 local Menu = { open = false, filter = "all", group = "ALL", page = 1, PAGE = 8, backend = nil, _root = nil, _dirty = false }
 
@@ -27,7 +28,8 @@ function Menu.reset() Menu._root = nil; Menu._dirty = true; Menu._inputOn = fals
 
 -- Button / card clicks (see Render.menu). Returns true if the menu must be redrawn.
 function Menu.click(action)
-    if action == "prev" then Menu.prevPage()
+    if action == "noop" then return
+    elseif action == "prev" then Menu.prevPage()
     elseif action == "next" then Menu.nextPage()
     elseif action == "filter" then Menu.nextFilter()
     elseif action == "close" then Menu.open = false; Menu._dirty = true
@@ -64,7 +66,18 @@ function Menu.model()
     end
     -- keep a tab visible even when the current filter empties it
     if not seen[Menu.group] and Menu.group ~= "ALL" then groups[#groups + 1] = Menu.group end
+    groups[#groups + 1] = "DEBUG"   -- collection status for the developer (ui/debugmodel.lua)
     full.groups, full.group, full.filter = groups, Menu.group, Menu.filter
+    if Menu.group == "DEBUG" then
+        local ok, pages = pcall(DebugModel.pages, Menu.filter, 12)
+        if not ok then print("[PD3Ach] debug page failed: " .. tostring(pages)); pages = { { category = "Debug: error", rows = {} } } end
+        Menu._pages = #pages
+        if Menu.page > #pages then Menu.page = 1 end
+        local c = pages[Menu.page]
+        full.categories, full.page, full.pages = { c }, Menu.page, #pages
+        full.layout, full.title, full.debug = "heist", c.category, true
+        return full
+    end
     if Menu.group == "Heists" then
         -- HEISTS tab: one page per category (Career, Master, then one per heist), up to 12 tiles in 3 columns
         local cats = {}

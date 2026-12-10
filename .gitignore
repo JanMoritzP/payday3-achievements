@@ -8,3 +8,6 @@ player.txt
 overlay.txt
 hooks_seen.lua
 Mods/PD3Achievements/ui_trace.txt
+collected.lua
+catalog.txt
+catalog_hooked.txt

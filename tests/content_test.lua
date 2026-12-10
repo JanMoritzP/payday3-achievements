@@ -3,7 +3,7 @@ local E, P, T, R = Core.Events, Core.Progress, Core.Tracker, Core.Registry
 local fails = 0
 local function check(c, m) if not c then fails = fails + 1; print("FAIL: " .. m) end end
 E.reset(); P.reset(); T.reset(); R.reset()
-Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")) } }
+Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")) } }
 local n = #R.list()
 print("achievements defined: " .. n)
 check(n > 150, "plenty of content")
@@ -56,5 +56,17 @@ for _ = 1, 20 do E.emit("enemy.killed", { weapon = "smoke_grenade" }) end
 check(P.status("throwable_smoke_grenade_kills20") == "completed", "smoke 20 kills")
 for _ = 1, 20 do E.emit("enemy.killed", { weapon = "shock_grenade" }) end
 check(P.status("throwable_shock_grenade_kills20") == "completed" and P.get("throwable_shock_grenade") == 20, "shock 20 done, 100 tier counts from start")
+-- heist tasks
+E.emit("interaction.completed", { kind = "drill", class = "BP_Drill_C" })
+check(P.status("drills_1") == "completed" and P.status("hacks_1") ~= "completed", "drill fix counts only for drills")
+E.emit("interaction.completed", { kind = "other", class = "BP_Whatever_C" })
+check(P.get("drills_2") == 1, "other interactions ignored")
+for _, k in ipairs({ "hack", "pager", "lockpick", "safe", "trade" }) do E.emit("interaction.completed", { kind = k }) end
+check(P.status("hacks_1") == "completed" and P.status("pagers_1") == "completed" and P.status("lockpicks_1") == "completed"
+    and P.status("safes_1") == "completed" and P.status("trades_1") == "completed", "each task kind")
+E.emit("door.shot", { door = "BP_Door_C" })
+check(P.status("doors_shot_1") == "completed", "door shot")
+for _ = 1, 10 do E.emit("enemy.killed", { overkill = true }) end
+check(P.status("overkill_kills_1") == "completed", "overkill kills")
 print(fails == 0 and "content tests passed" or (fails .. " content failures"))
 return fails == 0

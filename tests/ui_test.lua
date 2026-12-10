@@ -99,5 +99,25 @@ check(txt, "completed popup rendered as unlocked")
 -- never more than MAX popups
 for _, id in ipairs({ "kills_2", "headshots_1", "heists_1", "stealth_total_1" }) do E.emit("achievement.completed", { id = id }) end
 check(#Toast.active(now) <= Toast.MAX, "popup cap")
+-- DEBUG tab model
+local DM, Collect = require("ui.debugmodel"), require("game.collect")
+Collect.reset()
+local pages = DM.pages("all", 12)
+check(#pages >= 9 and pages[1].category == "Debug: Overview", "debug pages: " .. #pages)
+for _, pg in ipairs(pages) do
+    check(#pg.rows <= 12, "debug page size " .. pg.category)
+    for _, r in ipairs(pg.rows) do check(r.action == "noop" and r.label, "debug row shape " .. r.id) end
+end
+Collect.value("map", "BranchBank", { heist = "no_rest_for_the_wicked" })
+local found
+for _, pg in ipairs(DM.pages("completed", 12)) do
+    for _, r in ipairs(pg.rows) do if r.id == "dbg:m:no_rest_for_the_wicked" then found = true end end
+end
+check(found, "collected map shows under completed")
+for _, pg in ipairs(DM.pages("inprogress", 12)) do
+    for _, r in ipairs(pg.rows) do check(pg.category:match("Overview") or not r.collected, "inprogress shows only missing") end
+end
+check(DM.summary():match("Heist maps 1/22"), "summary: " .. DM.summary())
+Collect.reset()
 print(fails == 0 and "ui tests passed" or (fails .. " ui failures"))
 return fails == 0

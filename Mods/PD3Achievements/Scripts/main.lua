@@ -14,11 +14,13 @@ local Toast  = require("ui.toast")
 local Umg    = require("ui.umg")
 local GT     = require("game.gamethread")
 local HookLog = require("game.hooklog")
+local Collect = require("game.collect")
+local Catalog = require("game.catalog")
 
 Core.init{
     savePath = modDir .. "save.lua",
     definitions = {
-        (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")),
+        (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")),
         -- require("achievements.example"),  -- demo of requires/meta mechanics
     },
 }
@@ -56,6 +58,7 @@ local okPre = pcall(RegisterLoadMapPreHook, function() dropUi("level loading") e
 local okPost = pcall(RegisterLoadMapPostHook, function() GT.resume(2.0) end)
 if not (okPre and okPost) then print("[PD3Ach] LoadMap hooks unavailable: relying on widget validity checks only") end
 HookLog.init(HookDefs.defs, modDir .. "hooks_seen.lua")
+Collect.init(modDir .. "collected.lua")   -- live game data for the DEBUG tab; send this file for the next round of work
 Toast.start()
 GT.every(function() Hud.update() end)
 GT.every(function() Menu.update() end)   -- separate: a HUD error must never stop the menu
@@ -101,6 +104,12 @@ RegisterKeyBind(Key.F3, function()
     if tracing then Discover.startTrace(UE, HookDefs.traceKeywords and HookDefs.keywords or {}, HookDefs.probes, modDir .. "trace.txt", modDir .. "trace_hooked.txt")
     else Discover.stopTrace(UE, modDir .. "trace.txt") end
 end)
+-- F10: catalogue recorder. Hooks every game network event / notification and counts what fires (DEBUG > Catalogue).
+RegisterKeyBind(Key.F10, function()
+    local ok, err = pcall(Catalog.toggle, UE, modDir .. "catalog.txt", modDir .. "catalog_hooked.txt")
+    if not ok then print("[PD3Ach] catalogue failed: " .. tostring(err)) end
+    Collect.save()
+end)
 RegisterKeyBind(Key.F4, function() Discover.classDump(UE, HookDefs.classPatterns, modDir .. "classes.txt") end)
 -- Ctrl+2: widget discovery (UMG classes, WBP_* screens, fonts, live widgets) -> widgets.txt
 RegisterKeyBind(Key.TWO, { ModifierKey.CONTROL }, function()
@@ -132,7 +141,7 @@ end)
 Core.Events.on("tracker.changed", function() Core.saveIfDirty() end)
 
 -- Autosave every 30s (UE4SS: LoopAsync runs in ms on a worker thread).
-LoopAsync(30000, function() Core.saveIfDirty(); HookLog.save(); return false end)
+LoopAsync(30000, function() Core.saveIfDirty(); HookLog.save(); Collect.save(); return false end)
 Core.Events.on("hook.collected", function(p)
     print(string.format("[PD3Ach] hook collected: %s (%s) %d/%d", p.event, p.path, p.count, p.total))
 end)

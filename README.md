@@ -16,4 +16,11 @@ No Payday 3 function names are verified yet, so `game/hookdefs.lua` has no candi
 2. **F4** writes `classes.txt` (all functions of player/mission/weapon classes).
 3. **F3** starts a trace (curated probe list in `hookdefs.lua` + keyword matches, records the arguments of the first calls), do the action (kill, finish a heist, secure loot), **F3** again writes `trace.txt` (what fired, how often).
 3. Put the right paths + an `extract` function in `hookdefs.lua`; **F6** shows which events are OK/UNMAPPED.
+
+**DEBUG tab (F7 menu, last tab):** what game data is collected and what is still missing (events, payload fields,
+function arguments, heist map folders, difficulty indices, bag types, weapons, interaction kinds), each with what to
+do in-game to collect it. The filter button switches to "in progress" (= still missing) or "completed" (= collected).
+Everything is saved to `collected.lua`: send that file. **F10** starts/stops the catalogue recorder: it hooks every
+game network event / notification (`Multicast_`, `Client_`, `OnRep_`, `BP_On`) and lists all that fired, rarest first
+(DEBUG > Catalogue, also `catalog.txt`). It hooks a lot of functions; if the game stutters or crashes, leave it off.
 Send me `discovery.txt` / `trace.txt` and I'll write the entries.
