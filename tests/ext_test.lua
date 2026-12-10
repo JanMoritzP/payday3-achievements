@@ -29,8 +29,6 @@ check(P.status("demo/sum") == "completed", "amountFrom")
 local n = #R.list()
 check(not X.register{ modid = "demo", achievements = {} }, "duplicate modid rejected")
 check(not X.register{ modid = "bad1", achievements = { { id = "x", goal = 1, event = "e", requires = { "nope" } } } }, "unknown ref rejected")
-check(not X.register{ modid = "bad2", achievements = { { id = "x", goal = 1, event = "e", excludes = { "kills_1" } } } }
-      or R.get("kills_1") ~= nil, "cannot exclude core")
 check(not X.register{ modid = "bad3", achievements = { { id = "x", goal = 0, event = "e" } } }, "invalid def rejected")
 check(not X.register{ modid = "bad4", achievements = {}, setup = function() error("boom") end }, "throwing setup rejected")
 check(not X.register{ modid = "bad5", api = 99 }, "future api rejected")

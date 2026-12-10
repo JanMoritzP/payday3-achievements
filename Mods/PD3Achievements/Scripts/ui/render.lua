@@ -4,7 +4,7 @@
 --   addBox(parent, kind, action) -> h  kind: "column" | "row" | "card"; with action the card is clickable
 --   addButton(parent, label, action) -> h   (optional; clicks come back via the backend's pollClicks)
 --   addText(parent, text, style) -> h    style: "header" | "title" | "value" | "note" | "category"
---   addBar(parent, fraction, state) -> h state: "active"|"completed"|"locked"|"blocked"|"toast"
+--   addBar(parent, fraction, state) -> h state: "active"|"completed"|"locked"|"toast"
 --   setText(h, text)  setBar(h, fraction, state)  setVisible(h, bool)
 -- UE4SS implementation: ui/umg.lua.  Test double: tests/ui_test.lua.
 local Render = {}
@@ -31,7 +31,7 @@ end
 
 -- Compact menu card (~3 lines):  Name [TRACKED] ........ 37 / 100 kills
 --                                description
---                                ==========------  (only multi-step)    + "Requires: ..." when locked/blocked
+--                                ==========------  (only multi-step)    + "Requires: ..." when locked
 local function menuRow(b, parent, r)
     local card = b.addBox(parent, "card", "track:" .. r.id)
     local top = b.addBox(card, "row")
@@ -46,7 +46,7 @@ end
 
 -- Full menu (rebuilt on open / filter change / page change / track click).
 -- Clickable: the button row (prev / next / filter / close) and every achievement card (click = track / untrack).
-local FILTER_LABEL = { all = "ALL", inprogress = "IN PROGRESS", completed = "COMPLETED", blocked = "BLOCKED" }
+local FILTER_LABEL = { all = "ALL", inprogress = "IN PROGRESS", completed = "COMPLETED" }
 -- PD3 loadout-screen layout (needs a backend with addFrame/addLine, i.e. ui/umg.lua):
 --   ACHIEVEMENTS  // COMBAT                                  12 / 220 UNLOCKED
 --   //TRACKING 1 / 3//
@@ -75,10 +75,10 @@ local function tile(b, parent, r, category)
     if not t then return end
     local top = b.addBox(t, "line")
     local name = b.addBox(top, "fill")
-    b.addText(name, r.name, (r.status == "locked" or r.status == "blocked") and "tileDim" or "tileTitle", "clip")
+    b.addText(name, r.name, r.status == "locked" and "tileDim" or "tileTitle", "clip")
     local label, style = status(r, category)
     local st = b.addText(top, label, style, "right")
-    b.addText(t, r.note or r.description or "", (r.note and r.status == "blocked") and "warn" or "tileDim", "clip")
+    b.addText(t, r.note or r.description or "", "tileDim", "clip")
     b.addBox(t, "fill")                                   -- pushes the progress line to the bottom of the tile
     local bottom = b.addBox(t, "line")
     local barCol = b.addBox(bottom, "fill")

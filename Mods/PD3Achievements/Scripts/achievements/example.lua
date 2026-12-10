@@ -28,14 +28,11 @@ return function(R)
         description = "Complete 25 heists in total.", goal = 25, event = "heist.completed",
         requires = { "heists_5" }, progressWhileLocked = true }
 
-    -- Mutually exclusive: finishing one permanently blocks the other.
+    -- Filtered: only stealth heists count.
     R.define{ id = "stealth_5", name = "Ghost", category = "Playstyle",
-        description = "Complete 5 heists without being detected (blocks Loud Legend).",
+        description = "Complete 5 heists without being detected.",
         goal = 5, event = "heist.completed",
-        filter = function(p) return p.stealth == true end, excludes = { "loud_5" } }
-    R.define{ id = "loud_5", name = "Loud Legend", category = "Playstyle",
-        description = "Complete 5 heists loud (blocks Ghost).", goal = 5, event = "heist.completed",
-        filter = function(p) return p.stealth == false end }
+        filter = function(p) return p.stealth == true end }
 
     -- Meta achievement fed by the mod's own events.
     R.define{ id = "meta_3", name = "Completionist I", category = "Meta",

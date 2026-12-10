@@ -24,26 +24,17 @@ end
 
 -- Status is DERIVED from completions, so it never needs saving and can't desync:
 --   "completed"  done
---   "blocked"    an excluded partner completed, or a prerequisite is blocked -> can never complete
 --   "locked"     some prerequisite not completed yet
 --   "active"     free to progress
--- Returns status, info where info = list of ids responsible (missing prereqs / blockers).
+-- Returns status, info where info = list of missing prerequisites.
 function Progress.status(id, _seen)
     local e = Progress._data[id]
     if e and e.completed then return "completed", {} end
     local def = Registry.get(id)
-    local blockers = {}
-    for _, x in ipairs(Registry.excludedWith(id)) do
-        local xe = Progress._data[x]
-        if xe and xe.completed then blockers[#blockers + 1] = x end
-    end
     local missing = {}
     for _, r in ipairs(def.requires) do
-        local st = Progress.status(r)
-        if st == "blocked" then blockers[#blockers + 1] = r
-        elseif st ~= "completed" then missing[#missing + 1] = r end
+        if Progress.status(r) ~= "completed" then missing[#missing + 1] = r end
     end
-    if #blockers > 0 then return "blocked", blockers end
     if #missing > 0 then return "locked", missing end
     return "active", {}
 end
@@ -61,7 +52,6 @@ end
 local function apply(def, payload, status)
     local e = entry(def.id)
     if e.completed then return end
-    if status == "blocked" then return end
     if status == "locked" and not def.progressWhileLocked then return end
     if def.filter and not def.filter(payload) then return end
     local n = def.amount and def.amount(payload) or payload.amount or 1
@@ -79,8 +69,7 @@ local function apply(def, payload, status)
     end
 end
 
--- When something completes: unlock dependents whose banked progress already reached the goal,
--- and tell listeners which achievements just became blocked.
+-- When something completes: unlock dependents whose banked progress already reached the goal.
 local function onCompleted(p)
     for _, def in ipairs(Registry.list()) do
         local e = entry(def.id)
@@ -92,11 +81,6 @@ local function onCompleted(p)
                     break
                 end
             end
-        end
-    end
-    for _, x in ipairs(Registry.excludedWith(p.id)) do
-        if Progress.status(x) == "blocked" and not entry(x).completed then
-            Events.emit("achievement.blocked", { id = x, by = p.id })
         end
     end
 end

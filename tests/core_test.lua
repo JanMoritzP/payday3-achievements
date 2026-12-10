@@ -55,30 +55,14 @@ local unlocked = false
 E.on("achievement.unlocked", function(p) if p.id == "heists_25" then unlocked = true end end)
 for _ = 1, 5 do E.emit("heist.completed", { stealth = false }) end
 check(P.get("heists_25") == 5 and unlocked, "banked progress carries over on unlock")
--- exclusion: stealth blocks loud and vice versa
+-- filtered achievement: only stealth heists count; tracking a completed one is refused
 fresh()
-T.track("loud_5")
-local blockedEv
-E.on("achievement.blocked", function(p) blockedEv = p end)
 for _ = 1, 3 do E.emit("heist.completed", { stealth = false }) end
-check(P.get("loud_5") == 3, "loud progresses")
+check(P.get("stealth_5") == 0, "loud heists do not count for ghost")
 for _ = 1, 5 do E.emit("heist.completed", { stealth = true }) end
 check(P.status("stealth_5") == "completed", "ghost done")
-check(P.status("loud_5") == "blocked" and blockedEv and blockedEv.id == "loud_5", "loud blocked by ghost")
-check(not T.isTracked("loud_5"), "blocked untracked")
-check(({T.track("loud_5")})[2] == "blocked", "cannot track blocked")
-local v = P.get("loud_5")
-E.emit("heist.completed", { stealth = false })
-check(P.get("loud_5") == v, "blocked collects nothing")
-check(VM.menu("blocked").categories[1].rows[1].note ~= nil, "viewmodel explains block")
--- blocked propagates through requires; invalid definitions rejected
-R.reset()
-R.define{ id = "a", name = "a", goal = 1, event = "x", excludes = { "b" } }
-R.define{ id = "b", name = "b", goal = 1, event = "x" }
-R.define{ id = "c", name = "c", goal = 1, event = "x", requires = { "b" } }
-check(R.finalize(), "valid defs")
-P.reset(); P.import({ a = { value = 1, completed = true } })
-check(P.status("b") == "blocked" and P.status("c") == "blocked", "block propagates to dependents")
+check(({T.track("stealth_5")})[2] == "completed", "cannot track completed")
+-- invalid definitions rejected
 R.reset()
 R.define{ id = "a", name = "a", goal = 1, event = "x", requires = { "b" } }
 R.define{ id = "b", name = "b", goal = 1, event = "x", requires = { "a" } }

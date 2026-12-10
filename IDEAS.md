@@ -41,7 +41,6 @@ Throwables: 20 kills each with Shock and Smoke (skills let them kill), Frag, Thr
 - Silent takedown ladders; hide N bodies; no pagers answered / all pagers answered (new events)
 - Zero-detections heist; complete without being spotted by any camera
 - Disable N cameras; knock out N guards; avoid civilians seeing you
-- Blocks Loud/Stealth path: mutually exclusive pair "Ghost vs. Rampage" for a heist (excludes)
 
 **Teamwork**
 - Revive ladders (done), carry a downed teammate, assist kills, share ammo/med packs
@@ -56,8 +55,8 @@ Throwables: 20 kills each with Shock and Smoke (skills let them kill), Frag, Thr
 - Reach infamy/level milestones, skill points spent, challenges completed, mask collection
 - Meta: complete N / all achievements per category (pattern already in heists.lua)
 
-**Chains / exclusive paths (use `requires` / `excludes`)**
-- Tier ladders per weapon, a "Hitman path" vs "Brawler path" where picking one blocks the other
+**Chains (use `requires`)**
+- Tier ladders per weapon
 - Story chains: unlock "Mastermind" only after Ghost on all heists
 
 **Fun / hidden (`hidden = true`)**

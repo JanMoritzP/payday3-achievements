@@ -19,11 +19,11 @@ return {
   setup = function(api) end,   -- optional code
 }
 ```
-- Fields are the same as core achievements (`goal`, `event`, `requires`, `excludes`, `mode`, `progressWhileLocked`, `hidden`,
+- Fields are the same as core achievements (`goal`, `event`, `requires`, `mode`, `progressWhileLocked`, `hidden`,
   `category`, ...). Data-only mods can use `where = {key=value | key={a,b}}` and `amountFrom = "field"` instead of Lua functions.
-- Ids are namespaced automatically: `mymod/boss_5`. In `requires`/`excludes`, plain ids resolve to your own first, then to
+- Ids are namespaced automatically: `mymod/boss_5`. In `requires`, plain ids resolve to your own first, then to
   core ids (`heists_1`); reference another mod with `othermod/id`.
-- Rules: `excludes` may only point at your own achievements. Your events must be named `mymod.*`.
+- Rules: your events must be named `mymod.*`.
 - Your achievements can listen to **core events** (`enemy.killed`, `heist.completed`, `achievement.completed`, ...) too.
 - A broken extension (bad ids, cycles, errors) is rejected and rolled back with a log line; it never breaks the core.
   Progress for a mod that is uninstalled is kept in the save and returns when it is installed again.
@@ -42,5 +42,5 @@ Event names must start with your modid, payload values are numbers/booleans/stri
 
 ## API available in `setup(api)`
 `api.define(def)`, `api.emit(name, payload)`, `api.on(event, fn)`, `api.status(id)`, `api.progress(id)`, `api.log(msg)`.
-Events you can listen to: `achievement.completed/unlocked/blocked/progress`, `tracker.changed`, `extension.loaded`, plus game events.
+Events you can listen to: `achievement.completed/unlocked/progress`, `tracker.changed`, `extension.loaded`, plus game events.
 Everything here is covered by `tests/ext_test.lua`, with a fake engine; the in-game parts (directory scan via `io.popen`, shared variables) are not yet tested in Payday 3.

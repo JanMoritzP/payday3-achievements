@@ -26,7 +26,6 @@ local C = {
     active  = lin(230, 232, 234),
     completed = ACCENT(),
     locked  = lin(110, 114, 118),
-    blocked = lin(210, 70, 60),
     toastBar= ACCENT(),                                     -- hook / info popups
     btn     = lin(18, 20, 22, 0.95),
     btnHover= lin(30, 80, 62),

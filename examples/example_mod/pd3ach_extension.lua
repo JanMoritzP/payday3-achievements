@@ -1,5 +1,5 @@
 -- Example: drop this file into Mods/<YourMod>/pd3ach_extension.lua
--- Achievements are namespaced automatically: "examplemod/boss_5". Ids you reference in requires/excludes
+-- Achievements are namespaced automatically: "examplemod/boss_5". Ids you reference in requires
 -- resolve to your own first, then to core ones (use "othermod/id" for another mod's).
 return {
     modid = "examplemod", name = "Example Mod", api = 1,

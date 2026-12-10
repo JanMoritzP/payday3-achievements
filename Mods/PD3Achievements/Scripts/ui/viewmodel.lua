@@ -18,8 +18,7 @@ function VM.row(def, compact)
     local v, g, done = Progress.get(def.id)
     local status, who = Progress.status(def.id)
     local note
-    if status == "locked" then note = "Requires: " .. table.concat(names(who), ", ")
-    elseif status == "blocked" then note = "Unavailable (blocked by: " .. table.concat(names(who), ", ") .. ")" end
+    if status == "locked" then note = "Requires: " .. table.concat(names(who), ", ") end
 
     local showBar = g > 1                      -- single-step achievements have nothing to fill
     local fraction = Progress.fraction(def.id)
@@ -41,7 +40,7 @@ function VM.row(def, compact)
     }
 end
 
--- Menu: grouped by category. filter: "all" | "inprogress" | "completed" | "blocked"
+-- Menu: grouped by category. filter: "all" | "inprogress" | "completed"
 function VM.menu(filter)
     filter = filter or "all"
     local cats, order = {}, {}
@@ -52,7 +51,6 @@ function VM.menu(filter)
         if r.completed then done = done + 1 end
         local show = filter == "all" or (filter == "completed" and r.completed)
             or (filter == "inprogress" and (r.status == "active" or r.status == "locked"))
-            or (filter == "blocked" and r.status == "blocked")
         if show then
             if not cats[r.category] then cats[r.category] = {}; order[#order + 1] = r.category end
             table.insert(cats[r.category], r)

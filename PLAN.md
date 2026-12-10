@@ -27,14 +27,13 @@ Core is plain Lua and unit-tested outside the game (`python3 tests/run.py`, uses
 - `requires = {ids}`: chain/tier. Locked until all prerequisites are completed. Default: a locked achievement
   collects nothing (tier II = "100 more"). `progressWhileLocked = true`: banks progress (capped at goal) and
   completes the moment it unlocks (cumulative tier).
-- `excludes = {ids}`: mutually exclusive (symmetric). First to complete permanently blocks the others; blocked
-  state propagates to anything that requires a blocked achievement.
-- Status (`completed | blocked | locked | active`) is derived from completions, never saved separately.
+- Status (`completed | locked | active`) is derived from completions, never saved separately.
 - An event is evaluated against statuses from *before* it was applied, so the event that finishes a prerequisite
   doesn't count toward its dependents (independent of definition order).
-- Definitions are validated at startup (unknown ids, self-reference, requires cycles, requires+excludes conflict).
-- Locked achievements can be tracked; blocked/completed cannot, and are dropped from the tracker automatically.
-- Events `achievement.completed/unlocked/blocked/progress` are emitted, so achievements can listen to them (meta achievements).
+- Definitions are validated at startup (unknown ids, self-reference, requires cycles).
+- Locked achievements can be tracked; completed ones cannot, and are dropped from the tracker automatically.
+- (The former `excludes` / "blocked" mechanism for mutually exclusive achievements was removed; the field is ignored.)
+- Events `achievement.completed/unlocked/progress` are emitted, so achievements can listen to them (meta achievements).
 
 ## Phases
 1. **Core (DONE)** — registry, progress, tracker, persistence, view-models, tests, example achievements.
@@ -59,6 +58,6 @@ Core is plain Lua and unit-tested outside the game (`python3 tests/run.py`, uses
 ## Progress bars (UI rules)
 - Every achievement with goal > 1 gets a bar (menu + HUD); single-step ones show Completed/Incomplete instead.
 - Text: `37 / 100 kills`, money as `$150,000 / $500,000`, HUD uses compact numbers (`$150k / $500k`). Fields: `format` (number|money|duration), `unit`.
-- Bar colour by state: active blue, completed gold, locked grey, blocked red.
+- Bar colour by state: active blue, completed gold, locked grey.
 - In-game popups (`ui/toast.lua`): tracked achievements pop on every change (max 1/s), untracked ones only at 25/50/75 %, completion always.
 - Rendering is backend-independent (`ui/render.lua`); `ui/umg.lua` is the UE4SS widget backend, `USE_WIDGETS=false` in main.lua falls back to console.

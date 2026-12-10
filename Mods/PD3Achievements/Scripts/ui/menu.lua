@@ -6,7 +6,7 @@ local Tracker = require("core.tracker")
 
 local Menu = { open = false, filter = "all", group = "ALL", page = 1, PAGE = 8, backend = nil, _root = nil, _dirty = false }
 
-local FILTERS = { "all", "inprogress", "completed", "blocked" }
+local FILTERS = { "all", "inprogress", "completed" }
 function Menu.nextFilter()
     for i, f in ipairs(FILTERS) do
         if f == Menu.filter then Menu.filter = FILTERS[i % #FILTERS + 1]; break end

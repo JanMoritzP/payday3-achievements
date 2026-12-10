@@ -17,7 +17,7 @@ function Tracker.track(id)
     if not Registry.get(id) then return false, "unknown" end
     if Tracker.isTracked(id) then return true end
     local status = Progress.status(id)
-    if status == "completed" or status == "blocked" then return false, status end
+    if status == "completed" then return false, status end
     if #Tracker._ids >= Tracker.MAX then return false, "full" end
     Tracker._ids[#Tracker._ids + 1] = id
     Tracker._dirty = true
@@ -44,11 +44,11 @@ end
 
 -- Completed achievements drop off the tracker automatically.
 function Tracker.start()
-    -- completed or newly blocked achievements leave the tracker, freeing the slot
+    -- completed achievements leave the tracker, freeing the slot
     local function prune()
         for _, id in ipairs(Tracker.list()) do
             local st = Progress.status(id)
-            if st == "completed" or st == "blocked" then Tracker.untrack(id) end
+            if st == "completed" then Tracker.untrack(id) end
         end
     end
     Events.on("achievement.completed", prune)
@@ -65,7 +65,7 @@ end
 function Tracker.restore()
     for _, id in ipairs(Tracker._saved or {}) do
         local st = Registry.get(id) and Progress.status(id)
-        if st and st ~= "completed" and st ~= "blocked" and not Tracker.isTracked(id) and #Tracker._ids < Tracker.MAX then
+        if st and st ~= "completed" and not Tracker.isTracked(id) and #Tracker._ids < Tracker.MAX then
             Tracker._ids[#Tracker._ids + 1] = id
             Events.emit("tracker.changed", {})
         end
@@ -77,7 +77,7 @@ function Tracker.import(ids)
     Tracker._ids = {}
     for _, id in ipairs(ids or {}) do
         local st = Registry.get(id) and Progress.status(id)
-        if st and st ~= "completed" and st ~= "blocked" and #Tracker._ids < Tracker.MAX then Tracker._ids[#Tracker._ids + 1] = id end
+        if st and st ~= "completed" and #Tracker._ids < Tracker.MAX then Tracker._ids[#Tracker._ids + 1] = id end
     end
     Tracker._dirty = false
 end

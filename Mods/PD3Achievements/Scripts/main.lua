@@ -19,7 +19,7 @@ Core.init{
     savePath = modDir .. "save.lua",
     definitions = {
         (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")),
-        -- require("achievements.example"),  -- demo of requires/excludes/meta mechanics
+        -- require("achievements.example"),  -- demo of requires/meta mechanics
     },
 }
 -- Extensions from other mods: scan now and a few more times (other mods may load after us).
