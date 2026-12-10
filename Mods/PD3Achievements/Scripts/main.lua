@@ -19,6 +19,7 @@ local Catalog = require("game.catalog")
 
 Core.init{
     savePath = modDir .. "save.lua",
+    textsPath = modDir .. "texts.lua",   -- custom achievement names / descriptions (tools/text_editor.html)
     definitions = {
         (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")),
         -- require("achievements.example"),  -- demo of requires/meta mechanics

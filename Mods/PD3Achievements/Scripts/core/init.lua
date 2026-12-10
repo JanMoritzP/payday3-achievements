@@ -10,6 +10,9 @@ local Core = { savePath = nil }
 
 function Core.init(opts)
     Core.savePath = opts.savePath
+    -- custom names / descriptions (texts.lua next to the mod, made with tools/text_editor.html)
+    if opts.texts then Registry.setTexts(opts.texts)
+    elseif opts.textsPath then Registry.setTexts(Storage.load(opts.textsPath)) end
     for _, loader in ipairs(opts.definitions or {}) do loader(Registry) end
     local ok, err = Registry.finalize()
     if not ok then error("[PD3Ach] invalid achievement definitions: " .. err) end

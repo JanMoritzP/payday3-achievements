@@ -28,3 +28,17 @@ heist-only functions, mission timeline) and lookups. Rebuild with `python3 tools
 game network event / notification (`Multicast_`, `Client_`, `OnRep_`, `BP_On`) and lists all that fired, rarest first
 (DEBUG > Catalogue, also `catalog.txt`). It hooks a lot of functions; if the game stutters or crashes, leave it off.
 Send me `discovery.txt` / `trace.txt` and I'll write the entries.
+
+## Renaming achievements (text editor)
+
+Open **`tools/text_editor.html`** in a browser (double-click; works offline). Edit names and descriptions, then
+**Export texts.lua** and put it into `ue4ss/Mods/PD3Achievements/` next to `save.lua`; the mod applies it on start
+(also to achievements from other mods, by id, e.g. `mymod/boss_5`). Only changed texts are written; a missing or
+empty entry keeps the default.
+
+- Edits are kept in the browser automatically; **Import** (or drag & drop) loads an existing `texts.lua`.
+- Search (`/`), categories, **Edited** and **Warnings** views; live preview of the in-game tile with clipping;
+  warnings for texts the menu cuts off, duplicate names on the same page and characters the game font may lack.
+- `Enter` name → description → next, `Alt+↑/↓` move, `Esc` revert field, `Ctrl+H` find & replace (in the current
+  view, undoable), `Ctrl+Z / Ctrl+Y` undo / redo, `Ctrl+S` export, per-field "↺ default".
+- After adding or changing achievements run `python3 tools/build_editor.py` (the tests fail while the page is stale).

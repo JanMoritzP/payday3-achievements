@@ -99,5 +99,12 @@ end }
 check(ok and refSeen and #hooked == 1 and hooked[1].event == "story.vault_opened", "api.events / api.hook: " .. tostring(err))
 check(not badHook, "extension cannot hook core event names")
 X.game = nil
+
+-- custom texts (texts.lua from tools/text_editor.html) apply to core and extension achievements
+R.setTexts({ ["kills_1"] = { name = "Renamed" }, ["textmod/a"] = { description = "New desc", name = "" } })
+local okT = X.register{ modid = "textmod", achievements = { { id = "a", name = "A", description = "old", goal = 1, event = "textmod.x" } } }
+check(okT and R.get("textmod/a").description == "New desc" and R.get("textmod/a").name == "A" and R.get("textmod/a").defaultDescription == "old",
+    "texts override extension achievement (empty name keeps default)")
+R.setTexts({})
 print(fails == 0 and "extension tests passed" or (fails .. " extension failures"))
 return fails == 0

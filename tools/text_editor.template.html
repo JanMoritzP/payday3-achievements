@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PD3 Achievements · Text editor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root {
+  --bg: #08090a; --panel: #101213; --panel2: #16191b; --line: #2b2f32; --outline: #3e4245;
+  --text: #e6e8e9; --muted: #8b9195; --dim: #5d6367; --green: #2aa06e; --green-dim: #1b5e43;
+  --orange: #e89e28; --red: #e0564a; --blue: #5aa9e6;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --sans: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 14px/1.4 var(--sans); }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { background: var(--panel2); border: 1px solid var(--outline); border-radius: 3px; padding: 5px 10px; cursor: pointer; }
+button:hover { border-color: var(--muted); }
+button.primary { background: var(--orange); border-color: var(--orange); color: #111; font-weight: 600; }
+button.primary:hover { filter: brightness(1.1); }
+button.ghost { background: transparent; border-color: transparent; color: var(--muted); padding: 2px 6px; }
+button.ghost:hover { color: var(--text); border-color: var(--outline); }
+kbd { font: 11px var(--mono); border: 1px solid var(--outline); border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; color: var(--muted); }
+
+#app { display: grid; grid-template-columns: 230px 1fr 380px; grid-template-rows: auto auto 1fr; height: 100vh; }
+header { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel); }
+header h1 { font-size: 15px; margin: 0 8px 0 0; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+header h1 span { color: var(--green); }
+#search { flex: 1; max-width: 520px; background: var(--bg); border: 1px solid var(--outline); border-radius: 3px; padding: 6px 10px; }
+#search:focus, .field:focus, #findBar input:focus { outline: none; border-color: var(--green); }
+#status { margin-left: auto; color: var(--muted); font-size: 12px; white-space: nowrap; }
+#status b { color: var(--text); font-weight: 600; }
+#status .warn { color: var(--orange); }
+
+#findBar { grid-column: 1 / -1; display: none; gap: 8px; align-items: center; padding: 8px 14px; background: var(--panel2); border-bottom: 1px solid var(--line); font-size: 13px; }
+#findBar.open { display: flex; }
+#findBar input[type=text] { background: var(--bg); border: 1px solid var(--outline); border-radius: 3px; padding: 4px 8px; width: 240px; }
+#findBar label { color: var(--muted); display: flex; gap: 4px; align-items: center; user-select: none; }
+#findCount { color: var(--muted); min-width: 120px; }
+
+nav { overflow: auto; border-right: 1px solid var(--line); padding: 8px 0; background: var(--panel); }
+nav .item { display: flex; justify-content: space-between; gap: 6px; padding: 5px 14px; cursor: pointer; color: var(--muted); border-left: 3px solid transparent; }
+nav .item:hover { color: var(--text); background: var(--panel2); }
+nav .item.on { color: var(--text); border-left-color: var(--green); background: var(--panel2); }
+nav .item .n { font-size: 11px; color: var(--dim); white-space: nowrap; }
+nav .item .n .e { color: var(--green); }
+nav .sep { margin: 8px 14px 4px; font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: .1em; }
+
+main { overflow: auto; padding: 0 0 40vh; }
+.row { display: grid; grid-template-columns: 1fr 1.6fr; gap: 8px 12px; padding: 10px 14px 10px 11px; border-bottom: 1px solid var(--line); border-left: 3px solid transparent; }
+.row.focus { background: #0e1112; border-left-color: var(--outline); }
+.row.edited { border-left-color: var(--green); }
+.meta { grid-column: 1 / -1; display: flex; gap: 10px; align-items: baseline; font-size: 12px; color: var(--dim); }
+.meta .id { font-family: var(--mono); color: var(--muted); }
+.meta .tag { border: 1px solid var(--line); border-radius: 3px; padding: 0 5px; }
+.meta .tag.hidden { color: var(--blue); border-color: #23435a; }
+.cell { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.field { width: 100%; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; padding: 5px 8px; resize: none; }
+.field.name { font-weight: 600; }
+textarea.field { min-height: 32px; overflow: hidden; }
+.field.changed { border-color: var(--green-dim); background: #0f1714; }
+.under { display: flex; gap: 8px; align-items: center; font-size: 11px; color: var(--dim); min-height: 16px; }
+.under .def { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.under .def::before { content: "default: "; color: var(--dim); }
+.under .def { color: var(--muted); }
+.under .w { color: var(--orange); white-space: nowrap; }
+.under .w.bad { color: var(--red); }
+.under button { font-size: 11px; }
+.empty { padding: 40px; color: var(--muted); text-align: center; }
+mark { background: #5a4310; color: inherit; border-radius: 2px; }
+
+aside { border-left: 1px solid var(--line); background: var(--panel); overflow: auto; padding: 14px; }
+aside h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); margin: 0 0 8px; font-weight: 600; }
+.tile { background: rgba(10,11,12,.94); border: 1px solid var(--outline); padding: 8px 14px; height: 92px; display: flex; flex-direction: column; margin-bottom: 6px; }
+.tile .top { display: flex; gap: 8px; align-items: baseline; }
+.tile .tn { flex: 1; font: 600 16px var(--sans); white-space: nowrap; overflow: hidden; text-overflow: clip; }
+.tile .ts { font: 600 11px var(--sans); color: var(--muted); text-transform: uppercase; white-space: nowrap; }
+.tile .td { font: 12px var(--sans); color: var(--muted); white-space: nowrap; overflow: hidden; margin-top: 2px; }
+.tile .bot { margin-top: auto; display: flex; gap: 14px; align-items: center; }
+.tile .bar { flex: 1; height: 4px; background: #2a2d2f; }
+.tile .bar i { display: block; height: 100%; width: 37%; background: var(--green); }
+.tile .tp { font: 13px var(--sans); color: var(--muted); }
+.previewWrap { overflow: hidden; margin-bottom: 4px; }
+.note { font-size: 12px; color: var(--dim); margin: 0 0 16px; }
+.facts { font-size: 12px; color: var(--muted); display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; margin-bottom: 18px; }
+.facts b { color: var(--dim); font-weight: 400; }
+.facts span { font-family: var(--mono); word-break: break-all; }
+.keys kbd { justify-self: start; }
+.keys { font-size: 12px; color: var(--muted); display: grid; grid-template-columns: auto 1fr; gap: 5px 10px; align-items: center; }
+.drop { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.75); border: 3px dashed var(--green); font-size: 22px; z-index: 10; }
+.drop.on { display: flex; }
+.toast { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); background: var(--panel2); border: 1px solid var(--outline); padding: 8px 16px; border-radius: 3px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 11; }
+.toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>PD3 <span>Achievements</span> · Texts</h1>
+    <input id="search" type="search" placeholder="Search name, description or id…  ( / )" autocomplete="off">
+    <button id="findBtn" title="Find and replace (Ctrl+H)">Find &amp; replace</button>
+    <button id="undoBtn" title="Undo (Ctrl+Z outside a text box)">Undo</button>
+    <button id="importBtn" title="Load a texts.lua (or drop it on the page)">Import</button>
+    <button id="copyBtn" title="Copy texts.lua to the clipboard">Copy</button>
+    <button id="exportBtn" class="primary" title="Download texts.lua (Ctrl+S)">Export texts.lua</button>
+    <div id="status"></div>
+    <input id="file" type="file" accept=".lua,.txt" hidden>
+  </header>
+  <div id="findBar">
+    <input id="findText" type="text" placeholder="Find">
+    <input id="replText" type="text" placeholder="Replace with">
+    <label><input id="fName" type="checkbox" checked> names</label>
+    <label><input id="fDesc" type="checkbox" checked> descriptions</label>
+    <label><input id="fCase" type="checkbox"> match case</label>
+    <span id="findCount"></span>
+    <button id="replAll">Replace all in view</button>
+    <button class="ghost" id="findClose">✕</button>
+  </div>
+  <nav id="nav"></nav>
+  <main id="list"></main>
+  <aside>
+    <h2>Preview in the menu</h2>
+    <div class="previewWrap"><div id="preview"></div></div>
+    <p class="note">Same size as the in-game tile (1080p design). The game font differs a bit, so the clip point is approximate.</p>
+    <h2>Selected</h2>
+    <div class="facts" id="facts"></div>
+    <h2>Shortcuts</h2>
+    <div class="keys">
+      <kbd>/</kbd><span>search</span>
+      <kbd>Enter</kbd><span>name → description → next achievement</span>
+      <kbd>Alt ↑ ↓</kbd><span>previous / next achievement</span>
+      <kbd>Esc</kbd><span>revert the field you are in (twice: leave it)</span>
+      <kbd>Ctrl Z</kbd><span>undo (outside a text box)</span>
+      <kbd>Ctrl H</kbd><span>find &amp; replace</span>
+      <kbd>Ctrl S</kbd><span>export texts.lua</span>
+    </div>
+    <p class="note" style="margin-top:16px">Edits are kept in this browser automatically. <b>Export</b> and put <code>texts.lua</code> into
+      <code>ue4ss/Mods/PD3Achievements/</code>, next to <code>save.lua</code>. Empty field = default text.</p>
+    <button id="resetAll" class="ghost">Reset all edits…</button>
+  </aside>
+</div>
+<div class="drop" id="drop">Drop texts.lua to import</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+const DATA = /*DATA*/[];
+const BUILT = "/*BUILT*/";
+const STORE = "pd3ach-texts-v1";
+const byId = new Map(DATA.map(a => [a.id, a]));
+const $ = s => document.querySelector(s);
+
+// ---------------------------------------------------------------- state
+let edits = {}, orphans = {}, exportedHash = "";
+try { const s = JSON.parse(localStorage.getItem(STORE) || "{}"); edits = s.edits || {}; orphans = s.orphans || {}; exportedHash = s.exportedHash || ""; } catch (e) {}
+let view = "all", query = "", focusId = null;
+const undo = [], redo = [];
+
+const val = (a, f) => (edits[a.id] && edits[a.id][f] != null) ? edits[a.id][f] : a[f];
+const changed = (a, f) => !!(edits[a.id] && edits[a.id][f] != null);
+const isEdited = a => changed(a, "name") || changed(a, "description");
+function persist() { localStorage.setItem(STORE, JSON.stringify({ edits, orphans, exportedHash })); }
+function setRaw(id, f, v) {
+  const a = byId.get(id);
+  if (v === "" || v === a[f]) { if (edits[id]) { delete edits[id][f]; if (!Object.keys(edits[id]).length) delete edits[id]; } }
+  else (edits[id] = edits[id] || {})[f] = v;
+  persist();
+}
+function commit(batch) { if (batch.length) { undo.push(batch); redo.length = 0; } }
+function applyBatch(batch, back) {   // batch: [{id, f, from, to}]
+  for (const c of batch) setRaw(c.id, c.f, back ? c.from : c.to);
+  render(); status();
+}
+
+// ---------------------------------------------------------------- warnings (approximate pixel fit, like the in-game tile)
+const cv = document.createElement("canvas").getContext("2d");
+function textW(t, font) { cv.font = font; return cv.measureText(t).width; }
+const NAME_FONT = "600 16px Segoe UI, Arial", DESC_FONT = "12px Segoe UI, Arial", TAG_FONT = "600 11px Segoe UI, Arial";
+function layout(a) { return a.category.startsWith("Heist") ? { inner: 296, cols: 3 } : { inner: 463, cols: 2 }; }
+function tagOf(a) { return a.category.replace(/^Heist: /, "").toUpperCase(); }
+const nameCount = new Map();
+// heist pages reuse names on purpose (every heist has "Normal", "Ghost", ...): duplicates only count on the same page
+const dupKey = a => (a.category.startsWith("Heist: ") ? a.category : "*") + "|" + val(a, "name").trim().toLowerCase();
+function countNames() { nameCount.clear(); for (const a of DATA) { const k = dupKey(a); nameCount.set(k, (nameCount.get(k) || 0) + 1); } }
+function warnings(a) {
+  const w = {}, L = layout(a), name = val(a, "name"), desc = val(a, "description");
+  const room = L.inner - Math.max(textW(tagOf(a), TAG_FONT), textW("UNLOCKED", TAG_FONT)) - 8;
+  if (textW(name, NAME_FONT) > room) w.name = "clipped in menu";
+  if (textW(desc, DESC_FONT) > L.inner) w.description = "clipped in menu";
+  if ((nameCount.get(dupKey(a)) || 0) > 1) w.dup = "same name as another achievement";
+  if (/[^\x00-\xFF‘’“”–—…]/.test(name + desc)) w.chars = "unusual characters may not render in-game";
+  return w;
+}
+
+// ---------------------------------------------------------------- filtering
+function matches(a) {
+  if (view === "edited" && !isEdited(a)) return false;
+  if (view === "warn" && !Object.keys(warnings(a)).length) return false;
+  if (view.startsWith("cat:") && a.category !== view.slice(4)) return false;
+  if (!query) return true;
+  const q = query.toLowerCase();
+  return [a.id, val(a, "name"), val(a, "description"), a.name, a.description, a.category].some(s => s.toLowerCase().includes(q));
+}
+const visible = () => DATA.filter(matches);
+
+// ---------------------------------------------------------------- rendering
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function navHtml() {
+  countNames();
+  const cats = [], seen = new Map();
+  for (const a of DATA) { if (!seen.has(a.category)) { seen.set(a.category, { n: 0, e: 0 }); cats.push(a.category); } const c = seen.get(a.category); c.n++; if (isEdited(a)) c.e++; }
+  const nE = DATA.filter(isEdited).length, nW = DATA.filter(a => Object.keys(warnings(a)).length).length;
+  const item = (key, label, n, e) => `<div class="item ${view === key ? "on" : ""}" data-view="${esc(key)}"><span>${esc(label)}</span><span class="n">${e ? `<span class="e">${e} edited</span> · ` : ""}${n}</span></div>`;
+  let h = item("all", "All achievements", DATA.length, nE) + item("edited", "Edited", nE) + item("warn", "Warnings", nW) + `<div class="sep">Categories</div>`;
+  for (const c of cats) h += item("cat:" + c, c.replace(/^Heist: /, "› "), seen.get(c).n, seen.get(c).e);
+  return h;
+}
+function rowHtml(a) {
+  const w = warnings(a), ed = isEdited(a);
+  const under = f => {
+    const msgs = [w[f], f === "name" && w.dup, w.chars && f === "description" && w.chars].filter(Boolean);
+    return `<div class="under">${changed(a, f) ? `<span class="def" title="${esc(a[f])}">${esc(a[f])}</span><button class="ghost" data-revert="${f}" title="Back to default (Esc)">↺ default</button>` : `<span style="flex:1"></span>`}${msgs.map(m => `<span class="w">⚠ ${esc(m)}</span>`).join("")}</div>`;
+  };
+  return `<div class="row ${ed ? "edited" : ""} ${focusId === a.id ? "focus" : ""}" data-id="${esc(a.id)}">
+    <div class="meta"><span class="id">${esc(a.id)}</span><span>${esc(a.category)}</span><span>goal ${a.goal}${a.unit ? " " + esc(a.unit) : ""}</span>${a.hidden ? `<span class="tag hidden">hidden until done</span>` : ""}</div>
+    <div class="cell"><input class="field name ${changed(a, "name") ? "changed" : ""}" data-f="name" value="${esc(val(a, "name"))}" placeholder="${esc(a.name)}" spellcheck="true">${under("name")}</div>
+    <div class="cell"><textarea class="field desc ${changed(a, "description") ? "changed" : ""}" data-f="description" rows="1" placeholder="${esc(a.description)}" spellcheck="true">${esc(val(a, "description"))}</textarea>${under("description")}</div>
+  </div>`;
+}
+function autosize(t) { t.style.height = "auto"; t.style.height = t.scrollHeight + 2 + "px"; }
+function render() {
+  $("#nav").innerHTML = navHtml();
+  const rows = visible();
+  $("#list").innerHTML = rows.length ? rows.map(rowHtml).join("") : `<div class="empty">Nothing here${query ? ` for “${esc(query)}”` : ""}.</div>`;
+  document.querySelectorAll("textarea.field").forEach(autosize);
+  findCount();
+  preview();
+}
+function refreshRow(id) {   // after typing: update warnings/badges of one row without losing focus
+  countNames();
+  const el = document.querySelector(`.row[data-id="${CSS.escape(id)}"]`); if (!el) return;
+  const a = byId.get(id), tmp = document.createElement("div");
+  tmp.innerHTML = rowHtml(a);
+  const fresh = tmp.firstElementChild;
+  el.className = fresh.className;
+  el.querySelectorAll(".cell").forEach((cell, i) => {
+    const f = cell.querySelector(".field");
+    f.classList.toggle("changed", changed(a, f.dataset.f));
+    cell.querySelector(".under").replaceWith(fresh.querySelectorAll(".cell")[i].querySelector(".under"));
+  });
+  $("#nav").innerHTML = navHtml();
+  preview(); status();
+}
+function preview() {
+  const a = byId.get(focusId) || visible()[0];
+  if (!a) { $("#preview").innerHTML = ""; $("#facts").innerHTML = ""; return; }
+  const L = layout(a);
+  $("#preview").innerHTML = `<div class="tile" style="width:${L.inner + 28}px">
+    <div class="top"><div class="tn">${esc(val(a, "name"))}</div><div class="ts">${esc(tagOf(a))}</div></div>
+    <div class="td">${esc(a.hidden ? "???" : val(a, "description"))}</div>
+    <div class="bot"><div class="bar" style="${a.goal > 1 ? "" : "visibility:hidden"}"><i></i></div><div class="tp">${a.goal > 1 ? `37 / ${a.goal}${a.unit ? " " + esc(a.unit) : ""}` : "Incomplete"}</div></div></div>`;
+  const wrap = document.querySelector(".previewWrap"), tile = wrap.firstElementChild.firstElementChild;
+  const scale = Math.min(1, wrap.clientWidth / (L.inner + 28));
+  tile.style.transform = `scale(${scale})`; tile.style.transformOrigin = "0 0";
+  wrap.style.height = (92 * scale + 2) + "px";
+  $("#facts").innerHTML = `<b>id</b><span>${esc(a.id)}</span><b>event</b><span>${esc(a.event)}</span><b>layout</b><span>${L.cols} columns${a.category.startsWith("Heist") ? " (heist page)" : ""}</span>` +
+    (a.hidden ? `<b>hidden</b><span>description shows as ??? until completed</span>` : "");
+}
+function status() {
+  const n = Object.keys(edits).length, hash = JSON.stringify(edits);
+  const dirty = n && hash !== exportedHash;
+  $("#status").innerHTML = `<b>${n}</b> edited · saved in browser${dirty ? ` · <span class="warn">not exported yet</span>` : n ? " · exported" : ""}`;
+}
+
+// ---------------------------------------------------------------- lua file in / out
+const luaStr = s => '"' + s.replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\n/g, "\\n").replace(/\r/g, "\\r") + '"';
+function toLua() {
+  const all = { ...orphans, ...edits };
+  const ids = Object.keys(all).sort();
+  const lines = ids.map(id => {
+    const e = all[id], parts = [];
+    if (e.name) parts.push("name = " + luaStr(e.name));
+    if (e.description) parts.push("description = " + luaStr(e.description));
+    return parts.length ? `  [${luaStr(id)}] = { ${parts.join(", ")} },` : null;
+  }).filter(Boolean);
+  return `-- PD3Achievements custom achievement texts. Made with tools/text_editor.html (${new Date().toISOString().slice(0, 10)}).\n` +
+         `-- Put this file into ue4ss/Mods/PD3Achievements/ (next to save.lua). Missing entries use the default text.\nreturn {\n${lines.join("\n")}\n}\n`;
+}
+const STR = '"((?:[^"\\\\]|\\\\.)*)"';
+function unLua(s) { return JSON.parse('"' + s.replace(/\\'/g, "'").replace(/\\(\d{1,3})/g, (m, d) => "\\u" + (+d).toString(16).padStart(4, "0")) + '"'); }
+function fromLua(text) {
+  const out = {}, entry = new RegExp(`\\[\\s*${STR}\\s*\\]\\s*=\\s*\\{([^}]*)\\}`, "g");
+  let m;
+  while ((m = entry.exec(text))) {
+    const id = unLua(m[1]), body = m[2], e = {};
+    for (const f of ["name", "description"]) {
+      const fm = new RegExp(`(?:^|[\\s,{])${f}\\s*=\\s*${STR}`).exec(body);
+      if (fm) e[f] = unLua(fm[1]);
+    }
+    if (Object.keys(e).length) out[id] = e;
+  }
+  return out;
+}
+function importText(text) {
+  const got = fromLua(text), batch = [];
+  let known = 0, unknown = 0;
+  for (const [id, e] of Object.entries(got)) {
+    const a = byId.get(id);
+    if (!a) { orphans[id] = e; unknown++; continue; }
+    known++;
+    for (const f of ["name", "description"]) if (e[f] != null && e[f] !== val(a, f)) batch.push({ id, f, from: changed(a, f) ? edits[id][f] : "", to: e[f] });
+  }
+  commit(batch); applyBatch(batch, false); persist();
+  toast(`Imported ${known} achievement${known === 1 ? "" : "s"}${unknown ? ` · ${unknown} unknown id(s) kept for export` : ""} · undo with Ctrl+Z`);
+}
+function download() {
+  const blob = new Blob([toLua()], { type: "text/plain" }), a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "texts.lua"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  exportedHash = JSON.stringify(edits); persist(); status();
+  toast("texts.lua downloaded → put it into ue4ss/Mods/PD3Achievements/");
+}
+
+// ---------------------------------------------------------------- find & replace
+function findRe() {
+  const t = $("#findText").value; if (!t) return null;
+  return new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), $("#fCase").checked ? "g" : "gi");
+}
+function findFields() { return [$("#fName").checked && "name", $("#fDesc").checked && "description"].filter(Boolean); }
+function findCount() {
+  const re = findRe(); if (!re) { $("#findCount").textContent = ""; return; }
+  let n = 0, rows = 0;
+  for (const a of visible()) { let hit = 0; for (const f of findFields()) hit += (val(a, f).match(re) || []).length; n += hit; if (hit) rows++; }
+  $("#findCount").textContent = `${n} match${n === 1 ? "" : "es"} in ${rows} achievement${rows === 1 ? "" : "s"}`;
+}
+function replaceAll() {
+  const re = findRe(); if (!re) return;
+  const to = $("#replText").value, batch = [];
+  for (const a of visible()) for (const f of findFields()) {
+    const cur = val(a, f), next = cur.replace(re, () => to);
+    if (next !== cur) batch.push({ id: a.id, f, from: changed(a, f) ? cur : "", to: next });
+  }
+  if (!batch.length) return toast("Nothing to replace");
+  commit(batch); applyBatch(batch, false);
+  toast(`Replaced in ${batch.length} field${batch.length === 1 ? "" : "s"} · Ctrl+Z to undo`);
+}
+
+// ---------------------------------------------------------------- events
+let toastT;
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 2600); }
+const fieldStart = new WeakMap();
+const list = $("#list");
+list.addEventListener("focusin", e => {
+  const f = e.target.closest(".field"); if (!f) return;
+  fieldStart.set(f, f.value); f.dataset.esc = "";
+  const id = f.closest(".row").dataset.id;
+  if (focusId !== id) {
+    document.querySelectorAll(".row.focus").forEach(r => r.classList.remove("focus"));
+    f.closest(".row").classList.add("focus"); focusId = id; preview();
+  }
+});
+list.addEventListener("input", e => {
+  const f = e.target.closest(".field"); if (!f) return;
+  if (f.tagName === "TEXTAREA") { if (f.value.includes("\n")) f.value = f.value.replace(/\n/g, " "); autosize(f); }
+  setRaw(f.closest(".row").dataset.id, f.dataset.f, f.value);
+  refreshRow(f.closest(".row").dataset.id);
+});
+list.addEventListener("focusout", e => {
+  const f = e.target.closest(".field"); if (!f) return;
+  const id = f.closest(".row").dataset.id, a = byId.get(id), start = fieldStart.get(f);
+  if (f.value === "") { f.value = a[f.dataset.f]; if (f.tagName === "TEXTAREA") autosize(f); }   // empty = default
+  if (start != null && start !== f.value) commit([{ id, f: f.dataset.f, from: start === a[f.dataset.f] ? "" : start, to: f.value }]);
+});
+list.addEventListener("click", e => {
+  const b = e.target.closest("[data-revert]"); if (!b) return;
+  const row = b.closest(".row"), id = row.dataset.id, f = b.dataset.revert, a = byId.get(id);
+  commit([{ id, f, from: val(a, f), to: "" }]);
+  setRaw(id, f, ""); const inp = row.querySelector(`.field[data-f="${f}"]`); inp.value = a[f]; if (inp.tagName === "TEXTAREA") autosize(inp);
+  refreshRow(id);
+});
+list.addEventListener("keydown", e => {
+  const f = e.target.closest(".field"); if (!f) return;
+  const row = f.closest(".row");
+  const go = (r, sel) => { if (r) { const t = r.querySelector(sel); t.focus(); t.setSelectionRange(t.value.length, t.value.length); r.scrollIntoView({ block: "nearest" }); } };
+  if (e.key === "Enter" && !e.shiftKey) {
+    e.preventDefault();
+    if (f.dataset.f === "name") go(row, ".field.desc"); else go(row.nextElementSibling, ".field.name");
+  } else if (e.altKey && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
+    e.preventDefault(); go(e.key === "ArrowDown" ? row.nextElementSibling : row.previousElementSibling, `.field[data-f="${f.dataset.f}"]`);
+  } else if (e.key === "Escape") {
+    const a = byId.get(row.dataset.id), start = fieldStart.get(f);
+    if (f.dataset.esc !== "1" && f.value !== start) { f.value = start; f.dataset.esc = "1"; setRaw(a.id, f.dataset.f, start); refreshRow(a.id); if (f.tagName === "TEXTAREA") autosize(f); }
+    else f.blur();
+    e.preventDefault();
+  }
+});
+$("#nav").addEventListener("click", e => { const it = e.target.closest(".item"); if (!it) return; view = it.dataset.view; render(); list.scrollTop = 0; });
+let searchT;
+$("#search").addEventListener("input", e => { clearTimeout(searchT); searchT = setTimeout(() => { query = e.target.value.trim(); render(); }, 120); });
+$("#search").addEventListener("keydown", e => { if (e.key === "Enter") { const first = list.querySelector(".field.name"); if (first) { first.focus(); first.select(); } } if (e.key === "Escape") { e.target.value = ""; query = ""; render(); } });
+$("#findBtn").onclick = () => { $("#findBar").classList.toggle("open"); if ($("#findBar").classList.contains("open")) $("#findText").focus(); };
+$("#findClose").onclick = () => $("#findBar").classList.remove("open");
+["#findText", "#fName", "#fDesc", "#fCase"].forEach(s => $(s).addEventListener("input", findCount));
+$("#replAll").onclick = replaceAll;
+$("#replText").addEventListener("keydown", e => { if (e.key === "Enter") replaceAll(); });
+function doUndo() { const b = undo.pop(); if (!b) return toast("Nothing to undo"); redo.push(b); applyBatch(b, true); toast(`Undone (${b.length} field${b.length === 1 ? "" : "s"}) · Ctrl+Y to redo`); }
+function doRedo() { const b = redo.pop(); if (!b) return; undo.push(b); applyBatch(b, false); toast("Redone"); }
+$("#undoBtn").onclick = doUndo;
+$("#exportBtn").onclick = download;
+$("#copyBtn").onclick = () => navigator.clipboard.writeText(toLua()).then(() => { exportedHash = JSON.stringify(edits); persist(); status(); toast("texts.lua copied to the clipboard"); }, () => toast("Clipboard not available: use Export"));
+$("#importBtn").onclick = () => $("#file").click();
+$("#file").onchange = e => { const f = e.target.files[0]; if (f) f.text().then(importText); e.target.value = ""; };
+$("#resetAll").onclick = () => {
+  const n = Object.keys(edits).length; if (!n) return toast("No edits");
+  if (!confirm(`Reset all ${n} edited achievements to the default texts? (Undo still works.)`)) return;
+  const batch = [];
+  for (const [id, e] of Object.entries(edits)) for (const f of Object.keys(e)) batch.push({ id, f, from: e[f], to: "" });
+  commit(batch); applyBatch(batch, false);
+};
+document.addEventListener("keydown", e => {
+  const inText = e.target.matches("input[type=text], input[type=search], textarea, .field");
+  const k = e.key.toLowerCase();
+  if ((e.ctrlKey || e.metaKey) && k === "s") { e.preventDefault(); download(); }
+  else if ((e.ctrlKey || e.metaKey) && k === "h") { e.preventDefault(); $("#findBar").classList.add("open"); $("#findText").focus(); $("#findText").select(); }
+  else if ((e.ctrlKey || e.metaKey) && k === "f" ) { e.preventDefault(); $("#search").focus(); $("#search").select(); }
+  else if (!inText && (e.ctrlKey || e.metaKey) && k === "z" && !e.shiftKey) { e.preventDefault(); doUndo(); }
+  else if (!inText && (e.ctrlKey || e.metaKey) && (k === "y" || (k === "z" && e.shiftKey))) { e.preventDefault(); doRedo(); }
+  else if (!inText && e.key === "/") { e.preventDefault(); $("#search").focus(); }
+});
+let dragN = 0;
+document.addEventListener("dragenter", e => { e.preventDefault(); dragN++; $("#drop").classList.add("on"); });
+document.addEventListener("dragleave", () => { if (--dragN <= 0) { dragN = 0; $("#drop").classList.remove("on"); } });
+document.addEventListener("dragover", e => e.preventDefault());
+document.addEventListener("drop", e => { e.preventDefault(); dragN = 0; $("#drop").classList.remove("on"); const f = e.dataTransfer.files[0]; if (f) f.text().then(importText); });
+window.addEventListener("resize", preview);
+
+document.title += ` (${DATA.length})`;
+render(); status();
+</script>
+</body>
+</html>

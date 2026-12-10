@@ -20,13 +20,24 @@
 --   progressWhileLocked  optional bool. false (default): a locked achievement collects nothing
 --               ("kill 500 MORE after tier 1"). true: it keeps collecting (capped at goal) and
 --               completes the moment its prerequisites are done (cumulative tiers).
-local Registry = { _defs = {}, _order = {} }
+local Registry = { _defs = {}, _order = {}, texts = {} }
+
+-- Text overrides (texts.lua, written by tools/text_editor.html): { [id] = { name = "...", description = "..." } }.
+-- Applied when an achievement is defined, so they also work for extension achievements ("mymod/id").
+function Registry.setTexts(t) Registry.texts = type(t) == "table" and t or {} end
 
 -- namespace (optional): set for extension achievements; the stored id becomes "namespace/id".
 function Registry.define(def, namespace)
     assert(type(def.id) == "string", "achievement needs an id")
     assert(not def.id:find("/", 1, true), def.id .. ": '/' is reserved for namespaces")
     if namespace then def.namespace, def.localId, def.id = namespace, def.id, namespace .. "/" .. def.id end
+    local text = Registry.texts[def.id]
+    if type(text) == "table" then
+        if type(text.name) == "string" and text.name ~= "" then def.defaultName, def.name = def.name, text.name end
+        if type(text.description) == "string" and text.description ~= "" then
+            def.defaultDescription, def.description = def.description, text.description
+        end
+    end
     if def.where and not def.filter then
         local where = def.where
         def.filter = function(p)
@@ -118,6 +129,6 @@ function Registry.list()
     return out
 end
 
-function Registry.reset() Registry._defs, Registry._order = {}, {} end
+function Registry.reset() Registry._defs, Registry._order, Registry.texts = {}, {}, {} end
 
 return Registry

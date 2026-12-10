@@ -9,4 +9,7 @@ lua.globals().ROOT = root.as_posix()
 ok = True
 for t in ("core_test", "hooks_test", "content_test", "ext_test", "ui_test", "wiki_test"):
     ok = bool(lua.execute((root / f"tests/{t}.lua").read_text())) and ok
+# the text editor embeds the achievement list: it must be rebuilt when achievements change
+import subprocess
+ok = subprocess.run([sys.executable, str(root / "tools/build_editor.py"), "--check"]).returncode == 0 and ok
 sys.exit(0 if ok else 1)

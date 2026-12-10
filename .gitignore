@@ -11,3 +11,4 @@ Mods/PD3Achievements/ui_trace.txt
 collected.lua
 catalog.txt
 catalog_hooked.txt
+Mods/**/texts.lua
