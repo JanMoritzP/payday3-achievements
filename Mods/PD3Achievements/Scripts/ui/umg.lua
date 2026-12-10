@@ -5,67 +5,75 @@
 -- degrades instead of crashing. Which strategy worked is logged once ("UI root via ...").
 local Umg = {}
 
-local ACCENT = { R = 0.25, G = 0.78, B = 0.58, A = 1 }      -- PD3 teal-green (contract frame / party badge)
-local C = {  -- RGBA 0..1
-    card    = { R = 0.02, G = 0.025, B = 0.03, A = 0.80 },
-    toast   = { R = 0.02, G = 0.025, B = 0.03, A = 0.88 },
-    menu    = { R = 0.01, G = 0.012, B = 0.015, A = 0.82 },
-    title   = { R = 1.00, G = 1.00, B = 1.00, A = 1 },
-    value   = { R = 0.86, G = 0.88, B = 0.88, A = 1 },
-    note    = { R = 0.58, G = 0.61, B = 0.62, A = 1 },
-    header  = { R = 1.00, G = 1.00, B = 1.00, A = 1 },
-    category= ACCENT,
-    tracked = ACCENT,
-    active  = { R = 0.90, G = 0.91, B = 0.92, A = 1 },
-    completed = ACCENT,
-    locked  = { R = 0.42, G = 0.44, B = 0.46, A = 1 },
-    blocked = { R = 0.80, G = 0.22, B = 0.20, A = 1 },
-    toastBar= ACCENT,                                     -- hook / info popups
-    btn     = { R = 0.08, G = 0.09, B = 0.10, A = 0.95 },
-    btnHover= { R = 0.12, G = 0.32, B = 0.25, A = 1 },
-    btnSel  = { R = 0.16, G = 0.50, B = 0.37, A = 1 },
-    cardBtn = { R = 0.03, G = 0.035, B = 0.04, A = 0.85 },
-    cardHover = { R = 0.08, G = 0.17, B = 0.14, A = 0.95 },
+-- Colors are written as sRGB 0..255 (what you see in a screenshot) and converted to the LINEAR values UMG expects.
+-- (Passing sRGB-looking numbers straight in made every dark tone come out as a washed-out grey.)
+local function lin(r, g, b, a)
+    local function c(v) v = v / 255; if v <= 0.04045 then return v / 12.92 end; return ((v + 0.055) / 1.055) ^ 2.4 end
+    return { R = c(r), G = c(g), B = c(b), A = a or 1 }
+end
+Umg.lin = lin
+local function ACCENT() return lin(60, 200, 145) end       -- PD3 green
+local C = {
+    card    = lin(8, 9, 10, 0.88),
+    toast   = lin(8, 9, 10, 0.92),
+    menu    = lin(0, 0, 0, 0.80),
+    title   = lin(255, 255, 255),
+    value   = lin(225, 228, 228),
+    note    = lin(150, 155, 158),
+    header  = lin(255, 255, 255),
+    category= ACCENT(),
+    tracked = ACCENT(),
+    active  = lin(230, 232, 234),
+    completed = ACCENT(),
+    locked  = lin(110, 114, 118),
+    blocked = lin(210, 70, 60),
+    toastBar= ACCENT(),                                     -- hook / info popups
+    btn     = lin(18, 20, 22, 0.95),
+    btnHover= lin(30, 80, 62),
+    btnSel  = lin(42, 150, 105),
+    cardBtn = lin(10, 11, 12, 0.90),
+    cardHover = lin(22, 40, 34, 0.95),
     clear   = { R = 0, G = 0, B = 0, A = 0 },
     -- loadout-screen look
-    hero    = { R = 1, G = 1, B = 1, A = 1 },
-    sub     = { R = 1, G = 1, B = 1, A = 1 },
-    tag     = { R = 0.25, G = 0.78, B = 0.55, A = 1 },
-    tab     = { R = 0.92, G = 0.93, B = 0.93, A = 1 },
-    tabSel  = { R = 1, G = 1, B = 1, A = 1 },
-    slash   = { R = 0.70, G = 0.72, B = 0.72, A = 1 },
-    key     = { R = 0.05, G = 0.05, B = 0.05, A = 1 },
-    keyLabel= { R = 1, G = 1, B = 1, A = 1 },
-    action  = { R = 0.10, G = 0.08, B = 0.04, A = 1 },
-    tileTitle = { R = 1, G = 1, B = 1, A = 1 },
-    tileDim = { R = 0.62, G = 0.64, B = 0.64, A = 1 },
-    tileCat = { R = 0.45, G = 0.70, B = 0.58, A = 1 },
-    progress= { R = 0.92, G = 0.93, B = 0.93, A = 1 },
-    unlocked= { R = 0.25, G = 0.80, B = 0.55, A = 1 },
-    warn    = { R = 0.85, G = 0.35, B = 0.30, A = 1 },
+    hero    = lin(255, 255, 255),
+    sub     = lin(255, 255, 255),
+    tag     = ACCENT(),
+    tab     = lin(200, 203, 205),
+    tabSel  = lin(255, 255, 255),
+    slash   = lin(120, 124, 126),
+    key     = lin(10, 10, 10),
+    keyLabel= lin(255, 255, 255),
+    action  = lin(20, 14, 6),
+    tileTitle = lin(255, 255, 255),
+    tileDim = lin(140, 145, 148),
+    tileCat = lin(110, 170, 140),
+    progress= lin(220, 223, 225),
+    unlocked= ACCENT(),
+    warn    = lin(215, 90, 75),
 }
--- Frame colors (Borders), loadout screen
+-- Frame colors (Borders), loadout screen: near-black, like the rest of the game's menus
 local F = {
-    strip     = { R = 0.03, G = 0.035, B = 0.04, A = 0.85 },
-    tabSel    = { R = 0.16, G = 0.58, B = 0.40, A = 1 },
-    tabHover  = { R = 0.09, G = 0.26, B = 0.19, A = 1 },
-    tabLine   = { R = 0.30, G = 0.85, B = 0.60, A = 1 },
-    panel     = { R = 0.01, G = 0.012, B = 0.014, A = 0.72 },
-    edge      = { R = 0.25, G = 0.78, B = 0.55, A = 1 },
-    tile      = { R = 0.06, G = 0.07, B = 0.075, A = 0.92 },
-    tileHover = { R = 0.10, G = 0.14, B = 0.13, A = 0.96 },
-    outline   = { R = 0.42, G = 0.44, B = 0.45, A = 0.95 },
-    outlineSel= { R = 0.25, G = 0.80, B = 0.55, A = 1 },
-    keycap    = { R = 0.94, G = 0.94, B = 0.94, A = 1 },
-    orange    = { R = 0.86, G = 0.60, B = 0.16, A = 1 },
-    orangeHover = { R = 0.96, G = 0.72, B = 0.28, A = 1 },
-    nav       = { R = 0.07, G = 0.08, B = 0.085, A = 0.95 },
-    navHover  = { R = 0.10, G = 0.26, B = 0.19, A = 1 },
+    root      = lin(0, 0, 0, 0.72),
+    strip     = lin(0, 0, 0, 0.75),
+    tabSel    = lin(42, 160, 110),
+    tabHover  = lin(26, 60, 46),
+    tabLine   = lin(80, 220, 160),
+    panel     = lin(0, 0, 0, 0.55),
+    edge      = ACCENT(),
+    tile      = lin(10, 11, 12, 0.94),
+    tileHover = lin(22, 32, 28, 0.97),
+    outline   = lin(62, 66, 69),
+    outlineSel= ACCENT(),
+    keycap    = lin(238, 238, 238),
+    orange    = lin(232, 158, 40),
+    orangeHover = lin(250, 185, 80),
+    nav       = lin(16, 17, 18, 0.95),
+    navHover  = lin(30, 70, 54),
 }
 Umg.F = F
 local SIZE = { header = 28, category = 17, title = 18, value = 15, note = 13, tracked = 13,
-               hero = 44, sub = 24, tag = 12, tab = 16, tabSel = 16, slash = 22, key = 14, keyLabel = 16, action = 18,
-               tileTitle = 19, tileDim = 14, tileCat = 12, progress = 15, unlocked = 13, warn = 13 }
+               hero = 38, sub = 22, tag = 11, tab = 14, tabSel = 14, slash = 18, key = 12, keyLabel = 14, action = 15,
+               tileTitle = 16, tileDim = 12, tileCat = 11, progress = 13, unlocked = 12, warn = 12 }
 -- Heavy title font: the loadout screen uses a bold DIN; take the first of these UFont assets that is loaded.
 local HEAVY = { "/Game/UI/Assets/Fonts/Din_Pro/DINPro-Bold_Font.DINPro-Bold_Font",
                 "/Game/UI/Assets/Fonts/Din_Pro/DINPro-CondBold_Font.DINPro-CondBold_Font",
@@ -81,7 +89,7 @@ local PLACE = {
     hud_toasts  = { anchor = { 1, 0 },   offset = { -40, 140 }, align = { 1, 0 }, width = 380 },
     hud_tracked = { anchor = { 1, 0.5 }, offset = { -40, 0 },   align = { 1, 0.5 }, width = 380 },
     -- fixed size + fixed spot: the menu must not move or resize between pages / tabs
-    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 1080, height = 820 },
+    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 1040, height = 700 },
 }
 
 -- Crash breadcrumbs: while enabled, every engine step is written + flushed to ui_trace.txt BEFORE it runs,
@@ -276,7 +284,7 @@ function Umg.new()
             place(canvas, size, name)
             if name == "menu" then  -- menu gets its own background card
                 local border = new("Border", tree)
-                safe("menu bg", function() border:SetBrushColor({ R = 0, G = 0, B = 0, A = 0.45 }); border:SetPadding(margin(28, 20)) end)
+                safe("menu bg", function() border:SetBrushColor(F.root); border:SetPadding(margin(24, 16)) end)
                 safe("menu clip", function() border:SetClipping(1) end)   -- ClipToBounds: overflow never leaves the panel
                 crumb("menu bg swap"); size:ClearChildren(); size:AddChild(border)
                 local inner = new("VerticalBox", tree)
@@ -329,10 +337,10 @@ function Umg.new()
                 end
                 kind = "row"
             end
-            if kind == "row" then
+            if kind == "row" or kind == "line" then   -- "line": a row without the vertical gap (dense tiles)
                 local row = new("HorizontalBox", tree)
                 local slot = addTo(parent, row)
-                safe("row gap", function() slot:SetPadding(margin(0, 6, 0, 6)) end)
+                if kind == "row" then safe("row gap", function() slot:SetPadding(margin(0, 6, 0, 6)) end) end
                 return child(parent, { widget = row, box = row, row = true })
             end
             local box = new("VerticalBox", tree)
@@ -465,7 +473,8 @@ function Umg.new()
             crumb("SetText " .. tostring(s):sub(1, 40)); tb:SetText(text(s))
             safe("font", function() local f = fontInfo(style); if f then tb:SetFont(f) end end)
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C[style] or C.value, ColorUseRule = 0 }) end)
-            if not parent.row then safe("wrap", function() tb:SetAutoWrapText(true) end) end
+            if not parent.row and align ~= "clip" then safe("wrap", function() tb:SetAutoWrapText(true) end) end
+            if align == "clip" then safe("clip", function() tb:SetClipping(1) end) end
             if align == "right" then safe("justify", function() tb:SetJustification(2) end) end
             if align == "center" then safe("justify", function() tb:SetJustification(1) end) end
             local slot = addTo(parent, tb)

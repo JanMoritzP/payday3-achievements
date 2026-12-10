@@ -57,7 +57,8 @@ local okPost = pcall(RegisterLoadMapPostHook, function() GT.resume(2.0) end)
 if not (okPre and okPost) then print("[PD3Ach] LoadMap hooks unavailable: relying on widget validity checks only") end
 HookLog.init(HookDefs.defs, modDir .. "hooks_seen.lua")
 Toast.start()
-GT.every(function() Hud.update(); Menu.update() end)
+GT.every(function() Hud.update() end)
+GT.every(function() Menu.update() end)   -- separate: a HUD error must never stop the menu
 GT.start()
 
 -- Startup popup: proves the UI works and shows the debug state at a glance.
@@ -86,7 +87,7 @@ pcall(function()
 end)
 
 -- Keybinds (adjust; verify no clash with PD3 defaults).
-RegisterKeyBind(Key.F7, function() Menu.toggle() end)                -- open achievement menu
+RegisterKeyBind(Key.F7, function() Menu.toggle(); print("[PD3Ach] " .. GT.status()) end)               -- open achievement menu
 RegisterKeyBind(Key.F8, function() if Hud.visible then Hud.hide() else Hud.show() end end)  -- debug: toggle tracked panel (later: bind to tab menu)
 -- Filter, paging and tracking are buttons inside the menu (mouse).
 -- Debug: F9 fakes a kill so progress/tracking can be tested without hooks.

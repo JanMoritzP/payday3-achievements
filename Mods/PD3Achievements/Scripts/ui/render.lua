@@ -56,28 +56,32 @@ local FILTER_LABEL = { all = "ALL", inprogress = "IN PROGRESS", completed = "COM
 --  ||description        | |description        |
 --  ||====-----  37 / 100| |...                |
 --   [F7] CLOSE        [< PREV]  PAGE 1 / 4  [NEXT >]        [FILTER: ALL]  <- orange action button
-local COLS, ROWS, TILE_H = 2, 4, 118
-local function tile(b, parent, r, showCategory)
+local COLS, ROWS, TILE_H, GAP = 2, 4, 92, 10
+local function tile(b, parent, r, category)
     local F = b.F
     local sel = r.tracked
     local t = b.addFrame(parent, { action = "track:" .. r.id, color = F.tile, hover = F.tileHover,
-        outline = sel and F.outlineSel or F.outline, outlineWidth = sel and 2 or 1, pad = { 14, 9, 14, 9 },
-        height = TILE_H, fill = true, slotPad = { 0, 0, 10, 10 } })
+        outline = sel and F.outlineSel or F.outline, outlineWidth = sel and 2 or 1, pad = { 14, 8, 14, 8 },
+        height = TILE_H, fill = true, slotPad = { 0, 0, GAP, 0 } })
     if not t then return end
-    local top = b.addBox(t, "row")
+    local top = b.addBox(t, "line")
     local name = b.addBox(top, "fill")
-    b.addText(name, r.name, (r.status == "locked" or r.status == "blocked") and "tileDim" or "tileTitle")
+    b.addText(name, r.name, (r.status == "locked" or r.status == "blocked") and "tileDim" or "tileTitle", "clip")
     if r.completed then b.addText(top, "UNLOCKED", "unlocked", "right")
-    elseif sel then b.addText(top, "TRACKED", "unlocked", "right") end
-    if showCategory then b.addText(t, string.upper(r.category), "tileCat") end
-    b.addText(t, r.note or r.description or "", r.note and (r.status == "blocked" and "warn" or "tileDim") or "tileDim")
+    elseif sel then b.addText(top, "TRACKED", "unlocked", "right")
+    elseif category then b.addText(top, string.upper(category), "tileCat", "right") end
+    b.addText(t, r.note or r.description or "", (r.note and r.status == "blocked") and "warn" or "tileDim", "clip")
     b.addBox(t, "fill")                                   -- pushes the progress line to the bottom of the tile
-    local bottom = b.addBox(t, "row")
+    local bottom = b.addBox(t, "line")
     local barCol = b.addBox(bottom, "fill")
     if r.showBar then b.addBar(barCol, r.fraction, r.completed and "completed" or r.status) end
+    b.addLine(bottom, 14, 1, b.C.clear)
     b.addText(bottom, r.text, "progress", "right")
 end
 
+-- Height budget (design px, the engine scales it to the screen): everything below must fit the menu's fixed
+-- 700 px (16 px padding top + bottom), or the bottom bar is clipped away.
+--   title ~58 + tag ~16 + tabs ~44 + panel 4 * (92 + 10) + 20 = 428 + bottom bar ~50  =  ~600
 local function loadoutMenu(b, root, model)
     local F = b.F
     -- title
@@ -87,54 +91,55 @@ local function loadoutMenu(b, root, model)
     b.addBox(head, "fill")
     b.addText(head, string.format("%d / %d UNLOCKED", model.completed, model.total), "progress", "right")
     b.addText(root, string.format("//TRACKING %d / %d - CLICK AN ACHIEVEMENT TO TRACK IT//", model.trackedCount, model.trackedMax), "tag")
-    -- tab strip
-    local strip = b.addFrame(root, { color = F.strip, pad = { 10, 0, 10, 0 }, row = true, slotPad = { 0, 14, 0, 10 } })
+    -- tab strip: one line, fixed order, only the highlight moves
+    local strip = b.addFrame(root, { color = F.strip, pad = { 10, 0, 10, 0 }, row = true, slotPad = { 0, 10, 0, 8 } })
     b.addText(strip, "/", "slash")
-    local tabs = b.addBox(strip, "wrap")
     for _, g in ipairs(model.groups or {}) do
         local on = g == model.group
-        local tab = b.addFrame(tabs, { action = "group:" .. g, color = on and F.tabSel or b.C.clear,
-            hover = on and F.tabSel or F.tabHover, pad = { 18, 7, 18, 0 } })
+        local tab = b.addFrame(strip, { action = "group:" .. g, color = on and F.tabSel or b.C.clear,
+            hover = on and F.tabSel or F.tabHover, pad = { 12, 7, 12, 0 }, valign = 2, slotPad = { 2, 0, 2, 0 } })
         b.addText(tab, string.upper(g), on and "tabSel" or "tab")
         b.addLine(tab, nil, 2, on and F.tabLine or b.C.clear, { 0, 6, 0, 0 })
     end
     b.addBox(strip, "fill")
     b.addText(strip, "/", "slash")
     -- panel with green left edge + tile grid
-    local panel = b.addFrame(root, { color = F.panel, row = true, height = ROWS * (TILE_H + 10) + 24 })
+    local panel = b.addFrame(root, { color = F.panel, row = true, height = ROWS * (TILE_H + GAP) + GAP * 2 })
     b.addLine(panel, 3, nil, F.edge)
     local grid = b.addBox(panel, "fill")
-    b.addLine(grid, nil, 14, b.C.clear)
+    b.addLine(grid, nil, GAP * 2, b.C.clear)
     local rows = {}
     for _, c in ipairs(model.categories) do for _, r in ipairs(c.rows) do rows[#rows + 1] = r end end
+    local showCat = model.group == "ALL" or model.group == "Heists"
     for y = 1, ROWS do
-        local line = b.addBox(grid, "row")
-        b.addLine(line, 14, nil, b.C.clear)
+        local line = b.addBox(grid, "line")
+        b.addLine(line, GAP * 2, nil, b.C.clear)
         for x = 1, COLS do
             local r = rows[(y - 1) * COLS + x]
-            if r then tile(b, line, r, model.group == "ALL" or (model.group == "Heists"))
-            else b.addFrame(line, { height = TILE_H, fill = true, slotPad = { 0, 0, 10, 10 } }) end   -- keeps the grid shape
+            if r then tile(b, line, r, showCat and r.category)
+            else b.addFrame(line, { height = TILE_H, fill = true, slotPad = { 0, 0, GAP, 0 } }) end   -- keeps the grid shape
         end
-        b.addLine(line, 4, nil, b.C.clear)
+        b.addLine(line, GAP, nil, b.C.clear)
+        b.addLine(grid, nil, GAP, b.C.clear)
     end
     if #rows == 0 then b.addText(grid, "   Nothing here for this filter.", "tileDim") end
     -- bottom bar: key hint left, paging centre, orange action right
     local bar = b.addBox(root, "row")
     local close = b.addFrame(bar, { action = "close", row = true, color = b.C.clear, hover = F.navHover, pad = { 4, 4, 10, 4 }, valign = 2,
-        slotPad = { 0, 12, 0, 0 } })
+        slotPad = { 0, 8, 0, 0 } })
     local cap = b.addFrame(close, { color = F.keycap, pad = { 7, 1, 7, 1 }, valign = 2 })
     b.addText(cap, "F7", "key")
     b.addText(close, "  CLOSE", "keyLabel")
     b.addBox(bar, "fill")
-    local prev = b.addFrame(bar, { action = "prev", color = F.nav, hover = F.navHover, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 12, 0, 0 } })
+    local prev = b.addFrame(bar, { action = "prev", color = F.nav, hover = F.navHover, outline = F.outline, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 8, 0, 0 } })
     b.addText(prev, "<  PREV", "tabSel")
-    local pg = b.addFrame(bar, { width = 130, valign = 2, slotPad = { 0, 12, 0, 0 } })
+    local pg = b.addFrame(bar, { width = 130, valign = 2, slotPad = { 0, 8, 0, 0 } })
     b.addText(pg, string.format("PAGE %d / %d", model.page or 1, model.pages or 1), "progress", "center")
-    local nxt = b.addFrame(bar, { action = "next", color = F.nav, hover = F.navHover, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 12, 0, 0 } })
+    local nxt = b.addFrame(bar, { action = "next", color = F.nav, hover = F.navHover, outline = F.outline, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 8, 0, 0 } })
     b.addText(nxt, "NEXT  >", "tabSel")
     b.addBox(bar, "fill")
-    local flt = b.addFrame(bar, { action = "filter", color = F.orange, hover = F.orangeHover, pad = { 28, 6, 28, 6 }, width = 260, valign = 2,
-        slotPad = { 0, 12, 0, 0 } })
+    local flt = b.addFrame(bar, { action = "filter", color = F.orange, hover = F.orangeHover, pad = { 24, 6, 24, 6 }, width = 240, valign = 2,
+        slotPad = { 0, 8, 0, 0 } })
     b.addText(flt, "FILTER: " .. (FILTER_LABEL[model.filter or "all"] or "ALL"), "action", "center")
 end
 

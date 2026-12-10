@@ -98,7 +98,11 @@ function Menu.update()
     if b and Menu.open and Menu._root and b.pollClicks then
         local tracing = (Menu._polls or 0) < 2 and b.traceBegin
         if tracing then Menu._polls = (Menu._polls or 0) + 1; b.traceBegin("menu click poll #" .. Menu._polls) end
-        for _, a in ipairs(b.pollClicks(Menu._root)) do Menu.click(a) end
+        for _, a in ipairs(b.pollClicks(Menu._root)) do
+            print("[PD3Ach] menu click: " .. tostring(a))
+            local ok, err = pcall(Menu.click, a)
+            if not ok then print("[PD3Ach] menu click '" .. tostring(a) .. "' failed: " .. tostring(err)) end
+        end
         if tracing then b.traceEnd() end
     end
     if not Menu._dirty then return end
@@ -113,7 +117,9 @@ function Menu.update()
     if tracing then Menu._builds = (Menu._builds or 0) + 1; b.traceBegin("menu build #" .. Menu._builds) end
     Menu._root = Menu._root or b.root("menu")
     if Menu._root then
-        Render.menu(b, Menu._root, Menu.model())
+        local ok, err = pcall(Render.menu, b, Menu._root, Menu.model())
+        if not ok then print("[PD3Ach] menu build failed: " .. tostring(err)) end
+        if (Menu._builds or 0) <= 3 and Menu._root.buttons then print("[PD3Ach] menu built: " .. #Menu._root.buttons .. " clickable buttons") end
         b.setVisible(Menu._root, true)
         if not Menu._inputOn and b.setMenuInput then Menu._inputOn = true; b.setMenuInput(true, Menu._root) end
     end
