@@ -1,16 +1,17 @@
 -- Backend-independent renderer: turns view-models into widget calls.
 -- A backend implements (all handles opaque):
 --   root(name) -> container          clear(container)
---   addBox(parent, kind) -> h        kind: "column" | "row" | "card"
+--   addBox(parent, kind, action) -> h  kind: "column" | "row" | "card"; with action the card is clickable
+--   addButton(parent, label, action) -> h   (optional; clicks come back via the backend's pollClicks)
 --   addText(parent, text, style) -> h    style: "header" | "title" | "value" | "note" | "category"
 --   addBar(parent, fraction, state) -> h state: "active"|"completed"|"locked"|"blocked"|"toast"
 --   setText(h, text)  setBar(h, fraction, state)  setVisible(h, bool)
 -- UE4SS implementation: ui/umg.lua.  Test double: tests/ui_test.lua.
 local Render = {}
 
-local function buildRow(b, parent, r)
+local function buildRow(b, parent, r, action)
     local h = { id = r.id }
-    h.box   = b.addBox(parent, "card")
+    h.box   = b.addBox(parent, "card", action)
     h.title = b.addText(h.box, r.name, "title")
     h.bar   = b.addBar(h.box, r.fraction, r.status)   -- always created so pooled rows can reuse it
     h.text  = b.addText(h.box, r.text, "value")
@@ -28,18 +29,30 @@ local function updateRow(b, h, r)
     b.setVisible(h.note, r.note ~= nil)
 end
 
--- Full menu (rebuilt on open / filter change / track click).
+-- Full menu (rebuilt on open / filter change / page change / track click).
+-- Clickable: the button row (prev / next / filter / close) and every achievement card (click = track / untrack).
+local FILTER_LABEL = { all = "ALL", inprogress = "IN PROGRESS", completed = "COMPLETED", blocked = "BLOCKED" }
 function Render.menu(b, root, model)
     b.clear(root)
     b.addText(root, string.format("ACHIEVEMENTS   %d / %d", model.completed, model.total), "header")
-    b.addText(root, string.format("Filter: %s   Page %d / %d   Tracked %d / %d      [F5] filter  [PgUp/PgDn] page  [F7] close",
-        model.filter or "all", model.page or 1, model.pages or 1, model.trackedCount, model.trackedMax), "note")
+    if b.addButton then
+        local bar = b.addBox(root, "row")
+        b.addButton(bar, "<  PREV", "prev")
+        b.addText(bar, string.format("  PAGE %d / %d  ", model.page or 1, model.pages or 1), "value")
+        b.addButton(bar, "NEXT  >", "next")
+        b.addButton(bar, "FILTER: " .. (FILTER_LABEL[model.filter or "all"] or "ALL"), "filter")
+        b.addButton(bar, "CLOSE", "close")
+        b.addText(root, string.format("Tracked %d / %d  -  click an achievement to track / untrack it", model.trackedCount, model.trackedMax), "note")
+    else
+        b.addText(root, string.format("Filter: %s   Page %d / %d   Tracked %d / %d", model.filter or "all",
+            model.page or 1, model.pages or 1, model.trackedCount, model.trackedMax), "note")
+    end
     for _, c in ipairs(model.categories) do
         b.addText(root, c.category, "category")
         for _, r in ipairs(c.rows) do
-            local h = buildRow(b, root, r)
+            local h = buildRow(b, root, r, "track:" .. r.id)
             updateRow(b, h, r)
-            b.addText(h.box, r.description, "note")
+            b.addText(h.box, (r.tracked and "[TRACKED]  " or "") .. (r.description or ""), "note")
         end
     end
 end

@@ -1,10 +1,9 @@
 -- Game-thread scheduler. Everything that touches widgets (or calls UFunctions) must run here: earlier crashes came
--- from doing that on the key-press thread. Three ways in, the first that is proven to work wins:
---   1. LoopInGameThreadWithDelay  (newer UE4SS: "all delayed actions execute on the game thread")
---   2. LoopAsync + ExecuteInGameThread (uses the ProcessEvent hook when EngineTick hooking is off, as in PD3's setup)
---   3. pump(): called from our own hook callbacks, which already run on the game thread (always works in a heist)
+-- from doing that on the key-press thread. Two ways in:
+--   1. LoopAsync + ExecuteInGameThread (runs from the ProcessEvent hook; works in menus and in heists)
+--   2. pump(): called from our own hook callbacks, which already run on the game thread
 -- Each method logs once when it first actually runs, so UE4SS.log shows which one is alive.
-local GT = { INTERVAL = 0.2, _fns = {}, _last = -1e9, _clock = os.clock, seen = {}, method = nil }
+local GT = { INTERVAL = 0.05, TICK = 0.05, _fns = {}, _last = -1e9, _clock = os.clock, seen = {}, method = nil }
 
 local function log(m) print("[PD3Ach] " .. m) end
 
@@ -29,22 +28,30 @@ end
 -- Called from hook callbacks (game thread). Cheap when called often.
 function GT.pump() run("hook") end
 
+-- NOTE: LoopInGameThreadWithDelay is NOT used: in PD3's UE4SS setup it tries to hook EngineTick, which is disabled
+-- ("[EngineTick] Tried to install hook but hooking is disabled"), so it never ran (F7 did nothing in that build).
+-- ExecuteInGameThread runs the callback from the ProcessEvent hook, which is on and fires constantly.
 function GT.start()
-    local ms = math.floor(GT.INTERVAL * 1000)
-    log(string.format("game thread methods: LoopInGameThreadWithDelay=%s ExecuteInGameThread=%s ProcessEventAvailable=%s EngineTickAvailable=%s",
-        tostring(LoopInGameThreadWithDelay ~= nil), tostring(ExecuteInGameThread ~= nil),
-        tostring(ProcessEventAvailable), tostring(EngineTickAvailable)))
-    if LoopInGameThreadWithDelay then
-        local ok, err = pcall(LoopInGameThreadWithDelay, ms, function() run("LoopInGameThreadWithDelay") end)
-        if ok then return end
-        log("LoopInGameThreadWithDelay failed: " .. tostring(err))
-    end
-    if ExecuteInGameThread and LoopAsync then
-        LoopAsync(ms, function()
-            pcall(ExecuteInGameThread, function() run("ExecuteInGameThread") end)
-            return false
-        end)
-    end
+    local ms = math.floor(GT.TICK * 1000)
+    log(string.format("game thread methods: ExecuteInGameThread=%s ProcessEventAvailable=%s EngineTickAvailable=%s",
+        tostring(ExecuteInGameThread ~= nil), tostring(ProcessEventAvailable), tostring(EngineTickAvailable)))
+    if not (ExecuteInGameThread and LoopAsync) then log("no ExecuteInGameThread/LoopAsync: UI only updates from hooks"); return end
+    local queued, started, warned = false, os.clock(), false
+    local method = (EGameThreadMethod and EGameThreadMethod.ProcessEvent) or nil
+    local function task() queued = false; run("ExecuteInGameThread") end
+    LoopAsync(ms, function()
+        if not queued then   -- one request in flight at a time, so nothing piles up while the game is loading
+            queued = true
+            local ok, err
+            if method ~= nil then ok, err = pcall(ExecuteInGameThread, task, method) else ok, err = pcall(ExecuteInGameThread, task) end
+            if not ok then queued = false; if not warned then warned = true; log("ExecuteInGameThread failed: " .. tostring(err)) end end
+        end
+        if not GT.seen.ExecuteInGameThread and not GT.warnedSilent and os.clock() - started > 15 then
+            GT.warnedSilent = true
+            log("WARNING: game thread not reached after 15s - the UI will only update when a game hook fires")
+        end
+        return false
+    end)
 end
 
 return GT

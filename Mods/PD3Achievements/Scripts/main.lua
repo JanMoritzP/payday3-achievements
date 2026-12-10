@@ -74,11 +74,7 @@ end)
 -- Keybinds (adjust; verify no clash with PD3 defaults).
 RegisterKeyBind(Key.F7, function() Menu.toggle() end)                -- open achievement menu
 RegisterKeyBind(Key.F8, function() if Hud.visible then Hud.hide() else Hud.show() end end)  -- debug: toggle tracked panel (later: bind to tab menu)
-RegisterKeyBind(Key.F5, function() Menu.nextFilter() end)            -- cycle menu filter
-pcall(function()
-    RegisterKeyBind(Key.PAGE_DOWN, function() Menu.nextPage() end)  -- menu paging
-    RegisterKeyBind(Key.PAGE_UP, function() Menu.prevPage() end)
-end)
+-- Filter, paging and tracking are buttons inside the menu (mouse).
 -- Debug: F9 fakes a kill so progress/tracking can be tested without hooks.
 RegisterKeyBind(Key.F9, function() Hooks.simulate("enemy.killed", { headshot = true }) end)
 

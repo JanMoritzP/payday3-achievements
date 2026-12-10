@@ -20,6 +20,11 @@ local C = {  -- RGBA 0..1
     locked  = { R = 0.45, G = 0.45, B = 0.50, A = 1 },
     blocked = { R = 0.80, G = 0.20, B = 0.20, A = 1 },
     toastBar= { R = 0.20, G = 0.75, B = 0.70, A = 1 },   -- hook / info popups
+    btn     = { R = 0.10, G = 0.10, B = 0.12, A = 0.95 },
+    btnHover= { R = 0.22, G = 0.22, B = 0.26, A = 1 },
+    btnDown = { R = 0.95, G = 0.75, B = 0.20, A = 1 },
+    cardBtn = { R = 0.04, G = 0.04, B = 0.05, A = 0.85 },
+    cardHover = { R = 0.12, G = 0.12, B = 0.15, A = 0.95 },
 }
 local SIZE = { header = 28, category = 18, title = 18, value = 15, note = 13 }
 local FONTS = {
@@ -66,6 +71,30 @@ local function fontInfo(style)
 end
 
 local function margin(l, t, r, b) return { Left = l, Top = t, Right = r or l, Bottom = b or t } end
+
+-- Adds w to a handle's panel (VerticalBox or HorizontalBox) and returns the slot.
+local function addTo(parent, w)
+    if parent.row then return parent.box:AddChildToHorizontalBox(w) end
+    return parent.box:AddChildToVerticalBox(w)
+end
+local function child(parent, extra)  -- handle for something living in parent's tree/root
+    local h = { tree = parent.tree, name = parent.name, buttons = parent.buttons }
+    for k, v in pairs(extra) do h[k] = v end
+    return h
+end
+
+-- Button with a dark flat style (tinted brushes; hover / pressed tints give feedback).
+local function styleButton(btn, normal, hover)
+    safe("button style", function()
+        local st = btn.WidgetStyle
+        st.Normal.TintColor  = { SpecifiedColor = normal, ColorUseRule = 0 }
+        st.Hovered.TintColor = { SpecifiedColor = hover, ColorUseRule = 0 }
+        st.Pressed.TintColor = { SpecifiedColor = C.btnDown, ColorUseRule = 0 }
+        st.NormalPadding  = margin(12, 6)
+        st.PressedPadding = margin(12, 6)
+        btn:SetStyle(st)
+    end)
+end
 
 local function getOuter()
     for _, n in ipairs({ "PD3_GameInstance_C", "SBZGameInstance", "GameInstance" }) do
@@ -114,6 +143,9 @@ function Umg.new()
                     user.WidgetTree = tree
                     canvas = new("CanvasPanel", tree)
                     tree.RootWidget = canvas
+                    -- never let our full-screen canvas swallow the mouse (the game's own menus must stay clickable)
+                    pcall(function() canvas:SetVisibility(4) end)
+                    pcall(function() user:SetVisibility(name == "menu" and 1 or 3) end)
                     user:AddToViewport(name == "menu" and 60 or 50)
                 end)
                 if not ok then user = nil end
@@ -140,32 +172,81 @@ function Umg.new()
                 border:AddChild(inner)
                 box = inner
             end
-            return { widget = user or size, box = box, tree = tree, name = name }
+            return { widget = user or size, box = box, tree = tree, name = name, buttons = name == "menu" and {} or nil,
+                     clickable = name == "menu", user = user }
         end)
     end
 
-    function self.clear(h) if h then safe("clear", function() h.box:ClearChildren() end) end end
+    function self.clear(h)
+        if not h then return end
+        if h.buttons then for i = #h.buttons, 1, -1 do h.buttons[i] = nil end end
+        safe("clear", function() h.box:ClearChildren() end)
+    end
 
-    -- kind "card": Border (dark, padded) > VerticalBox; other kinds: VerticalBox
-    function self.addBox(parent, kind)
+    -- kind "card": Border (dark, padded) > VerticalBox; with `action` a Button instead of a Border (clickable).
+    -- kind "row": HorizontalBox; other kinds: VerticalBox
+    function self.addBox(parent, kind, action)
         return safe("box", function()
             local tree = parent.tree
             if kind == "card" then
-                local border = new("Border", tree)
-                safe("card style", function()
-                    border:SetBrushColor(parent.name == "hud_toasts" and C.toast or C.card)
-                    border:SetPadding(margin(14, 10))
-                end)
+                local frame
+                if action and parent.buttons then
+                    frame = new("Button", tree)
+                    styleButton(frame, C.cardBtn, C.cardHover)
+                    parent.buttons[#parent.buttons + 1] = { w = frame, action = action, down = false }
+                else
+                    frame = new("Border", tree)
+                    safe("card style", function()
+                        frame:SetBrushColor(parent.name == "hud_toasts" and C.toast or C.card)
+                        frame:SetPadding(margin(14, 10))
+                    end)
+                end
                 local inner = new("VerticalBox", tree)
-                border:AddChild(inner)
-                local slot = parent.box:AddChildToVerticalBox(border)
+                frame:AddChild(inner)
+                local slot = addTo(parent, frame)
                 safe("card gap", function() slot:SetPadding(margin(0, 0, 0, 8)) end)
-                return { widget = border, box = inner, tree = tree, name = parent.name }
+                return child(parent, { widget = frame, box = inner })
+            end
+            if kind == "row" then
+                local row = new("HorizontalBox", tree)
+                local slot = addTo(parent, row)
+                safe("row gap", function() slot:SetPadding(margin(0, 6, 0, 6)) end)
+                return child(parent, { widget = row, box = row, row = true })
             end
             local box = new("VerticalBox", tree)
-            parent.box:AddChildToVerticalBox(box)
-            return { widget = box, box = box, tree = tree, name = parent.name }
+            addTo(parent, box)
+            return child(parent, { widget = box, box = box })
         end)
+    end
+
+    -- Clickable button with a text label. Clicks are detected by pollClicks() (no delegates needed from Lua).
+    function self.addButton(parent, label, action)
+        return safe("button", function()
+            local btn = new("Button", parent.tree)
+            styleButton(btn, C.btn, C.btnHover)
+            local tb = new("TextBlock", parent.tree)
+            tb:SetText(text(label))
+            safe("font", function() local f = fontInfo("title"); if f then f.Size = 16; tb:SetFont(f) end end)
+            safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C.title, ColorUseRule = 0 }) end)
+            btn:AddChild(tb)
+            local slot = addTo(parent, btn)
+            safe("button gap", function() slot:SetPadding(margin(0, 0, 8, 0)) end)
+            if parent.buttons then parent.buttons[#parent.buttons + 1] = { w = btn, action = action, down = false } end
+            return child(parent, { widget = btn, label = tb })
+        end)
+    end
+
+    -- Returns the actions of buttons pressed since the last poll (rising edge of IsPressed). Game thread, ~20x/s.
+    function self.pollClicks(root)
+        local out = {}
+        if not root or not root.buttons then return out end
+        for _, b in ipairs(root.buttons) do
+            local ok, pressed = pcall(function() return b.w:IsPressed() end)
+            pressed = ok and pressed == true
+            if pressed and not b.down then out[#out + 1] = b.action end
+            b.down = pressed
+        end
+        return out
     end
 
     function self.addText(parent, s, style)
@@ -174,10 +255,11 @@ function Umg.new()
             tb:SetText(text(s))
             safe("font", function() local f = fontInfo(style); if f then tb:SetFont(f) end end)
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C[style] or C.value, ColorUseRule = 0 }) end)
-            safe("wrap", function() tb:SetAutoWrapText(true) end)
-            local slot = parent.box:AddChildToVerticalBox(tb)
+            if not parent.row then safe("wrap", function() tb:SetAutoWrapText(true) end) end
+            local slot = addTo(parent, tb)
             if style == "category" then safe("cat gap", function() slot:SetPadding(margin(0, 10, 0, 4)) end) end
-            return { widget = tb, box = parent.box, tree = parent.tree, name = parent.name }
+            if parent.row then safe("row valign", function() slot:SetVerticalAlignment(2) end) end  -- VAlign_Center
+            return child(parent, { widget = tb, box = parent.box })
         end)
     end
 
@@ -192,9 +274,9 @@ function Umg.new()
                 st.BackgroundImage.TintColor = { SpecifiedColor = C.barBack, ColorUseRule = 0 }
                 bar:SetWidgetStyle(st)
             end)
-            local slot = parent.box:AddChildToVerticalBox(size)
+            local slot = addTo(parent, size)
             safe("bar gap", function() slot:SetPadding(margin(0, 4, 0, 4)) end)
-            return { widget = size, bar = bar, box = parent.box, tree = parent.tree, name = parent.name }
+            return child(parent, { widget = size, bar = bar, box = parent.box })
         end)
         if h then self.setBar(h, fraction, state) end
         return h
@@ -208,7 +290,47 @@ function Umg.new()
         end) end
     end
     -- ESlateVisibility: 0 Visible, 1 Collapsed, 2 Hidden, 3 HitTestInvisible, 4 SelfHitTestInvisible
-    function self.setVisible(h, v) if h then safe("setVisible", function() h.widget:SetVisibility(v and 3 or 1) end) end end
+    -- Clickable roots (menu) use SelfHitTestInvisible so their buttons receive the mouse; everything else ignores it.
+    function self.setVisible(h, v)
+        if h then safe("setVisible", function() h.widget:SetVisibility(v and (h.clickable and 4 or 3) or 1) end) end
+    end
+
+    -- Mouse cursor + UI input while the menu is open. In the main menu the cursor is already on: leave input alone.
+    -- In a heist: show the cursor and switch to UI-only input (no shooting / looking around); restore on close.
+    -- (UE4SS key binds read the keyboard directly, so F7 still closes the menu in UI-only mode.)
+    local saved
+    local function localPC()
+        for _, n in ipairs({ "BP_PlayerController_C", "PlayerController" }) do
+            local ok, all = pcall(FindAllOf, n)
+            if ok and all then
+                for _, pc in ipairs(all) do
+                    local isLocal = false
+                    pcall(function() isLocal = pc:IsValid() and pc:IsLocalController() end)
+                    if isLocal then return pc end
+                end
+            end
+        end
+    end
+    function self.setMenuInput(open, root)
+        local wbl = StaticFindObject("/Script/UMG.Default__WidgetBlueprintLibrary")
+        if open then
+            local pc = localPC()
+            if not pc or not wbl then log("menu input: no local player controller / WidgetBlueprintLibrary"); return end
+            local had = safe("cursor read", function() return pc.bShowMouseCursor end)
+            if had == true then saved = nil; log("menu input: cursor already visible, input left alone"); return end
+            saved = { pc = pc }
+            safe("cursor on", function() pc.bShowMouseCursor = true end)
+            local focus = root and root.user
+            local ok = safe("input UI only", function() wbl:SetInputMode_UIOnlyEx(pc, focus, 0, false); return true end)
+            if not ok then safe("input game+UI", function() wbl:SetInputMode_GameAndUIEx(pc, focus, 0, false, false) end) end
+            log("menu input: cursor on, UI input")
+        elseif saved then
+            local pc = saved.pc; saved = nil
+            safe("cursor off", function() pc.bShowMouseCursor = false end)
+            if wbl then safe("input game only", function() wbl:SetInputMode_GameOnly(pc, false) end) end
+            log("menu input: restored game input")
+        end
+    end
     return self
 end
 

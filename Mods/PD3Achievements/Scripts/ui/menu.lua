@@ -2,6 +2,7 @@
 -- Key handlers only change state; Menu.update() (game thread) draws. Without a backend it prints to the console.
 local VM     = require("ui.viewmodel")
 local Render = require("ui.render")
+local Tracker = require("core.tracker")
 
 local Menu = { open = false, filter = "all", page = 1, PAGE = 8, backend = nil, _root = nil, _dirty = false }
 
@@ -14,8 +15,27 @@ function Menu.nextFilter()
 end
 function Menu.nextPage() Menu.page = Menu.page + 1; Menu._dirty = true end
 function Menu.prevPage() Menu.page = math.max(1, Menu.page - 1); Menu._dirty = true end
-function Menu.toggle() Menu.open = not Menu.open; Menu._dirty = true end
-function Menu.reset() Menu._root = nil; Menu._dirty = true end
+function Menu.toggle()
+    Menu.open = not Menu.open; Menu._dirty = true
+    print("[PD3Ach] menu " .. (Menu.open and "open" or "closed") .. " requested")
+end
+function Menu.reset() Menu._root = nil; Menu._dirty = true; Menu._inputOn = false end
+
+-- Button / card clicks (see Render.menu). Returns true if the menu must be redrawn.
+function Menu.click(action)
+    if action == "prev" then Menu.prevPage()
+    elseif action == "next" then Menu.nextPage()
+    elseif action == "filter" then Menu.nextFilter()
+    elseif action == "close" then Menu.open = false; Menu._dirty = true
+    else
+        local id = action:match("^track:(.+)$")
+        if id then
+            local ok, why = Tracker.toggle(id)
+            if not ok then print("[PD3Ach] cannot track " .. id .. ": " .. tostring(why)) end
+            Menu._dirty = true
+        end
+    end
+end
 
 -- Model for the current page: the same shape as VM.menu, with only PAGE rows (category headers kept).
 function Menu.model()
@@ -46,19 +66,25 @@ local function console(model)
     end
 end
 
--- Game thread. Rebuilds only when something changed.
+-- Game thread. Polls button clicks while open; rebuilds only when something changed.
 function Menu.update()
+    local b = Menu.backend
+    if b and Menu.open and Menu._root and b.pollClicks then
+        for _, a in ipairs(b.pollClicks(Menu._root)) do Menu.click(a) end
+    end
     if not Menu._dirty then return end
     Menu._dirty = false
-    local b = Menu.backend
     if not b then if Menu.open then console(Menu.model()) end; return end
     if not Menu.open then
         if Menu._root then b.setVisible(Menu._root, false) end
+        if Menu._inputOn and b.setMenuInput then Menu._inputOn = false; b.setMenuInput(false) end
         return
     end
     Menu._root = Menu._root or b.root("menu")
-    b.setVisible(Menu._root, true)
+    if not Menu._root then return end
     Render.menu(b, Menu._root, Menu.model())
+    b.setVisible(Menu._root, true)
+    if not Menu._inputOn and b.setMenuInput then Menu._inputOn = true; b.setMenuInput(true, Menu._root) end
 end
 
 -- Kept for callers that want an immediate console dump (tests, F-keys without widgets).
