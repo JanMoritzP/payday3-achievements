@@ -70,7 +70,10 @@ end
 function Menu.update()
     local b = Menu.backend
     if b and Menu.open and Menu._root and b.pollClicks then
+        local tracing = (Menu._polls or 0) < 2 and b.traceBegin
+        if tracing then Menu._polls = (Menu._polls or 0) + 1; b.traceBegin("menu click poll #" .. Menu._polls) end
         for _, a in ipairs(b.pollClicks(Menu._root)) do Menu.click(a) end
+        if tracing then b.traceEnd() end
     end
     if not Menu._dirty then return end
     Menu._dirty = false
@@ -80,11 +83,15 @@ function Menu.update()
         if Menu._inputOn and b.setMenuInput then Menu._inputOn = false; b.setMenuInput(false) end
         return
     end
+    local tracing = (Menu._builds or 0) < 3 and b.traceBegin
+    if tracing then Menu._builds = (Menu._builds or 0) + 1; b.traceBegin("menu build #" .. Menu._builds) end
     Menu._root = Menu._root or b.root("menu")
-    if not Menu._root then return end
-    Render.menu(b, Menu._root, Menu.model())
-    b.setVisible(Menu._root, true)
-    if not Menu._inputOn and b.setMenuInput then Menu._inputOn = true; b.setMenuInput(true, Menu._root) end
+    if Menu._root then
+        Render.menu(b, Menu._root, Menu.model())
+        b.setVisible(Menu._root, true)
+        if not Menu._inputOn and b.setMenuInput then Menu._inputOn = true; b.setMenuInput(true, Menu._root) end
+    end
+    if tracing then b.traceEnd() end
 end
 
 -- Kept for callers that want an immediate console dump (tests, F-keys without widgets).

@@ -39,6 +39,7 @@ end)
 -- change state. Set USE_WIDGETS = false to fall back to console output (UE4SS.log) if widgets misbehave.
 local USE_WIDGETS = true
 if USE_WIDGETS then
+    Umg.traceTo(modDir .. "ui_trace.txt")   -- crash breadcrumbs for the first menu builds
     local umg = Umg.new()
     Menu.backend, Hud.backend = umg, umg
 end

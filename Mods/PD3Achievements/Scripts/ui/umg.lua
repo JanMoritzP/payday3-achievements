@@ -38,8 +38,30 @@ local PLACE = {
     menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 760 },
 }
 
+-- Crash breadcrumbs: while enabled, every engine step is written + flushed to ui_trace.txt BEFORE it runs,
+-- so after a native crash (no Lua error, no log line) the last line of that file names the step that killed the game.
+local Crumbs = { file = nil, path = nil, left = 0 }
+function Umg.traceTo(path) Crumbs.path = path end
+function Umg.traceBegin(label, budget)
+    if not Crumbs.path then return end
+    if Crumbs.file then pcall(function() Crumbs.file:close() end) end
+    Crumbs.file = io.open(Crumbs.path, "w")
+    Crumbs.left = budget or 3000
+    if Crumbs.file then Crumbs.file:write("== " .. label .. "\n"); Crumbs.file:flush() end
+end
+function Umg.traceEnd()
+    if Crumbs.file then Crumbs.file:write("== done (no crash)\n"); Crumbs.file:close(); Crumbs.file = nil end
+end
+local function crumb(s)
+    if Crumbs.file and Crumbs.left > 0 then
+        Crumbs.left = Crumbs.left - 1
+        Crumbs.file:write(s, "\n"); Crumbs.file:flush()
+    end
+end
+
 local warned = {}
 local function safe(what, fn, ...)
+    crumb(what)
     local ok, res = pcall(fn, ...)
     if not ok and not warned[what] then warned[what] = true; print("[PD3Ach] UMG '" .. what .. "' failed: " .. tostring(res)) end
     if ok then return res end
@@ -51,7 +73,7 @@ local function class(name)
     if classCache[name] == nil then classCache[name] = StaticFindObject("/Script/UMG." .. name) or false end
     return classCache[name] or nil
 end
-local function new(name, outer) return StaticConstructObject(class(name), outer) end
+local function new(name, outer) crumb("new " .. name); return StaticConstructObject(class(name), outer) end
 
 -- FText from a Lua string: UE4SS's FText() if present, else KismetTextLibrary.
 local kismetText
@@ -74,6 +96,7 @@ local function margin(l, t, r, b) return { Left = l, Top = t, Right = r or l, Bo
 
 -- Adds w to a handle's panel (VerticalBox or HorizontalBox) and returns the slot.
 local function addTo(parent, w)
+    crumb(parent.row and "AddChildToHorizontalBox" or "AddChildToVerticalBox")
     if parent.row then return parent.box:AddChildToHorizontalBox(w) end
     return parent.box:AddChildToVerticalBox(w)
 end
@@ -83,17 +106,9 @@ local function child(parent, extra)  -- handle for something living in parent's 
     return h
 end
 
--- Button with a dark flat style (tinted brushes; hover / pressed tints give feedback).
-local function styleButton(btn, normal, hover)
-    safe("button style", function()
-        local st = btn.WidgetStyle
-        st.Normal.TintColor  = { SpecifiedColor = normal, ColorUseRule = 0 }
-        st.Hovered.TintColor = { SpecifiedColor = hover, ColorUseRule = 0 }
-        st.Pressed.TintColor = { SpecifiedColor = C.btnDown, ColorUseRule = 0 }
-        st.NormalPadding  = margin(12, 6)
-        st.PressedPadding = margin(12, 6)
-        btn:SetStyle(st)
-    end)
+-- Button tint: SetBackgroundColor only (no FButtonStyle struct round-trip: suspected crash in the first menu build).
+local function styleButton(btn, normal)
+    safe("button color", function() btn:SetBackgroundColor(normal) end)
 end
 
 local function getOuter()
@@ -162,14 +177,14 @@ function Umg.new()
             local size = new("SizeBox", tree)
             safe("size", function() size:SetWidthOverride(p.width) end)
             local box = new("VerticalBox", tree)
-            size:AddChild(box)
+            crumb("size:AddChild(box)"); size:AddChild(box)
             place(canvas, size, name)
             if name == "menu" then  -- menu gets its own background card
                 local border = new("Border", tree)
                 safe("menu bg", function() border:SetBrushColor(C.menu); border:SetPadding(margin(24, 18)) end)
-                size:ClearChildren(); size:AddChild(border)
+                crumb("menu bg swap"); size:ClearChildren(); size:AddChild(border)
                 local inner = new("VerticalBox", tree)
-                border:AddChild(inner)
+                crumb("border:AddChild"); border:AddChild(inner)
                 box = inner
             end
             return { widget = user or size, box = box, tree = tree, name = name, buttons = name == "menu" and {} or nil,
@@ -192,7 +207,7 @@ function Umg.new()
                 local frame
                 if action and parent.buttons then
                     frame = new("Button", tree)
-                    styleButton(frame, C.cardBtn, C.cardHover)
+                    styleButton(frame, C.cardBtn)
                     parent.buttons[#parent.buttons + 1] = { w = frame, action = action, down = false }
                 else
                     frame = new("Border", tree)
@@ -202,7 +217,7 @@ function Umg.new()
                     end)
                 end
                 local inner = new("VerticalBox", tree)
-                frame:AddChild(inner)
+                crumb("card frame:AddChild"); frame:AddChild(inner)
                 local slot = addTo(parent, frame)
                 safe("card gap", function() slot:SetPadding(margin(0, 0, 0, 8)) end)
                 return child(parent, { widget = frame, box = inner })
@@ -223,12 +238,12 @@ function Umg.new()
     function self.addButton(parent, label, action)
         return safe("button", function()
             local btn = new("Button", parent.tree)
-            styleButton(btn, C.btn, C.btnHover)
+            styleButton(btn, C.btn)
             local tb = new("TextBlock", parent.tree)
             tb:SetText(text(label))
             safe("font", function() local f = fontInfo("title"); if f then f.Size = 16; tb:SetFont(f) end end)
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C.title, ColorUseRule = 0 }) end)
-            btn:AddChild(tb)
+            crumb("button:AddChild(label)"); btn:AddChild(tb)
             local slot = addTo(parent, btn)
             safe("button gap", function() slot:SetPadding(margin(0, 0, 8, 0)) end)
             if parent.buttons then parent.buttons[#parent.buttons + 1] = { w = btn, action = action, down = false } end
@@ -241,6 +256,7 @@ function Umg.new()
         local out = {}
         if not root or not root.buttons then return out end
         for _, b in ipairs(root.buttons) do
+            crumb("IsPressed " .. b.action)
             local ok, pressed = pcall(function() return b.w:IsPressed() end)
             pressed = ok and pressed == true
             if pressed and not b.down then out[#out + 1] = b.action end
@@ -252,7 +268,7 @@ function Umg.new()
     function self.addText(parent, s, style)
         return safe("text", function()
             local tb = new("TextBlock", parent.tree)
-            tb:SetText(text(s))
+            crumb("SetText " .. tostring(s):sub(1, 40)); tb:SetText(text(s))
             safe("font", function() local f = fontInfo(style); if f then tb:SetFont(f) end end)
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C[style] or C.value, ColorUseRule = 0 }) end)
             if not parent.row then safe("wrap", function() tb:SetAutoWrapText(true) end) end
@@ -269,11 +285,6 @@ function Umg.new()
             safe("bar size", function() size:SetHeightOverride(6) end)
             local bar = new("ProgressBar", parent.tree)
             size:AddChild(bar)
-            safe("bar back", function()
-                local st = bar.WidgetStyle
-                st.BackgroundImage.TintColor = { SpecifiedColor = C.barBack, ColorUseRule = 0 }
-                bar:SetWidgetStyle(st)
-            end)
             local slot = addTo(parent, size)
             safe("bar gap", function() slot:SetPadding(margin(0, 4, 0, 4)) end)
             return child(parent, { widget = size, bar = bar, box = parent.box })
@@ -301,6 +312,7 @@ function Umg.new()
     local saved
     local function localPC()
         for _, n in ipairs({ "BP_PlayerController_C", "PlayerController" }) do
+            crumb("FindAllOf " .. n)
             local ok, all = pcall(FindAllOf, n)
             if ok and all then
                 for _, pc in ipairs(all) do
@@ -331,6 +343,7 @@ function Umg.new()
             log("menu input: restored game input")
         end
     end
+    self.traceBegin, self.traceEnd = Umg.traceBegin, Umg.traceEnd
     return self
 end
 
