@@ -4,7 +4,7 @@ local VM     = require("ui.viewmodel")
 local Render = require("ui.render")
 local Tracker = require("core.tracker")
 
-local Menu = { open = false, filter = "all", page = 1, PAGE = 8, backend = nil, _root = nil, _dirty = false }
+local Menu = { open = false, filter = "all", page = 1, PAGE = 6, backend = nil, _root = nil, _dirty = false }
 
 local FILTERS = { "all", "inprogress", "completed", "blocked" }
 function Menu.nextFilter()
@@ -13,8 +13,12 @@ function Menu.nextFilter()
     end
     Menu.page, Menu._dirty = 1, true
 end
-function Menu.nextPage() Menu.page = Menu.page + 1; Menu._dirty = true end
-function Menu.prevPage() Menu.page = math.max(1, Menu.page - 1); Menu._dirty = true end
+function Menu.nextPage() Menu.page = Menu.page + 1; Menu._dirty = true end   -- wraps in Menu.model(): last -> 1
+function Menu.prevPage()   -- wraps: page 1 -> last page
+    Menu.page = Menu.page - 1
+    if Menu.page < 1 then Menu.page = Menu._pages or 1 end
+    Menu._dirty = true
+end
 function Menu.toggle()
     Menu.open = not Menu.open; Menu._dirty = true
     print("[PD3Ach] menu " .. (Menu.open and "open" or "closed") .. " requested")
@@ -43,6 +47,7 @@ function Menu.model()
     local flat = {}
     for _, c in ipairs(full.categories) do for _, r in ipairs(c.rows) do flat[#flat + 1] = r end end
     local pages = math.max(1, math.ceil(#flat / Menu.PAGE))
+    Menu._pages = pages
     if Menu.page > pages then Menu.page = 1 end
     local cats, byName = {}, {}
     for i = (Menu.page - 1) * Menu.PAGE + 1, math.min(#flat, Menu.page * Menu.PAGE) do

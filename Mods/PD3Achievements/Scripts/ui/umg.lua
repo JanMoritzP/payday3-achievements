@@ -5,28 +5,29 @@
 -- degrades instead of crashing. Which strategy worked is logged once ("UI root via ...").
 local Umg = {}
 
+local ACCENT = { R = 0.25, G = 0.78, B = 0.58, A = 1 }      -- PD3 teal-green (contract frame / party badge)
 local C = {  -- RGBA 0..1
-    card    = { R = 0.02, G = 0.02, B = 0.03, A = 0.82 },
-    toast   = { R = 0.02, G = 0.02, B = 0.03, A = 0.90 },
-    menu    = { R = 0.01, G = 0.01, B = 0.02, A = 0.92 },
+    card    = { R = 0.02, G = 0.025, B = 0.03, A = 0.80 },
+    toast   = { R = 0.02, G = 0.025, B = 0.03, A = 0.88 },
+    menu    = { R = 0.01, G = 0.012, B = 0.015, A = 0.82 },
     title   = { R = 1.00, G = 1.00, B = 1.00, A = 1 },
-    value   = { R = 0.80, G = 0.82, B = 0.85, A = 1 },
-    note    = { R = 0.55, G = 0.57, B = 0.60, A = 1 },
+    value   = { R = 0.86, G = 0.88, B = 0.88, A = 1 },
+    note    = { R = 0.58, G = 0.61, B = 0.62, A = 1 },
     header  = { R = 1.00, G = 1.00, B = 1.00, A = 1 },
-    category= { R = 0.95, G = 0.75, B = 0.20, A = 1 },
-    barBack = { R = 1.00, G = 1.00, B = 1.00, A = 0.12 },
-    active  = { R = 0.92, G = 0.92, B = 0.95, A = 1 },
-    completed = { R = 0.95, G = 0.75, B = 0.20, A = 1 },
-    locked  = { R = 0.45, G = 0.45, B = 0.50, A = 1 },
-    blocked = { R = 0.80, G = 0.20, B = 0.20, A = 1 },
-    toastBar= { R = 0.20, G = 0.75, B = 0.70, A = 1 },   -- hook / info popups
-    btn     = { R = 0.10, G = 0.10, B = 0.12, A = 0.95 },
-    btnHover= { R = 0.22, G = 0.22, B = 0.26, A = 1 },
-    btnDown = { R = 0.95, G = 0.75, B = 0.20, A = 1 },
-    cardBtn = { R = 0.04, G = 0.04, B = 0.05, A = 0.85 },
-    cardHover = { R = 0.12, G = 0.12, B = 0.15, A = 0.95 },
+    category= ACCENT,
+    tracked = ACCENT,
+    active  = { R = 0.90, G = 0.91, B = 0.92, A = 1 },
+    completed = ACCENT,
+    locked  = { R = 0.42, G = 0.44, B = 0.46, A = 1 },
+    blocked = { R = 0.80, G = 0.22, B = 0.20, A = 1 },
+    toastBar= ACCENT,                                     -- hook / info popups
+    btn     = { R = 0.08, G = 0.09, B = 0.10, A = 0.95 },
+    btnHover= { R = 0.12, G = 0.32, B = 0.25, A = 1 },
+    cardBtn = { R = 0.03, G = 0.035, B = 0.04, A = 0.85 },
+    cardHover = { R = 0.08, G = 0.17, B = 0.14, A = 0.95 },
+    clear   = { R = 0, G = 0, B = 0, A = 0 },
 }
-local SIZE = { header = 28, category = 18, title = 18, value = 15, note = 13 }
+local SIZE = { header = 28, category = 17, title = 18, value = 15, note = 13, tracked = 13 }
 local FONTS = {
     bold   = "/Game/UI/Assets/Fonts/Din_Pro/DINPro-CondMedium_Font.DINPro-CondMedium_Font",
     oswald = "/Game/UI/Assets/Fonts/TT_OswaldRegular/TT_Oswald-Regular_Font_WithSubFontFamilies.TT_Oswald-Regular_Font_WithSubFontFamilies",
@@ -35,7 +36,7 @@ local FONTS = {
 local PLACE = {
     hud_toasts  = { anchor = { 1, 0 },   offset = { -40, 140 }, align = { 1, 0 }, width = 380 },
     hud_tracked = { anchor = { 1, 0.5 }, offset = { -40, 0 },   align = { 1, 0.5 }, width = 380 },
-    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 760 },
+    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 820 },
 }
 
 -- Crash breadcrumbs: while enabled, every engine step is written + flushed to ui_trace.txt BEFORE it runs,
@@ -106,9 +107,20 @@ local function child(parent, extra)  -- handle for something living in parent's 
     return h
 end
 
--- Button tint: SetBackgroundColor only (no FButtonStyle struct round-trip: suspected crash in the first menu build).
-local function styleButton(btn, normal)
-    safe("button color", function() btn:SetBackgroundColor(normal) end)
+-- Clickable: an invisible Button (its default engine style has a white outline) holding a Border that draws the
+-- look. Hover is shown by re-tinting the Border while polling (pollClicks). No FButtonStyle struct round-trip.
+local function makeButton(tree, buttons, action, color, hover, pad)
+    local btn = new("Button", tree)
+    safe("button color", function() btn:SetBackgroundColor(C.clear) end)
+    local frame = new("Border", tree)
+    safe("button frame", function() frame:SetBrushColor(color); frame:SetPadding(pad) end)
+    crumb("button:AddChild(frame)")
+    local slot = btn:AddChild(frame)
+    safe("button slot", function()
+        slot:SetHorizontalAlignment(0); slot:SetVerticalAlignment(0); slot:SetPadding(margin(0, 0))
+    end)
+    if buttons then buttons[#buttons + 1] = { w = btn, frame = frame, action = action, down = false, color = color, hover = hover } end
+    return btn, frame
 end
 
 local function getOuter()
@@ -205,10 +217,9 @@ function Umg.new()
             local tree = parent.tree
             if kind == "card" then
                 local frame
+                local outer
                 if action and parent.buttons then
-                    frame = new("Button", tree)
-                    styleButton(frame, C.cardBtn)
-                    parent.buttons[#parent.buttons + 1] = { w = frame, action = action, down = false }
+                    outer, frame = makeButton(tree, parent.buttons, action, C.cardBtn, C.cardHover, margin(14, 8))
                 else
                     frame = new("Border", tree)
                     safe("card style", function()
@@ -218,9 +229,9 @@ function Umg.new()
                 end
                 local inner = new("VerticalBox", tree)
                 crumb("card frame:AddChild"); frame:AddChild(inner)
-                local slot = addTo(parent, frame)
-                safe("card gap", function() slot:SetPadding(margin(0, 0, 0, 8)) end)
-                return child(parent, { widget = frame, box = inner })
+                local slot = addTo(parent, outer or frame)
+                safe("card gap", function() slot:SetPadding(margin(0, 0, 0, 6)) end)
+                return child(parent, { widget = outer or frame, box = inner })
             end
             if kind == "row" then
                 local row = new("HorizontalBox", tree)
@@ -229,7 +240,10 @@ function Umg.new()
                 return child(parent, { widget = row, box = row, row = true })
             end
             local box = new("VerticalBox", tree)
-            addTo(parent, box)
+            local slot = addTo(parent, box)
+            if kind == "fill" and parent.row then  -- takes the remaining width of a row
+                safe("fill", function() slot:SetSize({ SizeRule = 1, Value = 1.0 }) end)
+            end
             return child(parent, { widget = box, box = box })
         end)
     end
@@ -237,16 +251,14 @@ function Umg.new()
     -- Clickable button with a text label. Clicks are detected by pollClicks() (no delegates needed from Lua).
     function self.addButton(parent, label, action)
         return safe("button", function()
-            local btn = new("Button", parent.tree)
-            styleButton(btn, C.btn)
+            local btn, frame = makeButton(parent.tree, parent.buttons, action, C.btn, C.btnHover, margin(14, 5))
             local tb = new("TextBlock", parent.tree)
             tb:SetText(text(label))
             safe("font", function() local f = fontInfo("title"); if f then f.Size = 16; tb:SetFont(f) end end)
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C.title, ColorUseRule = 0 }) end)
-            crumb("button:AddChild(label)"); btn:AddChild(tb)
+            crumb("frame:AddChild(label)"); frame:AddChild(tb)
             local slot = addTo(parent, btn)
             safe("button gap", function() slot:SetPadding(margin(0, 0, 8, 0)) end)
-            if parent.buttons then parent.buttons[#parent.buttons + 1] = { w = btn, action = action, down = false } end
             return child(parent, { widget = btn, label = tb })
         end)
     end
@@ -261,19 +273,29 @@ function Umg.new()
             pressed = ok and pressed == true
             if pressed and not b.down then out[#out + 1] = b.action end
             b.down = pressed
+            if b.frame then
+                local okh, hov = pcall(function() return b.w:IsHovered() end)
+                hov = okh and hov == true
+                if hov ~= b.hovered then
+                    b.hovered = hov
+                    pcall(function() b.frame:SetBrushColor(hov and b.hover or b.color) end)
+                end
+            end
         end
         return out
     end
 
-    function self.addText(parent, s, style)
+    function self.addText(parent, s, style, align)
         return safe("text", function()
             local tb = new("TextBlock", parent.tree)
             crumb("SetText " .. tostring(s):sub(1, 40)); tb:SetText(text(s))
             safe("font", function() local f = fontInfo(style); if f then tb:SetFont(f) end end)
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C[style] or C.value, ColorUseRule = 0 }) end)
             if not parent.row then safe("wrap", function() tb:SetAutoWrapText(true) end) end
+            if align == "right" then safe("justify", function() tb:SetJustification(2) end) end
             local slot = addTo(parent, tb)
-            if style == "category" then safe("cat gap", function() slot:SetPadding(margin(0, 10, 0, 4)) end) end
+            if style == "category" then safe("cat gap", function() slot:SetPadding(margin(0, 8, 0, 4)) end) end
+            if parent.row and align == "right" then safe("right gap", function() slot:SetPadding(margin(12, 0, 0, 0)) end) end
             if parent.row then safe("row valign", function() slot:SetVerticalAlignment(2) end) end  -- VAlign_Center
             return child(parent, { widget = tb, box = parent.box })
         end)

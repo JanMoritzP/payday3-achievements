@@ -29,6 +29,21 @@ local function updateRow(b, h, r)
     b.setVisible(h.note, r.note ~= nil)
 end
 
+-- Compact menu card (~3 lines):  Name [TRACKED] ........ 37 / 100 kills
+--                                description
+--                                ==========------  (only multi-step)    + "Requires: ..." when locked/blocked
+local function menuRow(b, parent, r)
+    local card = b.addBox(parent, "card", "track:" .. r.id)
+    local top = b.addBox(card, "row")
+    local left = b.addBox(top, "fill")
+    b.addText(left, r.name, "title")
+    b.addText(left, r.description or "", "note")
+    if r.tracked then b.addText(top, "TRACKED", "tracked", "right") end
+    b.addText(top, r.text, "value", "right")
+    if r.showBar then b.addBar(card, r.fraction, r.completed and "completed" or r.status) end
+    if r.note then b.addText(card, r.note, "note") end
+end
+
 -- Full menu (rebuilt on open / filter change / page change / track click).
 -- Clickable: the button row (prev / next / filter / close) and every achievement card (click = track / untrack).
 local FILTER_LABEL = { all = "ALL", inprogress = "IN PROGRESS", completed = "COMPLETED", blocked = "BLOCKED" }
@@ -48,12 +63,8 @@ function Render.menu(b, root, model)
             model.page or 1, model.pages or 1, model.trackedCount, model.trackedMax), "note")
     end
     for _, c in ipairs(model.categories) do
-        b.addText(root, c.category, "category")
-        for _, r in ipairs(c.rows) do
-            local h = buildRow(b, root, r, "track:" .. r.id)
-            updateRow(b, h, r)
-            b.addText(h.box, (r.tracked and "[TRACKED]  " or "") .. (r.description or ""), "note")
-        end
+        b.addText(root, string.upper(c.category), "category")
+        for _, r in ipairs(c.rows) do menuRow(b, root, r) end
     end
 end
 
