@@ -6,3 +6,4 @@ __pycache__/
 widgets.txt
 player.txt
 overlay.txt
+hooks_seen.lua

@@ -12,6 +12,8 @@ local Menu   = require("ui.menu")
 local Hud    = require("ui.hud")
 local Toast  = require("ui.toast")
 local Umg    = require("ui.umg")
+local GT     = require("game.gamethread")
+local HookLog = require("game.hooklog")
 
 Core.init{
     savePath = modDir .. "save.lua",
@@ -33,31 +35,39 @@ LoopAsync(250, function()
     return false
 end)
 
--- UI backend. Set USE_WIDGETS = false to fall back to console output if the (unverified) UMG code misbehaves.
-local USE_WIDGETS = false   -- unverified UMG code: keep OFF during discovery sessions (a crash on a key press was suspected)
+-- UI: real UMG widgets (ui/umg.lua). All widget work runs on the GAME thread via game/gamethread.lua; key presses only
+-- change state. Set USE_WIDGETS = false to fall back to console output (UE4SS.log) if widgets misbehave.
+local USE_WIDGETS = true
 if USE_WIDGETS then
-    local ok, UEHelpers = pcall(require, "UEHelpers")
-    local getOuter = function() return ok and UEHelpers.GetPlayerController() or nil end
-    local umg = Umg.new(getOuter, 50)
+    local umg = Umg.new()
     Menu.backend, Hud.backend = umg, umg
 end
+HookLog.init(HookDefs.defs, modDir .. "hooks_seen.lua")
 Toast.start()
--- The community PD3 UE5 setup disables UE4SS's engine-tick hook (HookEngineTick = 0). ExecuteInGameThread may then
--- never run. If widgets/popups never update, set USE_GAME_THREAD = false (calls from the LoopAsync thread instead).
-local USE_GAME_THREAD = true
-LoopAsync(250, function()
-    if USE_GAME_THREAD then ExecuteInGameThread(function() Hud.update() end) else Hud.update() end
-    return false
-end)
+GT.every(function() Hud.update(); Menu.update() end)
+GT.start()
+
+-- Startup popup: proves the UI works and shows the debug state at a glance.
+local function statusPopup(title)
+    local hooked = #Hooks.registered
+    local total = HookLog.total
+    Toast.notify("status", title, string.format("%d achievements   hooks installed %d / %d   collected %d / %d",
+        #Core.Registry.list(), hooked, total, HookLog.count(), total), total > 0 and HookLog.count() / total or 0, 8)
+end
 
 Derived.start()
 Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000)
+statusPopup("PD3 Achievements loaded")
 -- The mod starts in the main menu, where the heist classes are not loaded yet, so most hooks wait. The LoopAsync retry
 -- above did NOT pick them up in-game (log of the 7f9d1f9 session), so also retry when a level starts: ClientRestart is
 -- an engine function (always loaded) that runs on the game thread whenever the local player spawns into a map.
 pcall(function()
     RegisterHook("/Script/Engine.PlayerController:ClientRestart", function()
         pcall(Hooks.retry, HookDefs.defs, UE, "level start")
+        -- the level change removed our widgets from the viewport: rebuild them, then show the status popup
+        Hud.reset(); Menu.reset()
+        pcall(statusPopup, "PD3 Achievements")
+        pcall(GT.pump)
     end)
 end)
 
@@ -65,6 +75,10 @@ end)
 RegisterKeyBind(Key.F7, function() Menu.toggle() end)                -- open achievement menu
 RegisterKeyBind(Key.F8, function() if Hud.visible then Hud.hide() else Hud.show() end end)  -- debug: toggle tracked panel (later: bind to tab menu)
 RegisterKeyBind(Key.F5, function() Menu.nextFilter() end)            -- cycle menu filter
+pcall(function()
+    RegisterKeyBind(Key.PAGE_DOWN, function() Menu.nextPage() end)  -- menu paging
+    RegisterKeyBind(Key.PAGE_UP, function() Menu.prevPage() end)
+end)
 -- Debug: F9 fakes a kill so progress/tracking can be tested without hooks.
 RegisterKeyBind(Key.F9, function() Hooks.simulate("enemy.killed", { headshot = true }) end)
 
@@ -96,14 +110,18 @@ RegisterKeyBind(Key.F6, function()   -- retry pending hooks now (works from the 
     Hooks.retry(HookDefs.defs, UE, "F6")
     for _, l in ipairs(Hooks.report(HookDefs.defs)) do UE.log(l) end
     for _, p in ipairs(Hooks.pending) do UE.log("  pending " .. p.path .. ": " .. p.err) end
+    statusPopup("Hook status")
 end)
 
 -- TODO(phase 4): hook the real tab-menu open/close -> Hud.show()/Hud.hide().
 Core.Events.on("achievement.completed", function(p)
-    print("[PD3Ach] Achievement unlocked: " .. p.id)  -- TODO toast widget
+    print("[PD3Ach] Achievement unlocked: " .. p.id)  -- the popup itself comes from ui/toast.lua
     Core.saveIfDirty()
 end)
 Core.Events.on("tracker.changed", function() Core.saveIfDirty() end)
 
 -- Autosave every 30s (UE4SS: LoopAsync runs in ms on a worker thread).
-LoopAsync(30000, function() Core.saveIfDirty(); return false end)
+LoopAsync(30000, function() Core.saveIfDirty(); HookLog.save(); return false end)
+Core.Events.on("hook.collected", function(p)
+    print(string.format("[PD3Ach] hook collected: %s (%s) %d/%d", p.event, p.path, p.count, p.total))
+end)

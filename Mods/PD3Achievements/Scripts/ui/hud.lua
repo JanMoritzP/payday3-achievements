@@ -6,12 +6,16 @@ local Toast  = require("ui.toast")
 
 local Hud = { visible = false, backend = nil, _tab = nil, _toast = nil, _tabState = {}, _toastState = {}, _lastSig = nil }
 
-function Hud.show() Hud.visible = true; Hud.update(true) end
-function Hud.hide() Hud.visible = false; Hud.update(true) end
+-- Level change: the viewport drops our widgets, so forget the handles and rebuild on the next update.
+function Hud.reset() Hud._tab, Hud._toast, Hud._tabState, Hud._toastState, Hud._lastSig = nil, nil, {}, {}, nil end
+
+-- show/hide only change state (they may run on the key thread); the game-thread tick applies it.
+function Hud.show() Hud.visible = true; Hud._force = true end
+function Hud.hide() Hud.visible = false; Hud._force = true end
 
 local function sig(rows)  -- cheap change detection so we don't touch widgets when nothing changed
     local t = {}
-    for _, r in ipairs(rows) do t[#t + 1] = r.id .. ":" .. r.value .. ":" .. (r.kind or "") end
+    for _, r in ipairs(rows) do t[#t + 1] = r.id .. ":" .. tostring(r.value) .. ":" .. (r.kind or "") end
     return table.concat(t, "|")
 end
 
@@ -20,8 +24,8 @@ function Hud.update(force, now)
     local tracked = Hud.visible and VM.hud() or {}
     local toasts = Toast.active(now)
     local s = tostring(Hud.visible) .. sig(tracked) .. "#" .. sig(toasts)
-    if not force and s == Hud._lastSig then return end
-    Hud._lastSig = s
+    if not force and not Hud._force and s == Hud._lastSig then return end
+    Hud._lastSig, Hud._force = s, false
     if not b then  -- console fallback
         for _, r in ipairs(tracked) do print(string.format("[PD3Ach] TRACKED %-28s %s %s", r.name, r.barText or "", r.text)) end
         for _, r in ipairs(toasts) do print(string.format("[PD3Ach] POPUP   %-28s %s %s", r.name, r.barText or "", r.text)) end

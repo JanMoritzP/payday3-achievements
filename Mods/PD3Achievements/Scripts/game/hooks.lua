@@ -1,10 +1,14 @@
 -- Resolver: turns hookdefs into live RegisterHook calls, retrying while classes load.
 local Events = require("core.events")
+local HookLog = require("game.hooklog")
+local GT = require("game.gamethread")
 
 local Hooks = { registered = {}, pending = {}, _installed = {} }
 
 local function wrap(ue, def, cand)
     return function(self, ...)
+        pcall(HookLog.fired, def.event, cand.path)   -- first fire ever -> "hook collected" popup
+        pcall(GT.pump)                               -- we are on the game thread: let the UI tick if it is due
         local args = { ue.unwrap(self) }
         for _, a in ipairs({ ... }) do args[#args + 1] = ue.unwrap(a) end
         local ok, payload = pcall(cand.extract or function() return {} end, table.unpack(args))

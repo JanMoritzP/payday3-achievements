@@ -31,8 +31,9 @@ end
 -- Full menu (rebuilt on open / filter change / track click).
 function Render.menu(b, root, model)
     b.clear(root)
-    b.addText(root, string.format("Achievements  %d / %d   Tracked %d / %d",
-        model.completed, model.total, model.trackedCount, model.trackedMax), "header")
+    b.addText(root, string.format("ACHIEVEMENTS   %d / %d", model.completed, model.total), "header")
+    b.addText(root, string.format("Filter: %s   Page %d / %d   Tracked %d / %d      [F5] filter  [PgUp/PgDn] page  [F7] close",
+        model.filter or "all", model.page or 1, model.pages or 1, model.trackedCount, model.trackedMax), "note")
     for _, c in ipairs(model.categories) do
         b.addText(root, c.category, "category")
         for _, r in ipairs(c.rows) do
@@ -63,7 +64,9 @@ function Render.hud(b, panel, state, rows) pooled(b, panel, state, rows, 3) end
 
 -- Progress popups; a completed one is rendered as a full gold bar.
 function Render.toasts(b, panel, state, rows)
-    for _, r in ipairs(rows) do if r.kind == "completed" then r.text = "Unlocked!  " .. r.name end end
+    for _, r in ipairs(rows) do
+        if r.kind == "completed" then r.text = "Unlocked!  " .. r.name; r.name = "ACHIEVEMENT UNLOCKED" end
+    end
     pooled(b, panel, state, rows, 3)
 end
 
