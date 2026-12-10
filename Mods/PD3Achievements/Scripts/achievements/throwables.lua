@@ -6,6 +6,9 @@ local GOAL = 100
 local LETHAL = {
     { id = "frag_grenade",   name = "Frag Grenade" },   -- may be called "HE Grenade" in game
     { id = "throwing_knife", name = "Throwing Knife" },
+    { id = "gs50_mine",      name = "GS-50 Mine" },          -- wiki list 2026-12-10
+    { id = "studsgranat_s18", name = "Studsgranat S18" },    -- wiki list 2026-12-10
+    { id = "tomahawk",       name = "Tomahawk" },            -- wiki list 2026-12-10
     { id = "shock_grenade",  name = "Shock Grenade" },  -- check: may be stun-only in your version, then move to NONLETHAL
 }
 local NONLETHAL = {

@@ -79,7 +79,7 @@ end
 -- Unmapped classes are logged once ("unmapped weapon class ...") - add them here.
 local WEAPON_BY_CLASS = {
     Revolver_Bison = "sforza_bison",   -- verified (secondary in test loadout)
-    LMG_PFLK       = "blyspruta_mx63", -- probably: the only LMG in the list (verify the in-game name)
+    LMG_PFLK       = "zokas17",        -- verified (user's primary was the Zokas-17)
 }
 H.WEAPON_BY_CLASS = WEAPON_BY_CLASS
 local unmappedLogged = {}
