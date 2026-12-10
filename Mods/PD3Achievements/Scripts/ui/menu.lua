@@ -37,7 +37,8 @@ function Menu.click(action)
         if id then
             local ok, why = Tracker.toggle(id)
             if not ok then print("[PD3Ach] cannot track " .. id .. ": " .. tostring(why)) end
-            Menu._dirty = true
+            -- only the tiles change: patch them in place instead of rebuilding (a rebuild flickers for a frame)
+            if Menu._root and Menu._root.tiles then Menu._patch = true else Menu._dirty = true end
         end
     end
 end
@@ -63,6 +64,21 @@ function Menu.model()
     end
     -- keep a tab visible even when the current filter empties it
     if not seen[Menu.group] and Menu.group ~= "ALL" then groups[#groups + 1] = Menu.group end
+    full.groups, full.group, full.filter = groups, Menu.group, Menu.filter
+    if Menu.group == "Heists" then
+        -- HEISTS tab: one page per category (Career, Master, then one per heist), up to 12 tiles in 3 columns
+        local cats = {}
+        for _, c in ipairs(full.categories) do
+            if Menu.groupOf(c.category) == "Heists" and #c.rows > 0 then cats[#cats + 1] = c end
+        end
+        local pages = math.max(1, #cats)
+        Menu._pages = pages
+        if Menu.page > pages then Menu.page = 1 end
+        local c = cats[Menu.page]
+        full.categories, full.page, full.pages = c and { c } or {}, Menu.page, pages
+        full.layout, full.title = "heist", c and c.category:gsub("^Heist: ", "") or "Heists"
+        return full
+    end
     local pages = math.max(1, math.ceil(#flat / Menu.PAGE))
     Menu._pages = pages
     if Menu.page > pages then Menu.page = 1 end
@@ -72,8 +88,7 @@ function Menu.model()
         if not byName[r.category] then byName[r.category] = { category = r.category, rows = {} }; cats[#cats + 1] = byName[r.category] end
         table.insert(byName[r.category].rows, r)
     end
-    full.categories, full.page, full.pages, full.filter = cats, Menu.page, pages, Menu.filter
-    full.groups, full.group = groups, Menu.group
+    full.categories, full.page, full.pages = cats, Menu.page, pages
     return full
 end
 
@@ -105,8 +120,13 @@ function Menu.update()
         end
         if tracing then b.traceEnd() end
     end
+    if Menu._patch and not Menu._dirty and Menu.open and Menu._root then
+        Menu._patch = false
+        local ok, err = pcall(Render.patchMenu, b, Menu._root, Menu.model())
+        if not ok then print("[PD3Ach] menu patch failed: " .. tostring(err)); Menu._dirty = true end
+    end
     if not Menu._dirty then return end
-    Menu._dirty = false
+    Menu._dirty, Menu._patch = false, false
     if not b then if Menu.open then console(Menu.model()) end; return end
     if not Menu.open then
         if Menu._root then b.setVisible(Menu._root, false) end

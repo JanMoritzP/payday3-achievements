@@ -407,7 +407,7 @@ function Umg.new()
                 parent.buttons[#parent.buttons + 1] = { w = btn, frame = fill, action = o.action, down = false,
                     color = o.color or C.clear, hover = o.hover or o.color or C.clear }
             end
-            return child(parent, { widget = top, box = content, row = o.row })
+            return child(parent, { widget = top, box = content, row = o.row, outline = outline, fill = fill })
         end)
     end
 
@@ -500,6 +500,20 @@ function Umg.new()
     end
 
     function self.setText(h, s) if h then safe("setText", function() h.widget:SetText(text(s)) end) end end
+    -- text + its style color (in-place updates, no rebuild)
+    function self.setTextStyle(h, s, style)
+        if h then safe("setTextStyle", function()
+            h.widget:SetText(text(s))
+            h.widget:SetColorAndOpacity({ SpecifiedColor = C[style] or C.value, ColorUseRule = 0 })
+        end) end
+    end
+    -- outline color / width of an addFrame box
+    function self.setOutline(h, color, width)
+        if h and h.outline then safe("setOutline", function()
+            h.outline:SetBrushColor(color)
+            if width then h.outline:SetPadding(margin(width, width)) end
+        end) end
+    end
     function self.setBar(h, fraction, state)
         if h then safe("setBar", function()
             h.bar:SetPercent(math.max(0, math.min(1, fraction or 0)))

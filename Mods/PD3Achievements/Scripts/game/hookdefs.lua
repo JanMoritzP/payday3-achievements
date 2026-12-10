@@ -42,15 +42,39 @@ local function num(v)
 end
 
 -- Per-session state (reset after each mission result).
-local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0, lastHit = {}, hitN = 0 }
+local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0, lastHit = {}, hitN = 0, bags = 0, heist = nil }
 H.Ctx = Ctx
-local function resetMission() Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN, Ctx.lastHit, Ctx.hitN = false, 0, {}, {}, 0, {}, 0 end
+local function resetMission()
+    Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN, Ctx.lastHit, Ctx.hitN = false, 0, {}, {}, 0, {}, 0
+    Ctx.bags, Ctx.heist = 0, nil
+end
 
 -- Verified from trace: the heist's map folder is in the game state's path (".../Maps/JewelryStore/..." = Dirty Ice).
 -- Unknown folders fall back to the lower-cased folder name and are logged: tell me the mapping and I add it here.
-local HEIST_BY_MAP = {
-    JewelryStore = "dirty_ice",
-}
+-- All known folders (from the wiki's internal heist names) live in achievements/heists.lua (maps = {...}).
+local Heists = require("achievements.heists")
+local unknownMapLogged = {}
+local function heistFromPath(full)
+    local map = tostring(full or ""):match("/Maps/([^/%.]+)")
+    if not map then return nil end
+    local id = Heists.heistForMap(map)
+    if not id and not unknownMapLogged[map] then
+        unknownMapLogged[map] = true
+        log("unknown heist map folder '" .. map .. "' - add it to the heist's maps in achievements/heists.lua")
+    end
+    return id or map:lower()
+end
+-- Heist currently being played (for per-bag events), from the game state's path; cached for the mission.
+local function currentHeist()
+    if Ctx.heist then return Ctx.heist end
+    for _, cls in ipairs({ "SBZMissionState", "GameStateBase" }) do
+        local ok, gs = pcall(FindFirstOf, cls)
+        if ok and gs then
+            local h = heistFromPath(fullName(gs))
+            if h then Ctx.heist = h; return h end
+        end
+    end
+end
 -- difficulty: GetDifficultyIdx() (0-based, UNVERIFIED order) -> id
 local DIFF_BY_IDX = { [0] = "normal", [1] = "hard", [2] = "veryhard", [3] = "overkill" }
 
@@ -218,24 +242,21 @@ H.defs = {
                   if r ~= nil then log("GetMissionResult() = " .. tostring(num(r) or r)) end
                   success = H.assumeMissionSuccess
               end
-              local full = fullName(self) or ""
-              local map = full:match("/Maps/([^/%.]+)")
-              local heist = map and (HEIST_BY_MAP[map] or map:lower()) or "unknown"
-              if map and not HEIST_BY_MAP[map] then log("unknown heist map folder '" .. map .. "' - add it to HEIST_BY_MAP") end
+              local heist = heistFromPath(fullName(self)) or Ctx.heist or "unknown"
               local idx = num(call(self, "GetDifficultyIdx"))
               local payload = {
                   heist = heist, difficulty = DIFF_BY_IDX[idx] or "normal",
                   stealth = not Ctx.loud, solo = (countPlayers() or 1) <= 1,
-                  downs = Ctx.downs, duration = num(call(self, "GetMissionTime")) or 0,
+                  downs = Ctx.downs, duration = num(call(self, "GetMissionTime")) or 0, bags = Ctx.bags,
               }
               local okC, civ = pcall(function() return res.bAllCiviliansAlive end)
               if okC and type(civ) == "boolean" then payload.civiliansAlive = civ end
               local okT, mt = pcall(function() return res.MissionTime end)
               if okT and type(mt) == "number" then payload.duration = mt end
               log("difficulty idx raw = " .. tostring(idx))
-              log(string.format("mission result: success=%s (%s) heist=%s diff=%s stealth=%s downs=%d kills=%d",
+              log(string.format("mission result: success=%s (%s) heist=%s diff=%s stealth=%s downs=%d kills=%d bags=%d",
                   tostring(success), tostring(key), heist, tostring(payload.difficulty), tostring(payload.stealth),
-                  Ctx.downs, Ctx.killedN))
+                  Ctx.downs, Ctx.killedN, Ctx.bags))
               resetMission()
               if not success then return nil end
               return payload
@@ -259,14 +280,19 @@ H.defs = {
                           tostring((function() local ok, x = pcall(function() return a:ToString() end); return ok and x or nil end)())))
                   end
               end
-              log("loot display value raw=" .. tostring(ret) .. " parsed=" .. tostring(v) .. " bag=" .. bag)
-              if not v then return nil end
-              return { value = v, bag = bag }
+              local heist = currentHeist() or "unknown"
+              H._bagTypes = H._bagTypes or {}
+              if not H._bagTypes[heist .. "/" .. bag] then   -- needed to verify the bag patterns in achievements/heists.lua
+                  H._bagTypes[heist .. "/" .. bag] = true
+                  log("loot bag type '" .. bag .. "' on heist " .. heist .. " (value raw=" .. tostring(ret) .. ")")
+              end
+              -- the bag counts even when its value is not readable (heist-specific "secure N bags of X")
+              return { value = v or 0, bag = bag, heist = heist }
           end },
     } },
     { event = "bag.secured", candidates = {
         { path = "/Script/Starbreeze.SBZBagManager:Multicast_SecureBag", when = "post",
-          extract = function() return {} end },
+          extract = function() Ctx.bags = Ctx.bags + 1; return {} end },
     } },
 
     -- Downed count: a1 = new downed count of that player's attribute set (verified 1.0 after the first down).

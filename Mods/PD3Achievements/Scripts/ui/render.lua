@@ -57,6 +57,15 @@ local FILTER_LABEL = { all = "ALL", inprogress = "IN PROGRESS", completed = "COM
 --  ||====-----  37 / 100| |...                |
 --   [F7] CLOSE        [< PREV]  PAGE 1 / 4  [NEXT >]        [FILTER: ALL]  <- orange action button
 local COLS, ROWS, TILE_H, GAP = 2, 4, 92, 10
+
+-- Status label in a tile's top-right corner (kept as a handle so a track click can update it in place).
+local function status(r, category)
+    if r.completed then return "UNLOCKED", "unlocked" end
+    if r.tracked then return "TRACKED", "unlocked" end
+    if category then return string.upper((category:gsub("^Heist: ", ""))), "tileCat" end
+    return "", "tileCat"
+end
+
 local function tile(b, parent, r, category)
     local F = b.F
     local sel = r.tracked
@@ -67,9 +76,8 @@ local function tile(b, parent, r, category)
     local top = b.addBox(t, "line")
     local name = b.addBox(top, "fill")
     b.addText(name, r.name, (r.status == "locked" or r.status == "blocked") and "tileDim" or "tileTitle", "clip")
-    if r.completed then b.addText(top, "UNLOCKED", "unlocked", "right")
-    elseif sel then b.addText(top, "TRACKED", "unlocked", "right")
-    elseif category then b.addText(top, string.upper(category), "tileCat", "right") end
+    local label, style = status(r, category)
+    local st = b.addText(top, label, style, "right")
     b.addText(t, r.note or r.description or "", (r.note and r.status == "blocked") and "warn" or "tileDim", "clip")
     b.addBox(t, "fill")                                   -- pushes the progress line to the bottom of the tile
     local bottom = b.addBox(t, "line")
@@ -77,6 +85,27 @@ local function tile(b, parent, r, category)
     if r.showBar then b.addBar(barCol, r.fraction, r.completed and "completed" or r.status) end
     b.addLine(bottom, 14, 1, b.C.clear)
     b.addText(bottom, r.text, "progress", "right")
+    return { frame = t, status = st, category = category, tracked = sel }
+end
+
+-- Track click: update outline + status of the visible tiles and the tracking line in place (no rebuild = no flicker).
+function Render.patchMenu(b, root, model)
+    local F = b.F
+    if root.tag then b.setText(root.tag, Render.tagLine(model)) end
+    for _, c in ipairs(model.categories) do
+        for _, r in ipairs(c.rows) do
+            local h = root.tiles and root.tiles[r.id]
+            if h and h.tracked ~= r.tracked then
+                h.tracked = r.tracked
+                if b.setOutline then b.setOutline(h.frame, r.tracked and F.outlineSel or F.outline, r.tracked and 2 or 1) end
+                local label, style = status(r, h.category)
+                if b.setTextStyle then b.setTextStyle(h.status, label, style) else b.setText(h.status, label) end
+            end
+        end
+    end
+end
+function Render.tagLine(model)
+    return string.format("//TRACKING %d / %d - CLICK AN ACHIEVEMENT TO TRACK IT//", model.trackedCount, model.trackedMax)
 end
 
 -- Height budget (design px, the engine scales it to the screen): everything below must fit the menu's fixed
@@ -87,10 +116,11 @@ local function loadoutMenu(b, root, model)
     -- title
     local head = b.addBox(root, "row")
     b.addText(head, "ACHIEVEMENTS", "hero")
-    b.addText(head, "   // " .. string.upper(model.group == "ALL" and "All achievements" or model.group), "sub")
+    b.addText(head, "   // " .. string.upper(model.title or (model.group == "ALL" and "All achievements" or model.group)), "sub")
     b.addBox(head, "fill")
     b.addText(head, string.format("%d / %d UNLOCKED", model.completed, model.total), "progress", "right")
-    b.addText(root, string.format("//TRACKING %d / %d - CLICK AN ACHIEVEMENT TO TRACK IT//", model.trackedCount, model.trackedMax), "tag")
+    root.tiles = {}
+    root.tag = b.addText(root, Render.tagLine(model), "tag")
     -- tab strip: one line, fixed order, only the highlight moves
     local strip = b.addFrame(root, { color = F.strip, pad = { 10, 0, 10, 0 }, row = true, slotPad = { 0, 10, 0, 8 } })
     b.addText(strip, "/", "slash")
@@ -110,13 +140,14 @@ local function loadoutMenu(b, root, model)
     b.addLine(grid, nil, GAP * 2, b.C.clear)
     local rows = {}
     for _, c in ipairs(model.categories) do for _, r in ipairs(c.rows) do rows[#rows + 1] = r end end
-    local showCat = model.group == "ALL" or model.group == "Heists"
+    local showCat = model.group == "ALL"
+    local cols = model.layout == "heist" and 3 or COLS     -- a heist page holds up to 12 achievements
     for y = 1, ROWS do
         local line = b.addBox(grid, "line")
         b.addLine(line, GAP * 2, nil, b.C.clear)
-        for x = 1, COLS do
-            local r = rows[(y - 1) * COLS + x]
-            if r then tile(b, line, r, showCat and r.category)
+        for x = 1, cols do
+            local r = rows[(y - 1) * cols + x]
+            if r then root.tiles[r.id] = tile(b, line, r, showCat and r.category)
             else b.addFrame(line, { height = TILE_H, fill = true, slotPad = { 0, 0, GAP, 0 } }) end   -- keeps the grid shape
         end
         b.addLine(line, GAP, nil, b.C.clear)
@@ -134,7 +165,7 @@ local function loadoutMenu(b, root, model)
     local prev = b.addFrame(bar, { action = "prev", color = F.nav, hover = F.navHover, outline = F.outline, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 8, 0, 0 } })
     b.addText(prev, "<  PREV", "tabSel")
     local pg = b.addFrame(bar, { width = 130, valign = 2, slotPad = { 0, 8, 0, 0 } })
-    b.addText(pg, string.format("PAGE %d / %d", model.page or 1, model.pages or 1), "progress", "center")
+    b.addText(pg, string.format("%s %d / %d", model.layout == "heist" and "HEIST" or "PAGE", model.page or 1, model.pages or 1), "progress", "center")
     local nxt = b.addFrame(bar, { action = "next", color = F.nav, hover = F.navHover, outline = F.outline, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 8, 0, 0 } })
     b.addText(nxt, "NEXT  >", "tabSel")
     b.addBox(bar, "fill")

@@ -16,13 +16,27 @@ for _ = 1, 150 do E.emit("enemy.killed", { headshot = false }) end
 check(P.status("kills_2") == "completed", "tier 2 at 250")
 -- clear on Overkill only completes that difficulty
 E.emit("heist.completed", { heist = "dirty_ice", difficulty = "overkill", stealth = true, solo = false, downs = 0 })
-check(P.status("clear_dirty_ice_overkill") == "completed" and P.status("clear_dirty_ice_normal") == "active", "difficulty specific")
+check(P.status("clear_dirty_ice_overkill") == "completed" and P.status("clear_dirty_ice_normal") == "completed", "overkill counts for lower difficulties")
+E.emit("heist.completed", { heist = "road_rage", difficulty = "hard", stealth = false, downs = 1 })
+check(P.status("clear_road_rage_hard") == "completed" and P.status("clear_road_rage_veryhard") == "active", "difficulty or above")
 check(P.status("stealth_dirty_ice") == "completed" and P.status("flawless_dirty_ice") == "completed", "stealth + flawless")
-check(P.status("solo_dirty_ice") == "active" and P.status("stealth_road_rage") == "active", "no leakage")
+check(P.status("loud_dirty_ice") == "active" and P.status("stealth_road_rage") == "active", "no leakage")
+-- heist-specific: bags of a type on that heist (across runs), haul in one run, fast clear
+for _ = 1, 9 do E.emit("loot.secured", { heist = "cook_off", bag = "BP_LootBag_BurntMeth_C", value = 0 }) end
+E.emit("loot.secured", { heist = "party_powder", bag = "BP_LootBag_BurntMeth_C", value = 0 })
+check(P.get("special_cook_off_burnt") == 9, "burnt meth counts only on cook off")
+E.emit("loot.secured", { heist = "cook_off", bag = "BP_LootBag_BurntMeth_C", value = 0 })
+check(P.status("special_cook_off_burnt") == "completed", "10 burnt meth bags")
+E.emit("heist.completed", { heist = "dirty_ice", difficulty = "normal", stealth = true, downs = 0, duration = 95, bags = 3 })
+check(P.status("special_dirty_ice_smash") == "completed", "dirty ice under 120 s")
+E.emit("heist.completed", { heist = "99_boxes", difficulty = "hard", stealth = true, downs = 0, duration = 900, bags = 8 })
+check(P.status("special_99_boxes_haul") == "completed", "8 bags in one run on hard")
 -- meta: all heists on a difficulty
-for _, h in ipairs({ "no_rest_for_the_wicked","road_rage","dirty_ice","rock_the_cradle","under_the_surphaze","gold_and_sharke","99_boxes","touch_the_sky" }) do
-    E.emit("heist.completed", { heist = h, difficulty = "normal", stealth = false, downs = 2 })
+for _, h in ipairs(require("achievements.heists").HEISTS) do
+    E.emit("heist.completed", { heist = h.id, difficulty = "normal", stealth = false, downs = 2 })
 end
+check(#require("achievements.heists").HEISTS == 22, "all 22 heists")
+check(require("achievements.heists").heistForMap("JewelryStore") == "dirty_ice" and require("achievements.heists").heistForMap("cargodocks") == "99_boxes", "map folders")
 check(P.status("all_normal") == "completed", "all normal meta")
 check(P.status("all_overkill") == "active" and P.get("all_overkill") == 1, "overkill meta counts 1")
 -- headshot filter, streak max
