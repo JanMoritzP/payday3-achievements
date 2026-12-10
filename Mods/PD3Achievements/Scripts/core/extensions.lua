@@ -79,15 +79,65 @@ function Extensions.loadFile(path)
     return Extensions.register(spec)
 end
 
--- Directory listing without a filesystem API (best effort, Windows or POSIX). Returns array of names.
-function Extensions.defaultLister(dir)
-    local win = package.config:sub(1, 1) == "\\"
-    local cmd = win and ('dir /b "' .. dir .. '" 2>nul') or ('ls "' .. dir .. '" 2>/dev/null')
-    local ok, h = pcall(io.popen, cmd)
-    if not ok or not h then return {} end
+-- Directory listing WITHOUT starting a process. (io.popen("dir /b") opened a cmd.exe window on every call and
+-- stole the game's focus.) Order of attempts:
+--   1. UE4SS IterateGameDirectories() (native, no process): walk to `dir`, list its subfolders and files
+--   2. for the Mods folder: the mod names in UE4SS's mods.txt
+--   3. for any folder: an `index.txt` inside it, one name per line
+-- Returns an array of names (folders and files).
+local function norm(p) return (p:gsub("\\", "/"):gsub("/+$", ""):lower()) end
+
+local function ue4ssList(dir)
+    if type(IterateGameDirectories) ~= "function" then return nil end
+    local ok, res = pcall(function()
+        local node = IterateGameDirectories()
+        local rootPath = node and node.__absolute_path and norm(tostring(node.__absolute_path))
+        if not rootPath then return nil end
+        local target = norm(dir)
+        if target:sub(1, #rootPath) ~= rootPath then
+            -- the root may be a parent: climb by name from the game root's children
+            return nil
+        end
+        for seg in target:sub(#rootPath + 2):gmatch("[^/]+") do
+            local nextNode
+            for k, v in pairs(node) do
+                if type(k) == "string" and k:sub(1, 2) ~= "__" and k:lower() == seg then nextNode = v; break end
+            end
+            if not nextNode then return nil end
+            node = nextNode
+        end
+        local out = {}
+        for k in pairs(node) do
+            if type(k) == "string" and k:sub(1, 2) ~= "__" then out[#out + 1] = k end
+        end
+        for _, f in ipairs(node.__files or {}) do
+            local name = f.__name or (f.__absolute_path and tostring(f.__absolute_path):match("([^/\\]+)$"))
+            if name then out[#out + 1] = tostring(name) end
+        end
+        return out
+    end)
+    if ok then return res end
+end
+
+local function readLines(path)
+    local f = io.open(path, "r")
+    if not f then return nil end
     local out = {}
-    for line in h:lines() do out[#out + 1] = (line:gsub("\r", "")) end
-    h:close()
+    for line in f:lines() do out[#out + 1] = line end
+    f:close()
+    return out
+end
+
+function Extensions.defaultLister(dir)
+    local listed = ue4ssList(dir)
+    if listed and #listed > 0 then return listed end
+    local out, seen = {}, {}
+    local function add(n) n = n and n:match("^%s*(.-)%s*$"); if n and n ~= "" and not seen[n] then seen[n] = true; out[#out + 1] = n end end
+    local sep = dir:match("[/\\]$") and "" or "/"
+    for _, line in ipairs(readLines(dir .. sep .. "mods.txt") or {}) do      -- "ModName : 1"
+        if not line:match("^%s*;") then add(line:match("^%s*([^:;]+)%s*:")) end
+    end
+    for _, line in ipairs(readLines(dir .. sep .. "index.txt") or {}) do add(line) end
     return out
 end
 

@@ -5,7 +5,9 @@ Two parts: **declare** achievements (always), and optionally **feed** them event
 ## 1. Declare: `pd3ach_extension.lua`
 Put this file in the root of your mod folder (`Mods/<YourMod>/pd3ach_extension.lua`). PD3Achievements finds it on
 startup (and rescans ~every 10s for a minute, so load order doesn't matter). Alternatively drop a `.lua` file into
-`Mods/PD3Achievements/extensions/`. See [`examples/example_mod/pd3ach_extension.lua`](examples/example_mod/pd3ach_extension.lua).
+`Mods/PD3Achievements/extensions/`. Folders are listed without starting any process (UE4SS's
+`IterateGameDirectories`); if that is unavailable, sibling mods are found through UE4SS's `mods.txt` (so list your
+mod there) and files in `extensions/` through an `extensions/index.txt` with one file name per line. See [`examples/example_mod/pd3ach_extension.lua`](examples/example_mod/pd3ach_extension.lua).
 
 ```lua
 return {
