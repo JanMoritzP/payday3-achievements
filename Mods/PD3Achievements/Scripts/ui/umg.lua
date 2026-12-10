@@ -23,6 +23,7 @@ local C = {  -- RGBA 0..1
     toastBar= ACCENT,                                     -- hook / info popups
     btn     = { R = 0.08, G = 0.09, B = 0.10, A = 0.95 },
     btnHover= { R = 0.12, G = 0.32, B = 0.25, A = 1 },
+    btnSel  = { R = 0.16, G = 0.50, B = 0.37, A = 1 },
     cardBtn = { R = 0.03, G = 0.035, B = 0.04, A = 0.85 },
     cardHover = { R = 0.08, G = 0.17, B = 0.14, A = 0.95 },
     clear   = { R = 0, G = 0, B = 0, A = 0 },
@@ -36,7 +37,8 @@ local FONTS = {
 local PLACE = {
     hud_toasts  = { anchor = { 1, 0 },   offset = { -40, 140 }, align = { 1, 0 }, width = 380 },
     hud_tracked = { anchor = { 1, 0.5 }, offset = { -40, 0 },   align = { 1, 0.5 }, width = 380 },
-    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 820 },
+    -- fixed size + fixed spot: the menu must not move or resize between pages / tabs
+    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 900, height = 860 },
 }
 
 -- Crash breadcrumbs: while enabled, every engine step is written + flushed to ui_trace.txt BEFORE it runs,
@@ -97,7 +99,8 @@ local function margin(l, t, r, b) return { Left = l, Top = t, Right = r or l, Bo
 
 -- Adds w to a handle's panel (VerticalBox or HorizontalBox) and returns the slot.
 local function addTo(parent, w)
-    crumb(parent.row and "AddChildToHorizontalBox" or "AddChildToVerticalBox")
+    crumb(parent.wrap and "AddChildToWrapBox" or parent.row and "AddChildToHorizontalBox" or "AddChildToVerticalBox")
+    if parent.wrap then return parent.box:AddChildToWrapBox(w) end
     if parent.row then return parent.box:AddChildToHorizontalBox(w) end
     return parent.box:AddChildToVerticalBox(w)
 end
@@ -188,12 +191,14 @@ function Umg.new()
             -- Panel: SizeBox(width) > VerticalBox
             local size = new("SizeBox", tree)
             safe("size", function() size:SetWidthOverride(p.width) end)
+            if p.height then safe("height", function() size:SetHeightOverride(p.height) end) end
             local box = new("VerticalBox", tree)
             crumb("size:AddChild(box)"); size:AddChild(box)
             place(canvas, size, name)
             if name == "menu" then  -- menu gets its own background card
                 local border = new("Border", tree)
                 safe("menu bg", function() border:SetBrushColor(C.menu); border:SetPadding(margin(24, 18)) end)
+                safe("menu clip", function() border:SetClipping(1) end)   -- ClipToBounds: overflow never leaves the panel
                 crumb("menu bg swap"); size:ClearChildren(); size:AddChild(border)
                 local inner = new("VerticalBox", tree)
                 crumb("border:AddChild"); border:AddChild(inner)
@@ -233,6 +238,16 @@ function Umg.new()
                 safe("card gap", function() slot:SetPadding(margin(0, 0, 0, 6)) end)
                 return child(parent, { widget = outer or frame, box = inner })
             end
+            if kind == "wrap" then   -- tab ribbon: wraps to a second line instead of running off the panel
+                local ok, wb = pcall(new, "WrapBox", tree)
+                if ok and wb then
+                    local slot = addTo(parent, wb)
+                    safe("wrap gap", function() slot:SetPadding(margin(0, 4, 0, 6)) end)
+                    safe("wrap inner", function() wb:SetInnerSlotPadding({ X = 6, Y = 6 }) end)
+                    return child(parent, { widget = wb, box = wb, row = true, wrap = true })
+                end
+                kind = "row"
+            end
             if kind == "row" then
                 local row = new("HorizontalBox", tree)
                 local slot = addTo(parent, row)
@@ -249,16 +264,18 @@ function Umg.new()
     end
 
     -- Clickable button with a text label. Clicks are detected by pollClicks() (no delegates needed from Lua).
-    function self.addButton(parent, label, action)
+    function self.addButton(parent, label, action, selected)
         return safe("button", function()
-            local btn, frame = makeButton(parent.tree, parent.buttons, action, C.btn, C.btnHover, margin(14, 5))
+            local btn, frame = makeButton(parent.tree, parent.buttons, action, selected and C.btnSel or C.btn,
+                selected and C.btnSel or C.btnHover, margin(parent.wrap and 10 or 14, 5))
             local tb = new("TextBlock", parent.tree)
             tb:SetText(text(label))
             safe("font", function() local f = fontInfo("title"); if f then f.Size = 16; tb:SetFont(f) end end)
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C.title, ColorUseRule = 0 }) end)
             crumb("frame:AddChild(label)"); frame:AddChild(tb)
             local slot = addTo(parent, btn)
-            safe("button gap", function() slot:SetPadding(margin(0, 0, 8, 0)) end)
+            if not parent.wrap then safe("button gap", function() slot:SetPadding(margin(0, 0, 8, 0)) end) end
+            if parent.row and not parent.wrap then safe("button valign", function() slot:SetVerticalAlignment(2) end) end
             return child(parent, { widget = btn, label = tb })
         end)
     end

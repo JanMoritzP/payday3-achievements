@@ -4,7 +4,7 @@ local VM     = require("ui.viewmodel")
 local Render = require("ui.render")
 local Tracker = require("core.tracker")
 
-local Menu = { open = false, filter = "all", page = 1, PAGE = 6, backend = nil, _root = nil, _dirty = false }
+local Menu = { open = false, filter = "all", group = "ALL", page = 1, PAGE = 6, backend = nil, _root = nil, _dirty = false }
 
 local FILTERS = { "all", "inprogress", "completed", "blocked" }
 function Menu.nextFilter()
@@ -31,6 +31,7 @@ function Menu.click(action)
     elseif action == "next" then Menu.nextPage()
     elseif action == "filter" then Menu.nextFilter()
     elseif action == "close" then Menu.open = false; Menu._dirty = true
+    elseif action:match("^group:") then Menu.group = action:sub(7); Menu.page = 1; Menu._dirty = true
     else
         local id = action:match("^track:(.+)$")
         if id then
@@ -41,11 +42,27 @@ function Menu.click(action)
     end
 end
 
--- Model for the current page: the same shape as VM.menu, with only PAGE rows (category headers kept).
+-- Ribbon tabs: one per category, except that all "Heist..." categories (Heists, Heist: <name>, Heist Master)
+-- share one HEISTS tab, so the ribbon stays short. Categories from other mods get their own tab.
+function Menu.groupOf(category)
+    if category:match("^Heist") then return "Heists" end
+    return category
+end
+
+-- Model for the current page: tab ribbon + only PAGE rows of the selected tab (category headers kept).
 function Menu.model()
     local full = VM.menu(Menu.filter)
+    local groups, seen = { "ALL" }, {}
     local flat = {}
-    for _, c in ipairs(full.categories) do for _, r in ipairs(c.rows) do flat[#flat + 1] = r end end
+    for _, c in ipairs(full.categories) do
+        local g = Menu.groupOf(c.category)
+        if not seen[g] then seen[g] = true; groups[#groups + 1] = g end
+        if Menu.group == "ALL" or Menu.group == g then
+            for _, r in ipairs(c.rows) do flat[#flat + 1] = r end
+        end
+    end
+    -- keep a tab visible even when the current filter empties it
+    if not seen[Menu.group] and Menu.group ~= "ALL" then groups[#groups + 1] = Menu.group end
     local pages = math.max(1, math.ceil(#flat / Menu.PAGE))
     Menu._pages = pages
     if Menu.page > pages then Menu.page = 1 end
@@ -56,6 +73,7 @@ function Menu.model()
         table.insert(byName[r.category].rows, r)
     end
     full.categories, full.page, full.pages, full.filter = cats, Menu.page, pages, Menu.filter
+    full.groups, full.group = groups, Menu.group
     return full
 end
 

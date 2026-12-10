@@ -58,7 +58,7 @@ local DIFF_BY_IDX = { [0] = "normal", [1] = "hard", [2] = "veryhard", [3] = "ove
 local HEISTERS = { Chains = 1, Dallas = 1, Hoxton = 1, Wolf = 1, Joy = 1, Pearl = 1, Sokol = 1, Rust = 1, Sydney = 1,
                    Bodhi = 1, Jacket = 1, Houston = 1, Dragan = 1, Clover = 1, Evan = 1, Scarface = 1, Ethan = 1 }
 local SPECIAL = { { "sniper", "sniper" }, { "shield", "shield" }, { "taser", "taser" }, { "tazer", "taser" },
-                  { "cloaker", "cloaker" }, { "dozer", "dozer" }, { "medic", "medic" } }
+                  { "cloaker", "cloaker" }, { "dozer", "dozer" } }
 
 -- Class name like "CH_SecurityGuard_C" -> kind ("civilian" | "enemy" | "player") and enemyType.
 local function classify(cn)

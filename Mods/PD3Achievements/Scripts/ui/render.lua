@@ -51,11 +51,20 @@ function Render.menu(b, root, model)
     b.clear(root)
     b.addText(root, string.format("ACHIEVEMENTS   %d / %d", model.completed, model.total), "header")
     if b.addButton then
+        -- category ribbon (tabs keep their place; only the highlight moves)
+        if model.groups then
+            local ribbon = b.addBox(root, "wrap")
+            for _, g in ipairs(model.groups) do b.addButton(ribbon, string.upper(g), "group:" .. g, g == model.group) end
+        end
+        -- navigation: left-anchored PREV / NEXT / FILTER, right-anchored PAGE + CLOSE (a spacer takes the slack,
+        -- so changing labels never push the other buttons around)
         local bar = b.addBox(root, "row")
         b.addButton(bar, "<  PREV", "prev")
-        b.addText(bar, string.format("  PAGE %d / %d  ", model.page or 1, model.pages or 1), "value")
         b.addButton(bar, "NEXT  >", "next")
         b.addButton(bar, "FILTER: " .. (FILTER_LABEL[model.filter or "all"] or "ALL"), "filter")
+        b.addBox(bar, "fill")
+        b.addText(bar, string.format("PAGE %d / %d", model.page or 1, model.pages or 1), "value", "right")
+        b.addText(bar, "   ", "value")
         b.addButton(bar, "CLOSE", "close")
         b.addText(root, string.format("Tracked %d / %d  -  click an achievement to track / untrack it", model.trackedCount, model.trackedMax), "note")
     else

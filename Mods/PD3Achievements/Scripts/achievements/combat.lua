@@ -10,7 +10,6 @@ local ENEMY_TYPES = {
     { key = "taser",  label = "Tasers" },
     { key = "cloaker", label = "Cloakers" },
     { key = "dozer",  label = "Dozers" },
-    { key = "medic",  label = "Medics" },
 }
 
 return function(R)
