@@ -92,6 +92,9 @@ end
 -- Game thread. Polls button clicks while open; rebuilds only when something changed.
 function Menu.update()
     local b = Menu.backend
+    if b and Menu._root and b.alive and not b.alive(Menu._root) then   -- destroyed with the level: rebuild
+        Menu._root, Menu._inputOn, Menu._dirty = nil, false, true
+    end
     if b and Menu.open and Menu._root and b.pollClicks then
         local tracing = (Menu._polls or 0) < 2 and b.traceBegin
         if tracing then Menu._polls = (Menu._polls or 0) + 1; b.traceBegin("menu click poll #" .. Menu._polls) end

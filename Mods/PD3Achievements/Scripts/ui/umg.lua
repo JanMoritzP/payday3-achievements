@@ -144,8 +144,29 @@ local function hostCanvas()
     end
 end
 
+-- Is a UObject still alive? UE4SS's IsValid checks the object array without reading the object's properties,
+-- so it is safe on a widget the engine already destroyed (reading anything else from one crashed the game).
+local function alive(o)
+    if o == nil then return false end
+    local ok, v = pcall(function() return o:IsValid() end)
+    return ok and v == true
+end
+Umg.alive = alive
+
 function Umg.new()
-    local self = { strategy = nil }
+    local self = { strategy = nil, _roots = {} }
+
+    -- A root handle is usable only while its top widget and its panel still exist.
+    function self.alive(h) return h ~= nil and alive(h.widget) and alive(h.box) end
+
+    -- Level change: take our widgets off the screen (only those still alive) and forget every handle.
+    function self.dropAll()
+        for _, h in ipairs(self._roots) do
+            if alive(h.widget) then pcall(function() h.widget:RemoveFromParent() end) end
+        end
+        self._roots = {}
+        if self.strategy == "host" then self.strategy = nil end
+    end
 
     -- Places `content` on a canvas according to PLACE[name].
     local function place(canvas, content, name)
@@ -204,8 +225,10 @@ function Umg.new()
                 crumb("border:AddChild"); border:AddChild(inner)
                 box = inner
             end
-            return { widget = user or size, box = box, tree = tree, name = name, buttons = name == "menu" and {} or nil,
+            local h = { widget = user or size, box = box, tree = tree, name = name, buttons = name == "menu" and {} or nil,
                      clickable = name == "menu", user = user }
+            self._roots[#self._roots + 1] = h
+            return h
         end)
     end
 
@@ -377,6 +400,7 @@ function Umg.new()
             log("menu input: cursor on, UI input")
         elseif saved then
             local pc = saved.pc; saved = nil
+            if not alive(pc) then log("menu input: player controller gone (level change), nothing to restore"); return end
             safe("cursor off", function() pc.bShowMouseCursor = false end)
             if wbl then safe("input game only", function() wbl:SetInputMode_GameOnly(pc, false) end) end
             log("menu input: restored game input")

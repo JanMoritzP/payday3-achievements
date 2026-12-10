@@ -31,6 +31,11 @@ function Hud.update(force, now)
         for _, r in ipairs(toasts) do print(string.format("[PD3Ach] POPUP   %-28s %s %s", r.name, r.barText or "", r.text)) end
         return
     end
+    -- widgets die with the level: never touch a dead one (that crashed the game), rebuild instead
+    if b.alive and ((Hud._tab and not b.alive(Hud._tab)) or (Hud._toast and not b.alive(Hud._toast))) then
+        print("[PD3Ach] HUD widgets were destroyed by the engine, rebuilding")
+        Hud.reset()
+    end
     Hud._tab   = Hud._tab   or b.root("hud_tracked")
     Hud._toast = Hud._toast or b.root("hud_toasts")
     b.setVisible(Hud._tab, Hud.visible)

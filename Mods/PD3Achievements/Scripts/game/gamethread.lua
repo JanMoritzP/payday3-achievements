@@ -17,6 +17,7 @@ local function run(how)
         if not GT.method then GT.method = how end
     end
     local now = GT._clock()
+    if GT.paused or now < (GT.resumeAt or 0) then return end   -- a level is loading: widgets are being torn down
     if now - GT._last < GT.INTERVAL * 0.75 then return end   -- several sources may fire: run at most once per tick
     GT._last = now
     for _, fn in ipairs(GT._fns) do
@@ -24,6 +25,10 @@ local function run(how)
         if not ok then log("game-thread task error: " .. tostring(err)) end
     end
 end
+
+-- Level loading: stop all UI work until the new level is up (plus a short grace period).
+function GT.pause() GT.paused = true end
+function GT.resume(delay) GT.paused = false; GT.resumeAt = GT._clock() + (delay or 0) end
 
 -- Called from hook callbacks (game thread). Cheap when called often.
 function GT.pump() run("hook") end

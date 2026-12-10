@@ -38,11 +38,23 @@ end)
 -- UI: real UMG widgets (ui/umg.lua). All widget work runs on the GAME thread via game/gamethread.lua; key presses only
 -- change state. Set USE_WIDGETS = false to fall back to console output (UE4SS.log) if widgets misbehave.
 local USE_WIDGETS = true
+local umg
 if USE_WIDGETS then
     Umg.traceTo(modDir .. "ui_trace.txt")   -- crash breadcrumbs for the first menu builds
-    local umg = Umg.new()
+    umg = Umg.new()
     Menu.backend, Hud.backend = umg, umg
 end
+-- Every level change (intro -> main menu -> heist -> ...) destroys our widgets. Drop them BEFORE the old level
+-- goes away and pause UI work until the new level is up; touching a destroyed widget crashed the game.
+local function dropUi(why)
+    GT.pause()
+    if umg then pcall(umg.dropAll) end
+    Hud.reset(); Menu.reset(); Menu.open = false
+    print("[PD3Ach] UI dropped (" .. why .. ")")
+end
+local okPre = pcall(RegisterLoadMapPreHook, function() dropUi("level loading") end)
+local okPost = pcall(RegisterLoadMapPostHook, function() GT.resume(2.0) end)
+if not (okPre and okPost) then print("[PD3Ach] LoadMap hooks unavailable: relying on widget validity checks only") end
 HookLog.init(HookDefs.defs, modDir .. "hooks_seen.lua")
 Toast.start()
 GT.every(function() Hud.update(); Menu.update() end)
@@ -65,8 +77,9 @@ statusPopup("PD3 Achievements loaded")
 pcall(function()
     RegisterHook("/Script/Engine.PlayerController:ClientRestart", function()
         pcall(Hooks.retry, HookDefs.defs, UE, "level start")
-        -- the level change removed our widgets from the viewport: rebuild them, then show the status popup
-        Hud.reset(); Menu.reset()
+        -- the player (re)spawned: rebuild our widgets cleanly, then show the status popup
+        dropUi("player spawned")
+        GT.resume(1.0)
         pcall(statusPopup, "PD3 Achievements")
         pcall(GT.pump)
     end)
