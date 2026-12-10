@@ -22,6 +22,11 @@ Raw game names mapped to the ids the mod uses. Fix wrong ones in `game/hookdefs.
 | Bag type | Heist | Count |
 |---|---|---|
 
+## Characters that died
+
+| Class | Kind | Type | Seen on | Count |
+|---|---|---|---|---|
+
 ## Doors
 
 | Class | Seen on | Count |

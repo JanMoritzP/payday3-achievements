@@ -13,7 +13,7 @@ lua.execute(f'package.path = "{scripts}/?.lua;{scripts}/?/init.lua;{(root / "too
 lua.execute('''
 local Core = require("core")
 Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")),
-    (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")) } }
+    (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")), (require("achievements.modifiers")) } }
 ''')
 W = lua.eval('(require("wiki"))')
 snaps = lua.table()

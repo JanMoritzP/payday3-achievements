@@ -12,15 +12,15 @@ from real play sessions (`wiki/data/`).
 | UNVERIFIED | written from function names, never seen firing |
 | NO HOOK YET | no game function known |
 
-- **Combat**: [enemy.killed](#enemykilled), [kill.streak](#killstreak), [damage.dealt](#damagedealt), [player.fired](#playerfired), [throwable.affected](#throwableaffected), [player.downed](#playerdowned), [player.revived](#playerrevived)
-- **Heist**: [heist.loud](#heistloud), [heist.completed](#heistcompleted), [loot.secured](#lootsecured), [bag.secured](#bagsecured), [interaction.completed](#interactioncompleted), [door.shot](#doorshot)
+- **Combat**: [enemy.killed](#enemykilled), [kill.multi](#killmulti), [kill.streak](#killstreak), [damage.dealt](#damagedealt), [player.fired](#playerfired), [throwable.affected](#throwableaffected), [player.downed](#playerdowned), [player.revived](#playerrevived), [overkill.equipped](#overkillequipped)
+- **Heist**: [heist.loud](#heistloud), [heist.completed](#heistcompleted), [loot.secured](#lootsecured), [bag.secured](#bagsecured), [bag.carried](#bagcarried), [interaction.completed](#interactioncompleted), [door.shot](#doorshot)
 - **Mod**: [achievement.completed](#achievementcompleted), [achievement.unlocked](#achievementunlocked), [achievement.progress](#achievementprogress), [tracker.changed](#trackerchanged), [extension.loaded](#extensionloaded)
 
 ## Combat
 
 ### enemy.killed
 
-**partly verified** · used by 93 achievements
+**partly verified** · used by 136 achievements
 
 The local player killed an enemy (guards, cops, specials; not civilians).  
 Fires: Once per enemy, when it dies and the local player dealt the last damage within 10 s.
@@ -35,6 +35,24 @@ Game functions: `SBZCharacter:Multicast_OnKill`
 | `weapon` ? | id | Weapon id from achievements/weapons.lua (WEAPONS), nil if the class is unmapped. | - |
 | `weaponClass` | string | Raw weapon class name of the equipped weapon (debug / mapping). | - |
 | `overkill` ? | bool | Weapon is an Overkill weapon (class path contains 'overkill'). | - |
+| `weaponCat` ? | id | Weapon type: ar, smg, shotgun, lmg, marksman, pistol, revolver, dual, overkill, explosive, unknown. | - |
+| `loud` | bool | The heist was already loud (false = stealth kill, before the alarm). | - |
+| `heist` | id | Heist it happened in. | - |
+| `time` ? | number | Game time in seconds (GameState:GetServerWorldTimeSeconds, falls back to os.clock). | - |
+
+### kill.multi
+
+**partly verified** · used by 6 achievements
+
+Several kills at (almost) the same moment: double kills, one grenade killing many.  
+Fires: Every time a cluster of kills within 0.25 s of game time grows (count 2, 3, ...).
+
+Derived from `enemy.killed` by the mod (no own game hook).
+
+| Field | Type | Meaning | Seen values |
+|---|---|---|---|
+| `count` | int | Kills in this cluster so far. | - |
+| `explosive` | bool | Every kill in the cluster was explosive. | - |
 
 ### kill.streak
 
@@ -97,12 +115,21 @@ Game functions: `SBZPlayerAttributeSet:Multicast_SetDownedCount`
 
 ### player.revived
 
-**partly verified** · used by 4 achievements
+**partly verified** · used by 5 achievements
 
 A revive finished (shown on the local HUD; who revived whom is not read yet).  
 Fires: Once per revive.
 
 Game functions: `PD3ActionNotificationWidget:OnRevive`
+
+### overkill.equipped
+
+**UNVERIFIED**
+
+The local player received their Overkill weapon.  
+Fires: Once per call-in.
+
+Game functions: `SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip`
 
 ## Heist
 
@@ -117,7 +144,7 @@ Game functions: `PD3HUDRoomStatusWidget:HandleHeistGoneLoud`
 
 ### heist.completed
 
-**partly verified** · used by 222 achievements
+**partly verified** · used by 456 achievements
 
 A mission ended successfully.  
 Fires: Once, on the end-of-mission result.
@@ -134,10 +161,20 @@ Game functions: `SBZMissionState:Multicast_MissionResult`
 | `duration` | number | Mission time in seconds. | - |
 | `bags` | int | Bags secured during the mission (bag.secured count). | - |
 | `civiliansAlive` ? | bool | No civilian died (only when the result struct exposes it). | - |
+| `kills` | int | Enemies the local player killed. | - |
+| `civKills` | int | Civilians the local player killed. | - |
+| `weaponCats` ? | string | Weapon types the local player killed with, sorted, comma separated ("pistol,revolver"). | - |
+| `overkillUsed` ? | bool | The local player called in or killed with an Overkill weapon. | - |
+| `explosiveUsed` | bool | The local player dealt explosive (radial) damage. | - |
+| `trades` ? | int | Hostage trades by the local player (interaction kind trade). | - |
+| `teamShots` ? | int | Shots fired by the whole crew. | - |
+| `bagsCarried` ? | int | Bags the local player carried and threw (bag.carried). | - |
+| `maxBagCarry` ? | number | Longest time in seconds the local player held one bag. | - |
+| `skillPoints` ? | int | Equipped skill points. NO SOURCE YET: always nil. | - |
 
 ### loot.secured
 
-**partly verified** · used by 39 achievements
+**partly verified** · used by 42 achievements
 
 A loot bag was secured; carries its value and type.  
 Fires: Once per secured bag.
@@ -159,9 +196,22 @@ Fires: Once per bag.
 
 Game functions: `SBZBagManager:Multicast_SecureBag`
 
+### bag.carried
+
+**UNVERIFIED**
+
+The local player let go of a carried bag (threw it); how long it was held.  
+Fires: Once per throw.
+
+Game functions: `SBZCarriedBag:BP_AttachmentComplete`, `SBZCharacter:Server_ThrowBag`
+
+| Field | Type | Meaning | Seen values |
+|---|---|---|---|
+| `seconds` | number | Seconds the bag was held. | - |
+
 ### interaction.completed
 
-**UNVERIFIED** · used by 23 achievements
+**UNVERIFIED** · used by 26 achievements
 
 The local player finished an interaction (drill fix, hack, pager, lockpick, safe, hostage trade, ...).  
 Fires: Once per finished interaction.

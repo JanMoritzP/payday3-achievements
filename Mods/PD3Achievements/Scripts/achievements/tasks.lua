@@ -19,8 +19,8 @@ return function(R)
         names = { "Script Kiddie", "Hacker", "Netrunner", "Zero Day" },
         describe = function(g) return g == 1 and "Hack a computer." or ("Hack " .. Lib.fmt(g) .. " computers.") end })
     Lib.ladder(R, { prefix = "pagers", unit = "pagers", category = "Heist Tasks", event = "interaction.completed",
-        thresholds = { 1, 10, 25, 100 }, filter = kind("pager"),
-        names = { "Everything's Fine", "False Alarm", "Smooth Talker", "Voice of Security" },
+        thresholds = { 1, 10, 25, 100, 500 }, filter = kind("pager"),
+        names = { "Everything's Fine", "False Alarm", "Smooth Talker", "Voice of Security", "Dispatcher" },
         describe = function(g) return g == 1 and "Answer a pager." or ("Answer " .. Lib.fmt(g) .. " pagers.") end })
     Lib.ladder(R, { prefix = "lockpicks", unit = "doors", category = "Heist Tasks", event = "interaction.completed",
         thresholds = { 1, 25, 100, 250 }, filter = kind("lockpick"),
@@ -35,8 +35,8 @@ return function(R)
         names = { "Safecracker", "Box Breaker", "Vault Hunter", "Nothing Is Safe" },
         describe = function(g) return g == 1 and "Open a safe." or ("Open " .. Lib.fmt(g) .. " safes.") end })
     Lib.ladder(R, { prefix = "trades", unit = "hostages", category = "Heist Tasks", event = "interaction.completed",
-        thresholds = { 1, 5, 25 }, filter = kind("trade"),
-        names = { "Fair Exchange", "Negotiator", "Deal Maker" },
+        thresholds = { 1, 5, 25, 100, 1000 }, filter = kind("trade"),
+        names = { "Fair Exchange", "Negotiator", "Deal Maker", "Broker", "Human Resources" },
         describe = function(g) return g == 1 and "Trade a hostage." or ("Trade " .. Lib.fmt(g) .. " hostages.") end })
     Lib.ladder(R, { prefix = "overkill_kills", unit = "kills", category = "Combat", event = "enemy.killed",
         thresholds = { 10, 100, 500, 1000 }, filter = function(p) return p.overkill == true end,

@@ -3,7 +3,7 @@ local E, P, T, R = Core.Events, Core.Progress, Core.Tracker, Core.Registry
 local fails = 0
 local function check(c, m) if not c then fails = fails + 1; print("FAIL: " .. m) end end
 E.reset(); P.reset(); T.reset(); R.reset()
-Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")) } }
+Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")), (require("achievements.modifiers")) } }
 local n = #R.list()
 print("achievements defined: " .. n)
 check(n > 150, "plenty of content")
@@ -68,5 +68,41 @@ E.emit("door.shot", { door = "BP_Door_C" })
 check(P.status("doors_shot_1") == "completed", "door shot")
 for _ = 1, 10 do E.emit("enemy.killed", { overkill = true }) end
 check(P.status("overkill_kills_1") == "completed", "overkill kills")
+-- run modifiers (heist.completed run facts)
+local function run(extra)
+    local p = { heist = "dirty_ice", difficulty = "hard", stealth = false, downs = 1, kills = 5, civKills = 0, weaponCats = "pistol",
+                overkillUsed = false, explosiveUsed = false, trades = 0, teamShots = 40, bagsCarried = 0, maxBagCarry = 0 }
+    for k, v in pairs(extra or {}) do p[k] = v end
+    E.emit("heist.completed", p)
+end
+run({ weaponCats = "pistol,ar" })
+check(P.status("mod_pistol_1") ~= "completed", "pistol+ar is not pistol only")
+run({ weaponCats = "" })
+check(P.status("mod_pistol_1") ~= "completed", "no kills is not pistol only")
+run({ weaponCats = "pistol,revolver" })
+check(P.status("mod_pistol_1") == "completed" and P.status("mod_shotgun_1") ~= "completed", "pistol only")
+check(P.status("mod_no_overkill_1") == "completed" and P.status("mod_no_explosives_1") == "completed" and P.status("mod_no_trade_1") == "completed", "loud no-x modifiers")
+check(P.status("mod_hot_potato_1") ~= "completed", "hot potato needs a carried bag")
+run({ bagsCarried = 3, maxBagCarry = 9.5 })
+check(P.status("mod_hot_potato_1") == "completed", "hot potato")
+check(P.status("mod_skills_40") ~= "completed" and P.status("skills40_dirty_ice") ~= "completed", "skill points unknown: nothing")
+run({ difficulty = "overkill", skillPoints = 15 })
+check(P.status("mod_skills_20") == "completed" and P.status("mod_skills_10") ~= "completed" and P.status("skills20_dirty_ice") == "completed", "skill tiers")
+check(P.get("mod_pistol_all") == 1, "distinct heists: dirty ice once")
+run({ heist = "cook_off" }); run({ heist = "cook_off" })
+check(P.get("mod_pistol_all") == 2, "distinct heists: cook off once")
+run({ heist = "touch_the_sky", kills = 0, civKills = 0, weaponCats = "" })
+check(P.status("pacifist_touch_the_sky") == "completed" and P.status("pacifist_dirty_ice") ~= "completed", "pacifist")
+-- kills by weapon type, stealth guards, multi kills, Mason
+for _ = 1, 10 do E.emit("enemy.killed", { weaponCat = "shotgun", enemyType = "guard", loud = false }) end
+check(P.status("wtype_shotgun_1") == "completed" and P.status("wtype_ar_1") ~= "completed" and P.status("silent_guards_1") == "completed", "weapon type + silent guards")
+local Derived = require("game.derived")
+local clock = 0
+Derived.reset(); Derived.start(function() return clock end)
+E.emit("enemy.killed", { explosive = true, time = 100.0 }); E.emit("enemy.killed", { explosive = true, time = 100.1 })
+E.emit("enemy.killed", { explosive = true, time = 100.2 }); E.emit("enemy.killed", { explosive = false, time = 105 })
+check(P.get("double_kills_1") == 1 and P.status("grenade_multi_1") == "completed" and P.status("grenade_multi_2") ~= "completed", "multi kills")
+E.emit("enemy.killed", { enemyType = "mason", heist = "touch_the_sky" })
+check(P.status("special_touch_the_sky_mason") == "completed", "kill Mason")
 print(fails == 0 and "content tests passed" or (fails .. " content failures"))
 return fails == 0

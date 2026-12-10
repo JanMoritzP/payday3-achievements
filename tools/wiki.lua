@@ -303,6 +303,11 @@ local function pageLookups(d)
         local v = d.values.bag[k]
         add(string.format("| `%s` | %s | %d |", tostring(v.bag), heistName(v.heist), v.n or 0))
     end
+    add(""); add("## Characters that died"); add(""); add("| Class | Kind | Type | Seen on | Count |"); add("|---|---|---|---|---|")
+    for _, k in ipairs(sorted(d.values.character or {})) do
+        local v = d.values.character[k]
+        add(string.format("| `%s` | %s | %s | %s | %d |", k, tostring(v.kind), tostring(v.type), heistName(v.heist), v.n or 0))
+    end
     add(""); add("## Doors"); add(""); add("| Class | Seen on | Count |"); add("|---|---|---|")
     for _, k in ipairs(sorted(d.values.door or {})) do
         local v = d.values.door[k]

@@ -16,7 +16,7 @@ def achievements():
       local Core = require("core")
       Core.Registry.reset()
       Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")),
-          (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")) } }
+          (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")), (require("achievements.modifiers")) } }
       local out = {}
       for _, d in ipairs(Core.Registry.list()) do
           out[#out + 1] = { id = d.id, name = d.name or d.id, description = d.description or "", category = d.category,

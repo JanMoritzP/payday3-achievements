@@ -5,7 +5,7 @@ local Render = require("ui.render")
 local Tracker = require("core.tracker")
 local DebugModel = require("ui.debugmodel")
 
-local Menu = { open = false, filter = "all", group = "ALL", page = 1, PAGE = 8, backend = nil, _root = nil, _dirty = false }
+local Menu = { open = false, filter = "all", group = "ALL", page = 1, PAGE = 8, HEIST_PAGE = 12, backend = nil, _root = nil, _dirty = false }
 
 local FILTERS = { "all", "inprogress", "completed" }
 function Menu.nextFilter()
@@ -80,16 +80,25 @@ function Menu.model()
     end
     if Menu.group == "Heists" then
         -- HEISTS tab: one page per category (Career, Master, then one per heist), up to 12 tiles in 3 columns
+        -- a heist with more than HEIST_PAGE achievements continues on the next page ("NAME 1/2")
         local cats = {}
         for _, c in ipairs(full.categories) do
-            if Menu.groupOf(c.category) == "Heists" and #c.rows > 0 then cats[#cats + 1] = c end
+            if Menu.groupOf(c.category) == "Heists" and #c.rows > 0 then
+                local parts = math.ceil(#c.rows / Menu.HEIST_PAGE)
+                for i = 1, parts do
+                    local rows = {}
+                    for j = (i - 1) * Menu.HEIST_PAGE + 1, math.min(#c.rows, i * Menu.HEIST_PAGE) do rows[#rows + 1] = c.rows[j] end
+                    local name = c.category:gsub("^Heist: ", "")
+                    cats[#cats + 1] = { category = c.category, rows = rows, title = parts > 1 and (name .. " " .. i .. "/" .. parts) or name }
+                end
+            end
         end
         local pages = math.max(1, #cats)
         Menu._pages = pages
         if Menu.page > pages then Menu.page = 1 end
         local c = cats[Menu.page]
-        full.categories, full.page, full.pages = c and { c } or {}, Menu.page, pages
-        full.layout, full.title = "heist", c and c.category:gsub("^Heist: ", "") or "Heists"
+        full.categories, full.page, full.pages = c and { { category = c.category, rows = c.rows } } or {}, Menu.page, pages
+        full.layout, full.title = "heist", c and c.title or "Heists"
         return full
     end
     local pages = math.max(1, math.ceil(#flat / Menu.PAGE))

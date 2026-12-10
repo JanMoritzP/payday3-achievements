@@ -15,6 +15,7 @@
 --   format      how numbers are shown: "number" (default) | "money" | "duration" (value in seconds)
 --   unit        optional label shown after the numbers, e.g. "kills"
 --   hidden      optional bool, hide description until completed
+--   distinct    optional payload field name: count each distinct value once ("heist" = every heist, any order)
 --   requires    optional list of ids that must be COMPLETED before this one can complete
 --               (chains/tiers). Until then it is "locked".
 --   progressWhileLocked  optional bool. false (default): a locked achievement collects nothing

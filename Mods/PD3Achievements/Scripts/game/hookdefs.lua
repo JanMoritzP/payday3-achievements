@@ -44,10 +44,17 @@ end
 
 -- Per-session state (reset after each mission result).
 local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0, lastHit = {}, hitN = 0, bags = 0, heist = nil }
+-- Run facts for the modifier achievements (achievements/modifiers.lua): what the local player did this mission.
+local function resetRun()
+    Ctx.civKills, Ctx.cats, Ctx.overkillUsed, Ctx.explosiveUsed, Ctx.trades = 0, {}, false, false, 0
+    Ctx.teamShots, Ctx.bagsCarried, Ctx.maxCarry, Ctx.carryStart = 0, 0, 0, nil
+end
+resetRun()
 H.Ctx = Ctx
 local function resetMission()
     Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN, Ctx.lastHit, Ctx.hitN = false, 0, {}, {}, 0, {}, 0
     Ctx.bags, Ctx.heist, Ctx.doorsShot = 0, nil, {}
+    resetRun()
 end
 
 -- Verified from trace: the heist's map folder is in the game state's path (".../Maps/JewelryStore/..." = Dirty Ice).
@@ -77,6 +84,18 @@ local function currentHeist()
         end
     end
 end
+-- "ar,pistol": weapon types the local player killed with this mission (sorted, comma separated).
+function H.catList(set)
+    local l = {}
+    for k in pairs(set or {}) do l[#l + 1] = k end
+    table.sort(l)
+    return table.concat(l, ",")
+end
+-- Skill points the local player has equipped. NO SOURCE KNOWN YET: returns nil, so skill-point achievements cannot
+-- complete until a hook / property is found (DEBUG tab: heist.completed . skillPoints).
+function H.skillPoints() return nil end
+H.resetRun = resetRun
+
 -- For game/collect.lua (wiki, mission timelines): heist id + map folder, looked up fresh (not cached), so leaving a
 -- heist without a result (quit, restart) is noticed too. nil outside a heist map.
 function H.context()
@@ -95,6 +114,18 @@ function H.context()
             end
         end
     end
+end
+
+-- Game time in seconds (GameState:GetServerWorldTimeSeconds, UNVERIFIED); falls back to os.clock.
+local gameState
+function H.now()
+    local ok, valid = pcall(function() return gameState and gameState:IsValid() end)
+    if not (ok and valid) then local okF, gs = pcall(FindFirstOf, "GameStateBase"); gameState = okF and gs or nil end
+    if gameState then
+        local okT, t = pcall(function() return gameState:GetServerWorldTimeSeconds() end)
+        if okT and type(t) == "number" then return t end
+    end
+    return os.clock()
 end
 
 -- difficulty: GetDifficultyIdx() (0-based, UNVERIFIED order) -> id
@@ -128,6 +159,19 @@ local WEAPON_BY_CLASS = {
     LMG_PFLK       = "zokas17",        -- verified (user's primary was the Zokas-17)
 }
 H.WEAPON_BY_CLASS = WEAPON_BY_CLASS
+-- Weapon type: from the weapon list (achievements/weapons.lua cat), else guessed from the class name (UNVERIFIED
+-- prefixes; only "Revolver_" and "LMG_" are seen so far). "unknown" never satisfies an "only X" modifier.
+local Weapons = require("achievements.weapons")
+local CAT_BY_PREFIX = { { "revolver", "revolver" }, { "lmg", "lmg" }, { "smg", "smg" }, { "shotgun", "shotgun" }, { "sg_", "shotgun" },
+    { "ar_", "ar" }, { "assault", "ar" }, { "dmr", "marksman" }, { "sniper", "marksman" }, { "marksman", "marksman" },
+    { "dual", "dual" }, { "akimbo", "dual" }, { "pistol", "pistol" }, { "hg_", "pistol" } }
+function H.weaponCat(id, tail, overkill)
+    if overkill then return "overkill" end
+    if id and Weapons.CAT[id] then return Weapons.CAT[id] end
+    local t = tostring(tail or ""):lower()
+    for _, c in ipairs(CAT_BY_PREFIX) do if t:sub(1, #c[1]) == c[1] then return c[2] end end
+    return "unknown"
+end
 local unmappedLogged = {}
 local function currentWeapon(controller)
     local pawn = (function() local ok, v = pcall(function() return controller.Pawn end); if ok then return v end end)()
@@ -198,6 +242,14 @@ local function isLocalPlayer(controller)
     if type(l) == "userdata" then local ok, g = pcall(function() return l:get() end); if ok then l = g end end
     return l ~= false
 end
+-- The local player's pawn (the controller IsLocalController says is ours; on a host every player has one).
+function H.localPawn()
+    local ok, list = pcall(FindAllOf, "BP_PlayerController_C")
+    if not ok or type(list) ~= "table" then return nil end
+    for _, c in ipairs(list) do
+        if isLocalPlayer(c) then local okP, pawn = pcall(function() return c.Pawn end); return okP and pawn or nil end
+    end
+end
 local function boneName(b)
     if type(b) == "string" then return b end
     if b ~= nil then local ok, s = pcall(function() return b:ToString() end); if ok and type(s) == "string" then return s end end
@@ -212,6 +264,8 @@ local function recordHit(victim, damage, controller, bone, radial)
     local prev = Ctx.lastHit[key]
     local weapon, weaponClass, overkill
     if not radial then weapon, weaponClass, overkill = currentWeapon(controller) end
+    if radial then Ctx.explosiveUsed = true end
+    if overkill then Ctx.overkillUsed = true end
     Ctx.lastHit[key] = { t = os.clock(), head = head or (prev and prev.head and os.clock() - prev.t < 1) or false,
                          radial = radial or false, weapon = weapon, weaponClass = weaponClass, overkill = overkill or false }
     return { victim = key, damage = num(damage) or 0, headshot = head, radial = radial or false }
@@ -263,15 +317,24 @@ H.defs = {
         { path = "/Script/Starbreeze.SBZCharacter:Multicast_OnKill", when = "post",
           extract = function(self)
               local full = fullName(self); if not full or Ctx.killedSeen[full] then return nil end
-              local kind, etype = classify(className(self) or "")
+              local cls = className(self) or ""
+              local kind, etype = classify(cls)
+              if kind then pcall(Collect.value, "character", cls, { kind = kind, type = etype, heist = currentHeist() or "unknown" }) end
+              if kind == "civilian" then   -- civilian killed by the local player (No Civ Kills)
+                  local hit = Ctx.lastHit[full]
+                  if hit and os.clock() - hit.t <= 10 then Ctx.killedSeen[full] = true; Ctx.civKills = Ctx.civKills + 1 end
+                  return nil
+              end
               if kind ~= "enemy" then return nil end
               -- only kills whose last damage came from the local player (verified source of the instigator, see recordHit)
               local hit = Ctx.lastHit[full]
               if not hit or os.clock() - hit.t > 10 then return nil end
               Ctx.lastHit[full] = nil
               Ctx.killedSeen[full] = true; Ctx.killedN = Ctx.killedN + 1
+              local wcat = hit.radial and "explosive" or H.weaponCat(hit.weapon, hit.weaponClass, hit.overkill)
+              if not hit.radial then Ctx.cats[wcat] = true end
               return { headshot = hit.head, enemyType = etype, explosive = hit.radial, weapon = hit.weapon, weaponClass = hit.weaponClass,
-                       overkill = hit.overkill }
+                       overkill = hit.overkill, weaponCat = wcat, loud = Ctx.loud, heist = currentHeist() or "unknown", time = H.now() }
           end },
     } },
     -- bookkeeping only (no achievement listens): remembers who damaged whom, hit location, explosion or bullet
@@ -286,6 +349,7 @@ H.defs = {
         { path = "/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile", when = "post",
           extract = function(self)
               if (className(self) or "") ~= "SBZPlayerAbilitySystemComponent" then return nil end
+              Ctx.teamShots = Ctx.teamShots + 1   -- any player of the crew (multicast): "no one fired a shot"
               pcall(function() require("game.inspect").runIfArmed(self) end)
               return nil
           end },
@@ -306,6 +370,7 @@ H.defs = {
               local kind = interactionKind(cls, target)
               local heist = currentHeist() or "unknown"
               pcall(Collect.value, "interaction", cls, { kind = kind, heist = heist })
+              if kind == "trade" then Ctx.trades = Ctx.trades + 1 end
               return { kind = kind, class = cls, heist = heist }
           end },
     } },
@@ -345,7 +410,12 @@ H.defs = {
                   heist = heist, difficulty = DIFF_BY_IDX[idx] or "normal",
                   stealth = not Ctx.loud, solo = (countPlayers() or 1) <= 1,
                   downs = Ctx.downs, duration = num(call(self, "GetMissionTime")) or 0, bags = Ctx.bags,
+                  kills = Ctx.killedN, civKills = Ctx.civKills, weaponCats = H.catList(Ctx.cats),
+                  overkillUsed = Ctx.overkillUsed, explosiveUsed = Ctx.explosiveUsed, trades = Ctx.trades,
+                  teamShots = Ctx.teamShots, bagsCarried = Ctx.bagsCarried, maxBagCarry = Ctx.maxCarry,
+                  skillPoints = H.skillPoints(),
               }
+              if Ctx.carryStart then payload.maxBagCarry = math.max(payload.maxBagCarry, H.now() - Ctx.carryStart) end
               local okC, civ = pcall(function() return res.bAllCiviliansAlive end)
               if okC and type(civ) == "boolean" then payload.civiliansAlive = civ end
               local okT, mt = pcall(function() return res.MissionTime end)
@@ -405,6 +475,36 @@ H.defs = {
               end
           end },
     } },
+    -- Bag carrying (Hot Potato modifier). UNVERIFIED guesses from the function list: a carried bag finishes attaching
+    -- to its carrier (pick-up), the carrier throws it (release). Without both firing, bagsCarried stays 0 and the
+    -- Hot Potato achievements cannot complete (they need at least one carried bag).
+    { event = "bag.carried", candidates = {
+        { path = "/Script/Starbreeze.SBZCarriedBag:BP_AttachmentComplete", when = "post",
+          extract = function(self)
+              local okO, owner = pcall(function() return self:GetOwner() end)
+              if okO and owner and owner == H.localPawn() then Ctx.carryStart = H.now() end
+              return nil
+          end },
+        { path = "/Script/Starbreeze.SBZCharacter:Server_ThrowBag", when = "pre",
+          extract = function(self)
+              if not Ctx.carryStart or self ~= H.localPawn() then return nil end
+              local secs = H.now() - Ctx.carryStart
+              Ctx.carryStart = nil
+              Ctx.bagsCarried, Ctx.maxCarry = Ctx.bagsCarried + 1, math.max(Ctx.maxCarry, secs)
+              return { seconds = secs }
+          end },
+    } },
+    -- Overkill weapon called in by the local player (No Overkill modifier; UNVERIFIED). Kills with an Overkill weapon
+    -- also set it (enemy.killed overkill).
+    { event = "overkill.equipped", candidates = {
+        { path = "/Script/Starbreeze.SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip", when = "post",
+          extract = function(self)
+              local pawn = H.localPawn()
+              local okS, ps = pcall(function() return pawn and pawn.PlayerState end)
+              if okS and ps and ps == self then Ctx.overkillUsed = true; return {} end
+          end },
+    } },
+
     -- Revive finished: shown on the HUD (verified once). Not yet checked who revived whom.
     { event = "player.revived", candidates = {
         { path = "/Script/Starbreeze.PD3ActionNotificationWidget:OnRevive", when = "post",

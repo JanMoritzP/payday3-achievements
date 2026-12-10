@@ -39,6 +39,8 @@ local HEISTS = {
         { kind = "fast", id = "smash", name = "Smash and Grab", secs = 120, desc = "Complete it within 120 seconds." },
         { kind = "bags", id = "clean", name = "Cleanin' It Out", goal = 15, match = { "clean" }, desc = "Secure 15 bags of cleaned jewelry." },
         { kind = "bags", id = "stone", name = "Rock Collector", goal = 5, match = { "stone", "rare" }, desc = "Secure the rare stone 5 times." },
+        { kind = "bags", id = "stone10", name = "Diamond Hands", goal = 10, match = { "stone", "rare" }, desc = "Secure the rare stone 10 times." },
+        { kind = "bags", id = "stone100", name = "Forever Yours", goal = 100, match = { "stone", "rare" }, desc = "Secure the rare stone 100 times." },
     } },
     { id = "delivery_charge", name = "Delivery Charge", maps = { "Shiya", "lvl0015" }, special = {
         { kind = "bags", id = "proto", name = "Signed for Delivery", goal = 5, match = { "component", "proto" }, desc = "Secure 5 component prototypes." },
@@ -100,6 +102,8 @@ local HEISTS = {
         { kind = "clear", id = "specops", name = "Spec Ops", desc = "Complete it in stealth on Overkill.",
           when = function(p) return p.stealth and atLeast(p, "overkill") end },
         { kind = "bags", id = "ssd", name = "Hard Drive", goal = 5, match = { "ssd" }, desc = "Secure Mason's SSD 5 times." },
+        -- UNVERIFIED: Mason's character class is guessed to contain "mason" (DEBUG / wiki: character classes)
+        { kind = "kill", id = "mason", name = "Hostile Takeover", match = { "mason" }, desc = "Kill Mason." },
         { kind = "haul", id = "haul", name = "Penthouse Haul", goal = 19, diff = "hard", desc = "Secure 19 bags in one run on Hard or above." },
     } },
     { id = "under_the_surphaze", name = "Under the Surphaze", maps = { "ArtGallery" }, special = {
@@ -202,12 +206,34 @@ local module = setmetatable({ HEISTS = HEISTS, DIFFS = DIFFS }, { __call = funct
             filter = is(h.id, function(p) return (p.downs or 0) == 0 end) }
         R.define{ id = "regular_" .. h.id, category = cat, event = "heist.completed", goal = 10, unit = "runs",
             name = "Regular", description = "Complete " .. h.name .. " 10 times.", filter = is(h.id) }
+        R.define{ id = "veteran_" .. h.id, category = cat, event = "heist.completed", goal = 100, unit = "runs",
+            name = "Veteran", description = "Complete " .. h.name .. " 100 times.", filter = is(h.id),
+            requires = { "regular_" .. h.id }, progressWhileLocked = true }
+        R.define{ id = "resident_" .. h.id, category = cat, event = "heist.completed", goal = 500, unit = "runs",
+            name = "Resident", description = "Complete " .. h.name .. " 500 times.", filter = is(h.id),
+            requires = { "veteran_" .. h.id }, progressWhileLocked = true }
+        R.define{ id = "pacifist_" .. h.id, category = cat, event = "heist.completed", goal = 1,
+            name = "Pacifist", description = "Complete " .. h.name .. " without killing anyone.",
+            filter = is(h.id, function(p) return p.kills == 0 and p.civKills == 0 end) }
+        R.define{ id = "nocivs_" .. h.id, category = cat, event = "heist.completed", goal = 1,
+            name = "No Casualties", description = "Complete " .. h.name .. " without killing a civilian.",
+            filter = is(h.id, function(p) return p.civKills == 0 and p.civiliansAlive ~= false end) }
+        -- skill points cannot be read yet (heist.completed skillPoints = nil): these wait for a hook
+        for _, x in ipairs({ 40, 30, 20, 10, 0 }) do
+            R.define{ id = "skills" .. x .. "_" .. h.id, category = cat, event = "heist.completed", goal = 1,
+                name = x == 0 and "No Skills" or ("Max " .. x .. " Skill Points"),
+                description = "Complete " .. h.name .. " on Overkill with " .. (x == 0 and "no skill points." or ("at most " .. x .. " skill points.")),
+                filter = is(h.id, function(p) return atLeast(p, "overkill") and type(p.skillPoints) == "number" and p.skillPoints <= x end) }
+        end
         for _, s in ipairs(h.special or {}) do
             local id = "special_" .. h.id .. "_" .. s.id
             if s.kind == "bags" then
                 R.define{ id = id, category = cat, event = "loot.secured", goal = s.goal, unit = "bags", name = s.name, description = s.desc,
                     amount = function() return 1 end,
                     filter = function(p) return p.heist == h.id and bagMatches(p.bag, s.match) end }
+            elseif s.kind == "kill" then
+                R.define{ id = id, category = cat, event = "enemy.killed", goal = s.goal or 1, name = s.name, description = s.desc,
+                    filter = function(p) return p.heist == h.id and bagMatches(p.enemyType, s.match) end }
             elseif s.kind == "haul" then
                 R.define{ id = id, category = cat, event = "heist.completed", goal = 1, name = s.name, description = s.desc,
                     filter = is(h.id, function(p) return (p.bags or 0) >= s.goal and (not s.diff or atLeast(p, s.diff)) end) }

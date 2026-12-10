@@ -29,6 +29,11 @@ game network event / notification (`Multicast_`, `Client_`, `OnRep_`, `BP_On`) a
 (DEBUG > Catalogue, also `catalog.txt`). It hooks a lot of functions; if the game stutters or crashes, leave it off.
 Send me `discovery.txt` / `trace.txt` and I'll write the entries.
 
+## Achievement ideas
+
+[ACHIEVEMENT_IDEAS.md](ACHIEVEMENT_IDEAS.md): every idea checked against the existing achievements and rated for
+feasibility (added / unverified / waiting for data / needs an F10 recording / not feasible).
+
 ## Renaming achievements (text editor)
 
 Open **`tools/text_editor.html`** in a browser (double-click; works offline). Edit names and descriptions, then

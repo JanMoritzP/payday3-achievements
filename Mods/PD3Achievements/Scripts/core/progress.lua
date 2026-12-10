@@ -55,6 +55,14 @@ local function apply(def, payload, status)
     if status == "locked" and not def.progressWhileLocked then return end
     if def.filter and not def.filter(payload) then return end
     local n = def.amount and def.amount(payload) or payload.amount or 1
+    if def.distinct then   -- count each distinct value of payload[def.distinct] once (e.g. every heist), remembered in the save
+        local key = payload[def.distinct]
+        if key == nil then return end
+        key = tostring(key)
+        e.seen = e.seen or {}
+        if e.seen[key] then return end
+        e.seen[key], n = true, 1
+    end
     local old = e.value
     if def.mode == "max" then e.value = math.max(e.value, n) else e.value = e.value + n end
     e.value = math.min(e.value, def.goal)
