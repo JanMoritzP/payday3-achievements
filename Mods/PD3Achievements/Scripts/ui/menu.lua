@@ -113,7 +113,7 @@ function Menu.update()
         if Menu._inputOn and b.setMenuInput then Menu._inputOn = false; b.setMenuInput(false) end
         return
     end
-    local tracing = (Menu._builds or 0) < 3 and b.traceBegin
+    local tracing = (Menu._builds or 0) < 1 and b.traceBegin   -- first build only: tracing slows the build down
     if tracing then Menu._builds = (Menu._builds or 0) + 1; b.traceBegin("menu build #" .. Menu._builds) end
     Menu._root = Menu._root or b.root("menu")
     if Menu._root then

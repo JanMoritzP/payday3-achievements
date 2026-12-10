@@ -109,7 +109,7 @@ end
 local function crumb(s)
     if Crumbs.file and Crumbs.left > 0 then
         Crumbs.left = Crumbs.left - 1
-        Crumbs.file:write(s, "\n"); Crumbs.file:flush()
+        pcall(function() Crumbs.file:write(tostring(s), "\n"); Crumbs.file:flush() end)
     end
 end
 

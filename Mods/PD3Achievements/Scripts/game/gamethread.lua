@@ -23,12 +23,15 @@ local function run(how)
     end
     if GT.paused or now < (GT.resumeAt or 0) then return end   -- a level is loading: widgets are being torn down
     if now - GT._last < GT.INTERVAL * 0.75 then return end   -- several sources may fire: run at most once per tick
+    if GT._running then return end   -- engine calls made by our own work can re-enter: never nest
+    GT._running = true
     GT._last = now
     GT.lastRun = now
     for _, fn in ipairs(GT._fns) do
         local ok, err = pcall(fn)
         if not ok then log("game-thread task error: " .. tostring(err)) end
     end
+    GT._running = false
 end
 
 -- Level loading: stop all UI work until the new level is up (plus a short grace period).
@@ -53,17 +56,31 @@ function GT.start()
     log(string.format("game thread methods: ExecuteInGameThread=%s ProcessEventAvailable=%s EngineTickAvailable=%s",
         tostring(ExecuteInGameThread ~= nil), tostring(ProcessEventAvailable), tostring(EngineTickAvailable)))
     if not (ExecuteInGameThread and LoopAsync) then log("no ExecuteInGameThread/LoopAsync: UI only updates from hooks"); return end
-    local queued, started, warned = false, os.clock(), false
+    -- One request in flight at a time. The flag is cleared only AFTER the work is done: clearing it first let a
+    -- second request be queued during a long menu build, the engine then ran it nested inside the first one, UE4SS
+    -- lost it ("Ref was not function") and the flag stayed set forever = UI loop dead (no clicks, F7 no longer closed).
+    -- Watchdog: a request that has not run after 1s is considered lost and a new one is queued.
+    local queued, queuedAt, started, warned, lost = false, 0, os.clock(), false, 0
     local method = (EGameThreadMethod and EGameThreadMethod.ProcessEvent) or nil
-    local function task() queued = false; run("ExecuteInGameThread") end
     LoopAsync(ms, function()
-        if not queued then   -- one request in flight at a time, so nothing piles up while the game is loading
-            queued = true
+        local now = os.clock()
+        if GT._running then return false end   -- game thread is busy with our own work: never queue into that
+        if queued and now - queuedAt > 1.0 then
+            lost = lost + 1
+            if lost <= 3 then log("game-thread request lost, queueing a new one") end
+            queued = false
+        end
+        if not queued then
+            queued, queuedAt = true, now
+            local function task()   -- fresh closure per request: never hand UE4SS the same function ref twice
+                run("ExecuteInGameThread")
+                queued = false
+            end
             local ok, err
             if method ~= nil then ok, err = pcall(ExecuteInGameThread, task, method) else ok, err = pcall(ExecuteInGameThread, task) end
             if not ok then queued = false; if not warned then warned = true; log("ExecuteInGameThread failed: " .. tostring(err)) end end
         end
-        if not GT.seen.ExecuteInGameThread and not GT.warnedSilent and os.clock() - started > 15 then
+        if not GT.seen.ExecuteInGameThread and not GT.warnedSilent and now - started > 15 then
             GT.warnedSilent = true
             log("WARNING: game thread not reached after 15s - the UI will only update when a game hook fires")
         end
