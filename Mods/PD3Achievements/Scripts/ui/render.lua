@@ -47,8 +47,100 @@ end
 -- Full menu (rebuilt on open / filter change / page change / track click).
 -- Clickable: the button row (prev / next / filter / close) and every achievement card (click = track / untrack).
 local FILTER_LABEL = { all = "ALL", inprogress = "IN PROGRESS", completed = "COMPLETED", blocked = "BLOCKED" }
+-- PD3 loadout-screen layout (needs a backend with addFrame/addLine, i.e. ui/umg.lua):
+--   ACHIEVEMENTS  // COMBAT                                  12 / 220 UNLOCKED
+--   //TRACKING 1 / 3//
+--   / ALL  COMBAT  [SPECIAL ENEMIES]  ...  /        <- tab strip, selected tab solid green + underline
+--  |+-------------------+ +-------------------+     <- dark panel with a green left edge, 2 x 4 tile grid
+--  ||Name     TRACKED   | |Name               |        (outlined tiles, fixed size: nothing moves)
+--  ||description        | |description        |
+--  ||====-----  37 / 100| |...                |
+--   [F7] CLOSE        [< PREV]  PAGE 1 / 4  [NEXT >]        [FILTER: ALL]  <- orange action button
+local COLS, ROWS, TILE_H = 2, 4, 118
+local function tile(b, parent, r, showCategory)
+    local F = b.F
+    local sel = r.tracked
+    local t = b.addFrame(parent, { action = "track:" .. r.id, color = F.tile, hover = F.tileHover,
+        outline = sel and F.outlineSel or F.outline, outlineWidth = sel and 2 or 1, pad = { 14, 9, 14, 9 },
+        height = TILE_H, fill = true, slotPad = { 0, 0, 10, 10 } })
+    if not t then return end
+    local top = b.addBox(t, "row")
+    local name = b.addBox(top, "fill")
+    b.addText(name, r.name, (r.status == "locked" or r.status == "blocked") and "tileDim" or "tileTitle")
+    if r.completed then b.addText(top, "UNLOCKED", "unlocked", "right")
+    elseif sel then b.addText(top, "TRACKED", "unlocked", "right") end
+    if showCategory then b.addText(t, string.upper(r.category), "tileCat") end
+    b.addText(t, r.note or r.description or "", r.note and (r.status == "blocked" and "warn" or "tileDim") or "tileDim")
+    b.addBox(t, "fill")                                   -- pushes the progress line to the bottom of the tile
+    local bottom = b.addBox(t, "row")
+    local barCol = b.addBox(bottom, "fill")
+    if r.showBar then b.addBar(barCol, r.fraction, r.completed and "completed" or r.status) end
+    b.addText(bottom, r.text, "progress", "right")
+end
+
+local function loadoutMenu(b, root, model)
+    local F = b.F
+    -- title
+    local head = b.addBox(root, "row")
+    b.addText(head, "ACHIEVEMENTS", "hero")
+    b.addText(head, "   // " .. string.upper(model.group == "ALL" and "All achievements" or model.group), "sub")
+    b.addBox(head, "fill")
+    b.addText(head, string.format("%d / %d UNLOCKED", model.completed, model.total), "progress", "right")
+    b.addText(root, string.format("//TRACKING %d / %d - CLICK AN ACHIEVEMENT TO TRACK IT//", model.trackedCount, model.trackedMax), "tag")
+    -- tab strip
+    local strip = b.addFrame(root, { color = F.strip, pad = { 10, 0, 10, 0 }, row = true, slotPad = { 0, 14, 0, 10 } })
+    b.addText(strip, "/", "slash")
+    local tabs = b.addBox(strip, "wrap")
+    for _, g in ipairs(model.groups or {}) do
+        local on = g == model.group
+        local tab = b.addFrame(tabs, { action = "group:" .. g, color = on and F.tabSel or b.C.clear,
+            hover = on and F.tabSel or F.tabHover, pad = { 18, 7, 18, 0 } })
+        b.addText(tab, string.upper(g), on and "tabSel" or "tab")
+        b.addLine(tab, nil, 2, on and F.tabLine or b.C.clear, { 0, 6, 0, 0 })
+    end
+    b.addBox(strip, "fill")
+    b.addText(strip, "/", "slash")
+    -- panel with green left edge + tile grid
+    local panel = b.addFrame(root, { color = F.panel, row = true, height = ROWS * (TILE_H + 10) + 24 })
+    b.addLine(panel, 3, nil, F.edge)
+    local grid = b.addBox(panel, "fill")
+    b.addLine(grid, nil, 14, b.C.clear)
+    local rows = {}
+    for _, c in ipairs(model.categories) do for _, r in ipairs(c.rows) do rows[#rows + 1] = r end end
+    for y = 1, ROWS do
+        local line = b.addBox(grid, "row")
+        b.addLine(line, 14, nil, b.C.clear)
+        for x = 1, COLS do
+            local r = rows[(y - 1) * COLS + x]
+            if r then tile(b, line, r, model.group == "ALL" or (model.group == "Heists"))
+            else b.addFrame(line, { height = TILE_H, fill = true, slotPad = { 0, 0, 10, 10 } }) end   -- keeps the grid shape
+        end
+        b.addLine(line, 4, nil, b.C.clear)
+    end
+    if #rows == 0 then b.addText(grid, "   Nothing here for this filter.", "tileDim") end
+    -- bottom bar: key hint left, paging centre, orange action right
+    local bar = b.addBox(root, "row")
+    local close = b.addFrame(bar, { action = "close", row = true, color = b.C.clear, hover = F.navHover, pad = { 4, 4, 10, 4 }, valign = 2,
+        slotPad = { 0, 12, 0, 0 } })
+    local cap = b.addFrame(close, { color = F.keycap, pad = { 7, 1, 7, 1 }, valign = 2 })
+    b.addText(cap, "F7", "key")
+    b.addText(close, "  CLOSE", "keyLabel")
+    b.addBox(bar, "fill")
+    local prev = b.addFrame(bar, { action = "prev", color = F.nav, hover = F.navHover, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 12, 0, 0 } })
+    b.addText(prev, "<  PREV", "tabSel")
+    local pg = b.addFrame(bar, { width = 130, valign = 2, slotPad = { 0, 12, 0, 0 } })
+    b.addText(pg, string.format("PAGE %d / %d", model.page or 1, model.pages or 1), "progress", "center")
+    local nxt = b.addFrame(bar, { action = "next", color = F.nav, hover = F.navHover, pad = { 16, 6, 16, 6 }, valign = 2, slotPad = { 0, 12, 0, 0 } })
+    b.addText(nxt, "NEXT  >", "tabSel")
+    b.addBox(bar, "fill")
+    local flt = b.addFrame(bar, { action = "filter", color = F.orange, hover = F.orangeHover, pad = { 28, 6, 28, 6 }, width = 260, valign = 2,
+        slotPad = { 0, 12, 0, 0 } })
+    b.addText(flt, "FILTER: " .. (FILTER_LABEL[model.filter or "all"] or "ALL"), "action", "center")
+end
+
 function Render.menu(b, root, model)
     b.clear(root)
+    if b.addFrame and b.addLine and b.F then return loadoutMenu(b, root, model) end
     b.addText(root, string.format("ACHIEVEMENTS   %d / %d", model.completed, model.total), "header")
     if b.addButton then
         -- category ribbon (tabs keep their place; only the highlight moves)

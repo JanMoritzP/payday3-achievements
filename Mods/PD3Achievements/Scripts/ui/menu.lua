@@ -4,7 +4,7 @@ local VM     = require("ui.viewmodel")
 local Render = require("ui.render")
 local Tracker = require("core.tracker")
 
-local Menu = { open = false, filter = "all", group = "ALL", page = 1, PAGE = 6, backend = nil, _root = nil, _dirty = false }
+local Menu = { open = false, filter = "all", group = "ALL", page = 1, PAGE = 8, backend = nil, _root = nil, _dirty = false }
 
 local FILTERS = { "all", "inprogress", "completed", "blocked" }
 function Menu.nextFilter()

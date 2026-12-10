@@ -27,8 +27,51 @@ local C = {  -- RGBA 0..1
     cardBtn = { R = 0.03, G = 0.035, B = 0.04, A = 0.85 },
     cardHover = { R = 0.08, G = 0.17, B = 0.14, A = 0.95 },
     clear   = { R = 0, G = 0, B = 0, A = 0 },
+    -- loadout-screen look
+    hero    = { R = 1, G = 1, B = 1, A = 1 },
+    sub     = { R = 1, G = 1, B = 1, A = 1 },
+    tag     = { R = 0.25, G = 0.78, B = 0.55, A = 1 },
+    tab     = { R = 0.92, G = 0.93, B = 0.93, A = 1 },
+    tabSel  = { R = 1, G = 1, B = 1, A = 1 },
+    slash   = { R = 0.70, G = 0.72, B = 0.72, A = 1 },
+    key     = { R = 0.05, G = 0.05, B = 0.05, A = 1 },
+    keyLabel= { R = 1, G = 1, B = 1, A = 1 },
+    action  = { R = 0.10, G = 0.08, B = 0.04, A = 1 },
+    tileTitle = { R = 1, G = 1, B = 1, A = 1 },
+    tileDim = { R = 0.62, G = 0.64, B = 0.64, A = 1 },
+    tileCat = { R = 0.45, G = 0.70, B = 0.58, A = 1 },
+    progress= { R = 0.92, G = 0.93, B = 0.93, A = 1 },
+    unlocked= { R = 0.25, G = 0.80, B = 0.55, A = 1 },
+    warn    = { R = 0.85, G = 0.35, B = 0.30, A = 1 },
 }
-local SIZE = { header = 28, category = 17, title = 18, value = 15, note = 13, tracked = 13 }
+-- Frame colors (Borders), loadout screen
+local F = {
+    strip     = { R = 0.03, G = 0.035, B = 0.04, A = 0.85 },
+    tabSel    = { R = 0.16, G = 0.58, B = 0.40, A = 1 },
+    tabHover  = { R = 0.09, G = 0.26, B = 0.19, A = 1 },
+    tabLine   = { R = 0.30, G = 0.85, B = 0.60, A = 1 },
+    panel     = { R = 0.01, G = 0.012, B = 0.014, A = 0.72 },
+    edge      = { R = 0.25, G = 0.78, B = 0.55, A = 1 },
+    tile      = { R = 0.06, G = 0.07, B = 0.075, A = 0.92 },
+    tileHover = { R = 0.10, G = 0.14, B = 0.13, A = 0.96 },
+    outline   = { R = 0.42, G = 0.44, B = 0.45, A = 0.95 },
+    outlineSel= { R = 0.25, G = 0.80, B = 0.55, A = 1 },
+    keycap    = { R = 0.94, G = 0.94, B = 0.94, A = 1 },
+    orange    = { R = 0.86, G = 0.60, B = 0.16, A = 1 },
+    orangeHover = { R = 0.96, G = 0.72, B = 0.28, A = 1 },
+    nav       = { R = 0.07, G = 0.08, B = 0.085, A = 0.95 },
+    navHover  = { R = 0.10, G = 0.26, B = 0.19, A = 1 },
+}
+Umg.F = F
+local SIZE = { header = 28, category = 17, title = 18, value = 15, note = 13, tracked = 13,
+               hero = 44, sub = 24, tag = 12, tab = 16, tabSel = 16, slash = 22, key = 14, keyLabel = 16, action = 18,
+               tileTitle = 19, tileDim = 14, tileCat = 12, progress = 15, unlocked = 13, warn = 13 }
+-- Heavy title font: the loadout screen uses a bold DIN; take the first of these UFont assets that is loaded.
+local HEAVY = { "/Game/UI/Assets/Fonts/Din_Pro/DINPro-Bold_Font.DINPro-Bold_Font",
+                "/Game/UI/Assets/Fonts/Din_Pro/DINPro-CondBold_Font.DINPro-CondBold_Font",
+                "/Game/UI/Assets/Fonts/Din_Pro/DINPro-Black_Font.DINPro-Black_Font",
+                "/Game/UI/Assets/Fonts/Din_Pro/DINPro_Font.DINPro_Font" }
+local HEAVY_STYLES = { hero = true, sub = true, action = true, tabSel = true, tileTitle = true, keyLabel = true }
 local FONTS = {
     bold   = "/Game/UI/Assets/Fonts/Din_Pro/DINPro-CondMedium_Font.DINPro-CondMedium_Font",
     oswald = "/Game/UI/Assets/Fonts/TT_OswaldRegular/TT_Oswald-Regular_Font_WithSubFontFamilies.TT_Oswald-Regular_Font_WithSubFontFamilies",
@@ -38,7 +81,7 @@ local PLACE = {
     hud_toasts  = { anchor = { 1, 0 },   offset = { -40, 140 }, align = { 1, 0 }, width = 380 },
     hud_tracked = { anchor = { 1, 0.5 }, offset = { -40, 0 },   align = { 1, 0.5 }, width = 380 },
     -- fixed size + fixed spot: the menu must not move or resize between pages / tabs
-    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 900, height = 860 },
+    menu        = { anchor = { 0.5, 0.5 }, offset = { 0, 0 },   align = { 0.5, 0.5 }, width = 1080, height = 820 },
 }
 
 -- Crash breadcrumbs: while enabled, every engine step is written + flushed to ui_trace.txt BEFORE it runs,
@@ -88,8 +131,23 @@ local function text(s)
 end
 
 local fontCache = {}
+local heavyPath
 local function fontInfo(style)
-    local path = (style == "header" or style == "category" or style == "title") and FONTS.bold or FONTS.bold
+    local path = FONTS.bold
+    if HEAVY_STYLES[style] then
+        if heavyPath == nil then
+            heavyPath = false
+            for _, p in ipairs(HEAVY) do
+                local ok, f = pcall(StaticFindObject, p)
+                if ok and f then
+                    local valid = true; pcall(function() valid = f:IsValid() end)
+                    if valid then heavyPath = p; fontCache[p] = f; break end
+                end
+            end
+            print("[PD3Ach] title font: " .. (heavyPath or "none of the bold DIN fonts is loaded, using DINPro-CondMedium"))
+        end
+        if heavyPath then path = heavyPath end
+    end
     if fontCache[path] == nil then fontCache[path] = StaticFindObject(path) or false end
     if not fontCache[path] then return nil end
     return { FontObject = fontCache[path], Size = SIZE[style] or 15 }
@@ -218,7 +276,7 @@ function Umg.new()
             place(canvas, size, name)
             if name == "menu" then  -- menu gets its own background card
                 local border = new("Border", tree)
-                safe("menu bg", function() border:SetBrushColor(C.menu); border:SetPadding(margin(24, 18)) end)
+                safe("menu bg", function() border:SetBrushColor({ R = 0, G = 0, B = 0, A = 0.45 }); border:SetPadding(margin(28, 20)) end)
                 safe("menu clip", function() border:SetClipping(1) end)   -- ClipToBounds: overflow never leaves the panel
                 crumb("menu bg swap"); size:ClearChildren(); size:AddChild(border)
                 local inner = new("VerticalBox", tree)
@@ -279,10 +337,86 @@ function Umg.new()
             end
             local box = new("VerticalBox", tree)
             local slot = addTo(parent, box)
-            if kind == "fill" and parent.row then  -- takes the remaining width of a row
+            if kind == "fill" then  -- takes the remaining width of a row / height of a column
                 safe("fill", function() slot:SetSize({ SizeRule = 1, Value = 1.0 }) end)
             end
             return child(parent, { widget = box, box = box })
+        end)
+    end
+
+    -- Generic framed box: [SizeBox w/h] > [Button if action] > [outline Border] > fill Border > Vertical/HorizontalBox.
+    -- o = { color, hover, outline, outlineWidth, pad = {l,t,r,b}, width, height, row, action, fill, slotPad = {l,t,r,b},
+    --       valign = 0..3 (in a row), halign }
+    function self.addFrame(parent, o)
+        return safe("frame", function()
+            local tree = parent.tree
+            local top, size, btn, outline
+            if o.width or o.height then
+                size = new("SizeBox", tree)
+                safe("frame size", function()
+                    if o.width then size:SetWidthOverride(o.width) end
+                    if o.height then size:SetHeightOverride(o.height) end
+                end)
+                top = size
+            end
+            local holder = size
+            if o.action and parent.buttons then
+                btn = new("Button", tree)
+                safe("button color", function() btn:SetBackgroundColor(C.clear) end)
+                if holder then crumb("size:AddChild(btn)"); holder:AddChild(btn) end
+                top = top or btn
+                holder = btn
+            end
+            if o.outline then
+                outline = new("Border", tree)
+                local w = o.outlineWidth or 1
+                safe("outline", function() outline:SetBrushColor(o.outline); outline:SetPadding(margin(w, w)) end)
+                if holder then
+                    crumb("holder:AddChild(outline)")
+                    local sl = holder:AddChild(outline)
+                    if btn and holder == btn then safe("btn slot", function() sl:SetHorizontalAlignment(0); sl:SetVerticalAlignment(0); sl:SetPadding(margin(0, 0)) end) end
+                end
+                top = top or outline
+                holder = outline
+            end
+            local fill = new("Border", tree)
+            local pad = o.pad or { 0, 0, 0, 0 }
+            safe("fill style", function() fill:SetBrushColor(o.color or C.clear); fill:SetPadding(margin(pad[1], pad[2], pad[3], pad[4])) end)
+            if holder then
+                crumb("holder:AddChild(fill)")
+                local sl = holder:AddChild(fill)
+                if btn and holder == btn then safe("btn slot", function() sl:SetHorizontalAlignment(0); sl:SetVerticalAlignment(0); sl:SetPadding(margin(0, 0)) end) end
+            end
+            top = top or fill
+            local content = new(o.row and "HorizontalBox" or "VerticalBox", tree)
+            crumb("fill:AddChild(content)"); fill:AddChild(content)
+            local slot = addTo(parent, top)
+            if o.fill then safe("frame fill", function() slot:SetSize({ SizeRule = 1, Value = 1.0 }) end) end
+            if o.slotPad then local p = o.slotPad; safe("frame pad", function() slot:SetPadding(margin(p[1], p[2], p[3], p[4])) end) end
+            if parent.row and o.valign then safe("frame valign", function() slot:SetVerticalAlignment(o.valign) end) end
+            if not parent.row and o.halign then safe("frame halign", function() slot:SetHorizontalAlignment(o.halign) end) end
+            if btn then
+                parent.buttons[#parent.buttons + 1] = { w = btn, frame = fill, action = o.action, down = false,
+                    color = o.color or C.clear, hover = o.hover or o.color or C.clear }
+            end
+            return child(parent, { widget = top, box = content, row = o.row })
+        end)
+    end
+
+    -- Solid line / bar: w or h in px (the other dimension stretches).
+    function self.addLine(parent, w, h, color, slotPad)
+        return safe("line", function()
+            local size = new("SizeBox", parent.tree)
+            safe("line size", function()
+                if w then size:SetWidthOverride(w) end
+                if h then size:SetHeightOverride(h) end
+            end)
+            local b = new("Border", parent.tree)
+            safe("line color", function() b:SetBrushColor(color) end)
+            size:AddChild(b)
+            local slot = addTo(parent, size)
+            if slotPad then safe("line pad", function() slot:SetPadding(margin(slotPad[1], slotPad[2], slotPad[3], slotPad[4])) end) end
+            return child(parent, { widget = size, box = parent.box })
         end)
     end
 
@@ -333,6 +467,7 @@ function Umg.new()
             safe("color", function() tb:SetColorAndOpacity({ SpecifiedColor = C[style] or C.value, ColorUseRule = 0 }) end)
             if not parent.row then safe("wrap", function() tb:SetAutoWrapText(true) end) end
             if align == "right" then safe("justify", function() tb:SetJustification(2) end) end
+            if align == "center" then safe("justify", function() tb:SetJustification(1) end) end
             local slot = addTo(parent, tb)
             if style == "category" then safe("cat gap", function() slot:SetPadding(margin(0, 8, 0, 4)) end) end
             if parent.row and align == "right" then safe("right gap", function() slot:SetPadding(margin(12, 0, 0, 0)) end) end
@@ -407,6 +542,7 @@ function Umg.new()
         end
     end
     self.traceBegin, self.traceEnd = Umg.traceBegin, Umg.traceEnd
+    self.F, self.C = F, C
     return self
 end
 
