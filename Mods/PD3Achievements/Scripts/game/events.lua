@@ -1,0 +1,132 @@
+-- THE event reference: every event this mod emits, what it means and what its payload carries.
+-- Single source of truth for the DEBUG tab (what is still missing), the generated wiki (wiki/events.md) and other
+-- mods (api.events() in an extension). When a hook in game/hookdefs.lua changes its payload, change it here too:
+-- tests/hooks_test.lua checks that every hookdef event is documented here.
+--
+-- status:  "verified"   fired in-game and the payload was checked
+--          "partial"    fires in-game, some fields are still guesses (see the field's `verified = false`)
+--          "unverified" written from the game's function names, never seen firing
+--          "nohook"     no game function known yet (achievements listening to it cannot progress)
+-- The game functions behind each event are in game/hookdefs.lua (the wiki lists them next to the event).
+-- Field types: bool, number, int, string, id (one of a fixed list of strings, see `values`).
+local E = {}
+
+E.list = {
+    -- ===== combat =====
+    { name = "enemy.killed", group = "Combat", status = "partial",
+      summary = "The local player killed an enemy (guards, cops, specials; not civilians).",
+      when = "Once per enemy, when it dies and the local player dealt the last damage within 10 s.",
+      hint = "Kill enemies: guards, cops, specials, headshots, explosives, an Overkill weapon.",
+      fields = {
+          { "headshot",    "bool",   "Last hit was on the head bone." },
+          { "enemyType",   "id",     "Enemy class group: guard, cop, swat, heavy, shield, sniper, cloaker, taser, nader, techie, dozer, ...", verified = false },
+          { "explosive",   "bool",   "Killed by radial (explosion) damage." },
+          { "weapon",      "id",     "Weapon id from achievements/weapons.lua (WEAPONS), nil if the class is unmapped.", verified = false },
+          { "weaponClass", "string", "Raw weapon class name of the equipped weapon (debug / mapping)." },
+          { "overkill",    "bool",   "Weapon is an Overkill weapon (class path contains 'overkill').", verified = false },
+      } },
+    { name = "kill.streak", group = "Combat", status = "partial", derived = "enemy.killed",
+      summary = "Kills in a row without the local player getting downed.",
+      when = "After every enemy.killed (computed by game/derived.lua, no own hook).",
+      fields = { { "streak", "int", "Current streak length." } } },
+    { name = "damage.dealt", group = "Combat", status = "verified",
+      summary = "The local player hit a character (any character: enemies, civilians, ...). Also used to attribute kills.",
+      when = "Every hit (point damage = bullets / melee, radial = explosions).",
+      fields = {
+          { "victim",   "string", "Full object name of the character hit (unique per character in a mission)." },
+          { "damage",   "number", "Damage of this hit." },
+          { "headshot", "bool",   "Hit on the head bone (point damage only)." },
+          { "radial",   "bool",   "Radial (explosion) damage." },
+      } },
+    { name = "player.fired", group = "Combat", status = "verified", internal = true,
+      summary = "Bookkeeping: the local player fired a projectile. No payload is emitted.",
+      when = "Every shot.", fields = {} },
+    { name = "throwable.affected", group = "Combat", status = "nohook",
+      summary = "A non-lethal throwable (flashbang, smoke) affected enemies.",
+      when = "Once per throw.", hint = "Throw flashbangs / smoke at enemies with F10 recording on.",
+      fields = { { "throwable", "id", "Throwable id: flashbang, smoke_grenade, ..." },
+                 { "count", "int", "Number of enemies affected." } } },
+    { name = "player.downed", group = "Combat", status = "verified",
+      summary = "A player was downed (UNVERIFIED: currently any player, not only the local one).",
+      when = "Once per down.", hint = "Get downed once.",
+      fields = {} },
+    { name = "player.revived", group = "Combat", status = "partial",
+      summary = "A revive finished (shown on the local HUD; who revived whom is not read yet).",
+      when = "Once per revive.", hint = "Revive a teammate.",
+      fields = {} },
+
+    -- ===== heist =====
+    { name = "heist.loud", group = "Heist", status = "verified",
+      summary = "The heist went loud (alarm).", when = "Once per mission.", hint = "Trigger the alarm.", fields = {} },
+    { name = "heist.completed", group = "Heist", status = "partial",
+      summary = "A mission ended successfully.",
+      when = "Once, on the end-of-mission result.", hint = "Finish heists: stealth and loud, every difficulty.",
+      fields = {
+          { "heist",          "id",     "Heist id from achievements/heists.lua (HEISTS), or the lower-cased map folder if unknown." },
+          { "difficulty",     "id",     "normal | hard | veryhard | overkill (index order UNVERIFIED).", verified = false },
+          { "stealth",        "bool",   "heist.loud never fired during the mission." },
+          { "solo",           "bool",   "Only one player in the game." },
+          { "downs",          "int",    "Downs during the mission." },
+          { "duration",       "number", "Mission time in seconds." },
+          { "bags",           "int",    "Bags secured during the mission (bag.secured count)." },
+          { "civiliansAlive", "bool",   "No civilian died (only when the result struct exposes it).", verified = false },
+      } },
+    { name = "loot.secured", group = "Heist", status = "partial",
+      summary = "A loot bag was secured; carries its value and type.",
+      when = "Once per secured bag.", hint = "Secure loot bags of every type.",
+      fields = {
+          { "value", "number", "Displayed bag value in $ (UNVERIFIED: 0 when unreadable).", verified = false },
+          { "bag",   "string", "Bag type name (last path segment of the bag type object).", verified = false },
+          { "heist", "id",     "Heist the bag was secured in." },
+      } },
+    { name = "bag.secured", group = "Heist", status = "verified",
+      summary = "A bag was secured (any player). Counts bags per mission.", when = "Once per bag.",
+      hint = "Secure a loot bag.", fields = {} },
+    { name = "interaction.completed", group = "Heist", status = "unverified",
+      summary = "The local player finished an interaction (drill fix, hack, pager, lockpick, safe, hostage trade, ...).",
+      when = "Once per finished interaction.",
+      hint = "Fix a drill, hack a PC, lockpick a door, answer a pager, open a safe, trade a hostage.",
+      fields = {
+          { "kind",  "id",     "drill | hack | pager | lockpick | safe | trade | tie | other (from the object class, see H.INTERACTIONS)." },
+          { "class", "string", "Class of the interacted object." },
+          { "heist", "id",     "Heist it happened in." },
+      } },
+    { name = "door.shot", group = "Heist", status = "unverified",
+      summary = "A door was damaged by gunfire / explosives (UNVERIFIED: by anyone).",
+      when = "Once per door per mission.", hint = "Shoot a locked door open.",
+      fields = { { "door", "string", "Door class." }, { "heist", "id", "Heist it happened in." } } },
+
+    -- ===== mod (always available, no game hook) =====
+    { name = "achievement.completed", group = "Mod", status = "verified", mod = true,
+      summary = "An achievement was completed.", when = "Once per achievement.",
+      fields = { { "id", "string", "Achievement id (namespaced for extensions: mymod/id)." } } },
+    { name = "achievement.unlocked", group = "Mod", status = "verified", mod = true,
+      summary = "An achievement's requirements are now met (it starts counting).", when = "Once per achievement.",
+      fields = { { "id", "string", "Achievement id." } } },
+    { name = "achievement.progress", group = "Mod", status = "verified", mod = true,
+      summary = "An achievement's progress changed.", when = "Every change.",
+      fields = { { "id", "string", "Achievement id." }, { "value", "number", "New value." },
+                 { "goal", "number", "Goal." }, { "old", "number", "Previous value." } } },
+    { name = "tracker.changed", group = "Mod", status = "verified", mod = true,
+      summary = "The set of tracked achievements changed.", when = "On every track / untrack.", fields = {} },
+    { name = "extension.loaded", group = "Mod", status = "verified", mod = true,
+      summary = "An extension mod was loaded.", when = "Once per extension.",
+      fields = { { "modid", "string", "The extension's modid." } } },
+}
+
+E.byName = {}
+for _, e in ipairs(E.list) do E.byName[e.name] = e end
+function E.get(name) return E.byName[name] end
+
+-- Plain copy for other mods (api.events()): { name = { summary, when, status, fields = { {name,type,desc}, ... } } }
+function E.export()
+    local out = {}
+    for _, e in ipairs(E.list) do
+        local f = {}
+        for _, x in ipairs(e.fields) do f[#f + 1] = { name = x[1], type = x[2], desc = x[3], verified = x.verified ~= false } end
+        out[e.name] = { group = e.group, status = e.status, summary = e.summary, when = e.when, fields = f, internal = e.internal }
+    end
+    return out
+end
+
+return E

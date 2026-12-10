@@ -1,22 +1,49 @@
 -- Persists progress + tracked ids as a Lua table file next to the mod.
 local Storage = {}
 
-local function ser(v, indent)
-    local t = type(v)
-    if t == "number" or t == "boolean" then return tostring(v) end
-    if t == "string" then return string.format("%q", v) end
-    if t == "table" then
-        local parts = {}
-        for k, val in pairs(v) do
-            local key = type(k) == "string" and ("[" .. string.format("%q", k) .. "]") or ("[" .. k .. "]")
-            parts[#parts + 1] = key .. "=" .. ser(val)
-        end
-        return "{" .. table.concat(parts, ",") .. "}"
+local KEYWORDS = {}
+for w in ("and break do else elseif end false for function goto if in local nil not or repeat return then true until while"):gmatch("%a+") do KEYWORDS[w] = true end
+local function key(k)
+    if type(k) == "string" then
+        return (k:match("^[%a_][%w_]*$") and not KEYWORDS[k]) and k or ("[" .. string.format("%q", k) .. "]")
     end
-    return "nil"
+    return "[" .. tostring(k) .. "]"
 end
 
-function Storage.encode(state) return "return " .. ser(state) end
+-- pretty: sorted keys, one entry per line for the first levels (stable, diffable files); otherwise one compact line.
+local function ser(v, pretty, depth)
+    local t = type(v)
+    if t == "number" then
+        if v == math.floor(v) and v > -1e15 and v < 1e15 then return string.format("%d", v) end
+        return string.format("%.17g", v)
+    end
+    if t == "boolean" then return tostring(v) end
+    if t == "string" then return string.format("%q", v) end
+    if t ~= "table" then return "nil" end
+    depth = depth or 0
+    local n, isList = #v, true
+    for k in pairs(v) do if type(k) ~= "number" or k < 1 or k > n or k % 1 ~= 0 then isList = false; break end end
+    local parts = {}
+    if isList then
+        for i = 1, n do parts[i] = ser(v[i], pretty, depth + 1) end
+    else
+        local keys = {}
+        for k in pairs(v) do keys[#keys + 1] = k end
+        if pretty then table.sort(keys, function(a, b)
+            if type(a) == type(b) then return a < b end
+            return type(a) == "number"
+        end) end
+        for _, k in ipairs(keys) do parts[#parts + 1] = key(k) .. (pretty and " = " or "=") .. ser(v[k], pretty, depth + 1) end
+    end
+    if #parts == 0 then return "{}" end
+    if pretty and depth < 4 then
+        local ind, ind2 = string.rep("  ", depth), string.rep("  ", depth + 1)
+        return "{\n" .. ind2 .. table.concat(parts, ",\n" .. ind2) .. ",\n" .. ind .. "}"
+    end
+    return "{" .. table.concat(parts, pretty and ", " or ",") .. "}"
+end
+
+function Storage.encode(state, pretty) return "return " .. ser(state, pretty) end
 
 function Storage.decode(text)
     local fn = load(text, "save", "t", {})  -- empty env: data only

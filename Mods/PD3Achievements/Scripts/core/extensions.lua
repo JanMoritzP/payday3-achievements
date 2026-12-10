@@ -14,6 +14,8 @@ local Tracker  = require("core.tracker")
 local Mailbox  = require("core.mailbox")
 
 local Extensions = { API_VERSION = 1, loaded = {}, failed = {}, _log = print }
+-- Game side, set by main.lua (core stays engine-free): { events = fn() -> reference, hook = fn(def) }.
+Extensions.game = nil
 
 local RESERVED = { "achievement.", "tracker." }
 
@@ -35,6 +37,19 @@ local function makeApi(modid)
         if Registry.get(full) then return Progress.get(full) end
     end
     function api.log(m) log(modid .. ": " .. tostring(m)) end
+    -- The event reference (game/events.lua): { ["enemy.killed"] = { summary, when, status, fields = {...} }, ... }
+    function api.events() return Extensions.game and Extensions.game.events() or {} end
+    -- Hook a game function through the core's resolver (retries while heist classes load, records signature +
+    -- arguments into collected.lua / the wiki). def = { event = "<modid>.x", candidates = { { path = "/Script/...",
+    -- when = "post", extract = function(self, ...) return payload_or_nil end } } }. The event must be "<modid>.*".
+    function api.hook(def)
+        assert(type(def) == "table" and type(def.event) == "string" and def.event:sub(1, #modid + 1) == modid .. ".",
+            "extension '" .. modid .. "' may only hook events named '" .. modid .. ".*'")
+        assert(type(def.candidates) == "table", "hook needs candidates = { { path = ..., extract = ... } }")
+        if not Extensions.game then return false end
+        Extensions.game.hook(def)
+        return true
+    end
     return api
 end
 

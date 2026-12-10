@@ -87,5 +87,17 @@ store["PD3Ach.mb.mb.m3"] = Mailbox.encode_for_tests("enemy.killed", {}); store["
 local killed = 0; E.on("enemy.killed", function() killed = killed + 1 end)
 X.pollMailbox(function(k) return store[k] end)
 check(killed == 0, "mailbox cannot inject core events")
+-- story-mission style extension: event reference + hooks through the core resolver
+local hooked = {}
+X.game = { events = function() return { ["enemy.killed"] = { fields = {} } } end, hook = function(def) hooked[#hooked + 1] = def end }
+local refSeen, badHook
+ok, err = X.register{ modid = "story", setup = function(api)
+    refSeen = api.events()["enemy.killed"] ~= nil
+    api.hook{ event = "story.vault_opened", candidates = { { path = "/Script/Starbreeze.SBZVault:Multicast_Open", extract = function() return {} end } } }
+    badHook = pcall(api.hook, { event = "enemy.killed", candidates = {} })
+end }
+check(ok and refSeen and #hooked == 1 and hooked[1].event == "story.vault_opened", "api.events / api.hook: " .. tostring(err))
+check(not badHook, "extension cannot hook core event names")
+X.game = nil
 print(fails == 0 and "extension tests passed" or (fails .. " extension failures"))
 return fails == 0

@@ -2,9 +2,8 @@
 -- Hooks the game's NETWORK EVENTS and notifications in /Script/Starbreeze: functions named Multicast_*, Client_*,
 -- OnRep_* and BP_On*. Those are, by design, "something happened" calls on the game thread (no animation graph /
 -- worker-thread functions, which were the suspected cause of an earlier crash when tracing everything).
--- Every function that fires is counted with the arguments of its first calls; the result is merged into
--- collected.lua (DEBUG tab -> Catalogue, rarest first) when recording stops, and written to catalog.txt every
--- few seconds while it runs (survives a crash).
+-- Every call goes into collected.lua (game/collect.lua: signature, arguments, heists, mission timeline), shown in
+-- DEBUG -> Catalogue (rarest first) and the wiki; catalog.txt is rewritten every few seconds while it runs.
 local Discover = require("game.discover")
 local Collect  = require("game.collect")
 
@@ -42,50 +41,28 @@ function Catalog.paths(ue)
     return list
 end
 
--- Merge what the running/finished recording saw into collected.lua.
-local function merge()
-    for _, path in ipairs(Discover._order or {}) do
-        local c = Discover._counts[path]
-        if c and not c.merged then
-            Collect.catalog(path, c.n, c.samples[1])
-            c.merged = c.n
-        elseif c and c.n > c.merged then
-            Collect.catalog(path, c.n - c.merged, nil)
-            c.merged = c.n
-        end
-    end
-end
-
 function Catalog.toggle(ue, outPath, hookedPath)
     if not Catalog.running then
         local list = Catalog.paths(ue)
+        Discover.sink, Discover.source = Collect, "catalog"
         Catalog.hooked = Discover.startTrace(ue, {}, list, outPath, hookedPath)
         Catalog.running = true
         ue.log("catalogue recording ON: " .. Catalog.hooked .. " functions hooked (F10 again to stop)")
     else
         Catalog.running = false
         Discover.stopTrace(ue, outPath)
-        merge()
+        Discover.source = "trace"
         Collect.save()
         ue.log("catalogue recording OFF: " .. #(Discover._order or {}) .. " different functions fired")
     end
     return Catalog.running
 end
 
--- Live view for the DEBUG page: saved catalogue + what the current recording saw.
+-- For the DEBUG page: every function the catalogue recorded (saved + current run), rarest first.
 function Catalog.entries()
-    local out, byPath = {}, {}
-    for path, e in pairs(Collect.data.catalog or {}) do
-        byPath[path] = { path = path, n = e.n, sample = e.sample }
-        out[#out + 1] = byPath[path]
-    end
-    if Catalog.running then
-        for _, path in ipairs(Discover._order or {}) do
-            local c = Discover._counts[path]
-            local e = byPath[path]
-            if not e then e = { path = path, n = 0, sample = c.samples[1] }; byPath[path] = e; out[#out + 1] = e end
-            e.n = e.n + (c.n - (c.merged or 0))
-        end
+    local out = {}
+    for path, f in pairs(Collect.data.functions or {}) do
+        if f.src and f.src.catalog then out[#out + 1] = { path = path, n = f.n, sample = Collect.sampleText(f.samples[1]), f = f } end
     end
     table.sort(out, function(a, b) if a.n ~= b.n then return a.n < b.n end return a.path < b.path end)
     return out

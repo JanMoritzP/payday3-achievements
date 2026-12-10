@@ -27,6 +27,11 @@ Core.init{
 -- Extensions from other mods: scan now and a few more times (other mods may load after us).
 local modsDir, ownName = modDir:gsub("[^/\\]+[/\\]$", ""), modDir:match("([^/\\]+)[/\\]$")
 local scans = 0
+-- Extensions (other mods) get the event reference and the same hook resolver (api.events(), api.hook(def)).
+Core.Extensions.game = {
+    events = require("game.events").export,
+    hook = function(def) HookDefs.defs[#HookDefs.defs + 1] = def; Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000) end,
+}
 local function scan() Core.Extensions.scan(modDir, modsDir, ownName) end
 scan()
 LoopAsync(10000, function() scans = scans + 1; scan(); return scans >= 6 end)
@@ -58,7 +63,10 @@ local okPre = pcall(RegisterLoadMapPreHook, function() dropUi("level loading") e
 local okPost = pcall(RegisterLoadMapPostHook, function() GT.resume(2.0) end)
 if not (okPre and okPost) then print("[PD3Ach] LoadMap hooks unavailable: relying on widget validity checks only") end
 HookLog.init(HookDefs.defs, modDir .. "hooks_seen.lua")
-Collect.init(modDir .. "collected.lua")   -- live game data for the DEBUG tab; send this file for the next round of work
+-- Live game knowledge for the DEBUG tab and the wiki (game/collect.lua); send collected.lua for the next round of work.
+Collect.signature, Collect.context = UE.signature, HookDefs.context
+Collect.init(modDir .. "collected.lua")
+Discover.sink = Collect   -- F3 traces and the F10 catalogue feed the same file
 Toast.start()
 GT.every(function() Hud.update() end)
 GT.every(function() Menu.update() end)   -- separate: a HUD error must never stop the menu

@@ -1,6 +1,6 @@
 -- DEBUG tab: what game data is collected, what is still missing and what to do in-game to collect it.
--- Built from the achievements themselves (which events + payload fields they need), the hook table, and the live
--- collection in game/collect.lua (saved as collected.lua: that file is what to send for the next round of work).
+-- Built from the achievements themselves (which events they need), the event reference (game/events.lua: which
+-- fields each event carries), the hook table, and the live collection in game/collect.lua (saved as collected.lua: that file is what to send for the next round of work).
 -- Rows use the same shape as ui/viewmodel.lua rows, plus label/labelStyle (tile corner) and action (no tracking).
 local Registry = require("core.registry")
 local HookDefs = require("game.hookdefs")
@@ -13,24 +13,7 @@ local Weapons  = require("achievements.weapons")
 
 local DM = {}
 
--- What each event must deliver, and what to do in-game to make it fire.
-DM.EVENTS = {
-    ["enemy.killed"]          = { hint = "Kill enemies: guards, cops, specials, headshots, Overkill weapon",
-                                  fields = { "headshot", "enemyType", "weapon", "overkill", "explosive" } },
-    ["heist.completed"]       = { hint = "Finish a heist (try stealth and loud, different difficulties)",
-                                  fields = { "heist", "difficulty", "stealth", "downs", "duration", "bags", "civiliansAlive" } },
-    ["loot.secured"]          = { hint = "Secure loot bags of every type",       fields = { "value", "bag", "heist" } },
-    ["bag.secured"]           = { hint = "Secure a loot bag",                    fields = {} },
-    ["player.downed"]         = { hint = "Get downed once",                      fields = {} },
-    ["player.revived"]        = { hint = "Revive a teammate",                    fields = {} },
-    ["interaction.completed"] = { hint = "Fix a drill, hack a PC, lockpick a door, answer a pager, open a safe, trade a hostage",
-                                  fields = { "kind", "class", "heist" } },
-    ["door.shot"]             = { hint = "Shoot a locked door open",             fields = { "door" } },
-    ["throwable.affected"]    = { hint = "Flash / smoke enemies. NO HOOK YET: record with F10 while throwing",
-                                  fields = { "throwable", "count" } },
-}
-local DERIVED = { ["kill.streak"] = "enemy.killed" }   -- computed by the mod, needs no own hook
-
+local Events   = require("game.events")   -- the event reference: fields, hints, status
 local L = { done = { "COLLECTED", "unlocked" }, hooked = { "HOOKED", "tileCat" }, waiting = { "WAITING", "tileCat" },
             missing = { "MISSING", "warn" }, info = { "", "tileCat" } }
 
@@ -73,16 +56,18 @@ local function sections()
     table.sort(names)
     local evDone = 0
     for _, e in ipairs(names) do
-        local info = DM.EVENTS[e] or {}
-        local src = DERIVED[e]
+        local info = Events.get(e) or {}
+        local src = info.derived
         local fired = firedPath(src or e)
+        if info.mod then fired = nil end
         local def = defsByEvent[src or e]
         local state, desc
         if fired then
             state = "done"
-            local a = Collect.data.args[fired]
-            desc = a and a.samples[1] and clip(short(fired) .. ": " .. a.samples[1], 140) or short(fired)
+            local f = Collect.fn(fired)
+            desc = f and f.samples[1] and clip(short(fired) .. ": " .. Collect.sampleText(f.samples[1]), 140) or short(fired)
         elseif hookedByEvent[src or e] then state, desc = "hooked", "Hooked, not fired yet. " .. (info.hint or "")
+        elseif info.status == "nohook" or not def or #def.candidates == 0 then state, desc = "missing", "No game function known yet. " .. (info.hint or "")
         elseif def and #def.candidates > 0 then state, desc = "waiting", "Hook not installed yet (heist classes load in a heist). " .. (info.hint or "")
         else state, desc = "missing", "No game function known yet. " .. (info.hint or "") end
         if state == "done" then evDone = evDone + 1 end
@@ -94,24 +79,27 @@ local function sections()
     -- Fields
     local fl, fDone, fTotal = {}, 0, 0
     for _, e in ipairs(names) do
-        local info = DM.EVENTS[DERIVED[e] and "x" or e] or {}
-        for _, f in ipairs(info.fields or {}) do
+        local info = Events.get(e) or {}
+        for _, fd in ipairs(info.derived and {} or info.fields or {}) do
+            local f = fd[1]
             fTotal = fTotal + 1
-            local got = (Collect.data.fields[e] or {})[f]
+            local got = ((Collect.data.events[e] or {}).fields or {})[f]
             if got then fDone = fDone + 1 end
             fl[#fl + 1] = row("Fields", "f:" .. e .. "." .. f, e .. " . " .. f,
-                got and ("e.g. " .. clip(got.sample, 120)) or info.hint, got and (got.n .. " times") or "", got and "done" or "missing")
+                got and ("values: " .. clip(table.concat(got.values, ", "), 120)) or (fd[3] .. " " .. (info.hint or "")),
+                got and (got.n .. " times") or "", got and "done" or "missing")
         end
     end
     S[#S + 1] = { title = "Fields", rows = fl, done = fDone, total = fTotal, what = "Details each event must carry" }
 
     -- Function arguments (every hooked function that fired)
     local ar, paths = {}, {}
-    for p in pairs(Collect.data.args) do paths[#paths + 1] = p end
+    for p, f in pairs(Collect.data.functions) do if f.src and f.src.hook then paths[#paths + 1] = p end end
     table.sort(paths)
     for _, p in ipairs(paths) do
-        local a = Collect.data.args[p]
-        ar[#ar + 1] = row("Arguments", "a:" .. p, short(p), clip(a.samples[1], 150), a.n .. " calls", "done")
+        local f = Collect.fn(p)
+        ar[#ar + 1] = row("Arguments", "a:" .. p, short(p), clip(Collect.signatureText(p, f) .. "  " .. Collect.sampleText(f.samples[1]), 150),
+            f.n .. " calls", "done")
     end
     local hooked = 0
     for _ in ipairs(Hooks.registered) do hooked = hooked + 1 end

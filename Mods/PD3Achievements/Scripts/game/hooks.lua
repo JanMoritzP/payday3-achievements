@@ -13,11 +13,11 @@ local function wrap(ue, def, cand)
         local args, n = { ue.unwrap(self) }, select("#", ...)
         local raw = { ... }
         for i = 1, n do args[i + 1] = ue.unwrap(raw[i]) end
-        pcall(Collect.args, cand.path, table.unpack(args, 1, n + 1))   -- debug page: arguments of the first calls
+        pcall(Collect.call, cand.path, "hook", args, n + 1)   -- wiki / DEBUG tab: signature, arguments, where it fired
         local ok, payload = pcall(cand.extract or function() return {} end, table.unpack(args, 1, n + 1))
         if not ok then ue.log("extract error for " .. def.event .. ": " .. tostring(payload)); return end
         if payload then
-            pcall(Collect.fields, def.event, payload)
+            pcall(Collect.event, def.event, payload)
             Events.emit(def.event, payload)
         end
     end
@@ -64,7 +64,8 @@ end
 -- Install now, then retry every `interval` ms for up to `timeout` ms (classes load per level).
 function Hooks.install(defs, ue, loopAsync, interval, timeout)
     Hooks.tryInstall(defs, ue)
-    if loopAsync and #Hooks.pending > 0 then
+    if loopAsync and #Hooks.pending > 0 and not Hooks._looping then
+        Hooks._looping = true
         local elapsed, ticks = 0, 0
         loopAsync(interval or 5000, function()
             elapsed, ticks = elapsed + (interval or 5000), ticks + 1
@@ -74,7 +75,9 @@ function Hooks.install(defs, ue, loopAsync, interval, timeout)
                 ue.log(string.format("hook retry #%d: %d still pending, e.g. %s: %s", ticks, #Hooks.pending,
                     Hooks.pending[1].path, Hooks.pending[1].err))
             end
-            return #Hooks.pending == 0 or elapsed >= (timeout or 600000)  -- true stops the loop
+            local stop = #Hooks.pending == 0 or elapsed >= (timeout or 600000)
+            if stop then Hooks._looping = false end
+            return stop  -- true stops the loop
         end)
     end
     for _, l in ipairs(Hooks.report(defs)) do ue.log(l) end
@@ -92,6 +95,6 @@ end
 -- Debug helper: simulate game events from hotkeys / console.
 function Hooks.simulate(name, payload) Events.emit(name, payload) end
 
-function Hooks.reset() Hooks.registered, Hooks.pending, Hooks._installed = {}, {}, {} end
+function Hooks.reset() Hooks.registered, Hooks.pending, Hooks._installed, Hooks._looping = {}, {}, {}, false end
 
 return Hooks

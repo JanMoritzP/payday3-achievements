@@ -45,4 +45,38 @@ end
 
 function UE.now() return os.clock() end
 
+-- Parameter list of a UFunction via reflection: { {name, type, ret?, out?}, ... } or nil. UNVERIFIED in-game
+-- (UE4SS UStruct:ForEachProperty); every step is pcall'd, a failure only means "signature unknown".
+local CPF_OutParm, CPF_ReturnParm = 0x100, 0x400
+local function fname(o) local ok, n = pcall(function() return o:GetFName():ToString() end); return ok and n or nil end
+function UE.signature(path)
+    local ok, fn = pcall(StaticFindObject, path)
+    if not ok or not fn then return nil end
+    local okV, valid = pcall(function() return fn:IsValid() end)
+    if not (okV and valid) then return nil end
+    local params = {}
+    local okE = pcall(function()
+        fn:ForEachProperty(function(prop)
+            local p = { name = fname(prop) or "?" }
+            local okC, cls = pcall(function() return prop:GetClass():GetFName():ToString() end)
+            p.type = okC and tostring(cls):gsub("Property$", "") or "?"
+            local inner
+            if p.type == "Object" or p.type == "WeakObject" or p.type == "SoftObject" or p.type == "Class" then
+                local okI, c = pcall(function() return prop:GetPropertyClass() end); inner = okI and c and fname(c)
+            elseif p.type == "Struct" then
+                local okI, st = pcall(function() return prop:GetStruct() end); inner = okI and st and fname(st)
+            elseif p.type == "Enum" or p.type == "Byte" then
+                local okI, en = pcall(function() return prop:GetEnum() end); inner = okI and en and fname(en)
+            end
+            if inner then p.type = p.type .. "<" .. inner .. ">" end
+            local okR, r = pcall(function() return prop:HasAnyPropertyFlags(CPF_ReturnParm) end)
+            if okR and r then p.ret = true end
+            local okO, o = pcall(function() return prop:HasAnyPropertyFlags(CPF_OutParm) end)
+            if okO and o and not p.ret then p.out = true end
+            params[#params + 1] = p
+        end)
+    end)
+    return okE and params or nil
+end
+
 return UE

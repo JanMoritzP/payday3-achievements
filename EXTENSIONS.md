@@ -41,6 +41,25 @@ Event names must start with your modid, payload values are numbers/booleans/stri
 (`SetSharedVariable`), whose exact behaviour in your UE4SS build still needs an in-game check; (A) does not depend on it.
 
 ## API available in `setup(api)`
-`api.define(def)`, `api.emit(name, payload)`, `api.on(event, fn)`, `api.status(id)`, `api.progress(id)`, `api.log(msg)`.
-Events you can listen to: `achievement.completed/unlocked/progress`, `tracker.changed`, `extension.loaded`, plus game events.
+`api.define(def)`, `api.emit(name, payload)`, `api.on(event, fn)`, `api.status(id)`, `api.progress(id)`, `api.log(msg)`,
+`api.events()`, `api.hook(def)`.
+
+**Which events exist and what they carry:** [wiki/events.md](wiki/events.md) (generated from `game/events.lua`), or
+`api.events()` at runtime: `{ ["enemy.killed"] = { summary, when, status, fields = { {name, type, desc, verified}, ... } }, ... }`.
+Which game functions fire where (signatures, argument samples, per-heist timelines): [wiki/](wiki/README.md).
+
+**Hooking game functions yourself (e.g. story missions):** use `api.hook` instead of `RegisterHook`. It goes through
+the same resolver as the core hooks: retried while heist classes load, and every call is recorded into
+`collected.lua`, so your triggers show up in the wiki (signature, arguments, which heist, when in the mission).
+```lua
+setup = function(api)
+  api.hook{ event = "story.vault_opened", candidates = {
+    { path = "/Script/Starbreeze.SomeClass:Multicast_SomethingHappened", when = "post",
+      extract = function(self, ...) return { door = "vault" } end },   -- return nil to drop the call
+  } }
+  api.on("story.vault_opened", function(p) api.log("vault opened") end)
+  api.on("heist.completed", function(p) if p.heist == "cook_off" then --[[ next story step ]] end end)
+end
+```
+The event must be named `<modid>.*`. Extract functions receive the unwrapped arguments (`self` first).
 Everything here is covered by `tests/ext_test.lua`, with a fake engine; the in-game parts (directory scan via `io.popen`, shared variables) are not yet tested in Payday 3.

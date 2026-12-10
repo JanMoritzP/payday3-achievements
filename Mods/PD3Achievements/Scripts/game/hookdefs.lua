@@ -77,6 +77,26 @@ local function currentHeist()
         end
     end
 end
+-- For game/collect.lua (wiki, mission timelines): heist id + map folder, looked up fresh (not cached), so leaving a
+-- heist without a result (quit, restart) is noticed too. nil outside a heist map.
+function H.context()
+    for _, cls in ipairs({ "SBZMissionState", "GameStateBase" }) do
+        local ok, gs = pcall(FindFirstOf, cls)
+        if ok and gs then
+            local okV, valid = pcall(function() return gs:IsValid() end)
+            if okV and valid then
+                local full = fullName(gs)
+                local map = tostring(full or ""):match("/Maps/([^/%.]+)")
+                if map then
+                    local id = Heists.heistForMap(map)
+                    if id then Ctx.heist = id end
+                    return id or ("map:" .. map), map
+                end
+            end
+        end
+    end
+end
+
 -- difficulty: GetDifficultyIdx() (0-based, UNVERIFIED order) -> id
 local DIFF_BY_IDX = { [0] = "normal", [1] = "hard", [2] = "veryhard", [3] = "overkill" }
 

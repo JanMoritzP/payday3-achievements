@@ -20,7 +20,11 @@ No Payday 3 function names are verified yet, so `game/hookdefs.lua` has no candi
 **DEBUG tab (F7 menu, last tab):** what game data is collected and what is still missing (events, payload fields,
 function arguments, heist map folders, difficulty indices, bag types, weapons, interaction kinds), each with what to
 do in-game to collect it. The filter button switches to "in progress" (= still missing) or "completed" (= collected).
-Everything is saved to `collected.lua`: send that file. **F10** starts/stops the catalogue recorder: it hooks every
+Everything is saved to `collected.lua` (signatures, arguments per heist, mission timelines): send that file.
+
+**Wiki ([wiki/](wiki/README.md)):** generated from `collected.lua` snapshots in `wiki/data/` plus `game/events.lua`:
+events and their payloads, every game function seen (signature, where, samples), per-heist pages (bag types,
+heist-only functions, mission timeline) and lookups. Rebuild with `python3 tools/build_wiki.py`. **F10** starts/stops the catalogue recorder: it hooks every
 game network event / notification (`Multicast_`, `Client_`, `OnRep_`, `BP_On`) and lists all that fired, rarest first
 (DEBUG > Catalogue, also `catalog.txt`). It hooks a lot of functions; if the game stutters or crashes, leave it off.
 Send me `discovery.txt` / `trace.txt` and I'll write the entries.

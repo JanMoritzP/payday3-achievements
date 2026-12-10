@@ -100,6 +100,12 @@ local function installTrace(ue, path, maxSamples)
         local c = Discover._counts[path]
         if not c then c = { n = 0, first = ue.now(), samples = {} }; Discover._counts[path] = c; Discover._order[#Discover._order + 1] = path end
         c.n = c.n + 1; c.last = ue.now()
+        if Discover.sink then   -- everything a trace / the catalogue sees also goes into collected.lua (the wiki)
+            local all, n = { ue.unwrap(self) }, select("#", ...)
+            local raw = { ... }
+            for i = 1, n do all[i + 1] = ue.unwrap(raw[i]) end
+            pcall(Discover.sink.call, path, Discover.source or "trace", all, n + 1)
+        end
         if #c.samples < maxSamples then
             local parts = { "self=" .. Discover.describe(ue, self) }
             local args = { ... }
