@@ -18,12 +18,13 @@ Core.init{ definitions = { (require("achievements.combat")), (require("achieveme
 W = lua.eval('(require("wiki"))')
 snaps = lua.table()
 def pick(folder_files):
-    """One folder = one install. Session files add up without overlap; the merged collected.lua already contains them,
-    so it is used only when a folder has no session files (older versions of the mod)."""
+    """One folder = one install. Session files add up without overlap. heist_*.lua and the merged collected.lua hold
+    the same data again, so they are used only when a folder has no session files (heist files first)."""
     usable = [f for f in folder_files if not f.name.endswith(".2.lua") and f.name != "state.lua" and f.name != "save.lua"
               and f.name != "hooks_seen.lua"]
     sessions = [f for f in usable if f.name.startswith("session_")]
-    return sessions or usable
+    heists = [f for f in usable if f.name.startswith("heist_")]
+    return sessions or heists or [f for f in usable if f not in heists]
 by_folder = {}
 for f in sorted((out / "data").rglob("*.lua")):
     by_folder.setdefault(f.parent, []).append(f)

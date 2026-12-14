@@ -17,7 +17,7 @@
 local Collect = require("game.collect")
 local Storage = require("core.storage")
 
-local Catalog = { running = false, MAX = 1500, BATCH = 40, SPAM = 3000, hooked = 0, installed = {}, queue = {},
+local Catalog = { heistOnly = true, running = false, MAX = 1500, BATCH = 40, SPAM = 3000, hooked = 0, installed = {}, queue = {},
                   state = nil, statePath = nil, done = false }
 
 Catalog.PREFIXES = { "Multicast_", "Client_", "OnRep_", "BP_On" }
@@ -115,6 +115,7 @@ end
 local function callback(ue, path)
     return function(self, ...)
         if not Catalog.running then return end
+        if Catalog.heistOnly and not Collect.inHeist() then return end   -- records heists only (menus: nothing)
         if Collect.sessionCount(path) > Catalog.SPAM then return end   -- too chatty: ignored
         local n = select("#", ...)
         local raw = { ... }

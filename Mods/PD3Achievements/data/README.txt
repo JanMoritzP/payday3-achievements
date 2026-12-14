@@ -1,7 +1,10 @@
 PD3 Achievements: collected data (written by the mod by itself, no keys needed)
 
 This folder must exist: the mod writes everything here (Lua cannot create folders).
-Nothing is ever overwritten: files of one game session carry its start time in their name.
+Recording starts by itself when a heist starts and stops when you leave it. Nothing is ever overwritten:
+every file carries the start time of its heist / game session in its name.
+
+  heist_<heist>_<date>_<time>.lua   one heist played: what happened, timeline, result (completed / left), duration
 
   session_<date>_<time>.lua     what that game session recorded (events, game functions, heists, arguments)
   log_<date>_<time>.txt         every [PD3Ach] log line of that session (UE4SS.log is replaced at each start)

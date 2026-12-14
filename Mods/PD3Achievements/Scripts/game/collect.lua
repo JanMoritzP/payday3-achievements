@@ -3,6 +3,9 @@
 --   Collect.data     everything so far (data/collected.lua): the DEBUG tab
 --   Collect.session  only this game session (data/session_<start time>.lua): never overwritten by a later session.
 --                    Session files add up without double counting, so ALL of them can go into wiki/data/.
+--   Collect.heist    only the heist being played (data/heist_<heist>_<start time>.lua): opened when a heist starts,
+--                    closed when you leave it (level load, other heist). meta has the result and duration.
+--                    The same data is also in the session file: the wiki reads session files, not both.
 -- Both are the raw material of the wiki (tools/build_wiki.py). Nothing has to be collected twice.
 --
 --   meta                      format version, first/last session date, session count
@@ -111,8 +114,9 @@ function Collect.init(path, sessionPath)
     Collect.dirty, Collect.sessionDirty = true, true
 end
 
--- This session's file: small, saved often.
+-- This session's file (and the running heist's file): small, saved often.
 function Collect.saveSession()
+    if Collect.saveHeist then Collect.saveHeist() end
     if not (Collect.sessionDirty and Collect.sessionPath) then return end
     Collect.session.meta.saved = os.date("%Y-%m-%d %H:%M:%S")
     if Storage.save(Collect.sessionPath, Collect.session, true, HEADER .. "-- One game session. Send every session_*.lua file.\n") then
@@ -128,13 +132,80 @@ function Collect.save()
 end
 function Collect.saveAll() Collect.saveSession(); Collect.save() end
 
+-- ---------------------------------------------------------------- one file per heist
+-- main.lua sets Collect.heistPath(heistId) -> file path (nil = no heist files, e.g. tests that do not want them).
+Collect.heistPath = nil
+function Collect.saveHeist()
+    local h = Collect.heist
+    if not (h and Collect.heistDirty and Collect.heistFile) then return end
+    h.meta.saved = os.date("%Y-%m-%d %H:%M:%S")
+    if Storage.save(Collect.heistFile, h, true, HEADER .. "-- One heist (" .. tostring(h.meta.heist) .. ", " .. tostring(h.meta.started) .. ").\n") then
+        Collect.heistDirty = false
+    end
+end
+local function openHeist(heist, map)
+    local h = fresh()
+    h.meta.kind, h.meta.heist, h.meta.map, h.meta.result = "heist", heist, map, "running"
+    h.meta.first, h.meta.last, h.meta.started = Collect.today(), Collect.today(), os.date("%Y-%m-%d %H:%M:%S")
+    Collect.heist, Collect.heistDirty = h, true
+    local ok, p = pcall(function() return Collect.heistPath and Collect.heistPath(heist) end)
+    Collect.heistFile = ok and p or nil
+end
+-- The heist is over (left it, level load, other heist): write its file one last time and close it.
+-- result: "completed" (heist.completed was seen) or "left".
+function Collect.endHeist(why)
+    local h = Collect.heist
+    if not h then return end
+    local c = Collect._ctx or {}
+    h.meta.result = h.meta.result == "completed" and "completed" or "left"
+    h.meta.ended, h.meta.endedBy = os.date("%Y-%m-%d %H:%M:%S"), why
+    if c.t0 then h.meta.duration = math.floor(Collect.now() - c.t0) end
+    Collect.heistDirty = true
+    Collect.saveHeist()
+    Collect.lastHeistFile = Collect.heistFile
+    Collect.heist, Collect.heistFile = nil, nil
+    if c.heist then c.heist, c.mission, c.checked = nil, nil, -1e9 end   -- the next call asks the game again
+    if Collect.onHeistEnded then pcall(Collect.onHeistEnded, h.meta) end
+end
+-- heist.completed: mark the result (the file is closed when you leave the heist).
+function Collect.heistCompleted(payload)
+    local h = Collect.heist
+    if not h then return end
+    h.meta.result = "completed"
+    if type(payload) == "table" then
+        local r = {}
+        for k, v in pairs(payload) do if type(v) ~= "table" then r[tostring(k)] = Collect.redact(tostring(v)) end end
+        h.meta.completed = r
+    end
+    Collect.heistDirty = true
+    Collect.saveHeist()
+end
+-- Inside a heist right now? (cheap; asks the game at most every CONTEXT_EVERY seconds)
+function Collect.inHeist() return Collect.where() ~= "menu" end
+
 function Collect.reset()
     Collect.data, Collect.session, Collect.dirty, Collect.sessionDirty, Collect._ctx = fresh(), fresh(), false, false, { checked = -1e9 }
+    Collect.heist, Collect.heistFile, Collect.heistDirty = nil, nil, false
 end
-local function stores() return Collect.session and { Collect.data, Collect.session } or { Collect.data } end
-local function touched() Collect.dirty, Collect.sessionDirty = true, true end
+local function stores()
+    local s = { Collect.data }
+    if Collect.session then s[#s + 1] = Collect.session end
+    if Collect.heist then s[#s + 1] = Collect.heist end
+    return s
+end
+local function touched() Collect.dirty, Collect.sessionDirty = true, true; if Collect.heist then Collect.heistDirty = true end end
 
 -- ---------------------------------------------------------------- context + mission timeline
+-- Known heists always count; an unknown map ("map:<folder>", e.g. a new DLC heist) counts unless it looks like a menu
+-- or loading level (main menu, lobby, ... are not heists: no heist file, catalogue silent).
+Collect.NOT_HEIST = { "menu", "lobby", "frontend", "entry", "startup", "transition", "loading", "intro", "splash", "safehouse", "hub" }
+function Collect.isHeist(id)
+    if type(id) ~= "string" or id == "" then return false end
+    if id:sub(1, 4) ~= "map:" then return true end
+    local l = id:lower()
+    for _, w in ipairs(Collect.NOT_HEIST) do if l:find(w, 5, true) then return false end end
+    return true
+end
 -- Which heist are we in? Asked at most every CONTEXT_EVERY seconds, from hook callbacks (= game thread).
 function Collect.where()
     local c = Collect._ctx or { checked = -1e9 }
@@ -143,11 +214,13 @@ function Collect.where()
     if now - c.checked >= Collect.CONTEXT_EVERY then
         c.checked = now
         local ok, heist, map = pcall(Collect.context)
-        if not ok then heist, map = nil, nil end
+        if not ok or not Collect.isHeist(heist) then heist, map = nil, nil end
         if heist ~= c.heist then
+            if c.heist and Collect.heist then Collect.endHeist(heist and "another heist" or "left the heist") end
             c.heist, c.map = heist, map
-            if heist then   -- a new mission starts: new timeline
+            if heist then   -- a new mission starts: new timeline, new heist file
                 c.t0, c.seen = now, {}
+                openHeist(heist, map)
                 local mission = { heist = heist, map = map, date = Collect.today(), time = os.date("%H:%M:%S"), timeline = {} }
                 for _, d in ipairs(stores()) do
                     local ms = d.missions

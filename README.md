@@ -18,10 +18,12 @@ No Payday 3 function names are verified yet, so `game/hookdefs.lua` has no candi
 3. Put the right paths + an `extract` function in `hookdefs.lua`; **F6** shows which events are OK/UNMAPPED.
 
 ## Data collection (automatic, no keys)
-Just play. Everything goes to `Mods/PD3Achievements/data/` (the folder ships with the mod and must exist):
+Just play. Recording starts by itself when a heist starts and stops when you leave it; menus are not recorded.
+Everything goes to `Mods/PD3Achievements/data/` (the folder ships with the mod and must exist):
 
 | File | What |
 | --- | --- |
+| `heist_<heist>_<date>_<time>.lua` | one heist played: everything that happened in it, mission timeline, result (completed / left), duration |
 | `session_<date>_<time>.lua` | what one game session recorded: events, game functions (signature, arguments, per heist), mission timelines |
 | `log_<date>_<time>.txt` | every `[PD3Ach]` log line of that session (UE4SS.log is replaced at each start) |
 | `functions_<date>_<time>.txt` | every game function; written only when the game changed (update) |
@@ -33,13 +35,13 @@ Just play. Everything goes to `Mods/PD3Achievements/data/` (the folder ships wit
 Nothing is overwritten: session files carry the session's start time. **To share: zip and send the whole `data/` folder.**
 Account ids and e-mail addresses are removed; player names may appear in samples.
 
-**Automatic catalogue:** about 15 s after the game starts the mod hooks every game network event / notification
+**Automatic catalogue:** about 15 s after the game starts (still in the menu, so it is ready before you load a heist) the mod hooks every game network event / notification
 (`Multicast_`, `Client_`, `OnRep_`, `BP_On` in `/Script/Starbreeze`), in batches of 40, one per second.
 Stability: saves run on the game thread (session file every minute, merged file every 5 minutes, plus at mission end and
 before every level load); each file is written twice. Before a batch is hooked it is noted in `state.lua`; if the game
 dies during hooking, the next start tries those functions one by one, last, and a function that kills the game on its
 own is never hooked again. After 3 such starts in a row automatic recording turns itself off. Functions with more than
-3000 calls in a session are ignored and skipped from then on. **Ctrl+F10** pauses / resumes (or starts it by hand when it
+3000 calls in a session are ignored and skipped from then on. Outside heists the hooks stay silent. **Ctrl+F10** pauses / resumes (or starts it by hand when it
 turned itself off; plain F10 is the UE4SS console). Expect a short hitch when the game starts and when a heist first loads (object scan).
 
 **DEBUG tab (F7 menu, last tab):** what game data is collected and what is still missing (events, payload fields,

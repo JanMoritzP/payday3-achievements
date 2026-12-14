@@ -61,6 +61,7 @@ end
 -- Every level change (intro -> main menu -> heist -> ...) destroys our widgets. Drop them BEFORE the old level
 -- goes away and pause UI work until the new level is up; touching a destroyed widget crashed the game.
 local function dropUi(why)
+    pcall(Collect.endHeist, "level load")   -- leaving the heist (or restarting it): close its file
     pcall(Collect.saveAll)   -- quiet moment: nothing collected is lost if the load crashes
     GT.pause()
     if umg then pcall(umg.dropAll) end
@@ -85,10 +86,18 @@ do  -- an older version kept collected.lua next to the mod: carry it over once
     end
     Collect.init(merged, Files.session("session"))
 end
+-- One file per heist played: data/heist_<heist>_<start time>.lua (opened when the heist is detected, closed when you
+-- leave it). Recording only runs inside heists, so there is nothing to start or stop by hand.
+Collect.heistPath = function(heist) return Files.path("heist_" .. heist .. "_" .. os.date("%Y-%m-%d_%H-%M-%S") .. ".lua") end
+Collect.onHeistEnded = function(meta)
+    print(string.format("[PD3Ach] heist %s ended (%s, %ss): saved %s", tostring(meta.heist), tostring(meta.result),
+        tostring(meta.duration or "?"), tostring(Collect.lastHeistFile)))
+end
 Discover.sink = Collect   -- F3 traces and the catalogue feed the same files
 -- Automatic catalogue (game/catalog.lua): hooks the game's network events by itself, with crash protection.
 Catalog.init(Files.path("state.lua"))
 Collect.onNewMission = function(heist)   -- once per heist: which blueprint classes it loads
+    print("[PD3Ach] heist " .. tostring(heist) .. " started: recording to " .. tostring(Collect.heistFile))
     GT.later(function()
         local ok, err = pcall(Catalog.scanClasses, UE, heist, Files.path("classes_" .. heist .. ".txt"))
         if not ok then print("[PD3Ach] class list failed: " .. tostring(err)) end
@@ -101,7 +110,7 @@ GT.every(function()
     if now - lastSession >= 60 then lastSession = now; Collect.saveSession() end
     if now - lastMerged >= 300 then lastMerged = now; Collect.save() end
 end)
-Core.Events.on("heist.completed", function() GT.later(Collect.saveAll) end)
+Core.Events.on("heist.completed", function(p) pcall(Collect.heistCompleted, p); GT.later(Collect.saveAll) end)
 Toast.start()
 GT.every(function() Hud.update() end)
 GT.every(function() Menu.update() end)   -- separate: a HUD error must never stop the menu

@@ -50,6 +50,44 @@ local m = W.merge({ s1, s2 })
 check(m.functions[P].n == 3 and #m.missions == 2, "wiki merge of session files")
 Collect.reset()
 
+check(Collect.isHeist("cook_off") and Collect.isHeist("map:NewDlcBank") and not Collect.isHeist("map:MainMenu_P")
+    and not Collect.isHeist(nil) and not Collect.isHeist("map:Lobby"), "isHeist")
+-- one file per heist: opened when a heist is detected, closed on leaving; only that heist inside
+do
+    local hp, hp2 = path("heist_a.lua"), path("heist_b.lua")
+    local files, ended = { cook_off = hp, dirty_ice = hp2 }, {}
+    Collect.reset()
+    Collect.init(nil, nil)
+    Collect.heistPath = function(h) return files[h] end
+    Collect.onHeistEnded = function(m) ended[#ended + 1] = m end
+    heist, clock = nil, 1000
+    Collect.call(P, "catalog", { "S", 0 }, 2)
+    check(Collect.heist == nil and not Collect.inHeist(), "menu: no heist file")
+    heist, clock = "cook_off", 1010
+    Collect.call(P, "catalog", { "S", 1 }, 2)
+    check(Collect.inHeist() and Collect.heistFile == hp, "heist detected: file opened")
+    Collect.heistCompleted({ heist = "cook_off", stealth = true })
+    clock = 1100
+    Collect.call(P, "catalog", { "S", 2 }, 2)
+    Collect.endHeist("level load")
+    local h = Storage.load(hp)
+    check(h and h.meta.kind == "heist" and h.meta.result == "completed" and h.meta.duration == 90 and h.meta.completed.stealth == "true",
+        "heist file meta")
+    check(h.functions[P].n == 2 and #h.missions == 1 and Collect.fn(P).n == 3, "heist file has only that heist")
+    check(#ended == 1 and Collect.heist == nil, "closed")
+    -- next heist without a level load in between: the old one is closed as "left", the new one opened
+    heist, clock = "dirty_ice", 1200
+    Collect.call(P, "catalog", { "S", 3 }, 2)
+    heist, clock = "cook_off", 1300
+    files.cook_off = path("heist_c.lua")
+    Collect.call(P, "catalog", { "S", 4 }, 2)
+    local h2 = Storage.load(hp2)
+    check(h2 and h2.meta.result == "left" and h2.functions[P].n == 1 and Collect.heistFile == files.cook_off, "switch heists")
+    Collect.endHeist("level load")
+    Collect.heistPath, Collect.onHeistEnded = nil, nil
+    Collect.reset()
+end
+
 -- catalogue: crash quarantine
 local fake = { hooks = {}, objs = {} }
 for i = 1, 45 do fake.objs[#fake.objs + 1] = string.format("Function /Script/Starbreeze.SBZA:Multicast_F%02d", i) end
@@ -84,7 +122,11 @@ Catalog.running = true
 local steps = 0
 while not Catalog.step(fake) do steps = steps + 1 end
 check(Catalog.hooked == 44 and Catalog.state.crashStreak == 0 and Storage.load(st).installing == nil, "installed, streak reset")
--- the callback records into Collect; a paused catalogue records nothing
+-- the callback records into Collect only inside a heist; a paused catalogue records nothing
+heist = nil
+fake.hooks["/Script/Starbreeze.SBZA:Multicast_F02"]("SELF", 4)
+check(Collect.fn("/Script/Starbreeze.SBZA:Multicast_F02") == nil, "menu: catalogue records nothing")
+heist, clock = "dirty_ice", clock + 100
 fake.hooks["/Script/Starbreeze.SBZA:Multicast_F02"]("SELF", 5)
 check(Collect.fn("/Script/Starbreeze.SBZA:Multicast_F02").n == 1, "callback records")
 Catalog.toggle()
