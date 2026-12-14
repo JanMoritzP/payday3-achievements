@@ -30,9 +30,9 @@ local function run(how)
     GT._running = true
     GT._last = now
     GT.lastRun = now
-    for _, fn in ipairs(GT._fns) do
-        local ok, err = pcall(fn)
-        if not ok then log("game-thread task error: " .. tostring(err)) end
+    for i, fn in ipairs(GT._fns) do
+        local ok, err = xpcall(fn, debug and debug.traceback or tostring)
+        if not ok then GT.taskError(i, err) end
     end
     if #GT._once > 0 then
         local list = GT._once
@@ -43,6 +43,16 @@ local function run(how)
         end
     end
     GT._running = false
+end
+
+-- Task errors are logged with their stack trace (the 2026-12-14 log only said "bad argument #2 to '?'", which
+-- names neither the task nor the line); the same error is logged at most 3 times.
+GT._errors = {}
+function GT.taskError(i, err)
+    local key = tostring(i) .. tostring(err):match("^[^\n]*")
+    local n = (GT._errors[key] or 0) + 1
+    GT._errors[key] = n
+    if n <= 3 then log("game-thread task #" .. tostring(i) .. " error: " .. tostring(err)) end
 end
 
 -- Level loading: stop all UI work until the new level is up (plus a short grace period).

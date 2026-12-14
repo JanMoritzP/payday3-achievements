@@ -10,6 +10,9 @@ local Collect  = require("game.collect")
 local Catalog  = require("game.catalog")
 local Heists   = require("achievements.heists")
 local Weapons  = require("achievements.weapons")
+local Throwables = require("achievements.throwables")
+local Stats    = require("achievements.stats")
+local Combat   = require("achievements.combat")
 
 local DM = {}
 
@@ -167,16 +170,25 @@ local function sections()
     end
     S[#S + 1] = { title = "Bag types", rows = bg, done = bDone, total = bTotal, what = "Loot bag type names per heist" }
 
-    -- Weapons
+    -- Weapons: every weapon of achievements/weapons.lua with its game class (hookdefs WEAPON_BY_CLASS).
+    -- COLLECTED = a kill / hit with it was recorded; MAPPED = class known, not used yet; GUESS = class mapped by
+    -- elimination (confirm with one kill); MISSING = no game class known for it.
     local wp, wDone = {}, 0
     local classes = Collect.values("weapon")
-    local byId = {}
-    for tail, v in pairs(classes) do if v.id and v.id ~= "?" then byId[v.id] = tail end end
+    local seenId = {}
+    for tail, v in pairs(classes) do if v.id and v.id ~= "?" then seenId[v.id] = tail end end
+    local classOf = {}
+    for tail, id in pairs(HookDefs.WEAPON_BY_CLASS or {}) do classOf[id] = tail end
     for _, w in ipairs(Weapons.WEAPONS or {}) do
-        local tail = byId[w.id]
-        if tail then wDone = wDone + 1 end
-        wp[#wp + 1] = row("Weapons", "w:" .. w.id, w.name, tail and ("class " .. tail) or ("Shoot an enemy with the " .. w.name), "",
-            tail and "done" or "missing")
+        local seen, tail = seenId[w.id], classOf[w.id]
+        local state, desc, label
+        if seen then state, desc = "done", "class " .. seen .. " (used in game)"
+        elseif tail and HookDefs.WEAPON_GUESS and HookDefs.WEAPON_GUESS[tail] then
+            state, desc, label = "hooked", "class " .. tail .. " (probable, by elimination): kill with the " .. w.name .. " to confirm", "GUESS"
+        elseif tail then state, desc, label = "hooked", "class " .. tail .. ": kill with the " .. w.name .. " once to confirm", "MAPPED"
+        else state, desc = "missing", "No game class known: shoot an enemy with the " .. w.name end
+        if seen then wDone = wDone + 1 end
+        wp[#wp + 1] = row("Weapons", "w:" .. w.id, w.name .. "  [" .. tostring(w.cat) .. "]", desc, "", state, label)
     end
     for tail, v in pairs(classes) do
         if not v.id or v.id == "?" then
@@ -184,7 +196,70 @@ local function sections()
                 "", "missing", "UNMAPPED")
         end
     end
-    S[#S + 1] = { title = "Weapons", rows = wp, done = wDone, total = #(Weapons.WEAPONS or {}), what = "Weapon class -> weapon" }
+    S[#S + 1] = { title = "Weapons", rows = wp, done = wDone, total = #(Weapons.WEAPONS or {}), what = "Weapon class -> weapon (used in game)" }
+
+    -- Throwables (achievements/throwables.lua) by DamageCauser class (hookdefs THROWABLE_BY_CLASS)
+    local th, tDone, tTotal = {}, 0, 0
+    local tSeen = {}
+    for tail, v in pairs(Collect.values("throwable")) do if v.id and v.id ~= "?" then tSeen[v.id] = tail end end
+    local tClass = {}
+    for tail, id in pairs(HookDefs.THROWABLE_BY_CLASS or {}) do tClass[id] = tClass[id] or tail end
+    for _, list in ipairs({ Throwables.LETHAL or {}, Throwables.NONLETHAL or {} }) do
+        for _, t in ipairs(list) do
+            tTotal = tTotal + 1
+            local seen, tail = tSeen[t.id], tClass[t.id]
+            local state, desc, label
+            if seen then state, desc = "done", "class " .. seen .. " (hit an enemy in game)"
+            elseif tail then state, desc, label = "hooked", "class " .. tail .. ": hit an enemy with it once to confirm",
+                (HookDefs.WEAPON_GUESS and HookDefs.WEAPON_GUESS[tail]) and "GUESS" or "MAPPED"
+            else state, desc = "missing", "No game class known: hit an enemy with the " .. t.name end
+            if seen then tDone = tDone + 1 end
+            th[#th + 1] = row("Throwables", "t:" .. t.id, t.name, desc, "", state, label)
+        end
+    end
+    S[#S + 1] = { title = "Throwables", rows = th, done = tDone, total = tTotal, what = "Throwable class -> throwable" }
+
+    -- Game stat codes (stat.incremented, achievements/stats.lua)
+    local sc, sDone = {}, 0
+    local statsSeen = Collect.values("stat")
+    local known = {}
+    for _, st in ipairs(Stats.STATS or {}) do
+        known[st.code] = true
+        local v = statsSeen[st.code]
+        if v then sDone = sDone + 1 end
+        sc[#sc + 1] = row("Game stats", "s:" .. st.code, st.code, v and ("seen " .. (v.n or 1) .. "x, last on " .. tostring(v.heist))
+            or ("Not seen yet: " .. st.describe(st.thresholds[1])), "", v and "done" or "missing")
+    end
+    for code, v in pairs(statsSeen) do
+        if not known[code] then
+            sc[#sc + 1] = row("Game stats", "s?:" .. code, code, "seen " .. (v.n or 1) .. "x (e.g. +" .. tostring(v.example) .. "), no achievement yet",
+                "", "info", "NEW")
+        end
+    end
+    S[#S + 1] = { title = "Game stats", rows = sc, done = sDone, total = #(Stats.STATS or {}), what = "The game's own stat codes" }
+
+    -- Enemy types (combat.lua) by character class
+    local en, eDone = {}, 0
+    local chars = Collect.values("character")
+    for _, t in ipairs(Combat.ENEMY_TYPES or {}) do
+        local list = {}
+        for cls, v in pairs(chars) do if v.type == t.key then list[#list + 1] = cls end end
+        table.sort(list)
+        if #list > 0 then eDone = eDone + 1 end
+        en[#en + 1] = row("Enemy types", "e:" .. t.key, t.label, #list > 0 and ("classes: " .. clip(table.concat(list, ", "), 130))
+            or ("Kill a " .. t.key), "", #list > 0 and "done" or "missing")
+    end
+    S[#S + 1] = { title = "Enemy types", rows = en, done = eDone, total = #(Combat.ENEMY_TYPES or {}), what = "Special enemy classes" }
+
+    -- Heist state at the end of a mission (stealth detection: >= 2 counts as loud)
+    local hs = {}
+    for v, info in pairs(Collect.values("heist_state_end")) do
+        hs[#hs + 1] = row("Heist state", "hs:" .. v, "State " .. v .. " at mission end",
+            "seen on " .. tostring(info.heist) .. "; alarm noticed by the mod: " .. tostring(info.loudSeen) ..
+            (tonumber(v) and tonumber(v) >= HookDefs.LOUD_STATE and " (counted as loud)" or " (counted as stealth)"), (info.n or 1) .. " times", "done")
+    end
+    S[#S + 1] = { title = "Heist state", rows = hs, done = #hs, total = math.max(#hs, 1),
+                  what = "Finish a stealth and a loud heist: checks the stealth rule", noOverview = true }
 
     -- Interactions
     local it, iDone = {}, 0
@@ -237,10 +312,12 @@ function DM.pages(filter, perPage)
     local S = sections()
     local overview = {}
     for _, s in ipairs(S) do
+        if s.noOverview then goto continue end
         local state = s.noCount and "info" or (s.done >= s.total and "done" or "missing")
         overview[#overview + 1] = row("Overview", "o:" .. s.title, s.title, s.what,
             s.noCount and (s.total .. " functions") or (s.done .. " / " .. s.total), state,
             s.noCount and "" or (s.done >= s.total and "DONE" or (s.total - s.done) .. " LEFT"))
+        ::continue::
     end
     table.insert(S, 1, { title = "Overview", rows = overview })
     local pages = {}

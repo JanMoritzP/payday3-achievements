@@ -16,7 +16,7 @@ local NONLETHAL = {
     { id = "smoke_grenade",  name = "Smoke Grenade", verb = "Catch" , tail = " in smoke" },
 }
 
-return function(R)
+local function define(R)
     local ids, count = {}, 0
     -- Skills let stun/smoke grenades kill too: small 20-kill achievements (counted via enemy.killed).
     for _, t in ipairs({ { id = "shock_grenade", name = "Shock Grenade", title = "Shocking Results" },
@@ -50,3 +50,5 @@ return function(R)
         goal = count, name = "Gadget Guru",
         description = "Earn every throwable specialist achievement.", filter = function(p) return ids[p.id] end }
 end
+
+return setmetatable({ LETHAL = LETHAL, NONLETHAL = NONLETHAL }, { __call = function(_, R) return define(R) end })

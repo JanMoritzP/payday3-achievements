@@ -13,6 +13,7 @@ local WEAPON_TYPES = {
     { cat = "marksman", title = "Sharpshooter",  label = "marksman rifles" },
     { cat = "pistol",   title = "Gunslinger",    label = "pistols" },
     { cat = "revolver", title = "Six Shooter",   label = "revolvers" },
+    { cat = "dual",     title = "Akimbo",        label = "dual pistols" },
 }
 
 local ENEMY_TYPES = {
@@ -21,9 +22,11 @@ local ENEMY_TYPES = {
     { key = "taser",  label = "Tasers" },
     { key = "cloaker", label = "Cloakers" },
     { key = "dozer",  label = "Dozers" },
+    { key = "grenadier", label = "Grenadiers" },   -- CH_Grenadier (seen 2026-12-14)
+    { key = "tower",  label = "Towers" },          -- CH_Tower, the refractor-shield unit (seen 2026-12-14)
 }
 
-return function(R)
+local function define(R)
     Lib.ladder(R, { prefix = "kills", unit = "kills", category = "Combat", event = "enemy.killed", title = "Enforcer",
         thresholds = { 100, 250, 500, 1000, 2500, 5000, 10000, 100000 },
         names = { "Rookie", "Gun for Hire", "Trigger Happy", "Body Count", "Menace", "One-Man Army", "Unstoppable", "Extinction Event" },
@@ -79,8 +82,18 @@ return function(R)
             filter = function(p) return p.explosive == true and p.count >= n end }
     end
 
+    Lib.ladder(R, { prefix = "melee_kills", unit = "kills", category = "Combat", event = "enemy.killed", title = "Brawler",
+        thresholds = { 10, 100, 500 }, names = { "Knuckle Sandwich", "Bare Knuckles", "Heavyweight" },
+        filter = function(p) return p.melee == true end,
+        describe = function(g) return "Kill " .. Lib.fmt(g) .. " enemies with melee attacks." end })
+    Lib.ladder(R, { prefix = "throwable_kills", unit = "kills", category = "Weapon Types", event = "enemy.killed", title = "Pitcher",
+        thresholds = { 10, 100, 1000 }, names = { "Good Arm", "Fastball", "Hall of Fame" },
+        filter = function(p) return p.throwable == true end,
+        describe = function(g) return "Kill " .. Lib.fmt(g) .. " enemies with throwables." end })
     Lib.ladder(R, { prefix = "downs", unit = "downs", category = "Combat", event = "player.downed", title = "Fallen",
         thresholds = { 10, 50, 150 },
         names = { "Face Down", "Frequent Flyer", "Floor Inspector" },
         describe = function(g) return "Go down " .. Lib.fmt(g) .. " times. (It happens.)" end })
 end
+
+return setmetatable({ ENEMY_TYPES = ENEMY_TYPES, WEAPON_TYPES = WEAPON_TYPES }, { __call = function(_, R) return define(R) end })

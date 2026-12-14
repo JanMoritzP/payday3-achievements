@@ -7,7 +7,7 @@ scripts = (root / "Mods/PD3Achievements/Scripts").as_posix()
 lua.execute(f'package.path = "{scripts}/?.lua;{scripts}/?/init.lua;{(root / "tools").as_posix()}/?.lua;" .. package.path')
 lua.globals().ROOT = root.as_posix()
 ok = True
-for t in ("core_test", "hooks_test", "content_test", "ext_test", "ui_test", "wiki_test", "data_test"):
+for t in ("core_test", "hooks_test", "hookdefs_test", "content_test", "ext_test", "ui_test", "wiki_test", "data_test"):
     ok = bool(lua.execute((root / f"tests/{t}.lua").read_text())) and ok
 # the text editor and the wiki page embed the achievement list: they must be rebuilt when achievements change
 import subprocess, shutil

@@ -3,7 +3,7 @@ local E, P, T, R = Core.Events, Core.Progress, Core.Tracker, Core.Registry
 local fails = 0
 local function check(c, m) if not c then fails = fails + 1; print("FAIL: " .. m) end end
 E.reset(); P.reset(); T.reset(); R.reset()
-Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")), (require("achievements.modifiers")) } }
+Core.init{ definitions = { (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")), (require("achievements.modifiers")), (require("achievements.stats")) } }
 local n = #R.list()
 print("achievements defined: " .. n)
 check(n > 150, "plenty of content")

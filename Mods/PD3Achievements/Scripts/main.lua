@@ -23,11 +23,37 @@ Files.init(modDir)
 Files.mirrorPrint(Collect.redact)   -- data/log_<time>.txt: every log line of this session, ids removed
 print("[PD3Ach] data folder: " .. Files.dir)
 
+-- ===== F7 menu key: registered FIRST =====
+-- 2026-12-14: after two UE4SS mod restarts mid-heist (Ctrl+R) F7 did nothing and the log has no "menu open requested"
+-- line at all, i.e. the key callback never ran. Two defences:
+--   1. the key binds are registered before any other start-up work, each on its own (an error further down can no
+--      longer leave the mod without its menu key);
+--   2. a fallback on the game thread asks the engine itself whether F7 was just pressed (PlayerController:
+--      WasInputKeyJustPressed), so the menu opens even when UE4SS's key bind is lost. Both may fire for the same press:
+--      toggles within 0.4 s count once.
+local lastToggle = -1e9
+local function toggleMenu(src)
+    local now = os.clock()
+    if now - lastToggle < 0.4 then return end
+    lastToggle = now
+    Menu.toggle()
+    print("[PD3Ach] " .. GT.status() .. " (" .. src .. ")")
+end
+local function bindKey(key, mods, fn, label)
+    local ok, err
+    if mods then ok, err = pcall(RegisterKeyBind, key, mods, fn) else ok, err = pcall(RegisterKeyBind, key, fn) end
+    if not ok then print("[PD3Ach] key bind " .. label .. " FAILED: " .. tostring(err)) end
+    return ok
+end
+local f7ok = bindKey(Key.F7, nil, function() toggleMenu("F7") end, "F7")
+bindKey(Key.F8, nil, function() if Hud.visible then Hud.hide() else Hud.show() end end, "F8")   -- tracked panel
+print("[PD3Ach] key binds: F7 menu " .. (f7ok and "ok" or "FAILED") .. " (+ game-thread F7 fallback)")
+
 Core.init{
     savePath = modDir .. "save.lua",
     textsPath = modDir .. "texts.lua",   -- custom achievement names / descriptions (tools/text_editor.html)
     definitions = {
-        (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")), (require("achievements.modifiers")),
+        (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")), (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")), (require("achievements.modifiers")), (require("achievements.stats")),
         -- require("achievements.example"),  -- demo of requires/meta mechanics
     },
 }
@@ -60,15 +86,19 @@ if USE_WIDGETS then
 end
 -- Every level change (intro -> main menu -> heist -> ...) destroys our widgets. Drop them BEFORE the old level
 -- goes away and pause UI work until the new level is up; touching a destroyed widget crashed the game.
-local function dropUi(why)
-    pcall(Collect.endHeist, "level load")   -- leaving the heist (or restarting it): close its file
+local function dropUi(why, levelLoad)
+    if levelLoad then
+        pcall(Collect.endHeist, "level load")   -- leaving the heist (or restarting it): close its file
+        pcall(HookDefs.newMission)              -- the next level is a new mission, seen from its start
+        pcall(Derived.reset)
+    end
     pcall(Collect.saveAll)   -- quiet moment: nothing collected is lost if the load crashes
     GT.pause()
     if umg then pcall(umg.dropAll) end
     Hud.reset(); Menu.reset(); Menu.open = false
     print("[PD3Ach] UI dropped (" .. why .. ")")
 end
-local okPre = pcall(RegisterLoadMapPreHook, function() dropUi("level loading") end)
+local okPre = pcall(RegisterLoadMapPreHook, function() dropUi("level loading", true) end)
 local okPost = pcall(RegisterLoadMapPostHook, function() GT.resume(2.0) end)
 if not (okPre and okPost) then print("[PD3Ach] LoadMap hooks unavailable: relying on widget validity checks only") end
 HookLog.init(HookDefs.defs, modDir .. "hooks_seen.lua")
@@ -88,7 +118,11 @@ do  -- an older version kept collected.lua next to the mod: carry it over once
 end
 -- One file per heist played: data/heist_<heist>_<start time>.lua (opened when the heist is detected, closed when you
 -- leave it). Recording only runs inside heists, so there is nothing to start or stop by hand.
-Collect.heistPath = function(heist) return Files.path("heist_" .. heist .. "_" .. os.date("%Y-%m-%d_%H-%M-%S") .. ".lua") end
+-- File names: an unknown map is "map:<folder>" and ':' is not allowed in Windows file names (the Turbid Station
+-- recording of 2026-12-14 ended up as an empty file "heist_map" with the data in an alternate stream): keep [%w_-].
+Collect.heistPath = function(heist)
+    return Files.path("heist_" .. tostring(heist):gsub("[^%w_%-]", "_") .. "_" .. os.date("%Y-%m-%d_%H-%M-%S") .. ".lua")
+end
 Collect.onHeistEnded = function(meta)
     print(string.format("[PD3Ach] heist %s ended (%s, %ss): saved %s", tostring(meta.heist), tostring(meta.result),
         tostring(meta.duration or "?"), tostring(Collect.lastHeistFile)))
@@ -99,7 +133,7 @@ Catalog.init(Files.path("state.lua"))
 Collect.onNewMission = function(heist)   -- once per heist: which blueprint classes it loads
     print("[PD3Ach] heist " .. tostring(heist) .. " started: recording to " .. tostring(Collect.heistFile))
     GT.later(function()
-        local ok, err = pcall(Catalog.scanClasses, UE, heist, Files.path("classes_" .. heist .. ".txt"))
+        local ok, err = pcall(Catalog.scanClasses, UE, heist, Files.path("classes_" .. tostring(heist):gsub("[^%w_%-]", "_") .. ".txt"))
         if not ok then print("[PD3Ach] class list failed: " .. tostring(err)) end
     end)
 end
@@ -114,6 +148,35 @@ Core.Events.on("heist.completed", function(p) pcall(Collect.heistCompleted, p); 
 Toast.start()
 GT.every(function() Hud.update() end)
 GT.every(function() Menu.update() end)   -- separate: a HUD error must never stop the menu
+-- F7 fallback (see the top of this file): the engine's own key state, polled on the game thread.
+do
+    local pc, nextFind, fails, keyArg = nil, 0, 0, nil
+    GT.every(function()
+        if fails >= 5 then return end
+        local now = os.clock()
+        local valid = false
+        if pc then local ok, v = pcall(function() return pc:IsValid() end); valid = ok and v end
+        if not valid then
+            if now < nextFind then return end
+            nextFind = now + 2
+            pc = nil   -- a host has every player's controller: take the local one
+            local ok, list = pcall(FindAllOf, "PlayerController")
+            for _, c in ipairs(ok and type(list) == "table" and list or {}) do
+                local okL, l = pcall(function() return c:IsLocalController() end)
+                if okL and l == true then pc = c; break end
+            end
+            if not pc then return end
+        end
+        keyArg = keyArg or { KeyName = FName("F7") }
+        local ok, pressed = pcall(function() return pc:WasInputKeyJustPressed(keyArg) end)
+        if not ok then
+            fails = fails + 1
+            if fails >= 5 then print("[PD3Ach] F7 fallback off (WasInputKeyJustPressed failed: " .. tostring(pressed) .. ")") end
+            return
+        end
+        if pressed == true then toggleMenu("F7 engine") end
+    end)
+end
 GT.start()
 
 -- Startup popup: proves the UI works and shows the debug state at a glance.
@@ -153,8 +216,7 @@ pcall(function()
 end)
 
 -- Keybinds (adjust; verify no clash with PD3 defaults).
-RegisterKeyBind(Key.F7, function() Menu.toggle(); print("[PD3Ach] " .. GT.status()) end)               -- open achievement menu
-RegisterKeyBind(Key.F8, function() if Hud.visible then Hud.hide() else Hud.show() end end)  -- debug: toggle tracked panel (later: bind to tab menu)
+-- F7 / F8 are registered at the top of this file (before anything that could fail).
 -- Filter, paging and tracking are buttons inside the menu (mouse).
 -- Debug: F9 fakes a kill so progress/tracking can be tested without hooks.
 RegisterKeyBind(Key.F9, function() Hooks.simulate("enemy.killed", { headshot = true }) end)

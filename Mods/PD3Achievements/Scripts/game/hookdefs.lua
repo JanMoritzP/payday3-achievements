@@ -42,8 +42,26 @@ local function num(v)
     end
 end
 
--- Per-session state (reset after each mission result).
-local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0, lastHit = {}, hitN = 0, bags = 0, heist = nil }
+local function str(v)   -- FString / FName / FText parameter -> Lua string (nil if unreadable)
+    if type(v) == "string" then return v end
+    if v == nil then return nil end
+    for _, m in ipairs({ "ToString", "get" }) do
+        local ok, s = pcall(function() return v[m](v) end)
+        if ok and type(s) == "string" then return s end
+        if ok and type(s) == "userdata" then
+            local ok2, s2 = pcall(function() return s:ToString() end)
+            if ok2 and type(s2) == "string" then return s2 end
+        end
+    end
+end
+H.str = str
+
+-- Per-mission state (reset by H.newMission: every level load and after the mission result).
+-- partial = true: the mod (re)started while a mission was already running (UE4SS hot reload, Ctrl+R): what happened
+-- before is unknown, so "without X" achievements (Flawless, Pacifist, Ghost, ...) must not trust this run
+-- (verified problem: a hot reload mid-heist reported Party Powder as stealth with 0 downs / 0 kills).
+local Ctx = { loud = false, downs = 0, downedSeen = {}, killedSeen = {}, killedN = 0, lastHit = {}, hitN = 0, bags = 0, heist = nil,
+              partial = true }
 -- Run facts for the modifier achievements (achievements/modifiers.lua): what the local player did this mission.
 local function resetRun()
     Ctx.civKills, Ctx.cats, Ctx.overkillUsed, Ctx.explosiveUsed, Ctx.trades = 0, {}, false, false, 0
@@ -53,8 +71,14 @@ resetRun()
 H.Ctx = Ctx
 local function resetMission()
     Ctx.loud, Ctx.downs, Ctx.downedSeen, Ctx.killedSeen, Ctx.killedN, Ctx.lastHit, Ctx.hitN = false, 0, {}, {}, 0, {}, 0
-    Ctx.bags, Ctx.heist, Ctx.doorsShot = 0, nil, {}
+    Ctx.bags, Ctx.heist, Ctx.doorsShot, Ctx.loot = 0, nil, {}, 0
     resetRun()
+end
+-- A new level is loading (main.lua, LoadMap pre-hook): whatever comes next starts from scratch and is seen whole.
+-- Without this, leaving a heist early carried its kills / downs / loud state into the next one.
+function H.newMission()
+    resetMission()
+    Ctx.partial, Ctx.resultFor = false, nil
 end
 
 -- Verified from trace: the heist's map folder is in the game state's path (".../Maps/JewelryStore/..." = Dirty Ice).
@@ -131,11 +155,17 @@ end
 -- difficulty: GetDifficultyIdx() (0-based, UNVERIFIED order) -> id
 local DIFF_BY_IDX = { [0] = "normal", [1] = "hard", [2] = "veryhard", [3] = "overkill" }
 
--- Playable heisters (a dead heister is not an enemy kill).
+-- Playable heisters (a dead heister is not an enemy kill). Verified class names (data of 2026-12-14): CH_Chains,
+-- CH_Dallas, CH_Hoxton, CH_Wolf, CH_Star, CH_Fool, CH_Empress (players) and CH_CrewAI_<name> (bots).
 local HEISTERS = { Chains = 1, Dallas = 1, Hoxton = 1, Wolf = 1, Joy = 1, Pearl = 1, Sokol = 1, Rust = 1, Sydney = 1,
-                   Bodhi = 1, Jacket = 1, Houston = 1, Dragan = 1, Clover = 1, Evan = 1, Scarface = 1, Ethan = 1 }
+                   Bodhi = 1, Jacket = 1, Houston = 1, Dragan = 1, Clover = 1, Evan = 1, Scarface = 1, Ethan = 1,
+                   Star = 1, Fool = 1, Empress = 1, CrewAI = 1, PlayerBase = 1, Player = 1 }
+H.HEISTERS = HEISTERS
+-- Enemy class -> type. Verified classes: CH_SecurityGuard, CH_Cop_Street, CH_ArmedCop, CH_SWAT_{AR,SMG,Shotgun}[_HEAVY],
+-- CH_SWAT_SHIELD, CH_Sniper, CH_Taser, CH_Cloaker, CH_Dozer, CH_Grenadier, CH_Tower.
 local SPECIAL = { { "sniper", "sniper" }, { "shield", "shield" }, { "taser", "taser" }, { "tazer", "taser" },
-                  { "cloaker", "cloaker" }, { "dozer", "dozer" } }
+                  { "cloaker", "cloaker" }, { "dozer", "dozer" }, { "grenadier", "grenadier" }, { "tower", "tower" },
+                  { "techie", "techie" } }
 
 -- Class name like "CH_SecurityGuard_C" -> kind ("civilian" | "enemy" | "player") and enemyType.
 local function classify(cn)
@@ -147,18 +177,72 @@ local function classify(cn)
     for _, s in ipairs(SPECIAL) do if lower:find(s[1]) then return "enemy", s[2] end end
     if lower:find("guard") then return "enemy", "guard" end
     if lower:find("armedcop") or lower:find("cop") then return "enemy", "cop" end
-    if lower:find("swat") then return "enemy", "swat" end
+    if lower:find("swat") then return "enemy", lower:find("heavy") and "heavy" or "swat" end
     return "enemy", lower
 end
+H.classify = classify
 
 -- Weapon: the local pawn's CurrentEquippable is e.g. "BP_RangedWeapon_Revolver_Bison_C" (verified in player dumps).
 -- The part between "BP_RangedWeapon_" and "_C" is mapped to the ids in achievements/weapons.lua.
 -- Unmapped classes are logged once ("unmapped weapon class ...") - add them here.
+-- Class tails: every player weapon blueprint in the class list of 2026-12-14 (data/classes_party_powder.txt:
+-- BP_RangedWeapon_* / CS_FireWeapon_* / BP_FireWeaponFeedback_*). "seen" = killed with it in a recorded heist.
+-- "by elimination" = the only class left for that weapon's type: probable, not confirmed (check the DEBUG tab).
 local WEAPON_BY_CLASS = {
-    Revolver_Bison = "sforza_bison",   -- verified (secondary in test loadout)
-    LMG_PFLK       = "zokas17",        -- verified (user's primary was the Zokas-17)
+    -- assault rifles
+    AssaultRifle_CAR4 = "car4", AssaultRifle_NWB9 = "northwest_b9", AssaultRifle_VF7S = "vf7s",   -- CAR4, NWB9: seen
+    AssaultRifle_KU59 = "ku59", AssaultRifle_Pilum = "pilum_mpar", AssaultRifle_RG5 = "adelig_rg5",   -- KU59: seen
+    AssaultRifle_CHS3 = "chanit_s3",
+    AssaultRifle_Julius = "skogskrigare_ag9",   -- by elimination (DLC "Primary002")
+    -- dual
+    Dual_Grimshot = "dual_grimshot", Dual_Outlaw = "dual_outlaw",
+    -- LMGs
+    LMG_PFLK = "zokas17", LMG_MX63 = "blyspruta_mx63",   -- PFLK verified (Zokas-17)
+    -- marksman
+    Marksman_R900S = "reinfeld900s", Marksman_Spearfish = "spearfish1895", Marksman_FIK22 = "fik22_tlr",
+    Marksman_A114 = "sa_a144",
+    Marksman_Osiris = "gila_lrr",   -- by elimination
+    -- shotguns
+    Shotgun_R880 = "reinfeld880", Shotgun_Mosconi12C = "mosconi12", Shotgun_FSA12 = "fsa12g",
+    Shotgun_M7P = "m7_pursuivant", Shotgun_TAS12 = "tas12",   -- M7P: seen
+    Shotgun_Pocket = "locomotive12g",   -- by elimination (secondary shotgun)
+    -- SMGs
+    SMG_PC9 = "fik_pc9", SMG_Commando = "ziv_commando", SMG_Compact7 = "sg_compact7", SMG_ATK7 = "atk7", SMG_WAR45 = "war45",
+    -- pistols
+    Pistol_S40 = "signature40", Pistol_T32 = "tribune32", Pistol_S403 = "signature403", Pistol_SPM11 = "sp_model11",   -- S40, S403: seen
+    Pistol_Stryk7 = "stryk7", Pistol_GarstiniViper = "garstini_viper", Pistol_SE5 = "jackknife_se5",   -- Stryk7, Viper: seen
+    Pistol_PD5 = "picchio_duro5",
+    Pistol_Yates = "yates",   -- not on the wiki list used for weapons.lua: own entry, in-game name unknown
+    -- revolvers (the Justicar is a revolver class but fires shells: weapons.lua keeps it a shotgun)
+    Revolver_Bison = "sforza_bison", Revolver_Bullkick500 = "bullkick500", Revolver_Castigo44 = "castigo44",
+    Revolver_Justicar = "justicar",   -- seen
+    -- special
+    Special_Bessy = "bessy",   -- not on the wiki list: own entry, in-game name unknown
+    -- Overkill weapons (class tail starts with OVK_)
+    OVK_Mamba = "marcom_mamba", OVK_M606 = "karl_alfred_m606", OVK_HET5 = "het5_red_fox", OVK_ARGES = "m135_arges",   -- HET5, ARGES: seen
+    OVK_Saw = "ove9050",   -- by elimination (the saw)
+    OVK_ThePunch = "the_punch",   -- melee Overkill weapon (BP_MeleeWeapon_OVK_ThePunch)
 }
 H.WEAPON_BY_CLASS = WEAPON_BY_CLASS
+-- mappings that are probable but not confirmed (DEBUG tab: GUESS until a kill with them is recorded)
+H.WEAPON_GUESS = { AssaultRifle_Julius = true, Marksman_Osiris = true, Shotgun_Pocket = true, OVK_Saw = true,
+                   Throwable_SpringGrenade = true }
+-- Throwables and Overkill projectiles: DamageCauser class (BP_ and _C stripped) -> id (achievements/throwables.lua,
+-- weapons.lua). FragGrenade, ThrowableKnife: seen killing. The cops throw gas / flashbangs too: those never count
+-- (only damage the local player instigated is attributed).
+local THROWABLE_BY_CLASS = {
+    Throwable_FragGrenade = "frag_grenade", Throwable_FragGrenade_Cluster = "frag_grenade",
+    ThrowableKnife = "throwing_knife", ShockGrenade = "shock_grenade",
+    Throwable_SmokeGrenade = "smoke_grenade", Throwable_Flashbang = "flashbang", Throwable_FlashBang_Cluster = "flashbang",
+    Throwable_SpringGrenade = "studsgranat_s18",   -- by elimination ("studs" = bounce)
+    PlayerGrenadeProjectile = "marcom_mamba", PlayerGrenadeProjectileCluster = "marcom_mamba",
+}
+H.THROWABLE_BY_CLASS = THROWABLE_BY_CLASS
+-- Damage type name fragment -> Overkill weapon (explosions of Overkill weapons: HET5 area damage, M606 backblast)
+local OVK_BY_DAMAGETYPE = { { "het5", "het5_red_fox" }, { "m606", "karl_alfred_m606" }, { "arges", "m135_arges" },
+                            { "mamba", "marcom_mamba" }, { "thepunch", "the_punch" } }
+-- AI weapons (enemies, bots): never the local player's
+local function isAiWeapon(tail) local l = tail:lower(); return l:find("_ai", 1, true) ~= nil or l == "smg_tower" end
 -- Weapon type: from the weapon list (achievements/weapons.lua cat), else guessed from the class name (UNVERIFIED
 -- prefixes; only "Revolver_" and "LMG_" are seen so far). "unknown" never satisfies an "only X" modifier.
 local Weapons = require("achievements.weapons")
@@ -173,24 +257,56 @@ function H.weaponCat(id, tail, overkill)
     return "unknown"
 end
 local unmappedLogged = {}
+-- Weapon class name -> id, class tail, overkill?, kind ("gun" | "melee" | "throwable").
+-- Overkill: class tail "OVK_..." (verified: BP_RangedWeapon_OVK_ARGES_C, _OVK_HET5_C; the old guess, "overkill" in the
+-- asset path, never matched) or a weapon listed as overkill in achievements/weapons.lua.
+function H.weaponFromClass(cn)
+    if type(cn) ~= "string" then return nil end
+    local tail = cn:match("^BP_RangedWeapon_(.+)_C$") or cn:match("^BP_MeleeWeapon_(.+)_C$")
+    if tail then
+        if isAiWeapon(tail) then return nil end
+        local id = WEAPON_BY_CLASS[tail]
+        local overkill = tail:sub(1, 4) == "OVK_" or (id ~= nil and Weapons.CAT[id] == "overkill")
+        return id, tail, overkill, cn:find("^BP_MeleeWeapon_") and "melee" or "gun"
+    end
+    tail = cn:match("^BP_(.+)_C$") or cn
+    local t = THROWABLE_BY_CLASS[tail]
+    if t then return t, tail, Weapons.CAT[t] == "overkill", Weapons.CAT[t] and "gun" or "throwable" end
+    return nil, tail, false, nil
+end
+local function noteWeapon(id, tail, overkill, kind, obj)
+    pcall(Collect.value, kind == "throwable" and "throwable" or "weapon", tail,
+        { id = id or "?", overkill = overkill or false, path = (fullName(obj) or ""):sub(1, 160) })
+    if not id and kind and not unmappedLogged[tail] then
+        unmappedLogged[tail] = true
+        log("unmapped weapon class '" .. tail .. "' - add it to WEAPON_BY_CLASS / THROWABLE_BY_CLASS in hookdefs.lua")
+    end
+end
 local function currentWeapon(controller)
     local pawn = (function() local ok, v = pcall(function() return controller.Pawn end); if ok then return v end end)()
     if not pawn then return nil end
     local ok, eq = pcall(function() return pawn.CurrentEquippable end)
     local cn = ok and className(eq) or nil
     if not cn then return nil end
-    local tail = cn:match("^BP_RangedWeapon_(.+)_C$") or cn:match("^BP_(.+)_C$") or cn
-    local id = WEAPON_BY_CLASS[tail]
-    -- Overkill weapon: UNVERIFIED guess = "Overkill" somewhere in the weapon's class or asset path (debug page shows
-    -- every weapon class seen with its path, so this can be corrected)
-    local full = (fullName(eq) or ""):lower()
-    local overkill = full:find("overkill", 1, true) ~= nil
-    pcall(Collect.value, "weapon", tail, { id = id or "?", overkill = overkill, path = (fullName(eq) or ""):sub(1, 160) })
-    if not id and not unmappedLogged[tail] then
-        unmappedLogged[tail] = true
-        log("unmapped weapon class '" .. tail .. "' (" .. cn .. ") - add it to WEAPON_BY_CLASS in hookdefs.lua")
-    end
+    local id, tail, overkill, kind = H.weaponFromClass(cn)
+    noteWeapon(id, tail, overkill, kind, eq)
     return id, tail, overkill
+end
+-- The weapon that dealt this hit: DamageCauser (verified parameter of both damage functions: the gun, the grenade,
+-- the knife), the damage type for Overkill explosions, else the equipped weapon.
+local function hitWeapon(controller, causer, dtype)
+    local cn = className(causer)
+    local id, tail, overkill, kind = H.weaponFromClass(cn)
+    local dt = (className(dtype) or ""):lower()
+    if not id then
+        for _, o in ipairs(OVK_BY_DAMAGETYPE) do
+            if dt:find(o[1], 1, true) then id, tail, overkill, kind = o[2], tail or o[1], true, "gun"; break end
+        end
+    end
+    if kind then noteWeapon(id, tail, overkill, kind, causer) end
+    if not kind then id, tail, overkill = currentWeapon(controller); kind = id and "gun" or nil end
+    local melee = dt:find("melee", 1, true) ~= nil or kind == "melee"
+    return id, tail, overkill, kind, melee
 end
 
 H.assumeMissionSuccess = true   -- result struct unreadable yet => count every finished mission (see MissionResult below)
@@ -228,6 +344,16 @@ local function dumpStructOnce(res)
     end
 end
 
+-- EPD3HeistState: values >= LOUD_STATE mean loud (verified: 2 when the alarm went off, then 3 / 5). The value at
+-- mission end is recorded (DEBUG / wiki: heist_state) so a stealth finish state can be checked against this.
+H.LOUD_STATE = 2
+local function loudNow(gs)
+    local ok, s = pcall(function() return gs.CurrentHeistState end)
+    s = ok and num(s) or nil
+    if s then pcall(Collect.value, "heist_state_end", tostring(s), { heist = currentHeist() or "unknown", loudSeen = Ctx.loud }) end
+    return s ~= nil and s >= H.LOUD_STATE
+end
+
 local function countPlayers()
     local ok, list = pcall(function() return FindAllOf("BP_PlayerState_C") end)
     if ok and type(list) == "table" then return #list end
@@ -250,25 +376,36 @@ function H.localPawn()
         if isLocalPlayer(c) then local okP, pawn = pcall(function() return c.Pawn end); return okP and pawn or nil end
     end
 end
+-- Is this actor the local player's pawn or player state? true / false, nil = cannot tell.
+function H.isLocalActor(a)
+    if a == nil then return nil end
+    local pawn = H.localPawn()
+    if not pawn then return nil end
+    local okPS, ps = pcall(function() return pawn.PlayerState end)
+    local fa, fp, fs = fullName(a), fullName(pawn), okPS and fullName(ps) or nil
+    if not fa then return nil end
+    return fa == fp or (fs ~= nil and fa == fs)
+end
 local function boneName(b)
     if type(b) == "string" then return b end
     if b ~= nil then local ok, s = pcall(function() return b:ToString() end); if ok and type(s) == "string" then return s end end
     return ""
 end
-local function recordHit(victim, damage, controller, bone, radial)
+local function recordHit(victim, damage, controller, bone, radial, dtype, causer)
     if not isLocalPlayer(controller) then return nil end
     local key = fullName(victim); if not key then return nil end
     Ctx.hitN = Ctx.hitN + 1
     if Ctx.hitN > 4000 then Ctx.lastHit = {}; Ctx.hitN = 0 end   -- bounded memory
     local head = boneName(bone):lower():find("head", 1, true) ~= nil
     local prev = Ctx.lastHit[key]
-    local weapon, weaponClass, overkill
-    if not radial then weapon, weaponClass, overkill = currentWeapon(controller) end
+    local weapon, weaponClass, overkill, kind, melee = hitWeapon(controller, causer, dtype)
     if radial then Ctx.explosiveUsed = true end
     if overkill then Ctx.overkillUsed = true end
     Ctx.lastHit[key] = { t = os.clock(), head = head or (prev and prev.head and os.clock() - prev.t < 1) or false,
-                         radial = radial or false, weapon = weapon, weaponClass = weaponClass, overkill = overkill or false }
-    return { victim = key, damage = num(damage) or 0, headshot = head, radial = radial or false }
+                         radial = radial or false, weapon = weapon, weaponClass = weaponClass, overkill = overkill or false,
+                         throwable = kind == "throwable", melee = melee or false }
+    return { victim = key, damage = num(damage) or 0, headshot = head, radial = radial or false, weapon = weapon,
+             weaponClass = weaponClass, melee = melee or false }
 end
 
 -- ===== Interactions (drills, hacking, lockpicks, pagers, safes, hostage trades) =====
@@ -331,18 +468,25 @@ H.defs = {
               if not hit or os.clock() - hit.t > 10 then return nil end
               Ctx.lastHit[full] = nil
               Ctx.killedSeen[full] = true; Ctx.killedN = Ctx.killedN + 1
-              local wcat = hit.radial and "explosive" or H.weaponCat(hit.weapon, hit.weaponClass, hit.overkill)
-              if not hit.radial then Ctx.cats[wcat] = true end
+              local wcat = (hit.radial or hit.throwable) and "explosive" or H.weaponCat(hit.weapon, hit.weaponClass, hit.overkill)
+              if hit.throwable then wcat = "throwable" end
+              if hit.radial and hit.overkill then wcat = "overkill" end
+              if not hit.radial and not hit.throwable then Ctx.cats[wcat] = true end
               return { headshot = hit.head, enemyType = etype, explosive = hit.radial, weapon = hit.weapon, weaponClass = hit.weaponClass,
-                       overkill = hit.overkill, weaponCat = wcat, loud = Ctx.loud, heist = currentHeist() or "unknown", time = H.now() }
+                       overkill = hit.overkill, weaponCat = wcat, throwable = hit.throwable, melee = hit.melee,
+                       loud = Ctx.loud, heist = currentHeist() or "unknown", time = H.now() }
           end },
     } },
     -- bookkeeping only (no achievement listens): remembers who damaged whom, hit location, explosion or bullet
     { event = "damage.dealt", candidates = {
         { path = "/Script/Starbreeze.SBZCharacter:HandleTakePointDamage", when = "pre",
-          extract = function(self, victim, dmg, ctrl, _loc, _comp, bone) return recordHit(self, dmg, ctrl, bone, false) end },
+          -- verified: (DamagedActor, Damage, InstigatedBy, HitLocation, HitComponent, BoneName, ShotFromDirection, DamageType, DamageCauser)
+          extract = function(self, victim, dmg, ctrl, _loc, _comp, bone, _dir, dtype, causer)
+              return recordHit(self, dmg, ctrl, bone, false, dtype, causer) end },
         { path = "/Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage", when = "pre",
-          extract = function(self, victim, dmg, ctrl) return recordHit(self, dmg, ctrl, nil, true) end },
+          -- verified: (DamagedActor, Damage, InstigatedBy, HitInfos, Params, Origin, DamageType, DamageCauser)
+          extract = function(self, victim, dmg, ctrl, _infos, _params, _origin, dtype, causer)
+              return recordHit(self, dmg, ctrl, nil, true, dtype, causer) end },
     } },
     -- Local player fired a shot. Currently only hosts the game-thread player inspector (Ctrl+1); later: weapon id.
     { event = "player.fired", candidates = {
@@ -362,16 +506,21 @@ H.defs = {
           extract = function(self, ...)
               local isLocal, owner = isLocallyOwned(self)
               if not isLocal then return nil end
+              -- a1 = the interactable COMPONENT (verified: SBZInteractableComponent, SBZInteractableDoorComponent,
+              -- SBZAICharacterInteractableComponent, ...), a2 = bIsInstant. The kind comes from the component's
+              -- owner (the drill, computer, door, guard): with the component alone almost everything was "other".
               local target
               for _, a in ipairs({ ... }) do
                   if type(a) ~= "number" and type(a) ~= "boolean" and type(a) ~= "string" and className(a) and a ~= owner then target = a; break end
               end
-              local cls = className(target) or "?"
-              local kind = interactionKind(cls, target)
+              local comp = className(target) or "?"
+              local actor = call(target, "GetOwner")
+              local actorCls = className(actor) or comp
+              local kind = interactionKind(actorCls .. " " .. comp, actor or target)
               local heist = currentHeist() or "unknown"
-              pcall(Collect.value, "interaction", cls, { kind = kind, heist = heist })
+              pcall(Collect.value, "interaction", actorCls, { kind = kind, heist = heist, component = comp })
               if kind == "trade" then Ctx.trades = Ctx.trades + 1 end
-              return { kind = kind, class = cls, heist = heist }
+              return { kind = kind, class = actorCls, component = comp, heist = heist }
           end },
     } },
     -- Door hit by gunfire / explosives (breach props). Each door counts once per mission. UNVERIFIED: who shot it.
@@ -387,17 +536,32 @@ H.defs = {
           end },
     } },
 
-    -- Going loud: fires once on the local HUD (verified at 101.5s).
+    -- Going loud: fires once on the local HUD (verified at 101.5s). Second source: the heist state on the game state
+    -- (verified 2026-12-14: HeistState 2 at the same second the HUD said loud, later 3 / 5 = assault phases). Heists that
+    -- START loud (Party Powder) never call either, so heist.completed also reads the state (see loudNow below).
     { event = "heist.loud", candidates = {
         { path = "/Script/Starbreeze.PD3HUDRoomStatusWidget:HandleHeistGoneLoud", when = "post",
-          extract = function() Ctx.loud = true; return {} end },
+          extract = function() if Ctx.loud then return nil end; Ctx.loud = true; return {} end },
+        { path = "/Script/Starbreeze.PD3HeistGameState:Multicast_SetHeistState", when = "post",
+          extract = function(self, state)
+              local s = num(state)
+              pcall(Collect.value, "heist_state", tostring(s), { heist = currentHeist() or "unknown" })
+              if Ctx.loud or not s or s < H.LOUD_STATE then return nil end
+              Ctx.loud = true; return {}
+          end },
     } },
 
     -- Mission end. Fires once on the game state (verified): self = BP_HeistGameState_C, a1 = SBZEndMissionResultData.
     { event = "heist.completed", candidates = {
         { path = "/Script/Starbreeze.SBZMissionState:Multicast_MissionResult", when = "post",
           extract = function(self, res)
+              -- Fires TWICE per mission (verified 2026-12-14, all 4 heists; the 2nd call came after our reset and
+              -- reported 0 downs / 0 kills / stealth = fake Flawless, Pacifist, Ghost). Only the first one counts.
+              local key0 = fullName(self) or "?"
+              if Ctx.resultFor == key0 then return nil end
+              Ctx.resultFor = key0
               dumpStructOnce(res)
+              if loudNow(self) then Ctx.loud = true end
               local success, key = readMissionSuccess(res)
               if success == nil then
                   local r = call(self, "GetMissionResult")
@@ -413,7 +577,9 @@ H.defs = {
                   kills = Ctx.killedN, civKills = Ctx.civKills, weaponCats = H.catList(Ctx.cats),
                   overkillUsed = Ctx.overkillUsed, explosiveUsed = Ctx.explosiveUsed, trades = Ctx.trades,
                   teamShots = Ctx.teamShots, bagsCarried = Ctx.bagsCarried, maxBagCarry = Ctx.maxCarry,
-                  skillPoints = H.skillPoints(),
+                  skillPoints = H.skillPoints(), loot = Ctx.loot,
+                  -- the mod did not see the whole mission (started mid-heist): "without X" achievements skip it
+                  partial = Ctx.partial or nil,
               }
               if Ctx.carryStart then payload.maxBagCarry = math.max(payload.maxBagCarry, H.now() - Ctx.carryStart) end
               local okC, civ = pcall(function() return res.bAllCiviliansAlive end)
@@ -422,9 +588,9 @@ H.defs = {
               if okT and type(mt) == "number" then payload.duration = mt end
               log("difficulty idx raw = " .. tostring(idx))
               pcall(Collect.value, "difficulty", tostring(idx), { heist = heist, assumed = payload.difficulty })
-              log(string.format("mission result: success=%s (%s) heist=%s diff=%s stealth=%s downs=%d kills=%d bags=%d",
+              log(string.format("mission result: success=%s (%s) heist=%s diff=%s stealth=%s downs=%d kills=%d bags=%d%s",
                   tostring(success), tostring(key), heist, tostring(payload.difficulty), tostring(payload.stealth),
-                  Ctx.downs, Ctx.killedN, Ctx.bags))
+                  Ctx.downs, Ctx.killedN, Ctx.bags, Ctx.partial and " PARTIAL (mod started mid-heist)" or ""))
               resetMission()
               if not success then return nil end
               return payload
@@ -435,9 +601,16 @@ H.defs = {
     -- the post-hook's last parameter should be the return value (UNVERIFIED: raw value is logged).
     { event = "loot.secured", candidates = {
         { path = "/Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue", when = "post",
-          extract = function(self, bagType, ret, ...)
+          extract = function(self, a1, a2, ...)
+              -- verified 2026-12-14: one argument is the bag's value as a number (135441), the other the SBZBagType
+              -- object (DA_RareMinerals); take them by type, not by position.
+              local bagType, ret = a1, a2
+              if type(a1) == "number" or (type(a2) ~= "number" and className(a2)) then bagType, ret = a2, a1 end
               local v = num(ret)
-              local bag = (fullName(bagType) or ""):match("%.([%w_]+)$") or "?"
+              local bag = (fullName(bagType) or ""):match("%.([%w_]+)$") or (fullName(bagType) or ""):match("(DA_[%w_]+)") or "?"
+              -- an Overkill weapon drop is a bag too (DA_OverkillWeaponBagType): never loot
+              if bag:lower():find("overkill", 1, true) then return nil end
+              Ctx.loot = (Ctx.loot or 0) + (v or 0)
               -- diagnostics (value not readable yet: ret came back as a bare UObject): describe every argument once
               if not H._lootDiag then
                   H._lootDiag = true
@@ -470,7 +643,12 @@ H.defs = {
           extract = function(self, count)
               local c, key = num(count) or 0, fullName(self) or "?"
               if c > (Ctx.downedSeen[key] or 0) then
-                  Ctx.downedSeen[key] = c; Ctx.downs = Ctx.downs + 1
+                  Ctx.downedSeen[key] = c
+                  -- every player's attribute set replicates this: only the local player's downs count (Flawless,
+                  -- Saint, ...). Owner unreadable = counted (safe side: a missed Flawless beats a free one).
+                  local owner = call(self, "GetOwningActor")
+                  if owner ~= nil and H.isLocalActor(owner) == false then return nil end
+                  Ctx.downs = Ctx.downs + 1
                   return {}
               end
           end },
@@ -499,9 +677,7 @@ H.defs = {
     { event = "overkill.equipped", candidates = {
         { path = "/Script/Starbreeze.SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip", when = "post",
           extract = function(self)
-              local pawn = H.localPawn()
-              local okS, ps = pcall(function() return pawn and pawn.PlayerState end)
-              if okS and ps and ps == self then Ctx.overkillUsed = true; return {} end
+              if H.isLocalActor(self) == true then Ctx.overkillUsed = true; return {} end
           end },
     } },
 
@@ -509,6 +685,63 @@ H.defs = {
     { event = "player.revived", candidates = {
         { path = "/Script/Starbreeze.PD3ActionNotificationWidget:OnRevive", when = "post",
           extract = function() return {} end },
+    } },
+
+    -- ===== added from the recordings of 2026-12-14 (every function below fired in those heists) =====
+    -- The game's OWN per-player stat counter (Client_ RPC = only the owning player's machine runs it; self is still
+    -- compared with the local player state, because a host calls it for every player). Codes seen: zip-tie, mask-on,
+    -- ammo-pickup, place-ecm, slide-distance (increment = centimetres). Every new code is logged once and listed on the
+    -- DEBUG tab (stat codes), so achievements can be added for it (achievements/stats.lua).
+    { event = "stat.incremented", candidates = {
+        { path = "/Script/Starbreeze.SBZPlayerState:Client_IncrementStat", when = "post",
+          extract = function(self, code, inc)
+              if H.isLocalActor(self) == false then return nil end
+              local c = str(code); if not c or c == "" then return nil end
+              local n = num(inc) or 1
+              pcall(Collect.value, "stat", c, { heist = currentHeist() or "unknown", example = n })
+              H._statsSeen = H._statsSeen or {}
+              if not H._statsSeen[c] then H._statsSeen[c] = true; log("game stat '" .. c .. "' +" .. tostring(n)) end
+              return { code = c, amount = n, heist = currentHeist() or "unknown" }
+          end },
+    } },
+    -- Local player tased (PlayerState:Multicast_SetTaserTase(true), verified in Road Rage / Rock the Cradle).
+    { event = "player.tased", candidates = {
+        { path = "/Script/Starbreeze.SBZPlayerState:Multicast_SetTaserTase", when = "post",
+          extract = function(self, on)
+              if on ~= true and num(on) ~= 1 then return nil end
+              if H.isLocalActor(self) ~= true then return nil end
+              return { heist = currentHeist() or "unknown" }
+          end },
+    } },
+    -- Local player grabbed a human shield (Character:Multicast_HumanShieldInstigatorSlotReached on the grabbing
+    -- heister, verified twice in Rock the Cradle).
+    { event = "humanshield.taken", candidates = {
+        { path = "/Script/Starbreeze.SBZCharacter:Multicast_HumanShieldInstigatorSlotReached", when = "post",
+          extract = function(self)
+              if H.isLocalActor(self) ~= true then return nil end
+              return { heist = currentHeist() or "unknown" }
+          end },
+    } },
+    -- Crew events: things the CREW did (multicasts without a reliable "who": counted for everyone in the heist, the
+    -- achievements say "you or your crew"). All verified firing on 2026-12-14.
+    { event = "crew.event", candidates = {
+        { path = "/Script/Starbreeze.SBZAIDrone:Multicast_OnKill", when = "post",
+          extract = function(self) return { what = "drone", class = className(self), heist = currentHeist() or "unknown" } end },
+        { path = "/Script/Starbreeze.SBZAIShield:Multicast_ShieldBreak", when = "post",
+          extract = function(self) return { what = "shield_break", class = className(self), heist = currentHeist() or "unknown" } end },
+        { path = "/Script/Starbreeze.SBZAIWeakPoint:Multicast_OnWeakPointDestroyed", when = "post",
+          -- AITaserBattery_C = a taser's battery, SBZAIGrenadeBelt = a grenadier's belt
+          extract = function(self)
+              local cls = className(self) or "?"
+              local l = cls:lower()
+              local what = l:find("taser", 1, true) and "taser_battery" or (l:find("grenade", 1, true) and "grenade_belt") or "weak_point"
+              return { what = what, class = cls, heist = currentHeist() or "unknown" }
+          end },
+        { path = "/Script/Starbreeze.SBZAICharacter:Multicast_Surrender", when = "post",
+          extract = function(self)
+              local kind, etype = classify(className(self) or "")
+              return { what = "surrender", class = className(self), enemyType = etype, heist = currentHeist() or "unknown" }
+          end },
     } },
 }
 

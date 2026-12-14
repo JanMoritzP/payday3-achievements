@@ -71,6 +71,9 @@ local HEISTS = {
     { id = "rock_the_cradle", name = "Rock the Cradle", maps = { "Nightclub", "lvl03" }, special = {
         { kind = "bags", id = "crypto", name = "Cold Wallet", goal = 5, match = { "crypto", "wallet" }, desc = "Secure the crypto wallet 5 times." },
         { kind = "bags", id = "coke", name = "Snow Day", goal = 20, match = { "coke", "cocain" }, desc = "Secure 20 bags of cocaine." },
+        -- bag types seen 2026-12-14: DA_PaintingBagType_LowValue, DA_CageBag
+        { kind = "bags", id = "paint", name = "Art of the Deal", goal = 10, match = { "painting" }, desc = "Secure 10 paintings." },
+        { kind = "bags", id = "cage", name = "Caged", goal = 10, match = { "cage" }, desc = "Secure 10 cage bags." },
         { kind = "clear", id = "afterparty", name = "Afterparty", desc = "Complete it loud on Very Hard or above.",
           when = function(p) return not p.stealth and atLeast(p, "veryhard") end },
     } },
@@ -86,7 +89,9 @@ local HEISTS = {
           when = function(p) return atLeast(p, "overkill") end },
     } },
     { id = "road_rage", name = "Road Rage", maps = { "ArmoredTransport", "Transport", "lvl05" }, special = {
-        { kind = "bags", id = "rare", name = "Rare Earth", goal = 20, match = { "rare", "element" }, desc = "Secure 20 bags of rare elements." },
+        -- bag type seen 2026-12-14: DA_RareMinerals
+        { kind = "bags", id = "rare", name = "Rare Earth", goal = 20, match = { "rare", "element", "mineral" }, desc = "Secure 20 bags of rare minerals." },
+        { kind = "bags", id = "rare100", name = "Strip Mine", goal = 100, match = { "rare", "element", "mineral" }, desc = "Secure 100 bags of rare minerals." },
         { kind = "clear", id = "crowd", name = "Crowd Control", desc = "Complete it on Hard or above with every civilian alive.",
           when = function(p) return atLeast(p, "hard") and p.civiliansAlive == true end },
         { kind = "clear", id = "traffic", name = "Traffic Control", desc = "Complete it on Overkill without going down.",
@@ -123,8 +128,10 @@ local HEISTS = {
           when = function(p) return p.stealth and atLeast(p, "hard") end },
         { kind = "bags", id = "money", name = "Closing the Account", goal = 30, match = { "money", "cash" }, desc = "Secure 30 money bags." },
     } },
-    { id = "turbid_station", name = "Turbid Station", maps = { "Station", "MurkyStation", "rmk01" }, special = {
-        { kind = "bags", id = "satellite", name = "Space Program", goal = 10, match = { "satellite", "proto" }, desc = "Secure 10 satellite prototypes." },
+    { id = "turbid_station", name = "Turbid Station", maps = { "Murk", "Station", "MurkyStation", "rmk01" }, special = {
+        -- bag types seen 2026-12-14: DA_SatellitePrototype_Omega, DA_SatellitePart_LowValue
+        { kind = "bags", id = "satellite", name = "Space Program", goal = 10, match = { "satelliteproto" }, desc = "Secure 10 satellite prototypes." },
+        { kind = "bags", id = "parts", name = "Spare Parts", goal = 25, match = { "satellitepart" }, desc = "Secure 25 bags of satellite parts." },
         { kind = "bags", id = "solar", name = "Solar Powered", goal = 10, match = { "solar" }, desc = "Secure 10 solar panels." },
         { kind = "bags", id = "orbit", name = "Stable Orbit", goal = 10, match = { "orbit", "stabil" }, desc = "Secure 10 orbit stabilizers." },
     } },
@@ -165,6 +172,9 @@ for _, h in ipairs(HEISTS) do for _, m in ipairs(h.maps or {}) do BY_MAP[norm(m)
 local function is(heist, extra)
     return function(p) return p.heist == heist and (not extra or extra(p)) end
 end
+-- "Without X" achievements need the whole mission: p.partial = the mod started mid-heist (UE4SS restart), so downs,
+-- kills and the alarm before that are unknown (verified 2026-12-14: a hot reload gave a fake Flawless + Pacifist).
+local function whole(f) return function(p) return not p.partial and f(p) end end
 local function bagMatches(bag, patterns)
     bag = tostring(bag or ""):lower()
     for _, pat in ipairs(patterns) do if bag:find(pat) then return true end end
@@ -180,7 +190,7 @@ local module = setmetatable({ HEISTS = HEISTS, DIFFS = DIFFS }, { __call = funct
     Lib.ladder(R, { prefix = "stealth_total", unit = "heists", category = "Heist Career", event = "heist.completed", title = "Ghost",
         thresholds = { 1, 5, 10, 25, 50 },
         names = { "Quiet Entrance", "Shadow", "Ghost", "Phantom", "Unseen" },
-        filter = function(p) return p.stealth == true end,
+        filter = whole(function(p) return p.stealth == true end),
         describe = function(g) return "Complete " .. g .. " heists without raising the alarm." end })
     Lib.ladder(R, { prefix = "loud_total", unit = "heists", category = "Heist Master", event = "heist.completed", title = "Loud",
         thresholds = { 1, 5, 10, 25, 50 },
@@ -197,13 +207,13 @@ local module = setmetatable({ HEISTS = HEISTS, DIFFS = DIFFS }, { __call = funct
         end
         R.define{ id = "stealth_" .. h.id, category = cat, event = "heist.completed", goal = 1,
             name = "Ghost", description = "Complete " .. h.name .. " without raising the alarm.",
-            filter = is(h.id, function(p) return p.stealth == true end) }
+            filter = is(h.id, whole(function(p) return p.stealth == true end)) }
         R.define{ id = "loud_" .. h.id, category = cat, event = "heist.completed", goal = 1,
             name = "Going Loud", description = "Complete " .. h.name .. " loud.",
             filter = is(h.id, function(p) return p.stealth == false end) }
         R.define{ id = "flawless_" .. h.id, category = cat, event = "heist.completed", goal = 1,
             name = "Flawless", description = "Complete " .. h.name .. " without going down.",
-            filter = is(h.id, function(p) return (p.downs or 0) == 0 end) }
+            filter = is(h.id, whole(function(p) return (p.downs or 0) == 0 end)) }
         R.define{ id = "regular_" .. h.id, category = cat, event = "heist.completed", goal = 10, unit = "runs",
             name = "Regular", description = "Complete " .. h.name .. " 10 times.", filter = is(h.id) }
         R.define{ id = "veteran_" .. h.id, category = cat, event = "heist.completed", goal = 100, unit = "runs",
@@ -214,10 +224,10 @@ local module = setmetatable({ HEISTS = HEISTS, DIFFS = DIFFS }, { __call = funct
             requires = { "veteran_" .. h.id }, progressWhileLocked = true }
         R.define{ id = "pacifist_" .. h.id, category = cat, event = "heist.completed", goal = 1,
             name = "Pacifist", description = "Complete " .. h.name .. " without killing anyone.",
-            filter = is(h.id, function(p) return p.kills == 0 and p.civKills == 0 end) }
+            filter = is(h.id, whole(function(p) return p.kills == 0 and p.civKills == 0 end)) }
         R.define{ id = "nocivs_" .. h.id, category = cat, event = "heist.completed", goal = 1,
             name = "No Casualties", description = "Complete " .. h.name .. " without killing a civilian.",
-            filter = is(h.id, function(p) return p.civKills == 0 and p.civiliansAlive ~= false end) }
+            filter = is(h.id, whole(function(p) return p.civKills == 0 and p.civiliansAlive ~= false end)) }
         -- skill points cannot be read yet (heist.completed skillPoints = nil): these wait for a hook
         for _, x in ipairs({ 40, 30, 20, 10, 0 }) do
             R.define{ id = "skills" .. x .. "_" .. h.id, category = cat, event = "heist.completed", goal = 1,
@@ -243,7 +253,7 @@ local module = setmetatable({ HEISTS = HEISTS, DIFFS = DIFFS }, { __call = funct
                         and (not s.diff or atLeast(p, s.diff)) end) }
             else -- clear
                 R.define{ id = id, category = cat, event = "heist.completed", goal = 1, name = s.name, description = s.desc,
-                    filter = is(h.id, s.when) }
+                    filter = is(h.id, whole(s.when)) }
             end
         end
     end

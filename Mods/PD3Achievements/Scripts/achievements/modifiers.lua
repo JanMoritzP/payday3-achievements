@@ -25,6 +25,8 @@ local function only(allowed)
     end
 end
 local function loud(p) return p.stealth == false end
+-- every modifier is a "the whole run" rule: a run the mod only saw part of (p.partial, mod restarted mid-heist) never counts
+local function whole(f) return function(p) return not p.partial and f(p) end end
 
 local MODS = {
     { id = "pistol", label = "Only Pistol", name = "Sidearm", rule = "using only pistols and revolvers",
@@ -45,6 +47,8 @@ local MODS = {
 
 local SKILL_TIERS = { 40, 30, 20, 10, 0 }
 local function skillsAtMost(x) return function(p) return type(p.skillPoints) == "number" and p.skillPoints <= x end end
+
+for _, m in ipairs(MODS) do m.test = whole(m.test) end
 
 local module = { MODS = MODS, SKILL_TIERS = SKILL_TIERS, skillsAtMost = skillsAtMost }
 
@@ -73,7 +77,7 @@ return setmetatable(module, { __call = function(_, R)
             name = x == 0 and "Unskilled Labor" or ("Lightweight " .. x),
             description = x == 0 and "Complete a heist with no skill points equipped."
                 or ("Complete a heist with at most " .. x .. " skill points."),
-            filter = skillsAtMost(x) }
+            filter = whole(skillsAtMost(x)) }
     end
     -- Combinations
     R.define{ id = "mod_combo_purist", category = CAT, event = "heist.completed", goal = 1, name = "Purist",
@@ -81,8 +85,8 @@ return setmetatable(module, { __call = function(_, R)
         filter = function(p) return atLeast(p, "overkill") and MODS[1].test(p) and p.overkillUsed == false and p.explosiveUsed == false end }
     R.define{ id = "mod_combo_saint", category = CAT, event = "heist.completed", goal = 1, name = "Saint",
         description = "Complete a loud heist on Very Hard or above: no civilian kills, no trades, never downed.",
-        filter = function(p) return loud(p) and atLeast(p, "veryhard") and p.civKills == 0 and p.trades == 0 and (p.downs or 1) == 0 end }
+        filter = whole(function(p) return loud(p) and atLeast(p, "veryhard") and p.civKills == 0 and p.trades == 0 and (p.downs or 1) == 0 end) }
     R.define{ id = "mod_combo_silent", category = CAT, event = "heist.completed", goal = 1, name = "Not a Single Shot",
         description = "Complete a heist on Overkill without anyone in the crew firing a shot.",
-        filter = function(p) return atLeast(p, "overkill") and p.teamShots == 0 end }
+        filter = whole(function(p) return atLeast(p, "overkill") and p.teamShots == 0 end) }
 end })

@@ -14,7 +14,7 @@ OUTPUTS = {"editor": root / "tools/text_editor.html", "wiki": root / "wiki/index
 PLACEHOLDER = '<script id="pd3-data" type="application/json">__PD3_DATA__</script>'
 DEFINITIONS = '''{ (require("achievements.combat")), (require("achievements.heists")), (require("achievements.loot")),
     (require("achievements.weapons")), (require("achievements.throwables")), (require("achievements.tasks")),
-    (require("achievements.modifiers")) }'''
+    (require("achievements.modifiers")), (require("achievements.stats")) }'''
 
 def lua_runtime():
     """Lua with the mod's scripts + tools on the path and the same achievements main.lua loads."""

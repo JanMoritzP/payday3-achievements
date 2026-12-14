@@ -5,7 +5,10 @@ Custom achievement menu for Payday 3. See [PLAN.md](PLAN.md).
 **Status:** skeleton. Core logic works and is tested; game hooks and UMG widgets are TODO and need in-game work.
 
 Install (once finished): put `Mods/PD3Achievements` into `<PD3>/PAYDAY3/Binaries/Win64/ue4ss/Mods/` and add the line `PD3Achievements : 1` to `ue4ss/Mods/mods.txt` (no `enabled.txt`: UE4SS loads those even when mods.txt says 0).
-Keys (F10 is taken by UE4SS's console mod): F7 menu (currently prints to the UE4SS console), F8 tracked panel, F9 fake kill (debug).
+Keys (F10 is taken by UE4SS's console mod): F7 menu, F8 tracked panel, F9 fake kill (debug).
+F7/F8 are registered first thing at load (the log says `key binds: F7 menu ok`); if UE4SS loses the key bind
+(seen after Ctrl+R hot reloads) the mod also polls F7 through the game's own PlayerController, so the menu still opens.
+After a Ctrl+R mid-heist the run is marked partial: kills and loot still count, "without X" achievements do not.
 Add achievements in `Scripts/achievements/*.lua` and register them in `main.lua`.
 Other mods can add achievements: see [EXTENSIONS.md](EXTENSIONS.md).
 Tests: `pip install lupa && python3 tests/run.py`.

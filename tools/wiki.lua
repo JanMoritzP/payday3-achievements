@@ -19,6 +19,21 @@ local function addCount(dst, src) for k, v in pairs(src or {}) do dst[k] = (dst[
 local function minDate(a, b) if not a then return b end; if not b then return a end; return a < b and a or b end
 local function maxDate(a, b) if not a then return b end; if not b then return a end; return a > b and a or b end
 
+-- Recordings made before a map folder was known name the heist "map:<folder>" (e.g. "map:Murk" before Murk was
+-- added to Turbid Station): rename those to the heist id when the folder is known now.
+local function fixHeist(id)
+    if type(id) ~= "string" then return id end
+    local folder = id:match("^map:(.+)$")
+    return folder and Heists.heistForMap(folder) or id
+end
+local function fixKeys(t)
+    if type(t) ~= "table" then return t end
+    local out = {}
+    for k, v in pairs(t) do local nk = fixHeist(k); out[nk] = (out[nk] or 0) + v end
+    return out
+end
+W.fixHeist = fixHeist
+
 function W.merge(snapshots)
     local d = { meta = { installs = #snapshots, sessions = 0 }, functions = {}, events = {}, values = {}, missions = {} }
     for _, s in ipairs(snapshots) do
@@ -31,15 +46,17 @@ function W.merge(snapshots)
             m.n = m.n + (f.n or 0)
             for k in pairs(f.src or {}) do m.src[k] = true end
             if not m.params and f.params then m.params = f.params end
-            addCount(m.heists, f.heists)
-            for _, smp in ipairs(f.samples or {}) do if #m.samples < 12 then m.samples[#m.samples + 1] = smp end end
+            addCount(m.heists, fixKeys(f.heists))
+            for _, smp in ipairs(f.samples or {}) do
+                if #m.samples < 12 then smp.heist = fixHeist(smp.heist); m.samples[#m.samples + 1] = smp end
+            end
             m.first, m.last = minDate(m.first, f.first), maxDate(m.last, f.last)
         end
         for name, e in pairs(s.events or {}) do
             local m = d.events[name]
             if not m then m = { n = 0, heists = {}, fields = {} }; d.events[name] = m end
             m.n = m.n + (e.n or 0)
-            addCount(m.heists, e.heists)
+            addCount(m.heists, fixKeys(e.heists))
             for k, f in pairs(e.fields or {}) do
                 local mf = m.fields[k]
                 if not mf then mf = { n = 0, types = {}, values = {} }; m.fields[k] = mf end
@@ -56,11 +73,15 @@ function W.merge(snapshots)
             d.values[kind] = d.values[kind] or {}
             for key, v in pairs(list) do
                 local m = d.values[kind][key]
-                if not m then m = {}; for a, b in pairs(v) do m[a] = b end; m.n = 0; d.values[kind][key] = m end
+                if not m then
+                    m = {}; for a, b in pairs(v) do m[a] = b end; m.n = 0; d.values[kind][key] = m
+                    m.heist = fixHeist(m.heist)
+                    if kind == "map" and m.heist == "?" then m.heist = Heists.heistForMap(key) or "?" end
+                end
                 m.n = m.n + (v.n or 0)
             end
         end
-        for _, ms in ipairs(s.missions or {}) do d.missions[#d.missions + 1] = ms end
+        for _, ms in ipairs(s.missions or {}) do ms.heist = fixHeist(ms.heist); d.missions[#d.missions + 1] = ms end
     end
     table.sort(d.missions, function(a, b) return (a.date or "") < (b.date or "") end)
     return d
@@ -286,12 +307,45 @@ local function pageLookups(d)
         local v = d.values.difficulty[k]
         add(string.format("| %s | %s | %s |", k, tostring(v.assumed), heistName(v.heist)))
     end
-    add(""); add("## Weapons"); add(""); add("| Class | Weapon id | Overkill |"); add("|---|---|---|")
+    -- every player weapon class the mod knows (game/hookdefs.lua) + every class recorded, with the CURRENT mapping
+    add(""); add("## Weapons"); add("")
+    add("Every player weapon class (2026-12-14 class list) and its weapon. **seen** = used in a recorded heist, "
+        .. "*guess* = mapped by elimination, not confirmed yet."); add("")
+    add("| Class | Weapon | Type | Overkill | Status |"); add("|---|---|---|---|---|")
     local wname = {}
-    for _, w in ipairs(Weapons.WEAPONS or {}) do wname[w.id] = w.name end
-    for _, k in ipairs(sorted(d.values.weapon or {})) do
-        local v = d.values.weapon[k]
-        add(string.format("| `%s` | %s | %s |", k, v.id == "?" and "**unmapped**" or (tostring(v.id) .. " (" .. tostring(wname[v.id] or "?") .. ")"), v.overkill and "yes" or ""))
+    for _, w in ipairs(Weapons.WEAPONS or {}) do wname[w.id] = w end
+    local classes = {}
+    for k in pairs(HookDefs.WEAPON_BY_CLASS or {}) do classes[k] = true end
+    for k in pairs(d.values.weapon or {}) do classes[k] = true end
+    for _, k in ipairs(sorted(classes)) do
+        local id, _, ovk = HookDefs.weaponFromClass("BP_RangedWeapon_" .. k .. "_C")
+        if not id then id, _, ovk = HookDefs.weaponFromClass("BP_MeleeWeapon_" .. k .. "_C") end
+        local w = id and wname[id]
+        local status = (d.values.weapon or {})[k] and "**seen**" or ((HookDefs.WEAPON_GUESS or {})[k] and "*guess*" or "mapped")
+        add(string.format("| `%s` | %s | %s | %s | %s |", k, w and (w.name .. " (`" .. id .. "`)") or "**unmapped**",
+            w and tostring(w.cat) or "", ovk and "yes" or "", status))
+    end
+    local missingW = {}
+    local mapped = {}
+    for _, id in pairs(HookDefs.WEAPON_BY_CLASS or {}) do mapped[id] = true end
+    for _, w in ipairs(Weapons.WEAPONS or {}) do if not mapped[w.id] then missingW[#missingW + 1] = w.name end end
+    if #missingW > 0 then add(""); add("No game class known yet: " .. table.concat(missingW, ", ") .. ".") end
+    add(""); add("## Throwables"); add(""); add("| Class (DamageCauser) | Id | Status |"); add("|---|---|---|")
+    local tcl = {}
+    for k in pairs(HookDefs.THROWABLE_BY_CLASS or {}) do tcl[k] = true end
+    for k in pairs(d.values.throwable or {}) do tcl[k] = true end
+    for _, k in ipairs(sorted(tcl)) do
+        local id = (HookDefs.THROWABLE_BY_CLASS or {})[k]
+        local status = (d.values.throwable or {})[k] and "**seen**" or ((HookDefs.WEAPON_GUESS or {})[k] and "*guess*" or "mapped")
+        add(string.format("| `%s` | %s | %s |", k, id and ("`" .. id .. "`") or "**unmapped**", status))
+    end
+    add(""); add("## Game stat codes (stat.incremented)"); add(""); add("| Code | Seen on | Count |"); add("|---|---|---|")
+    for _, k in ipairs(sorted(d.values.stat or {})) do
+        local v = d.values.stat[k]
+        add(string.format("| `%s` | %s | %d |", k, heistName(v.heist), v.n or 0))
+    end
+    if not next(d.values.stat or {}) then
+        add("| `zip-tie`, `mask-on`, `ammo-pickup`, `place-ecm`, `slide-distance` | (from catalogue samples of SBZPlayerState:Client_IncrementStat) | |")
     end
     add(""); add("## Interactions"); add(""); add("| Class | Kind | Seen on | Count |"); add("|---|---|---|---|")
     for _, k in ipairs(sorted(d.values.interaction or {})) do
@@ -306,7 +360,8 @@ local function pageLookups(d)
     add(""); add("## Characters that died"); add(""); add("| Class | Kind | Type | Seen on | Count |"); add("|---|---|---|---|---|")
     for _, k in ipairs(sorted(d.values.character or {})) do
         local v = d.values.character[k]
-        add(string.format("| `%s` | %s | %s | %s | %d |", k, tostring(v.kind), tostring(v.type), heistName(v.heist), v.n or 0))
+        local kind, etype = HookDefs.classify(k)   -- current rules (the recording may predate a fix)
+        add(string.format("| `%s` | %s | %s | %s | %d |", k, tostring(kind or v.kind), tostring(etype or v.type), heistName(v.heist), v.n or 0))
     end
     add(""); add("## Doors"); add(""); add("| Class | Seen on | Count |"); add("|---|---|---|")
     for _, k in ipairs(sorted(d.values.door or {})) do
