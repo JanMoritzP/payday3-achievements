@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Square Claim
+|image        = Square Claim.png
+|source       = Houston Breakout Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Initial Recoil
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = 10
+|stat_3       = Sprint to Fire Speed
+|stat_3_value = -15
+|special      = 1.2
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Chanit S3|{{color|dlc|Chanit S3}}]]
+|trivia       = *The Square Claim is based on the EOTech EXPS3 Holographic Sight.
+|int_name     = Sight_SquareClaim
+|}}

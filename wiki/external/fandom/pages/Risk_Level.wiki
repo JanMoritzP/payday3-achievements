@@ -1,0 +1,146 @@
+The '''Risk Level,''' also called '''Difficulty Settings''' or '''Difficulties''', can generally be adjusted by selecting one of several available modes, with each difficulty being progressively harder than the last one but also award more money and experience.
+
+In ''[[PAYDAY: The Heist|PAYDAY: The Heist]]'', only a few heists are playable on Easy.
+
+In ''[[PAYDAY 2]]'', the only heists difficulty-restricted are the [[:Category:Basic heists|Tutorial Heists]], only allowing for the Normal difficulty. Higher difficulty heists cost more offshore money to buy than standard ones at the contract broker, and Death Wish or Death Sentence can only be selected by hosts with a [[Reputation (Payday 2)|reputation level]] of 80 or higher.{{TOC limit|2}}
+
+==General==
+Choosing one of the many preset difficulty levels alters certain aspects of a heist's gameplay, with the most observable change being the enemy AI behavior improvements, spawn rate and number of hostiles engaging the crew at once.
+
+The difficulty levels in order of increasing challenge are:
+{| class="wikitable" style="text-align: center" align="center"
+|-
+! scope="col" |''PAYDAY: The Heist''
+!''PAYDAY 2''
+!internal name
+!# of skulls 
+! scope="col" |''RAID: World War II''
+|-
+!Easy
+!-
+|easy
+!-
+!Easy
+|-
+! scope="row" |Normal
+|'''Normal'''
+|normal
+| 0
+|'''Normal'''
+|-
+! scope="row" |Hard
+|'''Hard'''
+|hard
+|{{Hard}}
+|'''Hard'''
+|-
+! scope="row" |Overkill
+|'''Very Hard'''
+|overkill
+|{{VeryHard}}
+|'''Very Hard'''
+|-
+! scope="row" |Overkill 145+
+|'''Overkill'''
+|overkill_145
+|{{Overkill}}
+| -
+|-
+! scope="row" |-
+|'''Mayhem'''
+|easy_wish
+| {{Mayhem}}
+| -
+|-
+! scope="row" |-
+|'''Death Wish''' 
+|overkill_290
+|{{DeathWish}}
+| -
+|-
+! scope="row" |-
+|'''Death Sentence'''
+|sm_wish 
+| {{OneDown}}
+| -
+|}
+
+==Changes and Differences==
+=== Enemies===
+As difficulty increases, the amount of enemies in police [[Assault Waves]], the frequency of enemy spawn, their accuracy and damage will also increase. From some of the difficulties onward, stronger enemy types will replace weaker enemy types and become the standard spawn. The contract prices and the price of [[Assets]] (including [[Pre-Planning]] Assets) will also increase. (Note however, excluding Mayhem and above, the stealth portion of most heists in PAYDAY 2 will have very little changes as difficulty increases.)
+
+===Heist Objectives===
+In both games, unique map changes or events can either happen exclusively on the hardest settings (Overkill 145+ or Mayhem and above) or may occur at lower difficulties at much lower frequencies. These changes can range from subtle ones such as removal of passageways ([[Watchdogs]] Day 1), to special map-specific spawns (the Big Diamond in [[Diamond Heist]] and Room 145 in [[Panic Room]]) or even rather drastic game-changing degrees like the increased chances of hack or equipment failure/success (Diamond Heist).
+
+===Rewards===
+The value of [[loot]] and contract payouts (both EXP and cash) will both increase as the difficulty increases, making a more difficult heist much more profitable than easier heists. In addition to payments, the total amount of Gage Packages will gradually increase, providing a minimal boost to total experience obtained.
+
+=== Others===
+Beating a heist on certain difficulties under specific circumstances, often on '''Hard''' and above (''PAYDAY: The Heist'') or '''Overkill''' and above (''PAYDAY 2''), may sometimes yield an achievement, with the completion of any given level on Overkill 145+ or Mayhem and above always granting one.
+
+On ''PAYDAY: The Heist'', of the five preset modes, the fifth difficulty level in both games could be considered a "Special" difficulty, with unique mechanics exclusive to the setting. Both requires the player to be at a certain character level before hosting. On ''PAYDAY 2'', however, this is no longer the case, and anyone can join any heist in progress regardless of mission difficulty and player reputation if the host did not set lobby requirements.
+
+Common changes include;
+*Regular security cameras on most maps will be replaced with Titan-class versions, an indestructible variant of the normal camera. Apart from their invulnerability, they do not function any differently from normal cameras and remain vulnerable to camera loops from the [[Nimble|nimble skill]]. 
+**They do not appear on the [[GO Bank]] heist regardless of difficulty.
+*All regular [[Safe (Payday 2)|safes]] may be replaced with Titan safes that take longer to drill, and cannot be blown open with shaped charges or lockpicked.
+* Increased minimum heist completion requirements.
+*Increased number of patrolling enemies.
+
+==Difficulties and Modifiers==
+<tabber>PAYDAY: The Heist=
+In ''PAYDAY: The Heist'', the last difficulty is [[Overkill 145+]], available to players with [[Reputation]] level 145 and above.
+===Easy===
+"Easy difficulty is for new players."
+
+'''Easy''' is as its name implies, the simplest difficulty setting possible for the game. It offers a relatively challenge-free form of gameplay that is suitable for players who are new to the game, or FPS in general.
+
+Only ''[[First World Bank]]'' and ''[[Heat Street]]'' are available in this mode.
+===Normal===
+"Normal difficulty is for most players."
+
+'''Normal''' is the second easiest difficulty in ''PAYDAY: The Heist''. This is best suited for players (still) new to the game, but have experience in FPS games.
+
+Blue SWATs are the standard enemy spawns on this difficulty.
+===Hard===
+"Hard difficulty is for the real hardcore players."
+
+'''Hard''' is the intermediary difficulty in ''PAYDAY: The Heist'', being the most balanced of the five and is suitable for newer players who have just mastered the lower modes.
+
+From Hard onwards, Heavy SWAT will replace the Blue SWAT as the standard enemy spawn. Blue SWATs are usually only seen around the start of a heist.
+
+===Overkill===
+"Overkill difficulty is for the insane hardcore players."
+
+'''Overkill''' is the second hardest difficulty in ''PAYDAY: The Heist''. Recommended for players who are comfortable with the game and have learnt all the heist's maps.
+===[[Overkill 145+]]===
+"For you, action is the juice."
+
+Overkill 145+ is a ''PAYDAY: The Heist''-exclusive difficulty and the most difficult difficulty in that game.
+
+In addition, individual heists will have Overkill 145+ exclusive changes that will make them even harder to complete.
+|-|PAYDAY 2=
+{{/Difficulties and Modifiers (PAYDAY 2)}}
+</tabber>
+
+==Trivia==
+* On the Death Wish announcement site, the poster advertising the GenSec Elite units was claimed to be found on a server and appears to be printed out, but clicking on it shows a version of the poster that appears to be ripped out of a magazine, complete with a page number in the corner.
+*The images showcasing the GenSec units on the Death Wish announcement site show them in what appear to be the warehouse [[Election Day]] Day 2 Plan A/B, but oddly set in daylight.
+*Any Death Wish heist completion achievement unlocked prior to the Housewarming Party Event will automatically have their Mayhem mode equivalent granted automatically upon booting up the game.
+*The overview image for Risk Level 5 shows a GenSec Elite rifleman standing next to a SWAT Shield officer, despite the latter having his own GenSec counterpart on Death Wish.
+* '''Easy''' is still a valid difficulty in ''PAYDAY 2'', even though it cannot be accessed or played without crashing the game. This is presumably a leftover from ''PAYDAY: The Heist''.
+**In addition, the various difficulties follow a similar naming scheme from their internal names; "Very Hard" is the counterpart of Overkill, "Overkill" uses the spot for Overkill 145+, Mayhem is considered "Easy Wish" (being an easier version of Death Wish), Death Wish is called Overkill 290+ and Apocalypse, whereas Death Sentence is "Sm Wish" (presumably {{w|Sadomasochism|sadomasochism}}).
+
+*Although Death Sentence is the hardest difficulty currently in ''PAYDAY 2'', Risk Level 6 still regards it as "One Down".
+**Prior to the difficulty re-balance introduced with update #173, One Down was the hardest difficulty setting available before being replaced and re-purposed as a mechanic.
+
+== External links== 
+*[http://www.overkillsoftware.com/deathwish/ Announcement page] 
+
+==Videos==
+[[File:PAYDAY 2 The Death Wish update|center|350px|PAYDAY 2 The Death Wish update]]
+
+{{Navbox PAYDAY 1}}
+{{Navbox PAYDAY 2}}
+[[Category:Gameplay (Payday 2)]]
+[[Category:Gameplay]]

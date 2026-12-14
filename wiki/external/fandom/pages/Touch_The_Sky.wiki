@@ -1,0 +1,178 @@
+{{Stub}}{{Infobox Heist PD3|image=Touch The Sky icon.png|contract=7|loud or stealth=3|loot=SSD<br>Money<br>Cocaine<br>Jewelry<br>Cigars<br>Figurine|contractpayout=$200,000 - $500,000 <b>(Normal)</b><br>$250,000 - $700,000 <b>(Hard)</b><br>$300,000 - $900,000 <b>(Very Hard)</b><br>$350,000 - $1,000,000 <b>(Overkill)</b>|bag={{Tooltip|19-23|RNG Based}}|int_name=Penthouse|loudstealthbonus=TBA (Loud)<br>+700 (Stealth)|loosepayout=$2,500|realcontractpayout=$952,000 '''(Overkill)'''}}
+{{Quote|Remember: This 'Laurent' fella kept off everybody's radar for a long time. He's the cautious type, so keep yer wits about'cha. And good luck. Something tells me yer gonna need it.|[[Blaine Keegan]] debriefing the player}} {{Voice|Kee2.wav}}
+'''Touch The Sky''' is the sixth and penultimate heist in Act 2 of ''[[PAYDAY 3]]'', contracted by [[Blaine Keegan]].
+
+After searching through financial documents stolen during [[First World Bank (Payday 3)|the fourth robbery of First World Bank]], [[Shade]] finds the location of [[Mason Laurent]]'s residency. They plan to kill him and steal any data they find on his personal SSD.
+==Overview==
+The entire penthouse contains two locations: the entrance and the penthouse itself. Players start by the elevators, and a guard stands next to the entrance to Mason Laurent's penthouse to deny entry to unwanted visitors. The nearby stairs leading upwards contains a ventilation shaft that can be climbed into. The vent then splits off into several paths that drops the player onto the second floor of Mason's penthouse.
+
+The penthouse has two floors: the first floor contains a large living room, where a meeting between Mason and his peers are taking place. It also has a kitchen, a potential spawn for the camera room, a laundry room with a chute (that can be used to secure loot with the Additional Secure Point favor), and another potential spawn for a small office containing a small red keycard. The second floor contains Mason's personal office accompanied by a safe room (that often spawns with large amounts of cash and cocaine loot) and a large balcony, with his bedroom just across the penthouse that contains a vault. The red keycard office room may also spawn on the second floor.
+
+==Objectives==
+TBA
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=An additional Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=TTS
+|name=Additional Secure Point 
+|desc=A laundry chute can be used to secure loot.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=TTS
+|name=Stash of Explosives
+|desc=A set of explosives will be stashed and can be used to open Mason's vault.
+|price=12
+}}
+{{Pd3favorsrows
+|heist=TTS
+|name=VIP Keycard 
+|desc=A VIP pass allows the player to move through Private Areas undetected.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=TTS
+|name=Window Cleaning Platform 
+|desc=Players will spawn on a window cleaning platform on the balacony.
+|price=12
+}}
+|}
+{{clr}}
+==Walkthrough==
+<tabber>
+Stealth=
+Stealth on Touch The Sky proves to be a challenging experience requiring a great deal of patience, especially if done solo. A stealth heist of Touch The Sky is more easily completed if at least two players are present. Starting out on the penthouse's rooftop, players must find a way to navigate downwards into the penthouse, accessible via a blue RFID that can be found leading to a descending staircase. Alternatively, players may wish to mask up to use a zipline, though this will void a maskless stealth run and can make stealth considerably riskier, as majority of the map is considered a private area either way.
+
+While the standard entry is through the ventilation shaft, players may enter through the front door by lockpicking. Once inside, locate the lock next to the Master Bedroom door and interact with it. While the hack progresses, routers can be found around the heist to increase the speed of the hacking process.
+
+Once inside the Master Bedroom, locate the entertainment center below the wall-mounted television, and interact with all highlighted books until one partially slides out and you hear a click. Then, go behind the bed and interact with the wooden panel in the wall. You will then be prompted to locate and enter the filing room.
+
+The head of security—or, on higher difficulties, the Lead Guard—will have a phone on his person. You must hack his cell phone to gain the QR code needed to access the filing room. '''The Lead Guard will periodically enter the Master Bedroom and Mason Laurent's office once they are unlocked. It is often easiest to hack the Lead Guard's phone when he enters the Master Bedroom, as you can hide in the en suite bathroom while performing the hack.'''
+
+Once you've obtained the QR code, head to the filing room (which may be upstairs or downstairs) and begin opening filing cabinets until you find the red keycard. With the red keycard, make your way to Mason Laurent's office and enter. On the side of Mason's office desk is a red button; press and hold it until a panel behind the desk opens, revealing a panic room with an iris scanner.
+[[File:Touch the sky bathroom poison.jpg|thumb|A poison spawn in one of the bathrooms within Mason Laurent's penthouse.]]
+[[File:20250706170924 2.jpg|thumb|A poison spawn in the storage closet, near the kitchen.]]
+If you have not already, grab the bottle of poison located in one of the four bathrooms or the storage room near the kitchen, and wait for a courier to enter the penthouse with a bottle of whiskey. If the courier is subdued before he places the alcohol, you will be unable to proceed with the step of poisoning Mason to separate him from the rest of the group (required on Hard difficulty and above). You may also retrieve the VIP Invitation from the courier, allowing an '''unmasked''' player free-roam access to the first floor of the penthouse. Once the courier enters the penthouse and places the alcohol, move behind the dry bar, poison the bottle, and ring the bell. A guest will stand up and serve Mason a drink; he will then become sick and head to the nearest bathroom. Here, Mason can be taken hostage and escorted up to his office, where he will use the iris scanner to open his panic room. 
+
+Inside the panic room are two piles of cash, three packages of cocaine, some loose cash, and codes written on a whiteboard. You may safely zip-tie Mason and place him next to the desk '''within''' the panic room to avoid guards spotting him. One of the four sets of numbers will correspond with the digits highlighted by blacklight at the vault keypad. With the correct code discovered, enter the vault in the Master Bedroom. Inside the vault are nine bags of jewelry, six stealable necklaces, two stealable bracelets, and a safe. Begin the 'Crack The Safe' minigame to reveal the SSD needed to complete the mission.
+
+Return to Mason Laurent's office with the drive and place it on his desk, then begin the hack at his computer. The hack takes a while, so it is advised to wait until the Lead Guard has just left Mason's office before starting the process, especially on higher difficulties. When the hack is complete, collect the SSD and return to the hallway where you began the mission. Note that it is impossible to leave the penthouse except through the front door (or via the window cleaning platform if a favor is used). The front door will remain open after the courier enters the penthouse, and a lure nearby can be activated so that the front door guard is distracted for a completely silent getaway.
+|-|Loud=
+Going loud at any point before opening Mason Laurent's safe room is incredibly straightforward, if not tedious. The biggest challenge is not necessarily surviving the heist (which should be doable on all difficulties as there is plenty of rooms allowing players to hold out in), but rather stopping Mason Laurent from rushing to his saferoom inside of his office. Mason Laurent is distinguished by his dark skin tone and balding head, and will ''always'' rush to the office the moment the heist goes loud. '''<u>''Make sure you take Mason Laurent hostage first, and DO NOT TRADE HIM IN during negotiation or control phases.''</u>''' If he enters the office, he will lock the door behind him and enter the saferoom, which is a serious inconvenience.
+
+Otherwise, simply hack several randomly placed routers to access Mason's bedroom, then when prompted, wait for [[Bile]] to fly in a bag of thermite to breach the storage room holding the red keycard. Provided that Mason Laurent was taken hostage and '''was not able to''' '''reach his office, been traded in, or has not been killed''', then upon grabbing the red keycard, take Mason Laurent as a human shield and take him to the facial scanner inside of his office, accessed via a hidden button on his desk.
+
+'''If Mason Laurent was killed, escaped to the saferoom or was accidentally traded in to the police''', you will be forced to drill the vault door open without the Stash Of Explosives Favor active. The drill will never jam (unless the police sabotage squad intervenes), allowing players to freely roam the heist or guess the bedroom code until the door has opened. Once the saferoom has been breached, enter the code inside of the bedroom's saferoom, and take the SSD back to the office.
+
+''' Alternatively, if the Stash Of Explosives favor has been selected''', simply plant the available explosive charges on the vault door to skip both having to use the face scanner or the drill.
+
+Once the hacking of the SSD starts, [[Bile]] can be signaled from either the balcony or roof. If the Additional Secure Point favor was selected, the process of collecting the bags can be streamlined by simply dropping the loot off in the opened vent, inside of the cleaning room on the penthouse's bottom floor, immediately securing the loot. Otherwise, players can simply throw the bag on where Bile's helicopter will hover above outside on the balcony, which will immediately secure itself when Bile arrives.
+
+</tabber>
+==Variations==
+*Where the blue RFID tag spawns on the roof.
+*Which book opens the vault.
+*Where the cigar room is located.
+*Where the panic room button spawns in the office.
+*Where the wi-fi routers are located.
+*The red keycard will spawn on a different table in the cigar room.
+*Poison can spawn in any of the four bathrooms, or potentially a storage closet near the kitchen on the first floor.
+*Where Bile can will land.
+*If the cat figurine secret loot spawns.
+*Where the colored switch boxes spawn.
+*Which colors need to be flipped.
+
+==Difficulty Changes==
+
+
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|Insurance Policy|jpg|Complete Touch The Sky with 4 active human shields on Hard or above.}}
+{{Achievement|Spec Ops|jpg|Complete Touch The Sky in stealth without killing a single guard on Overkill.}}
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Touch The Sky on Normal or higher in Loud.
+|image = TTS Window Cleaning Platform
+|name  = Window Cleaning Platform
+}}
+{{Pd3challenges
+|desc  = Complete Touch The Sky on Hard or higher in Stealth.
+|image = TTS Stash of Explosives
+|name  = Stash of Explosives
+}}
+{{Pd3challenges
+|desc  = Complete Touch The Sky on Very Hard or higher in Stealth.
+|image = TTS VIP Keycard
+|name  = VIP Keycard
+}}
+{{Pd3challenges
+|desc  = Complete Touch The Sky on Overkill or higher in Loud.
+|image = TTS Window Cleaning Platform
+|name  = Window Cleaning Platform
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete Touch The Sky having secured all loot on Hard or higher difficulty.
+}}
+
+==Gallery==
+<gallery>
+File:Touch the sky loud 1.jpeg|Touch The Sky during loud
+File:Samat-khovtioonkij-penthouse-livingroom-as.jpg|Concept art (living room)
+File:Samat-khovtioonkij-penthouse-office-as.jpg|Concept art (office)
+</gallery>
+
+==Videos==
+
+==Trivia==
+*Based on the surrounding area, the location of the building containing Mason's penthouse most closely resembles The View Condominiums in Hunters Point, Queens. 
+*The poison-used bottle displays the label for Ipecacuanha, a medicine used to treat nausea, specifically produced by Hyland.  
+**Interestingly, the label used is for the tablet version of the medicine, while the poison itself is liquid inside a 30mL dropper.
+*There are several aspects of Touch The Sky that appeared in the [[PAYDAY 3 Original Timeline|original PAYDAY 3 timeline]], but are now no longer canonical:
+**The cutscene accompanying this heist contains the the leitmotif from the [[Crude Awakening]] heist's soundtrack, which plays during Blaine Keegan's (re-)introduction.
+***This is because Blaine Keegan was the contractor for Crude Awakening, thus referencing his previous role in ''PAYDAY 2''.
+**By the [[Syntax Error]] heist, Mason's penthouse was put on sale due to the result of the Payday gang's successful heist. The sale was likely either because Mason himself sold off the penthouse or because he was killed during the events of Touch The Sky.
+***Andrew Kang, the CEO of Scry Digital (the company the gang steals from in Syntax Error), has discussed buying the penthouse to throw parties in it, according to an in-game email.
+***The penthouse reappears again in a teaser trailer showcasing [[First World Bank (Payday 3)|First World Bank]], being rented out by a reality television crew to film a show.
+*Concept art for this heist was made by Samat Khovtioonkij<ref>https://www.artstation.com/artwork/6N5owV</ref>.
+*Inside Mason's armory, five [[Reinfeld 900S|Reinfeld 900Ses]] with the [[Hardwood|Hardwood Stock]] equipped, five gold accented [[KU-59|KU-59s]] and one [[Blyspruta MX63]] can be seen.
+**The Blyspruta was added to tease its release in Update 1.2.0. 
+*Touch The Sky bears similarities to [[Framing Frame#Day_3_(Framing)|Framing Frame Day 3]].
+*The cat figurine secret loot was inspired by pieces made by Swedish ceramicist Lisa Larson.
+**Two of the figurines had their faces modeled after developer Sokol Mehmeti and producer Ivan Vetoshkin.
+
+==Bugs==
+
+* If the storage room containing the red keycard is opened during stealth, then the heist taken to loud, the option to use thermite on the door when using the Hidden Thermite favor is made available, even if the door is already opened.
+* The "Spec Ops" achievement will not unlock on Solo Mode Beta.
+==References==
+<references />
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

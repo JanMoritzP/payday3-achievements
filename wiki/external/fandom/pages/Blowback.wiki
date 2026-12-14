@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Blowback 
+|tree = Demolitionist
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have {{color|rush|RUSH}}, non-special enemies damaged by your explosions lose all armor.}}
+==Mechanics==
+With {{color|rush|RUSH}} active, all fragmentation explosions that damage non-special enemies will then permanently lose their armor. 
+
+== Strategy ==
+If the aced version of the base skill or any other method of gaining {{color|rush|RUSH}} is equipped. This can be another decent debuff against enemies who may survive an explosion. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

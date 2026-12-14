@@ -1,0 +1,13 @@
+{{SkillPD3New
+||image=Premium Bag Icon.png|Professional|Ammo Specialist|4|2|2|When you deploy an Ammo Bag, all heisters within {{color|skillpd3|5}} meters regain {{color|skillpd3|2}} throwables.|Once a heister interacts with your Ammo Bag, they gain {{color|skillpd3|0.8}} Armor Penetration on their primary and secondary weapons for {{color|skillpd3|12}} seconds.
+}}
+==Mechanics==
+The Base version will restore {{color|skillpd3|2}} throwables to players within {{color|skillpd3|5}} meters of the [[Ammo Bag (Payday 3)|Ammo Bag]] when its first deployed.
+
+The Aced version grants an Armor Penetration buff of {{color|skillpd3|0.8}} to all weapons.  
+==Strategy==
+When coordinated within a team, refilling throwables can be made more efficent. Additionally, the Aced version pairs well with the Base and Aced versions of [[Bullet Frenzy]].
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

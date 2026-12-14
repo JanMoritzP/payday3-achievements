@@ -1,0 +1,238 @@
+{{Stub}}{{Infobox Heist PD3
+|image=G&S SELECT.png
+|contract=1
+|loud or stealth=3
+|loot=Money
+|mic_nom=$400,000
+|mac_nom=$800,000
+|mic_har=$500,000
+|mac_har=$900,000
+|mic_ver=$600,000
+|mac_ver=$1,000,000
+|mic_ovk=$700,000
+|mac_ovk=$1,300,000
+|bag=13
+|loudstealthbonus=+600 (Loud)<br>+350 (Stealth)
+|bagbonus=+500
+|realcontractpayout=$1,164,500 (Overkill)
+|time=1:45 PM
+|place=Garment District
+|music=Heatwave
+|int=FirstPlayable}}{{Description|We're going to hit Patricia J. Sharke's pride and joy: The main branch of Gold & Sharke. We have two objectives. First, information about the conspiracy. There's nothing on the bank's systems, meaning they've probably moved the server into the vault for offline storage. Sharke relies on her reputation to do business, and we're going to destroy that reputation. Secondly, we're gonna steal all the money we can get our hands on. You know that saying about revenge? Well, we're serving it hot.}}
+[[File:Sha lvl00 FP brf 01.wav]]
+
+'''Gold & Sharke''' is the second heist within Act 3 of ''[[PAYDAY 3]]'', contracted by [[Shade]].
+
+With [[Mason Laurent]]'s SSD fully decrypted, Shade finds part of an algorithm that would be able to corrupt [[SINS]]. The other piece of the algorithm is stored on a server within the main branch of Gold & Sharke. 
+
+==Mission Briefing==
+===Description===
+In lower Manhattan, the New York branch of Gold & Sharke bank stands as a temple of good old-fashioned American capitalism. We're going to rob it.
+
+Its been in the Sharke family for generations and is now owned by Patricia J. Sharke, the bitch who stole your money and tried to have you killed. As long as you're in there, see if you can find some dirt on her on the bank's network. How you go about this is entirely up to you - quietly like ghosts in the wind, or go in guns blazing.
+
+===Heist Selection===
+<tabber>
+|-|Hovering over the screen=
+"The Gold & Sharke Bank is just begging for us to clean out their vault!"
+
+[[File:Sha lvl00 FP hss 01.wav]]
+
+"Let's breach the vault at Gold & Sharke and steal everything inside!"
+
+[[File:Sha lvl00 FP hss 02.wav]]
+
+"We're going to clean out the vault at Gold & Sharke Bank!"
+
+[[File:Sha lvl00 FP hss 03.wav]]
+
+|-|Heist Intro (UNUSED)=
+"Alright, there's the bank. Stay sharp, and this will all go according to plan."
+
+[[File:Sha lvl00 FP intro 01.wav]]
+
+"Here we are! Gold & Sharke's most prominent New York bank. Time to make a withdrawal."
+
+[[File:Sha lvl00 FP intro 02.wav]]
+
+"There it is. Gold & Sharke's leading branch office. The crowned jewel in Ms. Sharke's worldwide operations. Let's go in there and dethrone her!"
+
+[[File:Sha lvl00 FP intro 03.wav]]
+</tabber>
+==Overview==
+A large bank laden with a gold color scheme, Patricia Sharke's bank has two floors, a garage/basement, and a rooftop. Most of the important doors are locked behind QR codes and keycard readers.
+
+==Objectives==
+<tabber>
+|-|Stealth=
+# '''Enter Gold & Sharke bank'''
+# '''Access the upper floor'''
+#* '''Optional:'''  Find a clue in human resources
+#* Find the bank assistant's/loan officer's/branch manager's office
+#* Use the red keycard
+# '''Access the vault lobby'''
+#* Enter the server room
+#* Hack the computer
+#* Get clearance
+#* Hack the IT computer
+#* Enter the code
+# '''Disable the lasers'''
+#* Access the control box
+#* Flip the right switches
+# '''Open the vault'''
+#* Enter the bank manager's office
+#* Hack the bank manger's computer
+#* Enable the vault's card reader
+#* Turn the wheel
+# '''Loot the vault'''
+#* Locate and steal the server
+#* Steal and secure money
+# '''Escape'''
+#* '''Optional:''' Secure all loot
+|-|Loud=
+
+# '''Enter Gold & Sharke bank'''
+# '''Access the upper floor'''
+#* Find an employee with clearance
+#* '''Optional:''' Find a clue in human resources
+#* '''Optional:''' Drill the gate
+#* Escort the bank assistant/loan officer/branch manager
+# '''Force the security gate open'''
+#* Override the keypad remotely
+#* Disable the interface
+# '''Hold for equipment drop'''
+# '''Breach the vault door'''
+#* Assemble the drill
+#* Bolt the drill down
+#* Start up the drill
+#* Defend the drill
+#* Disassemble the drill
+#* Turn the wheel
+# '''Loot the vault'''
+#* Locate and steal the server
+#* Steal and secure money
+# '''Signal the Getaway'''
+#* Hold out until getaway arrives
+# '''Escape'''
+#* '''Optional:''' Secure all loot
+</tabber>
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=G&S
+|name=Café Celebration 
+|desc=Employees on the second floor will be gathered inside an isolated office.
+|price=11
+}}
+{{Pd3favorsrows
+|heist=G&S
+|name=Elevator Access 
+|desc=The elevator inside the vault room can be breached and used to reach the parking garage.
+|price=14
+}}
+{{Pd3favorsrows
+|heist=G&S
+|name=Teller Door 
+|desc=The teller doors will be unlocked.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=G&S
+|name=Thermal Lance Parts 
+|desc=The parts and oxygen tanks for the thermal lance will be stored near the parking garage.
+|price=10
+}}
+|}
+{{clr}}
+==Strategies==
+
+=== Stealth ===
+Gold and Sharke accomodates both casing and masked-on stealth greatly, allowing a variety of methods getting into the vault. As the heist has very little variations, it is easy for one to familiarize with the layout of the map. With the use of stealth skills such as Social Engineering and Grifter, it is possible to complete the entire heist without ever getting caught or arousing search mode.
+
+When obtaining the red keycard, it is located in one of the three offices shared between the bank assistant, loan officer, and the branch manager. The names of the corresponding employee is irrelevant; only the office and employee title matters. To know the correct location without having to access the HR offices is to see whether one of the offices has an employee occupying it. By far the easiest one to locate is the branch manager, whose office has a window facing outwards, allowing players to determine whether that particular office has the red keycard or not just by seeing whether there is an employee inside.
+
+[TBA]
+
+==Variations==
+
+* The blue keycard will either be carried by the manager (a civilian in a grey suit roaming the second floor) or in one of the two offices nearest to the server room's spawn.
+* The server room needed to gain access to the vault area will spawn in two areas closest to the manager's office.
+* The electrical boxes required to disable when opening the vault in stealth will sometimes change locations (except for the one furthest from the vault).
+* The red keycard will alternate between three offices, either being held by the bank assistant, loan officer, or the branch manager. A civilian will always spawn inside the office with the red keycard.
+
+==Difficulty Changes==
+
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|Closing the Account|jpg|On Gold & Sharke empty the vault of its valuables and secure all the loot on Hard or above.}}
+{{Achievement|The Hard Way|jpg|Complete Gold & Sharke in stealth without accessing the HR computer.}}
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Gold & Sharke on Normal or higher in Stealth.
+|image = G&S Teller Door
+|name  = Teller Door
+}}
+{{Pd3challenges
+|desc  = Complete Gold & Sharke on Hard or higher in Loud.
+|image = G&S Café Celebration
+|name  = Café Celebration
+}}
+{{Pd3challenges
+|desc  = Complete Gold & Sharke on Very Hard or higher in Loud.
+|image = G&S Thermal Lance Parts
+|name  = Thermal Lance Parts
+}}
+{{Pd3challenges
+|desc  = Complete Gold & Sharke on Overkill or higher in Stealth.
+|image = G&S Elevator Access
+|name  = Elevator Access
+}}
+{{Pd3challenges
+|desc  = Complete Gold & Sharke on Overkill in under {{color|skillpd3|11}} minutes, secure all loot, and finish without anyone masking up.
+|image = Loan Sharke Icon
+|name  = Loan Sharke
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete [[Gold & Sharke]] having secured all loot on Hard or higher difficulty.
+}}
+
+==Gallery==
+
+==Video==
+
+==Trivia==
+
+* According to datamined files, Gold & Sharke was the first playable heist made for ''PAYDAY 3''.
+
+==Bugs==
+
+==References==
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

@@ -1,0 +1,12 @@
+{{SkillPD3New|image=Dodge This Icon.png||Ninja|Ghost|1|1|1|For every skill equipped in the Ghost branch, gain a permanent {{color|skillpd3|2%}} chance to Dodge incoming damage. Your maximum Dodge chance will cap at {{color|skillpd3|80%}}. For each active armor plate, it will decrease by {{color|skillpd3|20%}}.|Standing still for {{color|skillpd3|2}} seconds increases your Dodge chance by {{color|skillpd3|1.5%}} for every skill equipped in the Ghost branch. Once activated, this boost gradually drops back to {{color|skillpd3|0%}}, over a period of 3 seconds.}}
+
+== Mechanics ==
+
+The Basic version of this skill raises dodge change by {{color|skillpd3|2%}} for every skill equipped in the Ghost branch. Dodge chance has a maximum cap of {{color|skillpd3|80%}}, which is lowered by {{color|skillpd3|20%}} for each active armor plate.
+
+The Aced version of this skill increases your dodge chance by {{color|skillpd3|1.5%}} for every skill equipped in the Ghost branch after standing still for 2 seconds. This boost will then gradually decrease over 3 seconds.
+== Strategy ==
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

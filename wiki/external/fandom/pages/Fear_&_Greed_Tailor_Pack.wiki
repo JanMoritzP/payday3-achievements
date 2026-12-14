@@ -1,0 +1,49 @@
+{{Quote|Pride, greed, wrath, envy, and lust. Nearly the full set of deadly sins is represented on the floor of the stock exchange. And in the Payday Gang for that matter, so it's about time these two worlds are combined. Wear your greed proudly with these outfits, putting you into the literal shoes of the trade floor experts.|Steam Store Description}}
+{{Pd3dlc
+|name       = Fear & Greed Tailor Pack
+|image      = File:F&G Tailor.jpg
+|caption    = Fear & Greed Tailor Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Deep Silver
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X<br>Xbox Series S
+|release    = September 16, 2024
+|price      = $2.99 USD
+|type       = 5
+|store      = Steam Store<br>Epic Games Store<br>PlayStation Store<br>Xbox Store
+}}
+The '''Fear & Greed Tailor Pack''' is a paid [[Downloadable Content (Payday 3)|DLC]] for ''[[PAYDAY 3]]''. Released on September 16th, 2024, it is a part of the [[Downloadable Content (Payday 3)|Chapter 4 - Fear & Greed]] bundle.
+
+Once purchased, {{color|skillpd3|1}} copy of each cosmetic will be automatically added to the player's inventory, with additional variants of masks able to be purchased.
+
+==[[Masks (Payday 3)|Masks]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bear Market Icon.png|link=Masks (Payday 3)#Fear & Greed Tailor Pack DLC|'''[[Masks (Payday 3)#Fear & Greed Tailor Pack DLC|{{color|dlc|{{tooltip|Bear Market|In a bear market, plummeting share prices encourage brokers to sell their stocks en masse. After the Payday Gang work their magic at the Financial Exchange, the market will go fucking grizzly, and it will maul that piece of shit John Concord to death. Isn’t that a comforting thought?}}}}]]'''
+Big Bad Icon.png|link=Masks (Payday 3)#Fear & Greed Tailor Pack DLC|'''[[Masks (Payday 3)#Fear & Greed Tailor Pack DLC|{{color|dlc|{{tooltip|Big Bad|This heist on the Exchange is actually a major bucket list item for Wolf. The 2000s financial crisis drove him to a life of crime, and he’s been waiting for a chance to give those stockbroker bastards a taste of their own medicine. Se upp, era jävlar! Wolf’s on Wall Street!}}}}]]'''
+Rabbit Season Icon.png|link=Masks (Payday 3)#Fear & Greed Tailor Pack DLC|'''[[Masks (Payday 3)#Fear & Greed Tailor Pack DLC|{{color|dlc|{{tooltip|Rabbit Season|The police believe they’re hunting you. Isn’t that adorable? If that were true, they would never catch you in a million years. Oh no, you’re running because you want them to follow. You have a nice little trap set up, and you’re both the hunter and the bait. Your prey will never see it coming.}}}}]]'''
+Rushing Bull Icon.png|link=Masks (Payday 3)#Fear & Greed Tailor Pack DLC|'''[[Masks (Payday 3)#Fear & Greed Tailor Pack DLC|{{color|dlc|{{tooltip|Rushing Bull|What could be more capitalist than crime? Your targets have a supply of cash, and you have a demand to take it. You are a private interest, and you’re going to profit no matter what the damn government says. Or the police. Or the people you’re stealing from. That’s basically how trickle-down economics works, right?}}}}]]'''
+</gallery>
+==[[Outfits|Outfits]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Floor Trader Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Floor Trader|This suit will help you blend right in while you’re casing out the Exchange. When you think about it, there’s not much separating you from all these stock brokers. You’re both driven by greed. You’re both experts at profiting off others. The brokers’ main advantage is that they get permission. Your main advantage is that you have a gun.}}}}]]'''
+Mad Dog Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Mad Dog|Whether it’s an extension of his madness or a deliberate distraction, Wolf’s current wardrobe has thrown FBI profilers into a frenzy. What the hell is he doing with all those straps? Is their sole purpose to hold up his sleeves? Why doesn’t he just take off the jacket? Questions like these will have the Bureau chasing their tails for years.}}}}]]'''
+Power Play Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Power Play|When you’re the CEO, you don’t have to wear a tie. You’re too busy making billion-dollar deals. Too busy lining your expensive pockets with cash, then stuffing the rest in your offshore account for a rainy day. Let the grunts waste precious seconds tying their office-friendly nooses. You’re the one putting your neck on the line for this company, so you might as well let it breathe.}}}}]]'''
+Reckoning Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Reckoning|For too long, the oppressors have locked themselves in their ivory towers, separate from the cold world that we know and endure. You are their reckoning. You will rip them from their decadent nests, and you will turn their privileges into instruments of liberation. They think money is their ally? Their wealth will betray them, because it belongs to you.}}}}]]'''
+</gallery>
+==[[Gloves|Gloves]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Blue Chip Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Blue Chip|If you were a stock, you would be a pretty safe bet. No matter what happens, no matter how crazy things get, you always make a shit-ton of money.}}}}]]'''
+Market Crasher Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Market Crasher|Every winner needs a loser, and in your case, that loser happens to be the world economy. You weren’t being greedy. You were being “disruptive”.}}}}]]'''
+Necessary Evil Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Necessary Evil|Be the rising fire.}}}}]]'''
+Studded Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Studded|This fashion statement packs one hell of a punch! Seriously, just look at those knuckle studs. Can you imagine taking a hit from those? To the face? Oof.}}}}]]'''
+</gallery>
+==Trivia==
+*The theme of the selected cosmetics centers broadly on representing investors or references to media.
+**The choice of animal masks in the Fear & Greed DLC pack comes from the quote: "Most, probably, of our decisions to do something positive... can only be taken as the result of animal spirits" from British economist and former Wall Street broker, John Maynard Keynes, and his book ''The General Theory of Employment, Interest, and Money''.
+**Three of the outfits are based on suits worn by characters in media involving finances, that being: Massimo Ruggero from the ''Devils'' series, Bane from ''The Dark Knight Rises'', and Jordan Belfort in '' The Wolf Of Wall Street''.
+*The Reckoning outfit and Necessary Evil gloves include numerous references to quotes said by Bane in ''The Dark Knight Rises''.
+**The Reckoning itself is named after the quote "I am Gotham's '''reckoning'''". 
+***The description references quotes from three different scenes: "Behold, the '''instrument of your liberation!'''" at Gotham City Stadium, "The powerful will be '''ripped from their decadent nests''', and cast out into '''the cold world that we know and endure'''" at the Blackgate prison and "Ah, you think '''darkness is your ally'''? You merely adopted the dark. I was born in it, molded by it... The '''shadows betray you, because they belong to me'''" during Batman's confrontation with Bane, albeit slightly modified to fit the financial theme.
+**The Necessary Evil is named after the quote "I'm '''necessary evil'''".
+***The description is a reference to the chant from Bane and his henchmen: "the '''fire rises'''".
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]]

@@ -1,0 +1,29 @@
+{{Quote|Setting up OVERKILL delivery!|[[Shade]] upon an OVERKILL weapon being deployed.}}
+'''OVERKILL Weapons''' are a form of gameplay in ''[[PAYDAY 3]]'', either activating an ability or deploying a special heavy weapon.
+
+== Overview ==
+In gameplay, an '''OVERKILL Weapon''' can only be deployed once the OVERKILL meter has been filled and can be activated and picked up by any player. Typically delivered in a case, all '''OVERKILL Weapons''' share the following characteristics:
+
+* Limited ammo and usage
+** Unusable once ammo is empty
+* Swapping weapons drops the '''OVERKILL Weapon'''
+
+== Meter ==
+The OVERKILL meter allows an '''OVERKILL Weapon''' to be deployed. The bar fills based on completing certain actions. Once activated, the meter will empty and can then be refilled. The following actions contribute to filling the OVERKILL meter:
+
+* Killing an enemy
+* Picking up loose loot
+* Completing objectives
+
+The amount the meter fills from any of these actions can fluctuate based on the enemy killed or the objective completed; for example, killing a [[Bulldozer (Payday 3)|Bulldozer]] fills the meter more.
+
+== Delivery ==
+Once activated, a drone delivers the weapon case containing the '''OVERKILL Weapon'''. The drone drops the case at the location where the player was last standing when calling in the '''OVERKILL Weapon'''. Some areas of heists are unreachable by the drone, such as the vault inside [[First World Bank (Payday 3)|First World Bank]].
+
+== Trivia ==
+* '''OVERKILL Weapons''' were originally delivered via helicopter to set areas of a heist.
+* An unnamed French female operator controls the delivery drone.
+** The OVERKILL Delivery Drone reuses the model of the Stealth and Tactical Drone.
+* Because of its status an '''OVERKILL Weapon''', [[Enemies (Payday 3)|SWAT]] and [[SINS]] will refer to the [[Sociopath|Sociopath baseball bat]] as "military grade weaponry".
+* Before '''OVERKILL Weapons''' could be customized, a system called OVERSKILLS gave each '''OVERKILL Weapon''' a unique skill line with buffs.{{Navbox PD3 Weapons}}
+[[Category:Overkill weapons]]

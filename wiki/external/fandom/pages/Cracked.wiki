@@ -1,0 +1,13 @@
+{{SkillPD3New||Ninja|Special Ops|3|2|3|When you break an enemy's armor layer with an SMG, that enemy suffers {{color|skillpd3|10%}} additional damage from all sources.|The extra damage enemies suffer when you break their armor with an SMG rasies to {{color|skillpd3|30%}}.|image=Cracked Icon.png}}
+
+== Mechanics ==
+The Basic version makes an enemy whose armor layer just broke take 10% additional damage from all sources.
+
+The Aced version raises the damage weakness from 10% to 30%
+
+== Strategy ==
+Both versions of this skill are essentially the same, with the Aced version simply being a more powerful version of the Basic skill. This skill largely synergizes Multitasker (Basic version) to reduce the complications and increase the speed in which an enemy is dealt with.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

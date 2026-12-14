@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Balanced 
+|tree = Escapist 
+|tier = 2
+|exp  = 500
+|basic = As long as you have {{color|rush|RUSH}} and an enemy or effect would stagger you, instead consume {{color|rush|RUSH}} and ignore the stagger.}}
+==Mechanics==
+Any effects from enemies that would stagger you will be prevented as long as you have {{color|rush|RUSH}} active, this also consumes your {{color|rush|RUSH}}.
+
+== Strategy ==
+With the base skill equipped, being able to activate this skill is made easier. However losing {{color|rush|RUSH}} may be a deterrent.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

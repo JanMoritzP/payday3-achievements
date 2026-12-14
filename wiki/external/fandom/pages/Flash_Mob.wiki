@@ -1,0 +1,15 @@
+{{SkillPD3New||Hacker|Flashpoint|2|1|1|Flashbang Grenades are silent, making them undetectable to anyone outside the flash radius.|Civilians caught by your Flashbang Grenades cannot flee or receive help from Hostage Rescue for {{color|skillpd3|120}} seconds.|image=Flash Mob Icon.png}}
+
+== Mechanics ==
+The Basic version makes Flashbang Grenades "silent", which means that no one directly affected by them can detect them.
+
+The Aced version makes any civilians caught by Flashbang Grenades unable to run away or receive help from Hostage Rescue units for 120 seconds.
+
+== Strategy ==
+This is an interesting skill because the Basic and Aced play so strongly into each other that one should not be taken without the other. The idea behind this perk is for instant, silent crowd control in a stealth scenario (i.e., the front teller/bank area of No Rest for the Wicked.) These perks do serve loud functionality, but proper care of tying hostages and placing them out of reach of the ensuing chaos goes a bit further. If it so happens a Hacker spots Hostage Rescue interfering, a quick flash followed by a few bangs should alleviate people of getting any ideas.
+
+== Trivia ==
+A 'flash mob' is a term used to denote a large group of people suddenly appearing from nowhere all together at once. Typically referred to for dancing, this instance is a play on the term "flashbang", in which the 'silent' Flashbangs are like the silent spontaneity of flash mob. A step further, to 'flash' the mob for crowd control is another play on the term.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

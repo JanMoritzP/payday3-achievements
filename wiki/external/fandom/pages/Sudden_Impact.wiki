@@ -1,0 +1,15 @@
+{{SkillPD3New||Soldier|Grenadier|3|1|1|Frag Grenades now explode on impact.|If a Frag Grenade explodes by colliding with an enemy, it deals an additional {{color|skillpd3|40%}} damage.|image=Sudden Impact Icon.png}}
+
+== Mechanics ==
+The Basic version changes [[Frag Grenade (Payday 3)|Frag Grenades]] to explode instantly on impact with a surface (including enemies) as opposed to detonating after a short time.
+
+The Aced version raises the total damage of a Frag Grenade by an additional {{color|skillpd3|40%}} if it makes direct contact with an enemy. 
+
+== Strategy ==
+The Basic version of this skill is a bit of a double-edged sword. On one hand, the devastating results of a Frag Grenade are much more instantaneous. However, the heister loses the ability to reposition away from the said Frag Grenade before it explodes. 
+
+The Aced version of this skill rewards an accurate heister by making the impacted enemy '''and all other entities caught in the blast''' take 40% more damage.
+
+<nowiki>*</nowiki>Note: This skill '''does not affect''' the [[Marcom Mamba MGL]] Overkill weapon. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

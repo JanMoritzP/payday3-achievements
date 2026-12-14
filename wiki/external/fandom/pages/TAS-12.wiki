@@ -1,0 +1,189 @@
+{{Game-Tabs|pd2=Predator 12G|pd3=TAS-12}}
+{{Infobox weapon pd3
+|name          = TAS-12
+|image         = TAS-12 Icon.png
+|caption       = '''{{color|dlc|THIS IS A FEAR & GREED WEAPON PACK ITEM!}}'''
+|price         = 200
+|unlock        = 2
+|slot        = 1
+|wtype       = 2
+|type        = 12
+|damage        = 62.0
+|pellets       = 10
+|armor_pen     = 0
+|ap            = 0
+|rpm           = 65
+|mag         = 7
+|max_ammo    = 70
+|ammo_b_min    = 2
+|ammo_b_max    = 3
+|reload_min  = 1.500
+|reload_max  = 2.333
+|equip_time    = 0.467
+|unequip_time  = 0.667
+|falloff_1_dam       = 62
+|falloff_1_dist      = 1000
+|falloff_2_dam     = 22
+|falloff_2_dist    = 2000
+|falloff_3_dam   = 18
+|falloff_3_dist  = 2500
+|crit_mult_1         = 2.00
+|crit_dist_1         = 1000
+|crit_mult_2       = 1.00
+|crit_dist_2       = 2000
+|crit_mult_3     = 0.8
+|crit_dist_3     = 2500
+|recoil        = 70
+|stability     = 59
+|accuracy      = 31
+|handling      = 41
+|int_name    = TAS12}}{{Description|The fact that this thing has blown doors off their hinges since the late '70s says a lot. This is one of the most well-known and dependable pump-action shotguns. It's highly popular among special ops as well as criminals. If you put a problem at the business end of it and pull the trigger, that problem is deleted in an instant.}}
+
+The '''TAS-12''' is a primary shotgun in ''[[PAYDAY 3]]'', added as part of the [[Fear & Greed Weapon Pack]] DLC.
+
+== Overview ==
+The TAS-12 is a pump-action shotgun, similar to the [[Reinfeld 880 (Payday 3)|Reinfeld 880]]. It is an insanely powerful shotgun, capable of two-shotting [[Shield (Payday 3)|Shield]] units through the visors and taking down [[Enemies (Payday 3)|SWAT]] units extremely quickly, particularly with headshots.
+
+While powerful, the TAS-12 suffers from the slowest firerate out of all shotguns, even compared to the Reinfeld 880. While it spits out the most pellets, its spread also constitute the TAS-12's poor range and accuracy, so using this against [[Sniper (Payday 3)|Sniper]] units is highly unadvisable. Its reload is slow as well, so ammo conservation efforts may be needed.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros=
+*High damage
+*Decent ammo pool
+*Decent magazine capacity
+|cons= 
+*Slow fire rate
+*(Somewhat) slow reload
+*Poor choice for ranged attacks
+*Minimal ammo pickup
+}}
+
+== Available Modifications ==
+<tabber>
+Barrel=
+{{Infobox weapon mod pd3
+|name         = CQC Barrel
+|image        = TAS12 CQC Barrel.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = 5
+|stat_2       = Recoil Recovery Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -5
+|stat_4       = Overall Spread
+|stat_4_value = -5
+|comp         =
+<small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63}}]]<br><small>'''Revolvers:'''</small><br>[[J&M Castigo 44|{{color|crimebond|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|crimebond|Sforza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]<br><small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Mosconi 12 Classic|{{color|crimebond|Mosconi 12 Classic}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The CQC Barrel is based on the 18 inch barrel for the SPAS-12.
+|int_name     = Barrel_TAS12_CQC
+|}}
+
+|-|Barrel Extension=
+{{UniExtSG}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Friction Wrapped
+|image        = TAS12 Friction Wrapped.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|trivia       = The '''Friction Wrapped''' is based on the Hogue HandALL Universal Sleeve.
+|int_name     = Grip_TAS12_Grip1
+|}}
+{{Infobox weapon mod pd3
+|name         = Diamond Friction
+|image        = TAS12 Diamond Friction.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|trivia       = *The Diamond Friction is based on a custom grip sleeve.
+|int_name     = Grip_TAS12_Grip2
+|}}
+{{Infobox weapon mod pd3
+|name         = Patterned Friction
+|image        = TAS12 Patterned Friction.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|trivia       = *The Patterned Friction is based on a custom open grip sleeve.
+|int_name     = Grip_TAS12_Grip3
+|}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Widened Breach Stock
+|image        = TAS12 Widened Breach Stock.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 15
+|stat_2       = Overall Spread
+|stat_2_value = 10
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Sprint To Fire Speed
+|stat_4_value = -10
+|trivia       = *The Widened Breach Stock is based on the Franchi SPAS-12 Fixed Stock.
+|int_name     = Stock_TAS12_Stock1
+|}}
+{{Infobox weapon mod pd3
+|name         = Skeleton Folding Stock
+|image        = TAS12 Skeleton Folding Stock.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 15
+|stat_2       = Overall Swap Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -10
+|stat_4       = Overall Gunkick
+|stat_4_value = -10
+|trivia       = *The Skelton Folding Stock is based on the Franchi SPAS-12 Folding Stock.
+|int_name     = Stock_TAS12_Stock2
+|}}
+
+|-|Sight=
+{{UniSigSMG}}
+
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+== Trivia ==
+* The TAS-12 is based on the '''Franchi SPAS-12''', with both solid and folding stocks being offered as modifications.
+* Unlike its iteration as the Predator 12G shotgun in ''[[PAYDAY 2]]'', the TAS-12 does not have an attachment that folds the stock. In fact, the TAS-12's base game attachments starts without a stock, while the Predator 12G has its stock unfolded.
+** Strangely, an attachment for unfolding the stock can be unlocked for the TAS-12, but there is no option for a folded version.
+** The Predator 12G could be used in semi-auto configuration, while the TAS-12 cannot.
+* The bolt catch is incorrectly shown being pressed down when reloading, with the carrier latch being used to chamber the weapon during an empty reload.  Doing it this way in reality this would only send the bolt into battery instead of allowing the user to load the weapon. 
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:TAS-12 Preview.jpg|Inventory preview of the TAS-12.
+</gallery>
+|-|Render=
+<gallery>
+File:F&G WP TAS-12.jpg|Render of the TAS-12 from the Fear & Green Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

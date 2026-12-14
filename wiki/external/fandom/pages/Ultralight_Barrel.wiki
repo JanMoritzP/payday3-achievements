@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = Ultralight Barrel
+|image        = SAG9 Ultralight Barrel.png
+|source       = Swedish Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Overall Gunkick
+|stat_1_value = 30
+|stat_2       = Targeting Speed
+|stat_2_value = 15
+|stat_3       = Damage Distance
+|stat_3_value = -15
+|stat_4       = Overall Recoil
+|stat_4_value = -15
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]
+|trivia       = *The Ultralight Barrel is based on a fluted version of the standard Ak 5C barrel.
+|int_name     = Sight_Julius_Ultralight
+|}}

@@ -1,0 +1,11 @@
+{{SkillPD3New||Ninja|Special Ops|3|2|3|When you use an SMG to kill an enemy withing gain {{color|skillpd3|6}} meters, gain a buff that increases your SMG's hip fire accuracy. For kills further than gain {{color|skillpd3|6}} meters, gain a buff that increases ADS accuracy with SMGs. Each buff lasts for gain {{color|skillpd3|4}} seconds.|Killing an enemy with an SMG both increases hipfire and ADS accuracy, regardless of distance. The duration of these buffs increases to gain {{color|skillpd3|6}} seconds.|image=Steady Hands Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill grants one of two buffs. One, if a kill is made within less than 6 meters, and one if a kill is made any distance past 6 meters. If within, a heister's hipfire accuracy is buffed. If outside, the ADS accuracy is buffed. Either lasts 4 seconds.
+
+The Aced version provides both buffs on a kill made at any distance and now lasts 6 seconds instead of 4.
+
+== Strategy ==
+This skill is all about increasing a heister's accuracy with SMGs, whether shooting from the hip or aiming down sights. It's unknown if "ADS accuracy" is talking about recoil, or where the bullet lands. If it's the latter, that doesn't make much sense since the gun will typically fire directly at wherever the gun is being pointed in Payday 3 (confirmation needed.) This is mostly another quality-of-life upgrade, but with more focus on the aesthetics of an SMG. It is recommended that if this skill is chosen, it's probably best to have it Aced as well as it makes the buff much more reliable and applicable. {{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

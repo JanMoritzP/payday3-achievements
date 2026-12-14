@@ -1,0 +1,7 @@
+{| class="sortable" style="text-align:center; width:auto; min-width:350px; border-collapse:collapse; background-color:#0a0a0a; color:white; border: 1px solid #000;"
+|- style="background-color:hsla(133, 75%, 50%, 0.4); font-weight:bold;"
+! width="20%" style="border: 1px solid #000;" | Bag Type
+! width="4%" style="border: 1px solid #000;" | Count
+! width="4%" style="border: 1px solid #000;" | Time
+! width="72%" style="border: 1px solid #000;" | Heist
+|-

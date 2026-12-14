@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Steady Hands
+|tree = Medic
+|tier = 2
+|exp  = 500
+|basic= All placed Medic Bags heal you and your crewmates for an additional {{color|positive|20}}% upon interaction.
+Every additional crew member equipped with this skill increases the bonus by another {{color|positive|5}}%.}}
+==Mechanics==
+Each Medic Bag charge heals the player for {{color|value|35}}% of their total health. A player with Steady Hands equipped will heal {{color|value|55}}% of their health with a single charge.
+== Strategy ==
+While this skill description states that it only applies to Medic Bags, '''any''' First Aid Kit that the player uses will have its healing increased by {{color|positive|20}}%. This provides great utility as First Aid Kits are often pre-placed around the map. This also boosts the healing done by First Aid Kits dropped by traded hostages.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

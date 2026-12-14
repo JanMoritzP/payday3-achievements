@@ -1,0 +1,10 @@
+{{SkillPD3
+|name = Combat Medic
+|tree = Medic
+|tier = 3
+|exp  = 3000
+|basic= If you have {{color|grit|GRIT}}, successfully reviving your teammate will give both you and that teammate damage immunity for {{color|positive|5}} seconds.|image=Combat Medic (Payday 3)}}
+==Mechanics==
+==Strategy==
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

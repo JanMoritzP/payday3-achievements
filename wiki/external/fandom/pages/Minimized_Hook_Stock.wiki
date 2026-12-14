@@ -1,0 +1,19 @@
+{{Infobox weapon mod pd3
+|name         = Minimized Hook Stock
+|image        = Minimized Hook Stock.png
+|source       = Syntax Error Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Targeting Speed
+|stat_1_value = 15
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 15
+|stat_3       = Hipfire Spread
+|stat_3_value = -15
+|stat_4       = Overall Recoil
+|stat_4_value = -10
+|comp         = <small>'''SMGs:'''</small><br>[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Minimized Hook Stock is based on the BATTLELINK Minimalist Milspec Stock.
+*The name Minimized Hook Stock is derived from the model's real name, Minimalist Milspec Stock.
+|int_name     = Stock_Minimized
+|}}

@@ -1,0 +1,46 @@
+{{Infobox character
+|image = File:SINS.png
+|class = ScryDigital AI Security System
+|name = Security Integrated Network System
+|age =
+|portrayed = N/A
+|voiced = Alex Jordan}}
+ {{Quote|FILE DOWNLOADED. ID: 'DALLAS'. OFFENSES INCLUDE, BUT ARE NOT LIMITED TO: GRAND LARCENY, KIDNAPPING, GRAND THEFT AUTO, ELECTORAL FRAUD, AND MURDER. ENGAGE WITH: EXTREME PREJUDICE.|SINS identifying Dallas}}
+The '''Security Integrated Network System''', better known as '''SINS''', is an AI-based security program used by the ScryDigital data center to protect the building's server data from getting into the hands of the [[Payday Gang]]. It has knowledge on all of the Payday Gang's members' names, personalities, backgrounds, areas of expertise, and crimes committed. It appears as the main antagonist of the [[Syntax Error]] heist.
+
+== Background ==
+
+== Role in Syntax Error ==
+In Syntax Error, SINS will warn the facility of missing servers during stealth.
+
+When the heist goes loud, the PAYDAY gang must deactivate SINS. Although initially easy, SINS attempts to prevent its own shutdown multiple times. The PAYDAY gang circumvents this by deactivating SINS' cooling systems twice, forcing it to finally shut off and allowing the gang to continue with their heist.
+
+== Quotes ==
+
+{{Main|SINS/Voicelines}}
+
+==Trivia==
+
+*SINS can be stolen using a little bit of teamwork.  This can be done if one heister holds down the red button in front of it and another holds down the red button inside of the office on the second floor of the building.
+*When SINS starts malfunctioning after disabling both cooling systems, it begins to confuse the six playable heisters from launch with six of the (at the time) "unaccounted for" heisters from ''[[PAYDAY 2]]''.
+**[[Dallas]] gets confused for [[Dragan]].
+**[[Wolf]] gets confused for [[Sangres]].
+**[[Chains]] gets confused for [[Sokol]].
+**[[Hoxton]] gets confused for [[Houston]].
+**[[Joy]] gets confused for [[Clover]].
+**[[Pearl]] gets confused for [[Bonnie]].
+**This could mean that one of these six heisters will be the next one to return for ''PAYDAY 3'', or it could just be a fun little easter egg. 
+***It is also possible that the storyline will end up revealing the whereabouts of these six heisters sometime in the future.
+****As of recent, Clover and Houston have returned, along with Dragan being alive and helping the gang locate their other missing friends.
+**SINS reveals Clover's full name upon malfunctioning: Rochelle Maloney.
+**SINS fails to successfully identify Clover, Houston or Jacket upon playing as either of them. This is despite the fact that SINS has information on at least two of them in its data files.
+***This is likely because the actor does not have VO recorded for any new heisters added post launch. 
+*One of '''SINS<nowiki>'</nowiki>''' lines ("IF YOU RESIST, YOU WI-WI-WILL SUFFER THE SAME F-F-F-FATE AS: <u>MR. KINNEY</u>."), is a reference to the character Mr. Kinney who was shot and killed by the A.I. controlled ED-209 in the movie ''RoboCop'' (1987).
+
+==Gallery==
+
+==Video==
+
+{{Navbox PAYDAY 3}}
+[[Category:Characters (Payday 3)]]
+[[Category:Antagonists]]

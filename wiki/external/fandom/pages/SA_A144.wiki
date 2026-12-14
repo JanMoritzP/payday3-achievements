@@ -1,0 +1,146 @@
+{{Weapon-Tabs|pdth=M308|pd2=M308 (Payday 2)|pd3=SA A144}}
+{{Infobox weapon pd3
+|name          = SA A144
+|image         = SA A144 Icon.png
+|caption       = This high-precision is a favorite among spec ops units. Your enemies won't know what hit them.
+|price         = 300
+|unlock        = 0
+|slot          = 1
+|wtype         = 6
+|type          = 2
+|damage        = 92.0
+|ap            = 3.0
+|armor_pen     = 3
+|rpm           = 450
+|mag           = 12
+|max_ammo      = 120
+|ammo_b_min    = 2
+|ammo_b_max    = 4
+|reload_min    = 2.333
+|reload_max    = 2.667
+|equip_time    = 0.400
+|unequip_time  = 0.533
+|falloff_1_dam   = 92
+|falloff_1_dist  = 1000
+|falloff_2_dam   = 90
+|falloff_2_dist  = 2000
+|falloff_3_dam   = 88
+|falloff_3_dist  = 2500
+|falloff_4_dam   = 80
+|falloff_4_dist  = 3000
+|crit_mult_1   = 3.70
+|crit_dist_1   = 2000
+|crit_mult_2   = 2.96
+|crit_dist_2   = 2500
+|crit_mult_3   = 2.59
+|crit_dist_3   = 3000
+|recoil        = 49
+|stability     = 34
+|accuracy      = 45
+|handling      = 40
+|int_name    = A114}}
+
+The '''SA A144''' is a marksman rifle in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]'', and can be purchased from the [[Crimebonds#Stealth_Collection|Sharpshooter Crimebond]].
+
+==Overview==
+The SA A144 is highly effective at both up close and at longer ranges, acting as a bridge between accurate Marksman Rifles and high-fire rate Assault Rifles. Headshots from the SA A144 can consistently kill most [[Enemies (Payday 3)|SWAT]] and lighter special enemies [[Zapper|Zappers]] and [[Nader|Naders]]. Against [[Shield (Payday 3)|Shields]], the SA A144 can also prove effective by being able to deal back-to-back headshots to destroy the visor and kill the Shield. 
+
+The largest drawback is the large amount of gun kick and recoil of the SA A144. While not directly affecting the accuracy, this still makes consistently hitting shots difficult. While the fire rate of the SA A144 is higher compared to other marksman rifles, it's not recommended to spam fire against enemies. As well, the SA A144 suffers from a lengthy reload, especially when reloading an empty magazine.
+
+==Summary==
+{{Pros&Cons
+|pros= 
+*High damage 
+*High armor penetration 
+*High accuracy
+*High ammo capacity
+*High fire rate
+|cons= 
+*High recoil and gunkick
+*Lengthy reload
+}}
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{:CQC Barrel|100,000|SAA144 CQC Barrel|Base Game||A114|Springfield Armory 22 inch barrel for the M1A|Damage Distance|10|Overall Recoil|5|Overall Spread|5|Overall Gunkick|-5|Overall Swap Speed|-5|Overall Targeting Speed|-5}}
+{{:Ranged Barrel|100,000|SAA144 Ranged Barrel|Base Game||A144|Springfield Armory inch barrel for the M1A|Targeting Speed|10|Overall Gunkick|5|Overall Swap Speed|5|Damage Distance|-5|Overall Recoil|-5|Overall Spread|-5}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+{{:Torque Silencer|10,000}}
+{{:Edge Ridged Silencer}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{:Quick-Pull Mag|100,000|SAA144 Quick-Pull Mag|7.62x51mm Magpul Mag Assist attached onto a Springfield Armory 12-round magazine for the M1A|A114}}
+{{:Extended Mag (Payday 3)|50|SAA144 Extended Mag|Springfield Armory 20-round magazine for the M1A|A114|12 / 120|20 / 120|Base Game||maintains}}
+
+|-|Sight=
+{{UniSigMR}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+SAA144 Sentinel Icon.png|{{color|white|'''{{Tooltip|Sentinel|This rifle hits hard and aims true. The Sentinel is the wet dream of any would-be hitman or marksman. And look at it; it's fucking awesome!}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]200<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File:Icon Barrel Ext Mod.png|24px]]Edge Ridged Silencer<br>[[File:Icon Sight Mod.png|24px]]Fluted Marksman Scope<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Domino Effect|When you kill a specialist with this weapon, it triggers their equipment destruction effect. You are immune to that effect.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Sentinel
+|ammo_base=12 / 120
+|accuracy_base=45
+|handling_base=40
+|recoil_base=49
+|stability_base=34
+|ammo_preset=12 / 120
+|accuracy_preset=46
+|handling_preset=31
+|recoil_preset=50
+|stability_preset=35
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|positive|+1}}
+|handling_diff={{color|negative|-9}}
+|recoil_diff={{color|positive|+1}}
+|stability_diff={{color|positive|+1}}
+|positive_stats={{color|positive|+10}} Damage Distance<br>{{color|positive|+10}} Overall Recoil<br>{{color|positive|+5}} Overall Gunkick<br>{{color|positive|+5}} Overall Spread
+|negative_stats={{color|negative|-20}} Overall Swap Speed<br>{{color|negative|-10}} Targeting Speed
+|notes=
+*Silenced weapon.
+*{{color|skillpd3|5x}} sight magnification.
+*Damage falloff ranges {{color|positive|increased}} by {{color|skillpd3|1.5m}}.
+}}
+</tabber>
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:SA A144 Preview.jpg|Inventory preview of the SA A144.
+File:SAA144 Sentinel Preview.jpg|Inventory preview of the Sentinel Iconic.
+</gallery>
+|-|Render=
+<gallery>
+
+</gallery>
+</tabber>
+==Trivia==
+[[File:SAA144 Headcase Icon.png|256px|right|thumb|"This beast of a marksman rifle has been fine-tuned to be a lean mean head shooting machine. And it’s primed for close encounters compared to many other marksman setups. Get in position, and start popping those helmets!" The description and icon for the Headcase Iconic.]]
+*The SA A144 is based on the Springfield Armory M1A in an SAGE Enhanced Battle Rifle (EBR) chassis.
+*The description references the use of the M1A (under the military designation Mk 14) within special forces groups, like the Navy SEALs.
+*Curiously, the SA A144 is referred to as the "SA A1'''14'''" in numerous cases, mostly notably as its internal name.
+**This version of the name is likely derived from the two rifle models the SA A144 is based on, the M14 and M1A.
+***It is unknown why this change was made, as the numbers "144" have no association with the background of the weapon.
+*An additional Iconic for the SA A144 remains in the files named Headcase.
+**The Headcase was likely set to have the Hybrid Muzzle Break, Quick-Pull Mag, Viewpoint Sight, and TQ.
+**The name of the Headcase is likely derived from the idiomatic expression "head case", used to express that one should check their head.
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]
+[[Category:Marksman Rifles]]

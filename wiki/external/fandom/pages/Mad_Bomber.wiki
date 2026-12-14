@@ -1,0 +1,15 @@
+{{SkillPD3New||Soldier|Grenaider|4|2|2|When your Frag Grenade explodes, it grants a {{color|skillpd3|15%}} chance to restore {{color|skillpd3|1}} Frag Grenade.|After exploding, your Frag Grenade will break into {{color|skillpd3|2}} smaller flashbang grenades that are affected by other skills.|image=Mad Bomber Icon.png}}
+
+== Mechanics ==
+The Basic version causes a thrown [[Frag Grenade (Payday 3)|Frag Grenade]] to have a {{color|skillpd3|15%}} chance to essentially replenish itself.
+
+The Aced version raises causes a Frag Grenade to become a small MIRV grenade. The first explosion will cause two more resulting Flashbang explosions that stun nearby enemies. The secondary Flashbang explosions are affected by skills from the Hacker's Flashpoint subtree.
+
+== Strategy ==
+The Basic version of this skill synergies well with the Scavenger skill in this tree, allowing the heister to become more independent of relying on Ammo Bags to replenish throwables. 
+
+The Aced version also allows a Frag Grenade to serve as crowd control by making one Frag Grenade break into two Flashbang grenades that can be upgraded with skills from the Flashpoint subtree, but investing in both the Grenadier and Flashpoint subtrees could potentially limit other skill point allocations. As with many skills in this subtree, Frag Grenades still need to be handled with care, as the heister who threw the Frag Grenade is still subject to taking potentially lethal splash damage from the initial explosion.
+
+<nowiki>*</nowiki>Note: This skill '''does not affect''' the [[Marcom Mamba MGL]] Overkill weapon. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

@@ -1,0 +1,7 @@
+{{SkillPD3|name=Clean Slate|basic=If you have no armor, you can interact with an Armor Repair Kit to restore 1 armor chunk.|image=Cleanslate|tier=7|exp=10000|tree=Tank}}
+
+== Mechanics ==
+This skill allows you to restore a missing armor chunk just by consuming an [[Consumables|armor repair kit]] (ARK).
+
+== Strategy ==
+This skill is excellent for players seeking to prioritize armor survivability. Although obtaining an ARK maybe difficult or easy depending on the heist, either it be trading hostages or eliminating [[Bulldozer (Payday 3)|Bulldozers]] and [[Techie|Techies]] (guaranteed ARK drop upon death), players can easily store ARK in their inventory and be on the run without needing to stop and look for an [[Armor Bag (Payday 3)|Armor Bag]].{{Navbox PD3 Skills}}

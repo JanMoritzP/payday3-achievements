@@ -1,0 +1,15 @@
+{{Infobox weapon mod pd3
+|name         = Cut-Tac Grip
+|image        = Cut-Tac Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource  = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Cut-Tac Grip is based on the Magpul SL HK MP5 Binary Trigger Group.
+|int_name     = Grip{{{1|_RG5}}}_Tac
+|}}

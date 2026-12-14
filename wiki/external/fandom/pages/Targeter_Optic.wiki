@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = Targeter Optic
+|image        = Targeter Optic.png
+|source       = Swedish Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 30
+|stat_2       = Initial Recoil
+|stat_2_value = 15
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -30
+|special      = 1.2
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]
+|trivia       = *The Targeter Optic is based on the Aimpoint CS Red Dot Sight.
+*The internal name of the attachment, Riktpunkt, is the Swedish word for "aiming point".
+|int_name     = Sight_Julius_RiktPunkt
+|}}

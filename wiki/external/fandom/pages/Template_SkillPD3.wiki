@@ -1,0 +1,36 @@
+{| cellpadding=2  style="float: left; background-color:hsla(0,0%,50%,.15); width: 100%"
+|- 
+{{#if:{{{ace|}}}|
+{{!}} width="20%" rowspan="3" style="font-weight: normal; text-align: center; background-color:hsla(0,0%,50%,.15)" {{!}} [[File:{{#if:{{{image|}}}|{{{image}}}.png|{{{name|{{PAGENAME}}}}}.png}}|64px|center]]<br>'''[[{{{link|{{{name}}}}}}|{{{name|{{PAGENAME}}}}}]]'''|
+{{!}} width="20%" rowspan="2" style="font-weight: normal; text-align: center; background-color:hsla(0,0%,50%,.15)" {{!}} [[File:{{#if:{{{image|}}}|{{{image}}}.png|{{{name|{{PAGENAME}}}}}.png}}|64px|center]]<br>'''[[{{{link|{{{name}}}}}}|{{{name|{{PAGENAME}}}}}]]'''}}
+! width="40%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | '''{{{tree|{{{name}}}}}}''': ''Tier {{{tier|1}}}''
+! width="40%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | {{#iferror:{{#expr: {{{exp}}} = {{{exp}}}}}|'''Base Skill'''|'''{{{exp}}}''' EXP}}
+|- 
+! width="80%" colspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | {{#if:{{{ace|}}}|'''Basic:''' {{{basic}}}|{{{basic}}}}}
+{{#if:{{{ace|}}}|
+{{!}}- 
+{{!}} width="80%" colspan="2" style="font-weight: normal; text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" {{!}} '''Ace:''' {{{ace}}}
+}}
+|-
+{{#if:{{{note<includeonly>|</includeonly>}}} |
+{{!}} colspan="3" style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:100%" {{!}} '''Note(s):''' {{{note}}}
+{{!}}-
+}}
+|}
+{{Clr}}
+<noinclude>
+==Usage==
+<pre>
+{{SkillPD3
+|name  = 
+|image = 
+|link  = 
+|tree  = 
+|tier  = 
+|exp   = 
+|basic = 
+|ace   = 
+|note  =}}
+</pre>
+{{Documentation}}
+</noinclude>

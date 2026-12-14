@@ -1,0 +1,12 @@
+{{SkillPD3
+|name = Code Blue
+|tree = Medic
+|tier = 5
+|exp  = 5000
+|basic= Whenever a teammate is downed or disabled, you gain or refresh {{color|rush|RUSH}}.<br>As long as you have {{color|rush|RUSH}}, you pick up teammates {{color|positive|30}}% faster.}}
+==Mechanics==
+Whenever a teammate is downed, you gain or refresh your {{color|rush|RUSH}} buff. As long as {{color|rush|RUSH}} is active, you pick up teammates {{color|positive|30}}% faster.
+==Strategy==
+When paired with [[Medic (Skill)|Medic ACED]] and [[Combat Medic (Payday 3)|Combat Medic]]. These three skills can make the revival of teammates less of a burden on the player, being espically useful on higher difficults.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

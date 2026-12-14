@@ -1,0 +1,112 @@
+{{Stub}}{{For|PAYDAY 3's community-made modding tools|PAYDAY 2's mods|PAYDAY 2 mods and tools}}{{Unofficial}}{{Game-Tabs|pd2=PAYDAY 2 mods and tools|pd3=PAYDAY 3 mods and tools}}{{Color|negative|Due to the August UE5 engine update, most of the mods listed here are outdated.}}
+
+Various '''mods''' (modifications that change how the game appears or works) and '''tools''' (programs that allow things like inspection of the game files) are available from third-party developers. This page lists a few of the mods and tools that are available. These mods work only with the PC version of ''[[PAYDAY 3]]''.
+
+Note that Starbreeze Studios ''will not provide technical support'' for any issues or problems you encounter from modifying your game files; you may have to remove the modifications to get things working again. Official support for ''PAYDAY 3'' is currently unavailable due to the game being built on the Unreal Engine 4 rather than the Diesel Engine, but it is stated that support may arrive some time in the future.
+
+Upon using mods or tools that modify ''PAYDAY 3'', you will receive a notification indicating your lobby is modified, affecting ''PAYDAY 3'' public matchmaking. This notification will appear even if you are using cosmetic mods that do not alter gameplay in any way or form.
+
+Tools and mods may need to be updated when the game is updated.
+
+A non-exhaustive list of ''PAYDAY 3'' mod downloads may be found [https://modworkshop.net/g/payday-3 here], and some Steam guides may offer insight on installing certain mods.
+
+== Installing Mods ==
+{{color|negative|Due to the August UE5 engine update, the methods to install mods have been significantly altered and most mods pre-UE5 are no longer compatible.}}
+
+The current guide for installing or creating mods for ''PAYDAY 3'' can be followed through on [https://steamcommunity.com/sharedfiles/filedetails/?id=3050339730 this Steam guide].
+
+=== PD3 UE4SS V3.01 + Allow Pak Mods (BETA) ===
+[https://modworkshop.net/mod/47771 PD3 UE4SS V3.01 + Allow Pak Mods (BETA)] is the currently available tool used to load mods using DLL hooks, and currently compatible post-UE5 update.
+
+=== PD3 Logic Mod Loader ===
+{{color|negative|''Currently outdated.''}}
+
+[https://modworkshop.net/mod/44049 The PD3 Logic Mod Loader] is a tool used to load mods without the use of a DLL hook. It is capable of loading custom-made heists and, as of writing, is currently the primary tool required to load majority of the mods currently available to download for ''PAYDAY 3''.
+
+== HUD mods ==
+In a similar vein to the [[PAYDAY 2 mods and tools|Lua HUD mods for ''PAYDAY 2'']], ''PAYDAY 3''<nowiki/>'s community has created an assortment of mods modifying the player's Heads-Up Display (HUD). Most of these functionally changes the way a player views information, some of which could either be minor color changes or significantly beneficial tools that feeds information about a heist's progression, such as the amount of loot or loose items available.
+
+=== RinoHud ===
+[https://www.nexusmods.com/payday3/mods/52 RinoHud] is a HUD mod created by NexusMods user abkarino allowing players to see counters for loose items, loot, civilians, guards, enemies, cameras, deployables, and timers for hacks or drills. It is essentially ''PAYDAY 3''<nowiki/>'s equivalent of the [[PAYDAY 2 mods and tools#WolfHUD|WolfHUD]] available for ''PAYDAY 2''.
+
+==== Bag Tracker and Payout (Separate Addon) ====
+[https://www.nexusmods.com/payday3/mods/61 Bag Tracker and Payout] is an optional addon created by abkarino originally intended for RinoHud. It tracks the amount of maximum loot bags securable in each ''PAYDAY 3'' heist and calculates the payout gained from either stealth or loud.
+
+=== VanillaHUD+ ===
+{{Color|negative|Note: Update 2.1.4 added multiple additions to PAYDAY 3's in-game HUD that were carried over from VanillaHUD+. As such, this mod is currently outdated.}}
+
+[https://modworkshop.net/mod/50675 VanillaHUD+] is a HUD mod created by ModWorkshop user Shalashaska that overhauls the ''PAYDAY 3'' UI. It displayts the following:
+
+* Enhanced Crew Status (displays more information on your teammates' status and gear, such as gadgets)
+** Renown level
+** Equipment
+** Ammo counters
+* Dynamic Heister Portraits (shows teammate and player's chosen characters having masked up or not)
+* Hostage Counter (displays how many hostages are currently present)
+* Heist Timer
+
+{{Color|negative|Note: using RinoHud will temporarily disable the hostage counter and heist timer used in VanillaHUD+ in order to prevent conflicts. Otherwise, both mods are compatible.}}
+
+=== Interface mods ===
+There are many mods that adjust both the menu and heist interface. Some examples of these mods are:
+
+* Various mods that change the font
+* Changing the heist names to various formats, such as:
+** Joke/meme names (ex: No Rest For The Wicked becomes No Rest For The CPU)
+** In-game location names (ex: Under The Surphaze becomes Surphaze Art Gallery)
+* Changing of icons such as in heist buffs, heisters portraits, in heist waypoints and gamemode icons
+* In-game weapon names (and weapon attachments) replaced with their real-life names
+
+== Texture/Model mods ==
+There are mods available for ''PAYDAY 3'' that modifies certain textures of a heist's map or to replace the model of a character entirely, either for detail improvement or as joke mods. These do not drastically affect a player's ability to play the game and are entirely cosmetic changes, affecting client-sided modders only.
+
+Such mod examples include:
+
+* Replacing the original four heisters' masks (Dallas, Wolf, Hoxton/Houston, and Chains) to better resemble their masks from various live-action trailers
+** Replacing Clover and Joy's masks to better resemble their past incarnation in ''PAYDAY 2'' or promotional material
+* Replacing the original four heisters' suits to match their ''[[PAYDAY: The Heist]]'' and ''PAYDAY 2'' suits
+* Adding new textures to loot bags to create better distinction between loot types
+* Total character replacement mods
+* Modifying ''PAYDAY 3'''<nowiki/>s textures to use ROBLOX ones instead
+* Having a giant nerd<nowiki/> emoji placed over the Lead Guard's head
+* Various different p<nowiki/>aint jobs for the escape van and helicopter
+
+=== Phone screen replacements ===
+There are many mods that replace the texture of the phone screen, either fully animated or still images. 
+
+== Music mods ==
+Although there has been community request to implement ''PAYDAY 2''<nowiki/>'s custom soundtrack system, in addition to Starbreeze Studios mentioning possible plans to add such a system, the current way to implement a soundtrack system in ''PAYDAY 3'' is through mods.
+
+=== Heist Jukebox (updated) ===
+{{color|negative|''Currently outdated.''}}
+
+The [https://modworkshop.net/mod/48329 heist jukebox] is a mod that enables the ability to change soundtracks, originally made by ModWorkshop user XLuma. The current up-to-date version is maintained by braidy08, which will later be updated with a recode. Currently, only heist soundtracks can be customisable, while main menu music mods are full replacers than having a dedicated selectable soundtrack menu.
+
+The base version of the jukebox allows you to use any one of the current heist tracks in ''PAYDAY 3. T''here are also custom music mods that are compatible and add in other songs such as:
+
+* Tracks from previous ''PAYDAY'' games
+** Remixes of existing ''PAYDAY'' music and unused tracks
+* Other video game soundtrack, such as ''Trepang2'' and ''Cyberpunk 2077''
+* Original music
+
+== Significant Game-Changing Modifications ==
+''{{Color|negative|Note: it is highly recommended you do NOT attempt to use any PAYDAY 3 mods that drastically changes the gameplay on multiplayer, as this could result in unintended consequences. It is better to try these on Solo Mode, or the preferable option of not using these type of mods at all. At best, your game will remain unchanged and any significant modifications only affect client-side users. At worst, it could put you at risk of being labeled a cheater or receiving a ban.}}''
+
+Similar to ''PAYDAY 2''<nowiki/>'s modding scene, certain mods exist for ''PAYDAY 3'' that drastically modifies how the game functions. Although currently not as intricate as some of ''PAYDAY 2''<nowiki/>'s gameplay-changing mods, such as the Restoration Mod, Streamlined Heisting mod, or any mods that changes the way certain heists functions, some ''PAYDAY 3'' mods are able to modify AI behavior and change their weapons.
+
+Some game-changing mods include:
+
+* Allowing players to have more movement functionality during Casing Mode in stealth, such as jumping
+* Making unused code intended for upcoming ''PAYDAY 3'' changes available as mods
+* Modding in ''PAYDAY 2'' heists into ''PAYDAY 3'' as playable heists (custom heists)
+* Allowing certain heist functionalities be enabled in solo play, such as [[Under The Surphaze]]'s secret achievement painting be obtainable in solo play or stealing SINS' AI core in [[Syntax Error]] in solo play
+* Changing special units' weapons to make them more deadly, e.g. giving the [[Bulldozer (Payday 3)|Bulldozer]] the [[M135 Arges]]
+* Having a special unit replace all enemy spawns
+
+== External Links ==
+
+* https://modworkshop.net/g/payday-3
+* https://www.nexusmods.com/games/payday3
+* https://steamcommunity.com/sharedfiles/filedetails/?id=3050339730 (installing mods)
+[[Category:Gameplay (Payday 3)]]
+[[Category:PAYDAY 3]]

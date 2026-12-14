@@ -1,0 +1,358 @@
+<div style="width:100%; border-bottom:2px solid hsla({{#switch:{{{pack|}}}|secret=300|preorder=358|bundle=90|{{#if:{{{price|}}}|50|205}}}},{{#ifeq:{{{price|}}}|;) 24,99|0%|100%}},50%,{{#ifeq:{{{price|}}}|;) 24,99|1|.5}})"></div>
+<span></span>
+{| style="float: right; background-color:hsla(0,0%,50%,.15); line-height: 1.25em; padding:.15em; border: 1px solid hsla({{#switch:{{{pack|}}}|secret=300|preorder=358|bundle=90|{{#if:{{{price|}}}|50|205}}}},{{#ifeq:{{{price|}}}|;) 24,99|0%|100%}},50%,{{#ifeq:{{{price|}}}|;) 24,99|1|.25}})"
+|- style="font-size:smaller; font-weight:600; color:white"
+{{#switch:{{{pack|placeholder}}}
+|soundtrack=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(205,99%,61%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(205,99%,61%,.5)" {{!}} Soundtrack Pack
+{{!}}-
+|heist=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(0,100%,60%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(0,100%,60%,.5)" {{!}} Heist Pack
+{{!}}-
+|character=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla({{#ifeq:{{{price|}}}|;) 24,99|228,39%,70%,.5|150,67%,48%,.5}})" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla({{#ifeq:{{{price|}}}|;) 24,99|228,39%,70%,.5|150,67%,48%,.5}})" {{!}} Character Pack
+{{!}}-
+|weapon=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(79,59%,68%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(79,59%,68%,.5)" {{!}} Weapon Pack
+{{!}}-
+|weaponmod=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(60,75%,60%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(60,75%,60%,.5)" {{!}} Weapon Mod Pack
+{{!}}-
+|mask=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(34,100%,50%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(34,100%,50%,.5)" {{!}} Mask Pack
+{{!}}-
+|feature=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(0,100%,100%,.75); color:black" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(0,100%,100%,.75); color:black" {{!}} Feature Pack
+{{!}}-
+|outfit=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(60, 100%, 50%, .5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(60, 100%, 50%, .5)" {{!}} Outfit Pack
+{{!}}-
+|secret=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(300,100%,55%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(300,100%,55%,.5)" {{!}} Secret Pack
+{{!}}-
+|preorder=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(358,99%,68%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(358,99%,68%,.5)" {{!}} Pre-order Pack
+{{!}}-
+|bundle=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(90,99%,68%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(90,99%,68%,.5)" {{!}} Bundle Pack
+{{!}}-
+|placeholder=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(40,100%,50%,.5)" {{!}} {{DLC Box/es|1}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(40,100%,50%,.5)" {{!}} Placeholder Pack
+{{!}}-
+|weaponcolor=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(210,99%,68%,.5)" {{!}} {{DLC Box/es|{{{no.2|}}}}} Released:
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(210,99%,68%,.5)" {{!}} Weapon Color Pack
+{{!}}-}}
+|- style="font-size:smaller; font-weight:600; color:white"
+{{#switch:{{{pack2}}}
+|soundtrack=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(205,99%,61%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(205,99%,61%,.5)" {{!}} Soundtrack Pack
+{{!}}-
+|heist=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(0,100%,60%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(0,100%,60%,.5)" {{!}} Heist Pack
+{{!}}-
+|character=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla({{#ifeq:{{{price|}}}|;) 24,99|228,39%,70%,.5|150,67%,48%,.5}})" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla({{#ifeq:{{{price|}}}|;) 24,99|228,39%,70%,.5|150,67%,48%,.5}})" {{!}} Character Pack
+{{!}}-
+|weapon=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(79,59%,68%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(79,59%,68%,.5)" {{!}} Weapon Pack
+{{!}}-
+|weaponmod=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(60,75%,60%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(60,75%,60%,.5)" {{!}} Weapon Mod Pack
+{{!}}-
+|mask=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(34,100%,50%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(34,100%,50%,.5)" {{!}} Mask Pack
+{{!}}-
+|feature=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(0,100%,100%,.75); color:black" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(0,100%,100%,.75); color:black" {{!}} Feature Pack
+{{!}}-
+|secret=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(300,100%,55%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(300,100%,55%,.5)" {{!}} Secret Pack
+{{!}}-
+|preorder=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(358,99%,68%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(358,99%,68%,.5)" {{!}} Pre-order Pack
+{{!}}-
+|bundle=
+{{!}} style="padding-right:5px; text-align: right; background-color:hsla(90,99%,68%,.5)" {{!}}
+{{!}} colspan=5 style="padding-left:5px; background-color:hsla(90,99%,68%,.5)" {{!}} Bundle Pack
+{{!}}-
+|}}
+! colspan=6 | [[File:{{{image|placeholder.jpg}}}|275px]]
+|- style="background-color:hsla(133, 75%, 50%, 0.2); font-size:smaller"
+! style="text-align: left; padding-left:5px; padding-right:5px" | {{#if:{{{steamid|}}}|[http://store.steampowered.com/{{#ifeq:{{{pack|}}}|bundle|sub|app}}/{{{steamid}}} {{color|dlc|''Steam Store''}}]|{{color|negative|'''N/A'''}}}}
+! style="width:40px" | PC
+! style="width:40px" | PS5
+! style="width:40px" | XBX/S
+|- style="text-align: center; font-size:smaller"
+! style="background-color:hsla(133, 75%, 50%, 0.2); text-align: left; padding-left:5px; padding-right:5px" | {{#if:{{{epic}}}|[https://store.epicgames.com/en-US/p/payday-3--{{#ifeq:{{{pack|}}}|bundle|sub|app}}/{{{epic}}} {{color|dlc|''Epic Store''}}]|{{color|negative|'''N/A'''}}}}
+| style="background-color:hsla(0,0%,50%,.15)" | {{#ifeq:{{{PC|}}}|1|{{✘|15}}|}}
+| style="background-color:hsla(0,0%,50%,.15" | {{#ifeq:{{{PS5|}}}|1|{{✘|15}}|}}
+| style="background-color:hsla(0,0%,50%,.15)" | {{#ifeq:{{{XBX/S|}}}|1|{{✘|15}}|}}
+|} 
+{| style="float: left; background-color:hsla(0,0%,50%,.15); padding:.15em; width: 58.25%; border: 1px solid hsla({{#switch:{{{pack|}}}|secret=300|preorder=358|bundle=90|{{#if:{{{price|}}}|50|205}}}},{{#ifeq:{{{price|}}}|;) 24,99|0%|100%}},50%,{{#ifeq:{{{price|}}}|;) 24,99|1|.25}})"
+|- style="background-color:hsla(133, 79%, 19%, 1.0); font-size:small; line-height: 1.25em"
+! style="padding-left:5px; padding-right:5px" | No.
+! colspan=2 style="text-align: left; padding-left: 5px" | Released:
+! Price:
+! style="text-align: left; padding-left: 5px" | More Info:
+! style="text-align: left; padding-left: 5px" | Announcement:
+|- style="background-color:hsla(133, 75%, 50%, 0.2); font-size:smaller; line-height: 1.25em"
+! {{{no.1|0}}}
+! style="text-align: left; padding-left:5px; width:31%" | {{{released|{{#time: Y, F j }}}}}
+! style="width:21%" {{color|dlc|''Update {{{update|}}}''}}]]|{{color|negative|'''N/A'''}}
+! style="width:18%" | {{#switch:{{{price|}}}|N/A={{color|negative|'''N/A'''}}|Previous DLC={{color|dlc|Previous DLC}}|;) 24,99=<nowiki>;</nowiki>) 24,99|{{#if:{{{price|}}}|${{{price|}}} <small>{{color|mod|''USD''}}</small>|{{color|positive|''Free!''}}}}}}
+! style="text-align: left; padding-left:5px; width:25%" | {{#if:{{{link2|}}}|[[{{{link2|}}}|{{color|dlc|''Wikia Page''}}]]|{{color|negative|'''N/A'''}}}}
+! style="text-align: left; padding-left:5px; width:36%" | {{#if:{{{link3|}}}|[[{{{link3|}}}|{{color|dlc|''Website''}}]]|{{color|negative|'''N/A'''}}}}
+{{#if:{{{feature1|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(300,100%,55%,.15); color:gold"
+! '''»'''
+{{!}} colspan=5 style="padding-left:5px; padding-top:2px; padding-bottom:2px" {{!}} {{{feature1}}}}}
+|-
+{{#if:{{{feature2|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(300,100%,55%,.3); color:gold"
+! '''»'''
+{{!}} colspan=5 style="padding-left:5px; padding-top:2px; padding-bottom:2px" {{!}} {{{feature2}}}}}
+|-
+{{#if:{{{feature3|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(300,100%,55%,.15); color:gold"
+! '''»'''
+{{!}} colspan=5 style="padding-left:5px; padding-top:2px; padding-bottom:2px" {{!}} {{{feature3}}}}}
+|-
+{{#if:{{{feature4|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(300,100%,55%,.3); color:gold"
+! '''»'''
+{{!}} colspan=5 style="padding-left:5px; padding-top:2px; padding-bottom:2px" {{!}} {{{feature4}}}}}
+|-
+{{#if:{{{feature5|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(300,100%,55%,.15); color:gold"
+! '''»'''
+{{!}} colspan=5 style="padding-left:5px; padding-top:2px; padding-bottom:2px" {{!}} {{{feature5}}}}}
+|-
+{{#if:{{{contractor|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{contractor}}}}} contractor{{#ifeq:{{{contractor}}}|1||s}}}}
+|-
+{{#if:{{{heist|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{heist}}}}} heist{{#ifeq:{{{heist}}}|1||s}}}}
+|-
+{{#if:{{{character|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{character}}}}} playable character{{#ifeq:{{{character}}}|1||s}}}}
+|-
+{{#if:{{{skill|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{skill}}}}} skill tree{{#ifeq:{{{skill}}}|1||s}}}}
+|-
+{{#if:{{{perk|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{perk}}}}} perk deck{{#ifeq:{{{perk}}}|1||s}}}}
+|-
+{{#if:{{{equipment|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{equipment}}}}} deployable equipment type{{#ifeq:{{{equipment}}}|1||s}}}}
+|-
+{{#if:{{{primary|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{primary}}}}} primary weapon{{#ifeq:{{{primary}}}|1||s}}}}
+|-
+{{#if:{{{secondary|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{secondary}}}}} secondary weapon{{#ifeq:{{{secondary}}}|1||s}}}}
+|-
+{{#if:{{{weaponmod|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{weaponmod}}}}} weapon modification{{#ifeq:{{{weaponmod}}}|1||s}}}}
+|-
+{{#if:{{{exclusiveset|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{exclusiveset}}}}} exclusive weapon set{{#ifeq:{{{exclusiveset}}}|1||s}}}}
+|-
+{{#if:{{{weaponcolor|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{weaponcolor}}}}} weapon color{{#ifeq:{{{weaponcolor}}}|1||s}}}}
+|-
+{{#if:{{{charm|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{charm}}}}} charm{{#ifeq:{{{charm}}}|1||s}}}}
+|-
+{{#if:{{{sticker|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{sticker}}}}} sticker{{#ifeq:{{{sticker}}}|1||s}}}}
+|-
+{{#if:{{{melee|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{melee}}}}} melee weapon{{#ifeq:{{{melee}}}|1||s}}}}
+|-
+{{#if:{{{throwable|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{throwable}}}}} throwable weapon{{#ifeq:{{{throwable}}}|1||s}}}}
+|-
+{{#if:{{{mmp|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{mmp}}}}} masks, materials and patterns}}
+|-
+{{#if:{{{mask|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{mask}}}}} mask{{#ifeq:{{{mask}}}|1||s}}}}
+|-
+{{#if:{{{material|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{material}}}}} material{{#ifeq:{{{material}}}|1||s}}}}
+|-
+{{#if:{{{pattern|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{pattern}}}}} pattern{{#ifeq:{{{pattern}}}|1||s}}}}
+|-
+{{#if:{{{jukebox|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{jukebox}}}}} song{{#ifeq:{{{jukebox}}}|1||s}} available for the jukebox}}
+|-
+{{#if:{{{songs|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{songs}}}}} song{{#ifeq:{{{songs}}}|1||s}} available for download}}
+|-
+{{#if:{{{safe|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{safe}}}}} new safe{{#ifeq:{{{safe}}}|1||s}}}}
+|-
+{{#if:{{{outfit|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{outfit}}}}} outfit{{#ifeq:{{{outfit}}}|1||s}}}}
+|-
+{{#if:{{{glove|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{glove}}}}} glove{{#ifeq:{{{glove}}}|1||s}}}}
+|-
+{{#if:{{{achievement|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{achievement}}}}} unlockable achievement{{#ifeq:{{{achievement}}}|1||s}}}}
+|-
+{{#if:{{{achievementdlc|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(50,100%,50%,.15)"
+! {{color|dlc|'''‼'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} Of these {{lc:{{DLC Box/con1|{{{achievement}}}}}}} achievement{{#ifeq:{{{achievement}}}|1||s}}, {{#ifeq:{{{achievement}}}|{{{achievementdlc}}}|all|{{lc:{{DLC Box/con1|{{{achievementdlc}}}}}}}}} require{{#ifeq:{{{achievement}}}|{{{achievementdlc}}}||{{#ifeq:{{{achievementdlc}}}|1|s|}}}} the DLC to be owned to become accessible.}}
+|-
+{{#if:{{{trophy|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{DLC Box/con1|{{{trophy}}}}} unlockable troph{{#ifeq:{{{trophy}}}|1|y|ies}}}}
+|-
+{{#if:{{{item1|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|positive|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item1}}}}}|{{{item1}}}}}}}
+|-
+{{#if:{{{item2|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.3)"
+! {{color|negative|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item2}}}}}|{{{item2}}}}}}}
+|-
+{{#if:{{{item3|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|event|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item3}}}}}|{{{item3}}}}}}}
+|-
+{{#if:{{{item4|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.3)"
+! {{color|value|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item4}}}}}|{{{item4}}}}}}}
+|-
+{{#if:{{{item5|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|infamous|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item5}}}}}|{{{item5}}}}}}}
+|-
+{{#if:{{{item6|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.3)"
+! {{color|dlc|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item6}}}}}|{{{item6}}}}}}}
+|-
+{{#if:{{{item7|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|projob|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item7}}}}}|{{{item7}}}}}}}
+|-
+{{#if:{{{item8|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.3)"
+! {{color|skill|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item8}}}}}|{{{item8}}}}}}}
+|-
+{{#if:{{{item9|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|community|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item9}}}}}|{{{item9}}}}}}}
+|-
+{{#if:{{{item10|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.3)"
+! {{color|legendary|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item10}}}}}|{{{item10}}}}}}}
+|-
+{{#if:{{{item11|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|legendary|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item11}}}}}|{{{item11}}}}}}}
+|-
+{{#if:{{{item12|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.3)"
+! {{color|legendary|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item12}}}}}|{{{item12}}}}}}}
+|-
+{{#if:{{{item13|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|legendary|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item13}}}}}|{{{item13}}}}}}}
+|-
+{{#if:{{{item14|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.3)"
+! {{color|legendary|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item14}}}}}|{{{item14}}}}}}}
+|-
+{{#if:{{{item15|}}}|{{!}}- style="line-height: 1.25em; font-size:smaller; background-color:hsla(0,0%,50%,.15)"
+! {{color|legendary|'''•'''}}
+{{!}} colspan=5 style="padding-left:5px" {{!}} {{#ifeq:{{{pack}}}|bundle|{{Linkdlc|{{{item15}}}}}|{{{item15}}}}}}}
+|-
+{{#if:{{{info1|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(120,100%,50%,.15)"
+! <big>{{color|positive|'''⁉'''}}</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{info1}}}}}
+|-
+{{#if:{{{info2|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(120,100%,50%,.3)"
+! <big>{{color|positive|'''⁉'''}}</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{info2}}}}}
+|-
+{{#if:{{{info3|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(120,100%,50%,.15)"
+! <big>{{color|positive|'''⁉'''}}</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{info3}}}}}
+|-
+{{#if:{{{info4|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(120,100%,50%,.3)"
+! <big>{{color|positive|'''⁉'''}}</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{info4}}}}}
+|-
+{{#if:{{{info5|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(120,100%,50%,.15)"
+! <big>{{color|positive|'''⁉'''}}</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{info5}}}}}
+|-
+{{#if:{{{note1|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(0,100%,50%,.15)"
+! <big>'''✗'''</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{note1}}}}}
+|-
+{{#if:{{{note2|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(0,100%,50%,.3)"
+! <big>'''✗'''</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{note2}}}}}
+|-
+{{#if:{{{note3|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(0,100%,50%,.15)"
+! <big>'''✗'''</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{note3}}}}}
+|-
+{{#if:{{{note4|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(0,100%,50%,.3)"
+! <big>'''✗'''</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{note4}}}}}
+|-
+{{#if:{{{note5|}}}|{{!}}- style="line-height: 1.25em; font-size:small; background-color:hsla(0,100%,50%,.15)"
+! <big>'''✗'''</big>
+{{!}} colspan=5 style="padding:5px" {{!}} {{{note5}}}}}
+|-
+|}
+{{Clear}}
+<noinclude>{{Documentation}}
+[[Category:Infobox templates]]</noinclude>

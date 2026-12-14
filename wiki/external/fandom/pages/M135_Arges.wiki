@@ -1,0 +1,134 @@
+{{Game-Tabs|pd2=Vulcan Minigun|pd3=M135 Arges}}
+{{Infobox weapon pd3
+|name         = M135 Arges
+|image        = M135 Arges Icon.png
+|unlock       = 100
+|purchase     = 300,000
+|variant      = 300,000
+|slot         = 3
+|wtype        = 0
+|type         = 1
+|damage       = 26.0
+|recoil       = 76
+|stability    = 45
+|accuracy     = 72
+|handling     = 44
+|rpm          = 450
+|mag          = 750
+|max_ammo     = 750
+|reload_min   = 0
+|reload_max   = 0
+|ammo_b_min   = 0
+|ammo_b_max   = 0
+|armor_pen    = 0.92
+|equip_time   = 0.40000004
+|unequip_time = 0.53333336
+|falloff_1_dam  = 30.4
+|falloff_1_dist = 3000
+|falloff_2_dam  = 25.0
+|falloff_2_dist = 5000
+|falloff_3_dam  = 16.7
+|falloff_3_dist = 10000
+|crit_mult_1 = 5.0
+|crit_dist_1 = 1000
+|crit_mult_2 = 3.0
+|crit_dist_2 = 3500
+|crit_mult_3 = 2.0
+|crit_dist_3 = 6000
+|crit_mult_4 = 1.5
+|crit_dist_4 = 10000
+|int_name     = Arges}}{{description|Isn’t it weird that they call this thing a minigun? There’s nothing “mini” about it! It’s huge, its bullets are huge, and it can do a huge amount of damage. I guess “huge-gun” doesn’t have the same ring to it. Big-gun, maybe? Whopper-gun? Eh, never mind.}}
+The '''M135 Arges''' is an Overkill weapon in ''[[PAYDAY 3]]'', added with the Fear & Greed update.
+
+==Overview==
+A behemoth of a gun, the M135 Arges is capable of shredding waves of enemies within seconds.
+
+While it does need to be spun up before usage, once it is ready to fire, it is rare to see anyone nearby remain standing, as more often than not, the M135 Arges would've cleared the room ten times over. Although it appears to have little armor penetration, most of it is compensated by its high rate of fire that utterly annihilates most regular and special units. The M135 Arges does suffer from a large spread and bad accuracy, but a mechanic not mentioned in the game is the fact that the M135 Arges' spread and accuracy improves as long as you hold down the trigger, allowing you to even take out [[Sniper (Payday 3)|Snipers]]. The M135 Arges is particularly effective against [[Cloaker (Payday 3)|Cloakers]], though only if you are acutely aware they are nearby and you have the full intention to humiliate them by spraying them with lead.
+
+While immensely powerful, the M135 Arges' biggest weakness is its movement debuff. Player movement is '''utterly crippled''' when picking up this Overkill weapon; you are unable to crouch, sprint, or even jump while wielding the M135 Arges. Additionally, you cannot perform most interactions when using the M135 Arges (such as picking up bags or loose items), thus solidifying this gun as a tool purely used to kill and not to lug around the map for prolonged periods of time (unless you are carrying it from one area to another, or are simply too attached to the weapon to drop it). As such, it is not recommended to use on heists that has a lot of verticality, especially on Fear & Greed, where the escape sequence that requires player to traverse on a rooftop may lead to heisters falling to their deaths instead of reaching the escape while carrying the M135 Arges.
+
+The M135 Arges additionally grants {{color|skillpd3|10%}} damage reduction to your armor, which can be increased through the M135 Arges' perks, up to a total of {{color|skillpd3|90%}}. However, the additional damage reduction provided by its perks will decay by {{color|negative|5%}} per second when not firing with the M135 Arges (with a total of 90% damage reduction taking 18 seconds to fully decay to 0%).
+
+Although you ''can'' use this to defeat a Bulldozer, the special unit's heavy armor proves to be a problem that the M135 Arges cannot overcome, thus necessitating headshots or - the more rational approach - simply avoid targeting Bulldozers while using the M135 Arges.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros= 
+*Utterly annihilates massive groups of enemies
+*Gets more accurate the longer you fire
+*Gigantic magazine capacity
+*Extremely high rate of fire
+*Most of its perks focus on armor damage reduction, making it a boon for armor-focused playstyles
+|cons= 
+*'''Must''' be spun up before firing
+*Cripples movement and interactions; cannot perform most interactions, sprint, crouch, or jump
+**Can be alleviated briefly by picking it up and sprinting and/or jumping before the movement debuff is activated
+*No reload as there is zero reserve ammo available
+*Extremely terrible accuracy; requires prolonged firing for the M135 Arges to become more accurate
+**Loses accuracy extremely quickly when not fired
+*Not recommended to use against Bulldozers, unless aiming for the head (and even then still extremely risky)
+}}
+
+==Customization==
+<tabber>
+Perk 1=
+{{Pd3weaponperks
+|name=Combat Resilience
+|image=M135 Perk 1
+|description=For every second you fire the minigun, your armor gains {{color|skillpd3|2%}} additional damage resistance.
+}}
+
+{{Pd3weaponperks
+|name=Kill Momentum
+|image=M135 Perk 1
+|description=Every time you kill an enemy with the minigun, your armor gains {{color|skillpd3|5%}} additional damage resistance.
+}}
+|-|Perk 2=
+{{Pd3weaponperks
+|name=Death Merchant
+|image=M135 Perk 2
+|description=Every time you kill an enemy with the minigun, your armor gains {{color|skillpd3|2%}} additional damage resistance.
+}}
+
+{{Pd3weaponperks
+|name=Killer Motor
+|image=M135 Perk 2
+|description=The minigun's barrel spins up to {{color|skillpd3|30%}} faster and your minigun's starting hipfire spread is reduced up to {{color|skillpd3|50%}}. Based on your armor's damage resistance.
+}}
+|-|Perk 3=
+{{Pd3weaponperks
+|name=Battle Ready
+|image=M135 Perk 3
+|description=As long as you are spinning the minigun’s barrel, your armor's damage resistance won’t decrease.
+}}
+
+{{Pd3weaponperks
+|name=Tanking Up
+|image=M135 Perk 3
+|description=When your armor reaches {{color|skillpd3|30%}} damage resistance, you restore 1 armor plate. This effect won't trigger again until you call in a new OVK minigun.
+}}
+</tabber>
+
+==Skin==
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+M135 Brass Gatling Icon.png|{{color|white|'''{{Tooltip|Brass Gatling|If you're looking to take on that posse of lawmen and bounty hunters that is fixing to get you, I recommend you do it in style. This will give the Arges that good ol' Wild West feel.}}'''}}<br>'''[[Crimebonds#Guns_Blazin'|{{color|crimebond|Gunslinger Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]970,000
+</gallery>
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:M135 Arges Preview.jpg|Inventory preview of the M135 Arges.
+File:M135 Brass Gatling Preview.jpg|Inventory preview of the Brass Gatling skin.
+</gallery>
+|-|Render=
+<gallery>
+File:GB CB Brass Gatling.jpg|Render of the Brass Gatling skin from the Guns Blazin' Crimebond collection's store page.
+</gallery>
+</tabber>
+
+==Trivia==
+*The M135 Arges is loosely based on the General Electric M134 Minigun.
+*Although the player is not intended to crouch while using the M135 Arges, you can still forcefully crouch with the M135 Arges if you pick up an instance while crouched in an enclosed space. This leads to an odd clipping issue where the gun slightly clips into the ground, and an even odder look when crouching around the place.
+*The M135 is the only weapon that lacks any kind of reload animation. [[File:Crouching with the M135 arges.jpeg|thumb|What crouching looks like with the M135 Arges (note: the M135 Arges in this image contains a modded version that adds a cosmetic extension to the barrel).]]
+{{Navbox PD3 Weapons}}

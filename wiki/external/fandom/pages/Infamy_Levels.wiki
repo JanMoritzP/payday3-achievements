@@ -1,0 +1,47 @@
+'''Infamy Levels''' act as ''[[PAYDAY 3]]''<nowiki>'s</nowiki> leveling system. In order to increase your level, the player must earn Infamy Points (IP). A total of 149,100 IP is needed to reach the maximum Infamy Level. The amount needed to reach the next Infamy Level ranges from 100 IP to 4,000 IP. Once '''Infamy Level''' 150 is reached, all IP will then go into [[Renown|Renown Levels]] 
+
+Additionally, reaching a certain '''Infamy Level''' will either grant a specific reward or [[Skills (Payday 3)|Skill Points]]. 
+
+== General Rewards ==
+Certain rewards are given for reaching certain milestones. Being either [[C-Stacks]] or certain Loadout equipment. The following are the rewards granted from the [[Challenges (Payday 3)|Challenge System]].
+*{{color|positive|5}} or {{color|positive|50}}'' (Depending on Infamy Level)'' [[C-Stacks]].
+*Level 2 - [[Armor Bag (Payday 3)|Armor Bag]]
+*Level 7 - [[Flashbang Grenade]]
+*Level 8 - [[Armor Lining#Medium_Ballistic_Lining|Medium Ballistic Lining]] {{color|negative|''REMOVED AS OF ARMOR 2.0''}}
+*Level 10 - [[Infrasonic Mine]]
+*Level 16 - [[Throwing Knife (Payday 3)|Throwing Knife]]
+*Level 18 - [[Armor Lining#Standard_Lining|Standard Lining]] {{color|negative|''REMOVED AS OF ARMOR 2.0''}}
+*Level 20 - [[ECM Jammer (Payday 3)|ECM Jammer]]
+*Level 26 - [[Armor Lining#Adpative_Armor|Adaptive Armor]] {{color|negative|''REMOVED AS OF ARMOR 2.0''}}
+*Level 27 - [[Smoke Grenade]]
+*Level 30 - [[Motion Sensor]]
+*Level 34 - [[Armor Lining#Heavy_Ballistic_Lining|Heavy Ballistic]] {{color|negative|''REMOVED AS OF ARMOR 2.0''}}
+*Level 39 - [[Shock Grenade]] {{color|negative|''REMOVED FOR UNKNOWN REASONS, ALWAYS AVAILABLE INSTEAD''}} 
+*Level 40 - [[HET-5 Red Fox]]
+*Level 100 - [[M135 Arges]]
+
+== Skill Point Rewards ==
+These are when Skill Points will be rewarded when reaching a certain '''Infamy Level'''.
+*Level 2 - {{color|positive|1}} Skill Point
+*Level 5 - {{color|positive|1}} Skill Point
+*Level 8 - {{color|positive|1}} Skill Point
+*Level 16 - {{color|positive|1}} Skill Point
+*Level 23 - {{color|positive|1}} Skill Point
+*Level 29 - {{color|positive|1}} Skill Point
+*Level 31 - {{color|positive|1}} Skill Point
+*Level 37 - {{color|positive|1}} Skill Point
+*Level 40 - {{color|positive|1}} Skill Point
+*Level 43 - {{color|positive|1}} Skill Point
+*Level 48 - {{color|positive|1}} Skill Point
+*Level 52 - {{color|positive|1}} Skill Point
+*Level 58 - {{color|positive|1}} Skill Point
+*Level 61 - {{color|positive|1}} Skill Point
+*Level 66 - {{color|positive|1}} Skill Point
+*Level 70 - {{color|positive|1}} Skill Point
+*Level 77 - {{color|positive|1}} Skill Point
+*Level 83 - {{color|positive|1}} Skill Point
+*Level 86 - {{color|positive|1}} Skill Point
+*Level 90 - {{color|positive|1}} Skill Point
+*Level 96 - {{color|positive|1}} Skill Point
+*Level 100 - {{color|positive|1}} Skill Point
+{{navbox PAYDAY 3}}

@@ -65,7 +65,7 @@
 `/Script/Starbreeze.SBZPlayerAbilitySystemComponent:Multicast_SetRepairArmorInteractionImmuneTime`
 
 - Calls: 3 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Party Powder (1), Rock the Cradle (1), Turbid Station (1)
+- Where: Turbid Station (1), Rock the Cradle (1), Party Powder (1)
 - Samples:
   - `[Rock the Cradle t=344s] self=SBZPlayerAbilitySystemComponent SBZPlayerAbilitySystemComponent  ImmuneTime=527.969`
   - `[Turbid Station t=630s] self=SBZPlayerAbilitySystemComponent SBZPlayerAbilitySystemComponent  ImmuneTime=783.118`

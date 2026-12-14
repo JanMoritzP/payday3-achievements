@@ -1,0 +1,97 @@
+{{Quote|Equip yourself with some of the finest hardware Sweden has to offer. These classics are as powerful as they are reliable, trusted by gangsters and military alike. Now, they’ve found their way into your hands.|The Shop Description}}
+{{Pd3dlc
+|name       = Swedish Weapon Pack
+|image      = File:SW Weapon.jpg
+|caption    = Swedish Weapon Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertainment
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X/S
+|release    = May 19, 2026
+|price      = $3.99
+|type       = 2
+|store      = [https://store.steampowered.com/app/4640190/PAYDAY_3_Swedish_Weapon_Pack/ Steam Store]<br>[https://store.epicgames.com/p/payday-3-payday-3-swedish-weapon-pack-a8d595?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=swedishweaponpack Epic Games Store]<br>[https://www.xbox.com/en-US/games/store/payday-3-swedish-weapon-pack/9NGGJV4BL4P1/?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=swedishweaponpack PlayStation Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PD3SWEWEAPON00NA Xbox Store]
+}}
+The '''Swedish Weapon Pack''' is the ninth paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]'', released on May 19th, 2026.
+
+Once purchased, {{color|skillpd3|1}} blank variant of each weapon and throwable will be added to the player's inventory, with further weapon variants able to be purchased.
+==Weapons==
+<tabber>
+Primary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Skogskrigare AG-9 Icon.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]'''
+</gallery>
+|-|Secondary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Russell JB-9 Icon.png|link=Russell JB-9|'''[[Russell JB-9|{{color|dlc|Russell JB-9}}]]'''
+</gallery>
+|-|OVERKILL=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Karl Alfred M606 Icon.png|link=Karl Alfred M606|'''[[Karl Alfred M606|{{color|dlc|Karl Alfred M606}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>
+Universal=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Targeter Optic.png|link=Template:UniSigAR|'''[[Template:UniSigAR|{{color|dlc|Targeter Optic}}]]'''
+Lucid RDS.png|link=Template:UniSigPis|'''[[Template:UniSigPis|{{color|dlc|Lucid RDS}}]]'''
+</gallery>
+|-|Skogskrigare AG-9=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+SAG9 Ranged Barrel.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Ranged Barrel}}]]'''
+SAG9 Ultralight Barrel.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Ultralight Barrel}}]]'''
+SAG9 Bound Grip.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Bound Grip}}]]'''
+SAG9 Grained Grip.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Grained Grip}}]]'''
+SAG9 Lined Grip.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Lined Grip}}]]'''
+SAG9 Compact Mag.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Compact Mag}}]]'''
+SAG9 Extended Mag.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Extended Mag}}]]'''
+SAG9 Quick-Pull Mag.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Speed Mag}}]]'''
+SAG9 Campaigner Stock.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Campaigner Stock}}]]'''
+SAG9 Primus Stock.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|Primus Stock}}]]'''
+SAG9 AG-9 Cylinder Grip.png|link=Skogskrigare AG-9|'''[[Skogskrigare AG-9#Available Modifications|{{color|dlc|AG-9 Cylinder Grip}}]]'''
+</gallery>
+|-|Russell JB-9=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+RJB9 Extended Barrel.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Extended Barrel}}]]'''
+RJB9 Ranged Barrel.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Ranged Barrel}}]]'''
+RJB9 Lo-Pan Suppressor.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Lo-Pan Suppressor}}]]'''
+RJB9 Compact Mag.png|link=Russell JB-9|'''[[Russel JB-9#Modifications|{{color|dlc|Compact Mag}}]]'''
+RJB9 Extended Mag.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Extended Mag}}]]'''
+RJB9 Quick-Pull Mag.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Quick-Pull Mag}}]]'''
+RJB9 Qin Frame Stock.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Qin Frame Stock}}]]'''
+RJB9 Shen Retracted Stock.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Shen Retracted Stock}}]]'''
+RJB9 Biofit Vertical Grip.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Biofit Vertical Grip}}]]'''
+RJB9 Polymer Vertical Grip.png|link=Russell JB-9|'''[[Russell JB-9#Modifications|{{color|dlc|Polymer Vertical Grip}}]]'''
+</gallery>
+|-|Karl Alfred M606=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+KAM606 84mm HE Grenade.png|link=Karl Alfred M606|'''[[Karl Alfred M606#Customization|{{color|dlc|84mm HE Grenade}}]]'''
+KAM606 84mm H.E.A.T Grenade.png|link=Karl Alfred M606|'''[[Karl Alfred M606#Customization|{{color|dlc|84mm H.E.A.T Grenade}}]]'''
+KAM606 84mm Smoke Grenade.png|link=Karl Alfred M606|'''[[Karl Alfred M606#Customization|{{color|dlc|84mm Smoke Grenade}}]]'''
+</gallery>
+</tabber>
+
+==Throwable==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Studsgranat S18 Icon.png|link=Studsgranat S18|'''[[Studsgranat S18|{{color|dlc|Studsgranat S18}}]]'''
+</gallery>
+==Gallery==
+<gallery>
+File:S WP Skogskrigare AG-9.jpg|Render of the Skogskrigare AG-9 from the store page.
+File:S WP Russell JB-9.jpg|Render of the Russell JB-9 from the store page.
+File:S WP Karl Alfred M606.jpg|Render of the Karl Alfred M606 from the store page.
+File:S WP Studsgranat S18.jpg|Render of the Studsgranat S18 from the store page.
+File:S WP All.jpg| Render of all the weapons from the store page.
+</gallery>
+==Video==
+<gallery>
+File:PAYDAY 3- Swedish Weapon Pack – Official Announcement Trailer
+</gallery>
+==Trivia==
+*As the name implies, the common theme of included weapons is firearms made by Swedish companies or originating from Sweden.
+**While the Russell JB-9 - based on the Intratec DC9-TEC9 - is based on an American model, its inclusion references how the design of the TEC-9 comes from the Interdynamic MP-9, made by the now defunct Interdynamic AB.
+*The Swedish Weapon Pack is the only weapon pack to lack any cosmetics. Its also the only weapon to include an [[OVERKILL Weapons|OVERKILL Weapon]] and throwable.
+==External Links==
+*[https://www.paydaythegame.com/payday3/updates/swedishweaponpack/ Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Swedish Weapon Pack DLC]]

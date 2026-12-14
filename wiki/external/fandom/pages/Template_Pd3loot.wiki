@@ -1,0 +1,7 @@
+|- style="background-color:hsla(133, 75%, 50%, 0.1);"
+| data-sort-value="{{{1}}}" style="text-align:left; font-weight:bold; border: 1px solid #000; padding: 4px 8px;" | {{Image tooltip|{{{1}}}|[[File:{{{1}}}{{{7}}}_Preview.png|100px]]}}
+| style="border: 1px solid #000; padding: 4px;" | {{{2}}}
+| style="border: 1px solid #000; padding: 4px;" | [[File:PD3 Cash Icon color.png|18px]]{{{3}}}
+| style="border: 1px solid #000; padding: 4px;" | [[File:PD3 Cash Icon color.png|18px]]{{{4}}}
+| style="border: 1px solid #000; padding: 4px;" | [[File:PD3 Cash Icon color.png|18px]]{{{5}}}
+| style="border: 1px solid #000; padding: 4px;" | [[File:PD3 Cash Icon color.png|18px]]{{{6}}}

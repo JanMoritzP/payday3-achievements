@@ -1,0 +1,78 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em"
+! class="noticebg" colspan=3 style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; font-size:120%; padding-top: 0.4em; padding-bottom: 0.4em; line-height:1.6em" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="3" style="padding:0em;" | [[File:{{{image|Placeholder.jpg}}}|256px|center]]<div style="line-height:1.4em; ; text-align:center"><small>{{{caption|}}}</small></div>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | Gameplay
+|-
+| style="width:35%" | '''Unlock Level'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#if:{{{unlock<includeonly>|</includeonly>}}}|{{{unlock}}}|''N/A'' <small>(always available)</small>}}
+|-
+| '''Inventory Slot'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#switch:{{lc:{{{slot}}}}}
+|overkill
+|1=[[:Category:Overkill weapons|Overkill]]
+}}
+|-
+| '''[[:Category:Weapons (Payday 3)|Weapon Type]]'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#switch:{{lc:{{{wtype}}}}}
+|overkill
+|1=[[:Category:Overkill weapons|Overkill]]
+|{{ucfirst:{{lc:{{{wtype}}}}}}}
+}}
+|-
+| '''Firing Mode'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#switch:{{lc:{{{type}}}}}
+|fully automatic
+|automatic
+|1=Other (Melee)
+|{{ucfirst:{{lc:{{{type}}}}}}}
+}}
+|-
+| {{Tooltip|'''Cost'''|Additional Variants cost ${{{variant}}}}}
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" |{{#if:{{{purchase<includeonly>|</includeonly>}}}|[[File:PD3 Cash Icon color.png|18px]]{{formatnum:{{formatnum:{{#replace:{{{purchase<includeonly>|</includeonly>}}}|[[File:PD3 Cash Icon color.png|18px]]|}}|R}}}}|'''Free'''}}
+|-
+! colspan={{#if:{{IsDesktop}}|3|2}} style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | [[Weapons (Payday 3)/WPMechanics|Statistics]]
+|-
+| '''Light Attack Damage'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{lattackd<includeonly>|</includeonly>}}}</code>
+|-
+| '''Heavy Attack Damage'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{hattackd<includeonly>|</includeonly>}}}</code>
+|-
+| '''Light Attack Range'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{lattackr<includeonly>|</includeonly>}}}</code>
+|-
+| '''Heavy Attack Range'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{hattackr<includeonly>|</includeonly>}}}</code>
+|-
+| '''Armor Penetration'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{armorpen<includeonly>|</includeonly>}}}</code>
+|-
+| '''Meter Duration'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{meter<includeonly>|</includeonly>}}}</code>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | Other
+|-
+| '''Internal Name'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{int_name<includeonly>|</includeonly>}}}</code>
+|-
+! colspan="3" style="border-bottom-left-radius: .25em; border-bottom-right-radius: .25em; line-height:1.5em; background-color:hsla(137, 54%, 30%, 0.3)" | <small><div style="float: right">{{Navbar|Infobox weapon pd3}}</div>[[{{{pagename|}}}#Available modifications|Mod stats]]</small>
+|}
+<!--Categories-->{{#if:{{{slot|}}}|[[Category: {{#switch:{{lc:{{{slot}}}}}
+|primary
+|1=Primary weapons (Payday 3)
+|secondary
+|2=Secondary weapons (Payday 3)
+|overkill
+|3=Overkill weapons
+}}]]|}}
+{{#if:{{{wtype|}}}|[[Category: {{#switch:{{lc:{{{wtype}}}}}
+|overkill
+|1=Overkill weapons
+|{{ucfirst:{{lc:{{{wtype}}}}}}}
+}}]]}}
+<noinclude>
+{{clr}}
+{{documentation}}
+[[Category:Infobox templates]]</noinclude>

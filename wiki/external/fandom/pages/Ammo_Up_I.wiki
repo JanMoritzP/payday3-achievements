@@ -1,0 +1,12 @@
+{{SkillPD3New
+||image=Ammo Up I Icon.png|Professional|Ammo Specialist|2|1|1|Ammo Bags come with {{color|skillpd3|1}} additional charge.|Ammo Bags gain {{color|skillpd3|1}} more charge.
+}}
+==Mechanics==
+The Base version raises the total amount of charges in an [[Ammo Bag (Payday 3)|Ammo Bag]] by {{color|skillpd3|1}}.
+
+The Aced version is identical to the Base version, also raising the total amount of charges in an Ammo bag by {{color|skillpd3|1}}.
+==Strategy==
+When both the Aced version of this skill and [[Ammo Up II]] are equipped, each Ammo Bag will have a total amount of {{color|skillpd3|5}} charges. Otherwise there is not much inherit strategy.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

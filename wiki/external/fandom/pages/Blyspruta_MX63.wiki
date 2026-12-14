@@ -1,0 +1,104 @@
+{{Infobox weapon pd3
+|name           = Blyspruta MX63
+|image          = Blyspruta MX63 Icon.png
+|caption        = You know, subtlety isn't always the way to go. This LMG will fell your enemies with a roar as it spews forth a barrage of bullets. No muss, no fuss. It's basically a death machine. I mean, the Swedish name of this thing literally translates to "Lead Sprayer".
+|purchase       = 225,000
+|variant        = 225,000
+|slot           = 1
+|wtype          = 5
+|type           = 1
+|damage         = 101.0
+|armor_pen      = 1.5
+|ap             = 1.5
+|rpm            = 720
+|mag            = 100
+|max_ammo       = 500
+|ammo_b_min     = 7
+|ammo_b_max     = 9
+|reload_min     = 4.500
+|reload_max     = 5.167
+|equip_time     = 0.467
+|unequip_time   = 0.667
+|falloff_1_dam  = 101
+|falloff_1_dist = 700
+|falloff_2_dam  = 95
+|falloff_2_dist = 1000
+|falloff_3_dam  = 90
+|falloff_3_dist = 2000
+|falloff_4_dam  = 80
+|falloff_4_dist = 5000
+|crit_mult_1    = 2.30
+|crit_dist_1    = 1000
+|crit_mult_2    = 1.40
+|crit_dist_2    = 2000
+|crit_mult_3    = 1.00
+|crit_dist_3    = 3000
+|recoil         = 42
+|stability      = 51
+|accuracy       = 75
+|handling       = 17
+|int_name    = MX63}}
+The '''Blyspruta MX63''' is a light machine gun in ''[[PAYDAY 3]]'', added in Update 1.2.0. It can be purchased from the [[Crimebonds#Loud_Collection|Enforcer Crimebond Set]].
+
+== Overview ==
+The '''Blyspruta MX63''' as a first choice LMG serves as a good decision.
+
+Boasting a massive magazine and ammo capacity, this LMG is capable of going against overwhelming odds, clearing a path out in case one is using this and is surrounded by a horde of enemies. Boasting decent armor penetration and good ammo pickup rates, the Blyspruta serve its role best at crowd control.
+
+The main drawbacks are from its extremely poor handling that causes the targeting speed (aiming) to be incredibly slow, which could be made even slower with certain attachments. There are no magazine attachments either that increases the reloading speed, making the Blyspruta not ideal in situations that drains your ammo.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros=
+*Great ammo pool
+*Great ammo capacity
+*Excellent ammo pickup rate
+*Decent recoil control
+*Decent armor penetration
+*Fast firerate
+|cons=
+*Extremely slow reload
+*May need frequent reloading due to its fast firerate
+*Terrible aiming (targeting) speed
+**Very little attachments improves the targeting speed, and most will make it even slower
+*Poor damage
+}}
+==Available Modifications==
+<tabber>
+Barrel=
+{{UniBarWpn|BMX63|MX63|Knight's Armament Company 14-inch barrel for the LAMG|Knight's Armament Company 16-inch barrel for the LAMG}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Sight=
+{{UniSigAR}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerLMG}}
+</tabber>
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Blyspruta MX63 Preview.jpg|Inventory preview of the Blyspruta MX63.
+</gallery>
+|-|Render=
+<gallery>
+</gallery>
+</tabber>
+==Trivia==
+* The Blyspruta MX63 is based on the Knight's Armament Company (KAC) Light Assault Machine Gun (LAMG).
+** This is possibly ironic, as the description implies that the Blyspruta is a Swedish-produced weapon in the ''PAYDAY'' universe, despite it being produced by an American company in reality.
+* The Blyspruta MX63 was added to [[Mason Laurent|Mason Laurent's]] panic room in [[Touch The Sky]] to tease it's release.
+* In various pieces of keyart, [[Chains]] is seen using the Blyspruta MX63.
+{{Navbox PD3 Weapons}}

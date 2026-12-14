@@ -1,0 +1,209 @@
+<onlyinclude>
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:99%; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)" colspan=8
+|-
+! colspan=8 style="text-align:center;background-color: #0a561a; border: 1px solid #CCCCCC"|<div class="navbox-header-pd3">
+    <div style="float: left">{{Navbar|Navbox PD3 Skills}}</div>
+    {{color|white|Legacy Skills in ''PAYDAY 3''}}{{#if:{{IsDesktop}}||<br/>[[:Template:Navbox PAYDAY 3|{{color|white|Gameplay}}]]{{•}} [[:Category:PAYDAY 3 heists|{{color|white|Heists}}]]{{•}} [[Skills_(Payday_3)|{{color|white|Skills}}]]{{•}} [[Weapons (Payday 3)|{{color|white|Weapons & Equipment}}]]{{•}} [[Downloadable Content (Payday 3)|DLC]]}}</div>
+|-
+<div class="mobile-hidden">
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle; border: 1px solid #CCCCCC" colspan="8"|[[:Template:Navbox PAYDAY 3|Gameplay]]{{•}} [[:Template:Navbox PD3 Heists|Heists]]{{•}} [[:Template:Payday 3 skills|Skills]]{{•}} [[Template:Navbox PD3 Weapons|Weapons & Equipment]]{{•}} [[Downloadable Content (Payday 3)|DLC]]{{•}} [[:Template:Navbox PD3 Skills|Legacy Skills]]</div>
+|-
+! width="5%" style="border-right: 2px solid" | Tree
+! width="13.57%" style="border-right: 2px solid" | Tier 1
+! width="13.57%" style="border-right: 2px solid" | Tier 2
+! width="13.57%" style="border-right: 2px solid" | Tier 3
+! width="13.57%" style="border-right: 2px solid" | Tier 4
+! width="13.57%" style="border-right: 2px solid" | Tier 5
+! width="13.57%" style="border-right: 2px solid" | Tier 6
+! width="13.57%" style="border-right: 2px solid" | Tier 7
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Medic'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Medic (skill).png|18px|link=Medic (Skill)]] [[Medic (Skill)|Medic]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Steady Hands.png|18px|link=Steady Hands (Legacy)]] [[Steady Hands (Legacy)|Steady Hands]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Extra Charge.png|18px|link=Extra Charge]] [[Extra Charge]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Combat Medic pd3.png|18px|link=Combat Medic (Payday 3)]] [[Combat Medic (Payday 3)|Combat Medic]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Code Blue.png|18px|link=Code Blue]] [[Code Blue]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Triage.png|18px|link=Triage]] [[Triage]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Field Surgery.png|18px|link=Walking Pharmacy]] [[Walking Pharmacy]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Ammo Specialist'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Ammo Specialist.png|18px|link=Ammo Specialist]] [[Ammo Specialist]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Scrounger.png|18px|link=Scrounger]] [[Scrounger]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Fully Loaded pd3.png|18px|link=Fully Loaded (Payday 3)]] [[Fully Loaded (Payday 3)|Fully Loaded]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Plate Up.png|18px|link=Plate Up]] [[Plate Up]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:High Grain.png|18px|link=High Grain]] [[High Grain]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Mag Throw.png|18px|link=Mag Throw]] [[Mag Throw]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Top Up.png|18px|link=Top Up]] [[Top Up]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Tank'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Tank.png|18px|link=Tank]] [[Tank]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Hardy.png|18px|link=Hardy]] [[Hardy]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Extra Plates.png|18px|link=Extra Plates]] [[Extra Plates]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Armor Up.png|18px|link=Armor Up]] [[Armor Up]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Last Man Standing.png|18px|link=Last Man Standing]] [[Last Man Standing]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | 
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Cleanslate.png|18px|link=Clean Slate]] [[Clean Slate]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Engineer'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Engineer.png|18px|link=Engineer]] [[Engineer]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:AP Turret.png|18px|link=AP Turret]] [[AP Turret]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Cooling System.png|18px|link=Cooling System]] [[Cooling System]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Detonation.png|18px|link=Detonation]] [[Detonation]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Spin Cycle.png|18px|link=Spin Cycle]] [[Spin Cycle]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Dual Sentries.png|18px|link=Dual Sentries]] [[Dual Sentries]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Targeted Fire.png|18px|link=Targeted Fire]] [[Targeted Fire]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Fortitude'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:FortitudeBase.png|18px|link=Fortitude]] [[Fortitude]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:HealthSiphon.png|18px|link=Health Siphon]] [[Health Siphon]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Unyielding.png|18px|link=Unyielding]] [[Unyielding]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Supraphysiological.png|18px|link=Supraphysiological]] [[Supraphysiological]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:WalkingTall.png|18px|link=Walking Tall]] [[Walking Tall]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Supraphysiological.png|18px|link=Pain Asymbolia]] [[Pain Asymbolia]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Stockpile.png|18px|link=Stockpile]] [[Stockpile]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Transporter'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Transporter pd3.png|18px|link=Transporter (Payday 3)]] [[Transporter (Payday 3)|Transporter]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Beast Of Burden.png|18px|link=Beast of Burden (Legacy)]] [[Beast of Burden (Legacy)|Beast of Burden]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Brutal Carry.png|18px|link=Brutal Carry]] [[Brutal Carry]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Deep Pockets.png|18px|link=Deep Pockets]] [[Deep Pockets]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Power Lifter.png|18px|link=Power Lifter]] [[Power Lifter]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Catapult.png|18px|link=Catapult]] [[Catapult]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Escapist'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Escapist.png|18px|link=Escapist]] [[Escapist]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Balanced.png|18px|link=Balanced]] [[Balanced]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Move & Cover.png|18px|link=Move & Cover]] [[Move & Cover]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Slide Tackle.png|18px|link=Slide Tackle]] [[Slide Tackle]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Battering Ram.png|18px|link=Battering Ram]] [[Battering Ram]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Swift.png|18px|link=Swift]] [[Swift]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Disengage.png|18px|link=Disengage]] [[Disengage]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Manipulator'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Manipulator.png|18px|link=Manipulator]] [[Manipulator]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Overbearing.png|18px|link=Overbearing]] [[Overbearing]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Silver Tongue (skill).png|18px|link=Silver Tongue]] [[Silver Tongue]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Negotiator.png|18px|link=Negotiator]] [[Negotiator]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Menacing.png|18px|link=Menacing]] [[Menacing]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Stockholm Syndrome pd3.png|18px|link=Stockholm Syndrome (Payday 3)]] [[Stockholm Syndrome (Payday 3)|Stockholm Syndrome]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Master Trader.png|18px|link=Master Trader]] [[Master Trader]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Mower'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Mower.png|18px|link=Mower]] [[Mower]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Recoil Handling.png|18px|link=Recoil Handling]] [[Recoil Handling]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Suppressive Fire.png|18px|link=Suppressive Fire]] [[Suppressive Fire]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Ammo Funnel.png|18px|link=Ammo Funnel (Legacy)]] [[Ammo Funnel (Legacy)|Ammo Funnel]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Replenish.png|18px|link=Replenish]] [[Replenish]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | 
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Sprint Loaded.png|18px|link=Sprint Loaded]] [[Sprint Loaded]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Sharpshooter'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Sharpshooter (skill).png|18px|link=Sharpshooter (Payday 3)]] [[Sharpshooter (Payday 3)|Sharpshooter]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Collateral Control.png|18px|link=Collateral Control]] [[Collateral Control]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Long Shot.png|18px|link=Long Shot]] [[Long Shot]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Precision Shot.png|18px|link=Precision Shot]] [[Precision Shot]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Cutting Shot.png|18px|link=Cutting Shot]] [[Cutting Shot]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Headhunter.png|18px|link=Headhunter]] [[Headhunter]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Speed Aim.png|18px|link=Speed Aim]] [[Speed Aim]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Enforcer'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Enforcer.png|18px|link=Enforcer (Payday 3)]] [[Enforcer (Payday 3)|Enforcer]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Quick Reload.png|18px|link=Quick Reload]] [[Quick Reload]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Face To Face.png|18px|link=Face to Face]] [[Face to Face]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Solid.png|18px|link=Solid]] [[Solid]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Combat Reload.png|18px|link=Combat Reload]] [[Combat Reload]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | 
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Shock & Awe.png|18px|link=Shock & Awe]] [[Shock & Awe]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Gunslinger'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Gunslinger pd3.png|18px|link=Gunslinger (Payday 3)]] [[Gunslinger (Payday 3)|Gunslinger]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:From The Hip.png|18px|link=From the Hip]] [[From the Hip]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Heavy Hipfire.png|18px|link=Heavy Hipfire]] [[Heavy Hipfire]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Finisher.png|18px|link=Finisher]] [[Finisher]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:LockedandLoaded.png|18px|link=Locked and Loaded]] [[Locked and Loaded]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Quick Draw pd3.png|18px|link=Quick Draw (Legacy)]] [[Quick Draw (Legacy)|Quick Draw]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Demolitionist'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Demolitionist.png|18px|link=Demolitionist]] [[Demolitionist]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Cooker.png|18px|link=Cooker]] [[Cooker]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Shell Shock.png|18px|link=Shell Shock]] [[Shell Shock]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Blowback.png|18px|link=Blowback]] [[Blowback]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Blast Shield.png|18px|link=Blast Shield]] [[Blast Shield]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Overcooked.png|18px|link=Overcooked]] [[Overcooked]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Extra Munitions.png|18px|link=Extra Munitions]] [[Extra Munitions]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Assassin'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:AssassinBase.png|18px|link=Fortitude]] [[Assassin]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:SkimmingTheGround.png|18px|link=Skimming the Ground]] [[Skimming the Ground]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:DropCloth.png|18px|link=Drop Cloth]] [[Drop Cloth]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:DuckandWeave.png|18px|link=Duck and Weave]] [[Duck and Weave]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:KillerKinesthetics.png|18px|link=Killer Kinesthetics]] [[Killer Kinesthetics]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:AssassinsMettle.png|18px|link=Assassin's Mettle]] [[Assassin's Mettle]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:DeathKnell.png|18px|link=Death Knell]] [[Death Knell]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Tactician'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Tactician.png|18px|link=Tactician]] [[Tactician]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Crowd Control (skill).png|18px|link=Crowd Control]] [[Crowd Control]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Coup De Grace.png|18px|link=Coup de Grâce]] [[Coup de Grâce]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Discombobulate.png|18px|link=Discombobulate]] [[Discombobulate]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Expose.png|18px|link=Expose]] [[Expose]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Scramble.png|18px|link=Scramble]] [[Scramble]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Strategist'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Strategist.png|18px|link=Strategist]] [[Strategist]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Combat Marking.png|18px|link=Combat Marking]] [[Combat Marking]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Threat Assessment.png|18px|link=Threat Assessment]] [[Threat Assessment]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Misdirect.png|18px|link=Misdirect]] [[Misdirect]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Marked For Death.png|18px|link=Marked for Death]] [[Marked for Death]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''CQC Specialist'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:CQC Specialist.png|18px|link=CQC Specialist]] [[CQC Specialist]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Soft Assets.png|18px|link=Soft Assets]] [[Soft Assets]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Groundskeeper.png|18px|link=Groundskeeper]] [[Groundskeeper]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Pin Puller.png|18px|link=Pin Puller]] [[Pin Puller]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Savage Takedown.png|18px|link=Savage Takedown]] [[Savage Takedown]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Pressure Points.png|18px|link=Pressure Points]] [[Pressure Points]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Cover-Up.png|18px|link=Cover-Up]] [[Cover-Up]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Infiltrator'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Infiltrator.png|18px|link=Infiltrator]] [[Infiltrator]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Quick Fingers.png|18px|link=Quick Fingers]] [[Quick Fingers]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Retriever.png|18px|link=Retriever]] [[Retriever]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Bagger.png|18px|link=Bagger]] [[Bagger]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Blade Bouncer.png|18px|link=Blade Bouncer]] [[Blade Bouncer]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | 
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Frugal Thrower.png|18px|link=Frugal Thrower]] [[Frugal Thrower]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Grifter'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Grifter.png|18px|link=Grifter]] [[Grifter]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Walk The Walk.png|18px|link=Walk the Walk]] [[Walk the Walk]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Social Engineering.png|18px|link=Social Engineering]] [[Social Engineering]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Open Mic.png|18px|link=Open Mic]] [[Open Mic]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Slippery.png|18px|link=Slippery]] [[Slippery]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Hacker'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Hacker.png|18px|link=Hacker]] [[Hacker]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Secure Loop.png|18px|link=Secure Loop]] [[Secure Loop]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Appliance Breach.png|18px|link=Appliance Breach]] [[Appliance Breach]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Routed Ping.png|18px|link=Routed Ping]] [[Routed Ping]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Glitch Protocol.png|18px|link=Glitch Protocol]] [[Glitch Protocol]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" |
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:Signal Catch.png|18px|link=Signal Catch]] [[Signal Catch]]
+|-
+| style="font-size:104%; text-align: center; background-color:hsla(133, 40%, 50%, 0.35); border-right: 2px solid"| '''Scrambler'''
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:ScramblerBase.png|18px|link=Scrambler]] [[Scrambler]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:SpeedHack.png|18px|link=Speed Hack]] [[Speed Hack]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:SignalScan.png|18px|link=Signal Scan]] [[Signal Scan]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:ExtraPockets.png|18px|link=Extra Pockets]] [[Extra Pockets]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:KineticShortCircuit.png|18px|link=Kinetic Short-Circuit]] [[Kinetic Short-Circuit]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:CamDistortion.png|18px|link=Cam Distortion]] [[Cam Distortion]]
+| style="font-size:95%; text-align: left; background-color:hsla(0,0%,50%,.15); border-right: 2px solid" | '''[[File:FullRecall.png|18px|link=Full Recall]] [[Full Recall]]
+|}</onlyinclude>
+<noinclude>[[Category:Navigational templates]]</noinclude>

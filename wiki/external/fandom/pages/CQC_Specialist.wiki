@@ -1,0 +1,17 @@
+{{SkillPD3
+|name= CQC Specialist 
+|basic= Whenever you grab a human shield, gain or refresh {{color|rush|RUSH}}.
+<br/>
+|ace= Whenever you perform a takedown, gain or refresh {{color|grit|GRIT}}.
+}}
+
+==Mechanics==
+Using the base version of this skill activates or refreshes {{color|rush|RUSH}} when a human shield is grabbed.
+<br>
+
+Using the aced version of this skill activates or refreshes {{color|grit|GRIT}} when an enemy is taken down via choking.
+
+==Strategy== 
+The basic version of this skill is another way of gaining or refreshing {{color|rush|RUSH}}, which is extremely beneficial for the [[Soft Assets]] skill. The aced version of this skill is another method of gaining or refreshing {{color|grit|GRIT}}. However, it's gained or refreshed by performing a take-down. The only two ways of getting a SWAT human shield are by either stunning with a [[Flashbang Grenade]] or forcing them to surrender with the [[Menacing]]. However, it's recommended against using Menacing since once a SWAT surrenders, they are considered a civilian, meaning cleaning costs will become applicable. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

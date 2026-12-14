@@ -1,0 +1,114 @@
+{{Infobox Heist PD3|name=Bank Withdrawl|contractpayout=$15,000 - $90,000 <b>(Normal)</b><br>$40,000 - $115,000  <b>(Hard)</b><br>$180,000 - $290,000  <b>(Very Hard)</b><br>$320,000 - $500,000  <b>(Overkill)</b>|image=S&GBW Select.png|contract=1|loud or stealth=3|loot=Money|baglimit=12|loudstealthbonus=TBA|int_name=SnGBB|bagbonus=TBA|realcontractpayout=TBA}}
+{{Description|Let’s keep this one simple. Enter the bank, find the vault, and secure the cash.}}
+
+'''Bank Withdrawal''' is a [[Smash & Grab]] heist in ''[[PAYDAY 3]]'', added in Update 2.1.4.
+
+A small branch bank has a vault full of cash, the goal is get in, quickly bag the cash, and get out. 
+
+The overall setting is based on [[No Rest For The Wicked]].
+=== Objectives ===
+<tabber>
+Stealth =
+<ol>
+<li>Enter the bank</li>
+<li>  RNG Objective:
+<ol>
+<li>Find a red keycard in the lobby</li>
+<li>Use the red keycard</li>
+</ol>
+<ol>
+<li>Get past the gate</li>
+</ol>
+<li>Open the vault</li>
+<li>Steal and secure money</li>
+<li>Escape</li>
+<ul>
+<li>OPTIONAL: Secure all loot</li>
+</ul>
+</ol>
+|-|Loud =
+<ol>
+<li>Enter the bank</li>
+<li>Defend the drill</li>
+<li>Open the vault</li>
+<li>Bag up the money piles</li>
+<li>Hold out until getaway returns</li>
+<li>Steal and secure money</li>
+<li>Escape</li>
+<ul>
+<li>OPTIONAL: Secure all loot</li>
+</ul>
+</ol>
+</tabber>
+
+== Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+|}
+{{clr}}
+
+=== Walkthrough ===
+<tabber>
+Stealth (Maskless) =
+On Normal and Hard, maskless is the far superior option. As gaining access to the vault only requires an additional red keycard. As long as you don't get spotted committing an illegal action or get caught in the Secure Area that is the vault, stealth is very straight forward.
+
+For Very Hard and Overkill, there are added features. The addition of the four part color switch sees the that panels with color switches are placed around the bank. So unless the bank has already been taken over, with tied down civilians. Stay unmasked while activating these switches. Additionally, for transport in the parking lot. The whole area is a Private Area, so worse, you'll be escorted out. This gives the chance to place the hacking device, however note that placing and removing the device is an illegal action.
+|-|Stealth (Masked) =
+On Very Hard and Overkill it is required to use the branch manager to open the iris scanner. The manager will be in the tellers office. Along with that, masking up is required to get into the armored transport.
+
+For getting the manager, is it recommended to take over the bank, tying down all civilians. There is a maximum of two guards inside the bank, so taking out all guards on Overkill is possible. Along with that, all cameras can be destroyed, or hacked and disabled by ECMs using [[Cam Distortion]]. Once the bank is taken over, the manager can be safely moved towards the iris scanner. The main difficulty now is moving the cash from the vault to the van. Its key to watch civilians walking by, and to wait for the right times. However on Overkill, entering the transport is required to reach the minimum amount of loot.
+
+It is recommended to use move to the buildings across from the bank to safely move from bank to the parking lot. The guard at the gate can be easily distracted, and while there are two guard present, killing them is not required.
+|-|Loud =
+Going into the bank guns blazing will see the crew needing to drill open the gate. Once the drill is through, the vault can be immediately open. Inside the vault is the cash, bagging the cash triggers the escape. Once the escape van arrives, secure the loot and escape.
+
+On Very Hard and Overkill, thermite will be needed to open the vault. The thermite bag can either spawn to the banks right directly at the gate. Near the stairs in front the dentist's office across from the bank. Or in the bank's parking lot near the shipping container. Additionally, an armored transport will be parked in the bank's parking lot will spawn, with cash will be randomly split between the transport and vault. The transport needs to have a device placed onto it in ordered to be opened, functionally just another drill. Opening the transport on Overkill difficulty may be required in order to reach the minimum amount of loot.
+
+|-|All Loot =
+On either Normal or Hard, all 12 bags will be inside the vault. On Very Hard and Overkill, bags will be split between the vault and the armored transport. No bags can spawn inside the lock boxes.
+
+</tabber>
+
+=== Difficulty Changes ===
+
+<tabber>
+Hard =
+*Amount needed to reach loot quota is increased (By {{color|positive|2}})
+|-|Very Hard =
+*Amount needed to reach loot quota is increased (By {{color|positive|2}})
+*Branch manager's iris scan is needed to access the vault (Stealth)
+*Thermite is needed to access the vault (Loud)
+*An armored transport containing loot spawns
+|-|Overkill =
+*Amount needed to reach loot quota is increased (By {{color|positive|2}})
+</tabber>
+=== Variations ===
+*Amount split between the vault and armored transport (Very Hard and Overkill)
+*Thermite spawn location
+*Keycard spawn location
+*Spawn location of color switches
+*Order of the color switches
+*Van escape location (Loud)
+==Trivia==
+*SWAT units will enter the vault in a similar vein to how the crew enters the bank in [[No Rest For The Wicked]], using thermite on the roof of the vault.
+*A Red Keycard reader can be seen  on the either side of the vault, suggesting that the first floor of the bank was planned to have been accessible. 
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = Rigger Handstop
+|image        = ARG5 Rigger Handstop.png
+|source       = Boys In Blue Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Overall Spread
+|stat_1_value = 5
+|stat_2       = Vertical Recoil
+|stat_2_value = 10
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|stat_4       = Initial Recoil
+|stat_4_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]
+|trivia       = *The Rigger Handstop is based on the Magpul XTM Hand Stop Kit.
+|int_name     = VerticalGrip_RiggerHandstop
+|}}

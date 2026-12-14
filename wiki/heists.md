@@ -33,44 +33,44 @@ special-achievement candidates) and the latest recorded mission timeline (first 
 - Id: `party_powder`
 - Map folders (known): bust · **seen: Bust**
 - Only in this heist (49):
-  - [`SBZPlayerState:OnRep_PlaceableToolsArray`](functions/SBZPlayerState.md) ×1
-  - [`SBZPlayerState:OnRep_ConstantFlowCount`](functions/SBZPlayerState.md) ×1
-  - [`SBZPlayerState:OnRep_CustodyCharacterClass`](functions/SBZPlayerState.md) ×1
-  - [`PD3HeistGameState:OnRep_AssaultTimerCount`](functions/PD3HeistGameState.md) ×1
-  - [`SBZMissionState:OnRep_PlayersRequiredInEscapeVolume`](functions/SBZMissionState.md) ×1
-  - [`SBZKeypadBase:OnRep_GuessedCode`](functions/SBZKeypadBase.md) ×1
-  - [`SBZMissionState:OnRep_DramaActivationData`](functions/SBZMissionState.md) ×1
+  - [`SBZCookingStation:OnRep_CurrentState`](functions/SBZCookingStation.md) ×1
+  - [`SBZPlayerState:Client_IncrementPlayerStatistics`](functions/SBZPlayerState.md) ×1
   - [`SBZAICharacter:OnRep_IsSurrendered`](functions/SBZAICharacter.md) ×1
   - [`SBZSecuredBagVisualizeComponent:OnRep_BagTypes`](functions/SBZSecuredBagVisualizeComponent.md) ×1
-  - [`SBZKeypadBase:OnRep_IsInteractable`](functions/SBZKeypadBase.md) ×1
-  - [`PD3HeistGameState:OnRep_AssaultPhaseEndTime`](functions/PD3HeistGameState.md) ×1
-  - [`SBZCharacter:OnRep_ReplicatedEquippableState`](functions/SBZCharacter.md) ×1
-  - [`PD3HeistGameState:OnRep_NrHostagesDemand`](functions/PD3HeistGameState.md) ×1
-  - [`SBZMissionState:OnRep_EscapeTimeLeft`](functions/SBZMissionState.md) ×1
-  - [`SBZMarkerManager:OnRep_ReplicatedMarkers`](functions/SBZMarkerManager.md) ×1
-  - [`SBZMissionState:OnRep_Drama`](functions/SBZMissionState.md) ×1
-  - [`SBZCookingStation:OnRep_CurrentState`](functions/SBZCookingStation.md) ×1
-  - [`SBZMissionState:OnRep_ReplicatedSharedKeyItemTagCount`](functions/SBZMissionState.md) ×1
-  - [`SBZAICharacter:OnRep_HostageState`](functions/SBZAICharacter.md) ×1
-  - [`SBZPlayerState:OnRep_DefeatState`](functions/SBZPlayerState.md) ×1
-  - [`SBZTankAttributeSet:OnRep_VisorArmor`](functions/SBZTankAttributeSet.md) ×1
-  - [`SBZPlayerState:Client_IncrementPlayerStatistics`](functions/SBZPlayerState.md) ×1
-  - [`PD3HeistGameState:OnRep_CurrentHeistState`](functions/PD3HeistGameState.md) ×1
   - [`SBZPlayerState:Client_ChallengeCompleted`](functions/SBZPlayerState.md) ×1
+  - [`SBZMarkerManager:OnRep_ReplicatedMarkers`](functions/SBZMarkerManager.md) ×1
+  - [`SBZMissionState:OnRep_ReplicatedSharedKeyItemTagCount`](functions/SBZMissionState.md) ×1
+  - [`SBZMissionState:OnRep_Drama`](functions/SBZMissionState.md) ×1
   - [`SBZMissionState:OnRep_IsIntroSequenceSkipped`](functions/SBZMissionState.md) ×1
-  - [`SBZWheeledVehicle:OnRep_DoorStatesPerType`](functions/SBZWheeledVehicle.md) ×2
+  - [`SBZPlayerState:OnRep_DefeatState`](functions/SBZPlayerState.md) ×1
+  - [`PD3HeistGameState:OnRep_AssaultPhaseEndTime`](functions/PD3HeistGameState.md) ×1
+  - [`PD3HeistGameState:OnRep_NrHostagesDemand`](functions/PD3HeistGameState.md) ×1
+  - [`SBZTankAttributeSet:OnRep_VisorArmor`](functions/SBZTankAttributeSet.md) ×1
+  - [`SBZMissionState:OnRep_EscapeTimeLeft`](functions/SBZMissionState.md) ×1
+  - [`SBZAICharacter:OnRep_HostageState`](functions/SBZAICharacter.md) ×1
+  - [`SBZPlayerState:OnRep_CustodyCharacterClass`](functions/SBZPlayerState.md) ×1
+  - [`SBZMissionState:OnRep_PlayersRequiredInEscapeVolume`](functions/SBZMissionState.md) ×1
+  - [`SBZPlayerState:OnRep_ConstantFlowCount`](functions/SBZPlayerState.md) ×1
+  - [`SBZPlayerState:OnRep_PlaceableToolsArray`](functions/SBZPlayerState.md) ×1
+  - [`SBZMissionState:OnRep_DramaActivationData`](functions/SBZMissionState.md) ×1
+  - [`SBZKeypadBase:OnRep_IsInteractable`](functions/SBZKeypadBase.md) ×1
+  - [`PD3HeistGameState:OnRep_AssaultTimerCount`](functions/PD3HeistGameState.md) ×1
+  - [`SBZKeypadBase:OnRep_GuessedCode`](functions/SBZKeypadBase.md) ×1
+  - [`SBZCharacter:OnRep_ReplicatedEquippableState`](functions/SBZCharacter.md) ×1
+  - [`PD3HeistGameState:OnRep_CurrentHeistState`](functions/PD3HeistGameState.md) ×1
+  - [`SBZPlayerState:OnRep_OnKillNetID`](functions/SBZPlayerState.md) ×2
   - [`SBZPlayerState:OnRep_EquipStateAndIndex`](functions/SBZPlayerState.md) ×2
+  - [`SBZWheeledVehicle:OnRep_DoorStatesPerType`](functions/SBZWheeledVehicle.md) ×2
   - [`SBZSabotagePoint:OnRep_CurrentState`](functions/SBZSabotagePoint.md) ×2
   - [`SBZCharacter:OnRep_CurrentPlaceableIndex`](functions/SBZCharacter.md) ×2
-  - [`SBZPlayerState:OnRep_OnKillNetID`](functions/SBZPlayerState.md) ×2
-  - [`SBZPlayerAttributeSet:OnRep_ConsumableCount`](functions/SBZPlayerAttributeSet.md) ×3
-  - [`SBZPlayerAttributeSet:OnRep_PrimaryEquippableAmmoLoaded`](functions/SBZPlayerAttributeSet.md) ×3
-  - [`SBZPlayerAttributeSet:OnRep_OutgoingArmorPenetration`](functions/SBZPlayerAttributeSet.md) ×3
   - [`SBZPlayerAttributeSet:OnRep_DownedCount`](functions/SBZPlayerAttributeSet.md) ×3
-  - [`SBZPlayerCharacter:OnRep_DefeatTime`](functions/SBZPlayerCharacter.md) ×3
-  - [`SBZPawnAttributeSet:OnRep_ArmorDamageReduction`](functions/SBZPawnAttributeSet.md) ×3
   - [`SBZPlayerAttributeSet:OnRep_HealthTrauma`](functions/SBZPlayerAttributeSet.md) ×3
+  - [`SBZPlayerAttributeSet:OnRep_OutgoingArmorPenetration`](functions/SBZPlayerAttributeSet.md) ×3
+  - [`SBZPlayerAttributeSet:OnRep_ConsumableCount`](functions/SBZPlayerAttributeSet.md) ×3
   - [`SBZPlayerAttributeSet:OnRep_ArmorTrauma`](functions/SBZPlayerAttributeSet.md) ×3
+  - [`SBZPawnAttributeSet:OnRep_ArmorDamageReduction`](functions/SBZPawnAttributeSet.md) ×3
+  - [`SBZPlayerAttributeSet:OnRep_PrimaryEquippableAmmoLoaded`](functions/SBZPlayerAttributeSet.md) ×3
+  - [`SBZPlayerCharacter:OnRep_DefeatTime`](functions/SBZPlayerCharacter.md) ×3
   - [`SBZPlayerState:OnRep_MiniGameState`](functions/SBZPlayerState.md) ×3
   - [`SBZPlayerAttributeSet:OnRep_SecondaryEquippableAmmoLoaded`](functions/SBZPlayerAttributeSet.md) ×3
   - … 9 more
@@ -218,19 +218,19 @@ special-achievement candidates) and the latest recorded mission timeline (first 
 - Interactions: `SBZConsumableInteractableComponent` → other, `SBZInteractableDoorComponent` → lockpick
 - Only in this heist (15):
   - [`SBZPlaceableSensorTool:Multicast_SensorAmmoDepleted`](functions/SBZPlaceableSensorTool.md) ×1
+  - [`SBZDisplayCase:OnRep_CurrentState`](functions/SBZDisplayCase.md) ×1
+  - [`SBZCuttableComponent:OnRep_CuttableState`](functions/SBZCuttableComponent.md) ×1
+  - [`SBZAIDrone:Multicast_TelegraphAttack`](functions/SBZAIDrone.md) ×1
   - [`SBZInteractableGate:OnRep_IsMinigameIgnored`](functions/SBZInteractableGate.md) ×1
   - [`SBZDisplayCase:Multicast_SetState`](functions/SBZDisplayCase.md) ×1
-  - [`SBZDisplayCase:OnRep_CurrentState`](functions/SBZDisplayCase.md) ×1
-  - [`SBZAIDrone:Multicast_TelegraphAttack`](functions/SBZAIDrone.md) ×1
-  - [`SBZCuttableComponent:OnRep_CuttableState`](functions/SBZCuttableComponent.md) ×1
   - [`SBZAbilitySystemComponent:Multicast_ShoveHumanShield`](functions/SBZAbilitySystemComponent.md) ×2
   - [`SBZPlaceableSensorTool:Client_DisablePickup`](functions/SBZPlaceableSensorTool.md) ×2
-  - [`SBZPlayerAttributeSet:Multicast_SetHealthTrauma`](functions/SBZPlayerAttributeSet.md) ×2
   - [`SBZExplosiveTrap:Multicast_CriticalDamage`](functions/SBZExplosiveTrap.md) ×2
+  - [`SBZPlayerAttributeSet:Multicast_SetHealthTrauma`](functions/SBZPlayerAttributeSet.md) ×2
   - [`SBZVolumeDamageProp:Multicast_CollisionEnabled`](functions/SBZVolumeDamageProp.md) ×6
   - [`PD3HeistGameState:Multicast_SetNegotiationEndTime`](functions/PD3HeistGameState.md) ×7
-  - [`SBZWheeledVehicle:Multicast_SetDoorState`](functions/SBZWheeledVehicle.md) ×10
   - [`SBZPlayerCharacter:Client_SetObserved`](functions/SBZPlayerCharacter.md) ×10
+  - [`SBZWheeledVehicle:Multicast_SetDoorState`](functions/SBZWheeledVehicle.md) ×10
   - [`SBZInteractableDoor:HandleBreachPropDamageHits`](functions/SBZInteractableDoor.md) ×20
 
 <details><summary>Timeline of the last recorded run (2026-12-14, 227 entries)</summary>
@@ -482,13 +482,13 @@ special-achievement candidates) and the latest recorded mission timeline (first 
 - Bag types: `?` ×8
 - Interactions: `SBZAICharacterInteractableComponent` → other, `SBZInteractableComponent` → other, `SBZPlayerInteractableComponent` → other
 - Only in this heist (9):
-  - [`SBZAITaserMine:Multicast_ReplicateExplosion`](functions/SBZAITaserMine.md) ×1
-  - [`SBZSimplePhysicsCorrector:Multicast_ForceTeleport`](functions/SBZSimplePhysicsCorrector.md) ×1
   - [`SBZSabotagableVehicle:Multicast_SetRearDoorsState`](functions/SBZSabotagableVehicle.md) ×1
+  - [`SBZSimplePhysicsCorrector:Multicast_ForceTeleport`](functions/SBZSimplePhysicsCorrector.md) ×1
   - [`PD3HeistGameState:Multicast_NotifyRegroupingDramaTimeAdded`](functions/PD3HeistGameState.md) ×1
-  - [`SBZSabotagableVehicle:Multicast_SetEscortModeEnabled`](functions/SBZSabotagableVehicle.md) ×2
-  - [`SBZGrenadeProjectile:Multicast_DestroyBreakable`](functions/SBZGrenadeProjectile.md) ×2
+  - [`SBZAITaserMine:Multicast_ReplicateExplosion`](functions/SBZAITaserMine.md) ×1
   - [`SBZAIAbilitySystemComponent:Multicast_ApplyHurtInterrupt`](functions/SBZAIAbilitySystemComponent.md) ×2
+  - [`SBZGrenadeProjectile:Multicast_DestroyBreakable`](functions/SBZGrenadeProjectile.md) ×2
+  - [`SBZSabotagableVehicle:Multicast_SetEscortModeEnabled`](functions/SBZSabotagableVehicle.md) ×2
   - [`SBZVehicleSplineFollowingComponent:Multicast_PushPath`](functions/SBZVehicleSplineFollowingComponent.md) ×5
   - [`SBZVehicleSplineFollowingComponent:Multicast_SetCruisingSpeed`](functions/SBZVehicleSplineFollowingComponent.md) ×28
 
@@ -725,8 +725,8 @@ special-achievement candidates) and the latest recorded mission timeline (first 
 - Only in this heist (11):
   - [`SBZAICharacter:Multicast_DropAttachedLoot`](functions/SBZAICharacter.md) ×1
   - [`SBZCarriedHackableKey:Multicast_OnHackComplete`](functions/SBZCarriedHackableKey.md) ×1
-  - [`SBZLaserGrid:Multicast_SetEnabled`](functions/SBZLaserGrid.md) ×2
   - [`PD3HeistGameState:Multicast_SetCurrentECMJammerCount`](functions/PD3HeistGameState.md) ×2
+  - [`SBZLaserGrid:Multicast_SetEnabled`](functions/SBZLaserGrid.md) ×2
   - [`SBZModifiableTimer:Multicast_SetTimerSpeed`](functions/SBZModifiableTimer.md) ×3
   - [`SBZPlaceableCharges:Multicast_Fall`](functions/SBZPlaceableCharges.md) ×3
   - [`SBZBinaryStateComponent:Multicast_SetState`](functions/SBZBinaryStateComponent.md) ×3

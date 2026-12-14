@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Walking Tall
+|image = WalkingTall
+|tree = Fortitude 
+|tier = 5
+|exp  = 5000
+|basic= Your Adrenaline degrades {{color|positive|25}}% slower for each "down" you currently have.
+If you have any amount of Adrenaline, you can use First Aid Kits to pause its degradation for {{color|posivite|15}} seconds.}}
+==Mechanics==
+The rate at which your Adrenaline decays is decreased by {{color|positive|25}}% per down you currently have. In addition, using a First Aid Kit temporally stops the decay for {{color|posivite|15}} seconds.
+== Strategy ==
+Yet another reason why it is ill advised to use heavy armor frames such as the [[Armor Lining#Mercenary_Frame|Mercenary Frame]] because of how much it decreases the total amount of downs you and needing to equip additional plates. The way to maximize this skill is to use the[[Armor Lining#Medtech_Frame|MedTech Frame]] because of it has the most amount of additional downs. Along with its passive bonus of healing for additional 40 health when using a First Aid Kit being particularly useful, First Aid Kits can now prevent degradation of Adrenaline, the best way to capitalize on this is carrying FAKs with you in your [[Consumables]] slot. Along with this, equipping a [[Armor Lining#Resistant_plate|Resistant Plate]] is advised because it does not affect the total amount of downs you have.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

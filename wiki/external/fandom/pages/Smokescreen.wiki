@@ -1,0 +1,11 @@
+{{SkillPD3New||Ninja|Fog Machine|3|1|1|If you have any chance to Dodge, it doubles while you are standing in a Smoke Grenade's cloud. If you have no chance to Dodge, you instead gain {{color|skillpd3|25%}} Dodge.|Your Smoke Grenade clouds apply this Dodge bonus to all crew members. Multiple instances of this skill do not stack.|image=Smokescreen Icon.png}}
+
+== Mechanics ==
+The Basic version has two effects. It either, one, doubles the current Dodge value of the heister (with this Basic skill) in the cloud. Or, it grants 25% Dodge to a heister (again, with this Basic skill) without any Dodge.
+
+The Aced version grants the bonuses of this skill to '''all crew members''' present in the smoke cloud. It should be noted that multiple instances of this skill '''do not stack.'''
+
+== Strategy ==
+The Basic version of this skill is of serious consideration to any aspiring Ninja looking to maximize their Dodge values. However, the Dodge bonuses are only present when *inside* the smoke cloud. Exiting the smoke removes the bonus, so a smart heister can find ways to take advantage of this bonus. This could be by using the cloud as a "portable cover" to step in and out of to engage enemies in an otherwise unfavorable situation. The Aced version grants all crew members in the cloud either a double bonus to their Dodge, or a flat 25% Dodge chance. To reiterate, this skill does not stack with multiple instances of itself. {{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

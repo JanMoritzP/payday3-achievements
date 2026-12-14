@@ -1,0 +1,20 @@
+{{Infobox character
+|image=File:Pedro Vicario Portrait.png
+|imagewidth=250
+|caption=Pedro Vicario in the Vendors menu.
+|class=Crime.NET Vendor
+|age=Unknown
+|country=[[File:Flag of the United States.svg|22px|USA]] American|voiced=N/A
+|portrayed=N/A
+|hair=Brown|ethnicity=Caucasian|eyes=Brown}}
+{{Quote|When the gang stole his paintings from SURPHAZE, Pedro realized that there was a great appreciation for his art. After his escape from the mental hospital, this mad genius offered his services.|Crime.NET Vendor description of Pedro Vicario.}}
+'''Pedro Vicario''' is a Blackmarket Vendor in ''[[PAYDAY 3]]'', specializing in [[Colors (Payday 3)|mask and weapon colors]] as well as [[Patterns (Payday 3)|patterns for masks and weapons]] for the [[Payday Gang]].
+
+==Background==
+Some time prior to the events of ''PAYDAY 3'', Vicario created a set of paintings infamous for containing his dried blood after going through an emotionally tumultuous period, before being sent into a mental institution. These paintings are later a required objective in [[Under The Surphaze]].
+
+Sometime after the events of Under the Surphaze, Vicario discovered his paintings were stolen from the Surphaze Art Gallery. Presumably after realizing there were art connoisseurs appreciating his art through this heist, he escaped the mental institution he was admitted to and eventually offered his services to the Payday Gang.
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+{{Navbox PAYDAY 3}}

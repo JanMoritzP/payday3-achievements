@@ -1,0 +1,22 @@
+{{SkillPD3New||Hacker|Hitman|4|3|4|Whenever you kill a marked special enemy with a Handgun, receive a bounty. Zappers restore {{color|skillpd3|1}} tool. Naders restore {{color|skillpd3|1}} throwable. Techies restore {{color|skillpd3|1}} broken armor plate. | Add these marked special enemies to your bounty list: Cloakers restores {{color|skillpd3|20%}} of your maximum health.  Dozers restore {{color|skillpd3|1}} down.|image=Bounty Hunter Icon.png}}
+
+== Mechanics ==
+The Basic version grants the heister situational replenishment of various assets according to killing a specific type of marked Special enemy, specifically [[Zapper|Zappers]], [[Nader|Naders]], and [[Techie|Techies]].
+
+The Aced version rewards you with similar bonuses if you kill marked [[Cloaker (Payday 3)|Cloakers]] and [[Bulldozer (Payday 3)|Bulldozers]].
+
+== Strategy ==
+This skill promotes some of the most powerful and flexible self-sustainability across any of the other skill trees and branches, and the Aced version simply extends the bonus to Cloakers and Bulldozers. While the specific effects and returns have been listed, two notes should be mentioned:
+
+# It does not matter who marks a target or how the target gets marked. As long as the heister gets the kill, they get the bounty.
+# It '''must''' be the heister with this skill to '''actually deliver the finishing blow.''' This means that people can effectively "steal" (even though they receive no benefits) your bounty, which might become a point of frustration.
+
+It maybe beneficial to use a powerful secondary, preferably the [[Garstini Viper .50AE]], the [[Justicar]], or the [[Bullkick 500]], which delivers high damage and minimizes the risk of having your kill stolen by a teammate. 
+
+== Trivia ==
+
+* The original skill in Update 3.1 is as follows:{{SkillPD3New||Hacker|Hitman|4|3|4|Whenever you kill a marked special enemy with a Handgun, receive a bounty. Zappers restore {{color|skillpd3|1}} tool. Naders restore {{color|skillpd3|1}} throwable. Cloakers restores {{color|skillpd3|20%}} of your maximum health. Techies restore {{color|skillpd3|1}} broken armor plate. Dozers restore {{color|skillpd3|1}} down.|Bounties from killing marked special enemies are doubled.|image=Bounty Hunter Icon.png}}
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

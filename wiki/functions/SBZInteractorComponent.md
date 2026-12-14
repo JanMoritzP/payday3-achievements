@@ -22,7 +22,7 @@
 `/Script/Starbreeze.SBZInteractorComponent:Client_StopInteraction`
 
 - Calls: 10 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Road Rage (4), Rock the Cradle (4), Party Powder (1), Turbid Station (1)
+- Where: Rock the Cradle (4), Road Rage (4), Turbid Station (1), Party Powder (1)
 - Samples:
   - `[Road Rage t=39s] self=SBZPlayerInteractorComponent Interactor  Id=5  Interaction=SBZAICharacterInteractableComponent SBZInteractableComponent`
   - `[Road Rage t=47s] self=SBZPlayerInteractorComponent Interactor  Id=8  Interaction=SBZInteractableComponent SBZInteractable_pickup`

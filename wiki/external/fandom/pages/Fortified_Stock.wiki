@@ -1,0 +1,19 @@
+{{Infobox weapon mod pd3
+|name         = Fortified Stock
+|image        = {{{2|R880 Fortified Stock}}}.png
+|source       = {{{5|Base Game}}}
+|sourced      = {{{6|}}}
+|cost         = {{{1|100,000}}}
+|stat_1       = {{{7|Overall Recoil}}}
+|stat_1_value = {{{8|10}}}
+|stat_2       = {{{9|Recoil Recovery Speed}}}
+|stat_2_value = {{{10|5}}}
+|stat_3       = {{{11|Overall Gunkick}}}
+|stat_3_value = {{{12|-5}}}
+|stat_4       = {{{13|Sprint To Fire Speed}}}
+|stat_4_value = {{{14|-5}}}
+|comp         =
+<small>'''Assault Rifles:'''</small><br>[[Chanit S3|{{color|dlc|Chanit S3}}]]<br><small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Mosconi 12 Classic|{{color|white|Mosconi 12 Classic}}]]
+|trivia       = *The Fortified Stock is based on {{{3|the Magpul SGA 870 Buttstock}}}.
+|int_name     = Stock_{{{4|R880}}}_Fortified
+|}}

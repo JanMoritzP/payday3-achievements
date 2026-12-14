@@ -1,0 +1,20 @@
+{{SkillPD3New||Professional|Human Resources|3|2|3|Your throwables do not affect hostages.|Your throwables do not affect any civilians.|image=Human Resources Icon.png}}
+
+== Mechanics ==
+The Basic version prevents your throwables from affecting or killing hostages.
+
+The Aced version prevents all throwables from doing the same to civilians, such as enemies intimidated with [[Scare Tactics]].
+
+== Strategy ==
+Although not an incredibly practical skill in heists that doesn't have a lot of room for taking hostages, the Basic version allow players to effectively go ham and use throwables almost carelessly, as it would no longer damage hostages. 
+
+The aced variation extends that to civilians, including intimidated enemies, though once again, the practicality is questionable as this skill is essentially useless on heists that doesn't spawn many civilians, or any at all (such as [[99 Boxes]], [[Party Powder]], [[Delivery Charge]], and [[Shopping Spree]]). Considering that most players would have tied down any civilians, including enemies intimidated with [[Scare Tactics]], thus converting them into hostages, the aced skill is practically useless outside of benefitting [[Trade Broker]]. 
+
+== Trivia ==
+
+* Prior to Update 3.1, the original skill's ability was:{{SkillPD3New||Professional|Human Resources|3|2|3|For every {{color|skillpd3|40}} hostages you trade, including bonus hostages from other skills, gain {{color|skillpd3|1}} deployable bag from your current loadout. This does not include Sentry Turrets.|For every {{color|skillpd3|20}} hostage you trade, including bonus hostages from other skills, gain {{color|skillpd3|1}} deployable bag from your current loadout.|image=Human Resources Icon.png}}
+* Neither the basic or aced version of the original skill allowed players to bypass the maximum deployable limit.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

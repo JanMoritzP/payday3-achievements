@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Cutthroat|2|1|1|Throwing Knives deal {{color|skillpd3|20%}} more damage.|Increase your Throwing Knife damage bonus to {{color|skillpd3|50%}}.|image=Deep Wounds Icon.png}}
+
+== Mechanics ==
+The Basic version will boost Throwing Knife damage by 20%.
+
+The Aced version increases the damage bonus from 20% to 50%.
+
+== Strategy ==
+Ever since the Skills 2.0 update, Throwing Knives are no longer instantaneously fatal. Therefore, more damage for a Throwing Knife essentially equates to needing to throw less of them at an enemy. {{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

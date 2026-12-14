@@ -1,0 +1,17 @@
+{{SkillPD3
+|name = Overcooked
+|tree = Demolitionist
+|tier = 6
+|exp  = 10000
+|basic=  Any throwable or weapon you use that has an explosive component will no longer run on a timer but will immediately explode on impact with the environment or an NPC.}}
+==Mechanics==
+All explosive throwables and weapons (including non-lethals such as a [[Flashbang Grenade|Flashbang]] or [[Smoke Grenade]]) instantly detonates upon impact on any surface, including NPCs.
+
+== Strategy ==
+Since this skill applies to all exploding throwables and [[Marcom Mamba MGL]], this can be used as either a generally quicker way of having throwables go off, or as a quick get-out method when surrounded by a large number of enemies. 
+
+For example, when surrounded by enemies, being able to throw down a [[Flashbang Grenade|Flashbang]] or [[Smoke Grenade]] to distract them and reassess yourself. These grenades activating faster can be useful for builds that utilize [[Assassin]] skills, with being able to quickly mark enemies.
+
+Utilizing the [[Marcom Mamba MGL]] with a maximized Overskill lines with this skill allows you to fire this weapon with impunity, suffering no civilian casualties while being able to clear hordes of enemies without worry of collateral damage.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

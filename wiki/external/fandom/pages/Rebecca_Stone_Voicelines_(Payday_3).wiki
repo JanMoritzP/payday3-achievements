@@ -1,0 +1,166 @@
+[[File:VO_Archives PD3.png|thumb|250px|Page used for storage of audio files.]] '''Rebecca Stone''' is voiced by Jill Winternitz.
+
+==Upon Arrival==
+{{VL1|t=Upon Arrival|g=
+{{VL2|l=0|m=|s1=FBI Special Agent. This operation is now under my control.}}
+{{VL2|l=0|m=|s1=FBI. Special Agent Rebecca Stone. From now on, '''I'm''' making the decisions.}}
+{{VL2|l=0|m=|s1=This is the FBI. Special Agent Stone. '''I'm''' now in charge of this operation.}}
+{{VL2|l=0|m=|s1=This is Special Agent Rebecca Stone, FBI. '''I'm''' taking control of this operation.}}
+{{VL2|l=0|m=|s1=Rebecca Stone, FBI. This operation is now under '''my''' control.}}
+{{VL2|l=0|m=|s1=This is Federal Agent Rebecca Stone. '''I'm''' calling the shots from now on.}}
+{{VL2|l=0|m=|s1=This is the FBI: Special Agent in charge. '''I'm''' taking over.}}
+{{VL2|l=0|m=|s1=This is the FBI. From now on, '''I'm''' calling the shots.}}
+{{VL2|l=0|m=|s1=Alright! The FBI is now running this show.}}
+{{VL2|l=0|m=|s1=FBI: Special Agent in charge. Now '''I'm''' calling the shots!}}
+{{VL2|l=0|m=|s1=FBI Special Agent. From this point on, '''I'm''' in charge.}}
+{{VL2|l=0|m=|s1=FBI here. From now on, '''I'm''' making the decisions.}}
+{{VL2|l=0|m=|s1=This is the FBI. '''I''' am now in charge of this operation.}}
+{{VL2|l=0|m=|s1=This is the FBI. '''I'm''' taking control of this operation.}}
+{{VL2|l=0|m=|s1=FBI Special Agent in charge. '''I'm''' calling the shots from now on.}}
+}}
+
+==Assault==
+{{VL1|t=Assault|g=
+{{VL2|l=0|m=|s1=Keep going! We're '''not''' giving them a break!}}
+{{VL2|l=0|m=|s1=Keep that assault going! We're '''not''' backing down.}}
+{{VL2|l=0|m=|s1=We are '''not''' letting up until '''I''' give the word!}}
+{{VL2|l=0|m=|s1=I'm in charge. We are '''not''' backing off from the assault.}}
+{{VL2|l=0|m=|s1=Keep going until we have them ALL in custody!}}
+{{VL2|l=0|m=|s1=I've worked <u>too long</u> to have them flip away!}}
+{{VL2|l=0|m=|s1=We are '''not''' standing down until they are behind bars!}}
+{{VL2|l=0|m=|s1=I've '''not''' come this close to just back off!}}
+{{VL2|l=0|m=|s1=Today's the day I bring in the Payday Gang!}}
+{{VL2|l=0|m=|s1=We are NOT backing off from the assault.}}
+{{VL2|l=0|m=|s1=We keep going until they're <u>neutralized</u> or in <u>custody</u>.}}
+{{VL2|l=0|m=|s1=I am '''not''' letting them get away this time!}}
+{{VL2|l=0|m=|s1=We're not letting them rest for a '''second!'''}}
+{{VL2|l=0|m=|s1=We're '''not''' backing off! I wanna see them in jail!}}
+{{VL2|l=0|m=|s1=I'm calling the shots here. '''Nobody's''' backing down.}}
+{{VL2|l=0|m=|s1='''Nobody's''' letting up. '''Nobody''' quits. Keep going!}}
+{{VL2|l=0|m=|s1=Keep the heat on! We're not ringing off the assault!}}
+{{VL2|l=0|m=|s1=The assault doesn't stop until '''I''' SAY SO!!! Keep it up!!!}}
+{{VL2|l=0|m=|s1=I'M running this show, and I SAY: Get them AGAIN and AGAIN and '''AGAIN'''!!!}}
+{{VL2|l=0|m=|s1=This assault isn't over until they're in CUSTODY or NEUTRALIZED!!!}}
+}}
+
+==Heister Downed==
+{{VL1|t=By Bulldozer|g=
+{{VL2|l=0|m=|s1=Seems like the Dozers have a thing for the Payday Gang!}}
+{{VL2|l=0|m=|s1=That Bulldozer got his eye on the heisters!}}
+{{VL2|l=0|m=|s1=Remind me to congratulate that Dozer personally!}}
+{{VL2|l=0|m=|s1=They're NO match for the Dozer crew.}}
+{{VL2|l=0|m=|s1=THAT Bulldozer SURE is livin' up to his name!!!}}
+{{VL2|l=0|m=|s1=That Dozer is a national treasure!}}
+}}
+
+{{VL1|t=By Cloaker|g=
+{{VL2|l=0|m=|s1=Somebody give that Cloaker a raise!}}
+{{VL2|l=0|m=|s1=Cloakers are the '''future''' of the police force!}}
+{{VL2|l=0|m=|s1=Cloaker's goin' for the record!}}
+{{VL2|l=0|m=|s1='''That's''' what I like to see, Cloaker!}}
+{{VL2|l=0|m=|s1=Great work, Cloaker! Now '''do it again'''.}}
+{{VL2|l=0|m=|s1=That Cloaker is taking this job '''seriously'''!}}
+}}
+
+{{VL1|t=By Nader|g=
+{{VL2|l=0|m=|s1=That Nader needs to get a RAISE!}}
+{{VL2|l=0|m=|s1=Looks like that Nader's having a BLAST!!}}
+{{VL2|l=0|m=|s1=NICE WORK, Nader!!! Keep it up!!}}
+{{VL2|l=0|m=|s1=Naders are the '''pride''' of the police force!}}
+{{VL2|l=0|m=|s1=That Nader is the '''BEST damn unit''' in the force!!!}}
+{{VL2|l=0|m=|s1=Keep goin', Nader!! Get 'em all!!}}
+}}
+
+{{VL1|t=By Shield|g=
+{{VL2|l=0|m=|s1=That Shield deserves a MEDAL!!}}
+{{VL2|l=0|m=|s1=I'm giving that Shield accommodation!}}
+{{VL2|l=0|m=|s1=Shields are the '''backbone''' of the police force!}}
+{{VL2|l=0|m=|s1=They don't seem to grasp the bulletproof concept!}}
+{{VL2|l=0|m=|s1=That Shield is a GOD DAMN HERO!!!}}
+{{VL2|l=0|m=|s1=The Shield stopped them in their tracks!!}}
+}}
+
+{{VL1|t=By Sniper|g=
+{{VL2|l=0|m=|s1='''Bullseye!''' The Sniper gets the trophy!!}}
+{{VL2|l=0|m=|s1=Keep shooting, Snipers! Bounty on '''all''' heisters!!}}
+{{VL2|l=0|m=|s1=Nice shooting!! Now get the rest of 'em!}}
+{{VL2|l=0|m=|s1=They can't hide from the Snipers!!}}
+{{VL2|l=0|m=|s1=The Sniper got 'em!!}}
+{{VL2|l=0|m=|s1=That Sniper could shoot the wings off a fly!}}
+}}
+
+{{VL1|t=By Techie|g=
+{{VL2|l=0|m=|s1=That's a win for the drone crew!}}
+{{VL2|l=0|m=|s1=Well DONE, Techie!! Let 'em have it!!}}
+{{VL2|l=0|m=|s1=The Techie showed 'em who's boss!!}}
+{{VL2|l=0|m=|s1=Good work, Techie! Get 'em all!}}
+{{VL2|l=0|m=|s1=Drone crew: 1, heisters: 0!}}
+{{VL2|l=0|m=|s1=DOWNED by the Techie!}}
+}}
+
+{{VL1|t=By Zapper|g=
+{{VL2|l=0|m=|s1=LOVE that Zapper! They must be FRAZZLED by now!}}
+{{VL2|l=0|m=|s1=DOOOOWNED by the Zapper!!!}}
+{{VL2|l=0|m=|s1=THAT ZAPPER is working overtime!}}
+{{VL2|l=0|m=|s1=Get that zapper some fresh batteries and send them back in!!}}
+{{VL2|l=0|m=|s1=Ha! I'm putting that Zapper up for a promotion!}}
+{{VL2|l=0|m=|s1=HOME RUN by the ZAPPER!!}}
+}}
+
+==Heister In Custody==
+{{VL1|t=Heister In Custody|g=
+{{VL2|l=0|m=|s1=YES!!! The heister's in custody!! Let's keep goin'!}}
+{{VL2|l=0|m=|s1=Heister in custody!! Keep going! I want 'em '''all'''!!}}
+{{VL2|l=0|m=|s1=We got one in the tank! Keep the assault going!}}
+{{VL2|l=0|m=|s1=Heister in custody!! NOBODY stands down until we have ALL of them!!}}
+{{VL2|l=0|m=|s1=We have one of them!! I want them ALL!!!}}
+{{VL2|l=0|m=|s1=YES!!! We have one in custody!! Keep at it!!}}
+{{VL2|l=0|m=|s1=We got one! Keep going! I want 'em all!}}
+{{VL2|l=0|m=|s1=One heister down! We're not leaving 'til we have them ALL!!!}}
+{{VL2|l=0|m=|s1=YES!!! One heister in custody!! LET'S get 'em all!!!}}
+{{VL2|l=0|m=|s1=We have one!!! Keep going until we have ALL of them!!!}}
+{{VL2|l=0|m=|s1=We apprehended another!!! I want ALL of them!!!}}
+{{VL2|l=0|m=|s1=YES!!! Heister apprehended!! Bring me the rest of 'em!!}}
+{{VL2|l=0|m=|s1=We apprehended a heister!!! '''Don't quit!!''' I want them ALL!!!}}
+{{VL2|l=0|m=|s1=We have another one! Keep the heat on 'em!}}
+{{VL2|l=0|m=|s1=YES!!! We got another one! Keep it up!}}
+{{VL2|l=0|m=|s1=This is working!! We got another one!! Don't quit now!!!}}
+{{VL2|l=0|m=|s1=We got one more in custody!! DON'T LET UP NOW!!!}}
+}}
+
+==Antenna Destroyed==
+{{VL1|t=Antenna Destroyed|g=
+{{VL2|l=0|m=|s1=God DAMN IT!!! They got the antenna!!!}}
+{{VL2|l=0|m=|s1=They shot down the antenna!}}
+{{VL2|l=0|m=|s1=SHIT!!! They shot down my antenna!!!}}
+{{VL2|l=0|m=|s1=BASTARDS shot down my antenna!!!}}
+{{VL2|l=0|m=|s1=DAMN!!! They got the antenna!!}}
+{{VL2|l=0|m=|s1=SHIT!!! The antenna's gone!!}}
+}}
+
+==Heisters Escaping==
+{{VL1|t=Heisters Escaping|g=
+{{VL2|l=0|m=|s1=DON'T let them escape!}}
+{{VL2|l=0|m=|s1=They're getting away!!! GET THEM BEFORE THEY ESCAPE!!!}}
+{{VL2|l=0|m=|s1=Come on, GET THEM!!!}}
+{{VL2|l=0|m=|s1=STOP THEM BEFORE THEY GET AWAY!!!}}
+{{VL2|l=0|m=|s1=DON'T let them get away!!!}}
+{{VL2|l=0|m=|s1=THEY'RE GETTING AWAY!!! '''KILL THEM''' IF YOU HAVE TO!!!}}
+{{VL2|l=0|m=|s1=Get them, '''QUICK!!!''' THEY'RE ESCAPING!!!}}
+{{VL2|l=0|m=|s1=STOP THEM!!! I want them <u>DEAD</u> or in <u>CUSTODY</u>!!!}}
+{{VL2|l=0|m=|s1=Don't you '''DARE''' lose them!!! GET THEM '''NOW'''!!!}}
+{{VL2|l=0|m=|s1=THEY'RE ESCAPING!!! STOP THEM!!! '''NOW'''!!!}}
+{{VL2|l=0|m=|s1=DON'T let them escape!!! GET THEM!!!}}
+}}
+
+==Heisters Escaped==
+{{VL1|t=Heisters Escaped|g=
+{{VL2|l=0|m=|s1=You IDIOTS!!! '''HOW''' could you let them get away!?!?}}
+{{VL2|l=0|m=|s1=THEY GOT AWAY!!! I'm '''surrounded''' by '''morons'''!!}}
+{{VL2|l=0|m=|s1=What!?!? '''NO!!!''' You IDIOTS!!! THEY GOT AWAY!!!}}
+{{VL2|l=0|m=|s1='''You goddamn imbeciles!!!''' HOW could you let them ESCAPE?!?!}}
+{{VL2|l=0|m=|s1=They ESCAPED!!! How '''incompetent''' are '''YOU'''?!?!}}
+{{VL2|l=0|m=|s1=I'm '''surrounded by IDIOTS!!!''' They '''FUCKING''' '''escaped'''!!!}}
+}}
+[[Category:PAYDAY 3]]
+[[Category:Quotes]]

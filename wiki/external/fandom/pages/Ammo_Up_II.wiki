@@ -1,0 +1,15 @@
+{{SkillPD3New
+||image=Ammo Up II Icon.png|Professional|Ammo Specialist|2|1|1|Ammo Bags come with {{color|skillpd3|1}} additional charge.|If your loadout contains an Ammo Bag at the start of a heist, receive {{color|skillpd3|1}} additional Ammo Bag.}}
+
+== Mechanics ==
+The Base version raises the total amount of charges in an [[Ammo Bag (Payday 3)|Ammo Bag]] by {{color|skillpd3|1}}.
+
+The Aced version raises the total amount of deployable Ammo Bags by {{color|skillpd3|1}}.
+
+== Strategy ==
+The Base version allows for the ability to carry a single Ammo Bag with {{color|skillpd3|5}} total charges when paired with [[Ammo Up I]].
+
+The Aced version can greatly increase the amount of uses in a Ammo Bag. Effectively doubling the total amount of charges with {{color|skillpd3|2}} Ammo Bags.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

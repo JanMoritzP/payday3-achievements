@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Imposter|4|3|4|While you have Adrenaline, gain a {{color|skillpd3|2%}} damage bonus for every skill equipped in this branch.|Your Adrenaline bonus increases by {{color|skillpd3|5%}}.|image=Seeing Red Icon.png}}
+
+== Mechanics ==
+The Basic version will increase the heister's damage utilizing any weapon by 2% per skill invested in this branch, while they have Adrenaline.
+
+The Aced version increases the damage bonus from 2% per skill to 5% per skill.
+
+== Strategy ==
+This skill is interesting since Conman lacks a reliable form of offense (semi-excluding the Cutthroat branch), someone investing in this skill tree would benefit greatly to invest in this skill as well. Even more so to note that this skill is one of the very few that outright boosts base damage, unlike other "louder" trees which often boost either armor penetration or health damage. Care should be taken to note that this damage buff is only active when the heister has Adrenaline.{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

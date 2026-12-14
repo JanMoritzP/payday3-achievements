@@ -1,0 +1,14 @@
+{{SkillPD3New
+||image=Munitions Expert Icon.png|Professional|Ammo Specialist|1|1|1|For every point in this skill line, your Ammo Bags restore {{color|skillpd3|5}}% additional ammo to all heisters.|Your Ammo Bags restore {{color|skillpd3|1}} additional throwable for every skill equipped in this branch.<br><br>Throwables can only be restored up to your maximum carrying capacity, which you may increase through other skills.
+}}
+==Mechanics==
+The Base version raises the amount of ammo an [[Ammo Bag (Payday 3)|Ammo Bag]] restores by {{color|skillpd3|5}}% for every point invested into the subtree. Capping at {{color|skillpd3|70}}%.
+
+The Aced version allows Ammo Bags to restore {{color|skillpd3|1}} additional throwable for every point invested into the subtree. Capping at {{color|skillpd3|14}}, but also by the throwable's maximum capacity of throwables.
+==Strategy==
+The Base version of this skill can be greatly utilized alongside SMGs, because of their higher ammo capacity, and the subtree itself can be used to maintain consistently high amounts of ammo on SMGs.
+
+The Ace version can be useful, especially when paired with both the Base and Aced version of [[Utility Belt]].
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

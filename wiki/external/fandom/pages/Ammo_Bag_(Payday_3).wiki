@@ -1,0 +1,42 @@
+{{Game-Tabs|pdth=Ammo bag|pd2=Ammo bag (Payday 2)|pd3=Ammo Bag (Payday 3)}}
+The '''Ammo Bag''' is a deployable in ''[[PAYDAY 3]], returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''.
+{{Pd3deployable
+|name = Ammo Bag
+|image = Ammo Bag Icon.png
+|image hud = Ammo Bag HUD.png
+|caption = Restocks a portion of your ammo and throwables, which are key ingredients to not dying.
+|slot = Deployable
+|capacity = 1
+|charge = 2
+|refill = Ammo, Throwable
+|int = AmmoBag
+}}
+
+== Overview ==
+The Ammo Bag is a deployable that is able to refill both primary and secondary weapon ammo, along with throwables. Each Ammo Bag contains an amount of charges, a base Ammo Bag will allow for each charge to refill {{color|skillpd3|45%}} of maximum reserve ammo, and {{color|skillpd3|2}} throwables.
+
+The [[Skills (Payday 3)|Ammo Specialist Subtree in the Professional Tree]] focuses on upgrading the Ammo Bag.
+== Upgrades ==
+{{SkillPD3New
+|Munitions Expert|image=Munitions Expert Icon.png|Professional|Ammo Specialist|1|1|1|For every point in this skill line, your Ammo Bags restore {{color|skillpd3|5%}} additional ammo to all heisters.|Your Ammo Bags restore {{color|skillpd3|1}} additional throwable for every skill equipped in this branch.<br><br>Throwables can only be restored up to your maximum carrying capacity, which you may increase through other skills.
+}}
+{{SkillPD3New
+||image=Ammo Up I Icon.png|Professional|Ammo Specialist|2|1|1|Ammo Bags come with {{color|skillpd3|1}} additional charge.|Ammo Bags gain {{color|skillpd3|1}} more charge.
+}}
+{{SkillPD3New
+||image=Ammo Up II Icon.png|Professional|Ammo Specialist|2|1|1|Ammo Bags come with {{color|skillpd3|1}} additional charge.|If your loadout contains an Ammo Bag at the start of a heist, receive {{color|skillpd3|1}} additional Ammo Bag.
+}}
+{{SkillPD3New
+|Utility Belt|image=Utility Belt Icon.png|Professional|Ammo Specialist|3|1|1|Increase the total number of throwables you can carry by {{color|skillpd3|2}}.|The number of extra throwables you can carry raises to {{color|skillpd3|5}}.
+}}
+{{SkillPD3New
+|Bullet Frenzy|image=Bullet Frenzy Icon.png|Professional|Ammo Specialist|3|1|1|Once a heister interacts with your Ammo Bag, they deal {{color|skillpd3|20%}} more damage with primary and secondary weapons, as well as throwables, for {{color|skillpd3|12}} seconds.|Raise the damage bonus from your Ammo Bags to {{color|skillpd3|50%}}.
+}}
+{{SkillPD3New
+|Premium Bag|image=Premium Bag Icon.png|Professional|Ammo Specialist|4|2|2|When you deploy an Ammo Bag, all heisters within {{color|skillpd3|5}} meters regain {{color|skillpd3|2}} throwables.|Once a heister interacts with your Ammo Bag, they gain {{color|skillpd3|0.8}} Armor Penetration on their primary and secondary weapons for {{color|skillpd3|12}} seconds.
+}}
+{{SkillPD3New
+|Human Resources|image=Human Resources Icon.png|Professional|Puppet Master|3|2|3|For every {{color|skillpd3|40}} hostages you trade, including bonus hostages from other skills, gain {{color|skillpd3|1}} deployable bag from your current loadout.|For every {{color|skillpd3|20}} hostages you trade, including bonus hostages from other skills, gain {{color|skillpd3|1}} deployable bag from your current loadout.
+}}
+{{Navbox PD3 Weapons}}
+[[Category:Deployables (Payday 3)]]

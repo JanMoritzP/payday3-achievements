@@ -38,7 +38,7 @@
 `/Script/Starbreeze.SBZAIDeliveryDrone:OnRep_ReplicatedMarkerInfo`
 
 - Calls: 15 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (6), Rock the Cradle (5), Party Powder (2), Road Rage (2)
+- Where: Turbid Station (6), Rock the Cradle (5), Road Rage (2), Party Powder (2)
 - Samples:
   - `[Road Rage t=221s] self=BP_DeliveryDrone_C BP_DeliveryDrone_C_2147462896`
   - `[Road Rage t=248s] self=BP_DeliveryDrone_C BP_DeliveryDrone_C_2147461963`

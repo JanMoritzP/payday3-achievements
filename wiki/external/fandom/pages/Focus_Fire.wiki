@@ -1,0 +1,9 @@
+{{SkillPD3New||Soldier|Commando|2|1|2|Each hit with an Assault Rifle or LMG boosts your accuracy by {{color|skillpd3|2%}}, while each miss decreases it by {{color|skillpd3|2%}}.<br>This accuracy modifier resets when you reload reload or swap weapons.|Each hit with an Assault Rifle or LMG also boosts your stability by {{color|skillpd3|3%}}, while each miss decreases it by {{color|skillpd3|1%}}.<br>This stability modifier resets when you reload or swap weapons.|image=Focus Fire Icon.png}}
+== Mechanics ==
+The Basic version will boost heister weapon accuracy by {{color|skillpd3|2%}} per hit, with any shots missed decreasing the accuracy bonus by {{color|skillpd3|2%}} until the weapon is reloaded or swapped out.
+
+The Aced version adds an additional stability bonus, with each hit boosting weapon stability by {{color|skillpd3|3%}} and each missed shot decreasing the bonus by {{color|skillpd3|1%}} until the weapon is reloaded or swapped out.
+== Strategy ==
+It is currently unknown if this perk affects recoil or hip-fire accuracy. Otherwise, weapons typically fire at the spot they are aimed, so the usefulness of this perk is debatable. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

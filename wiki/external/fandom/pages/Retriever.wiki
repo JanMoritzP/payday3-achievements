@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Retriever
+|tree = Infiltrator  
+|tier = 3
+|exp  = 1000
+|basic=  Your [[Throwing Knife (Payday 3)|throwing knives]] won't break on impact with the environment.}}
+==Mechanics==
+Throwing Knives won't break upon impacting a physical object. 
+
+== Strategy ==
+This mostly negates any skills that fully refill the amount of throwables, such as [[Scrounger]] or [[Top Up]], for Throwing Knives. This applies as long as the Throwing Knife can be retrieved again.
+
+Note that in stealth, non-broken throwing knives will both distract guards but also cause them to go into Search mode as a knife is considered a suspicious object.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

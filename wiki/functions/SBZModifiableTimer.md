@@ -19,7 +19,7 @@
 `/Script/Starbreeze.SBZModifiableTimer:Multicast_SetTimerState`
 
 - Calls: 9 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Road Rage (4), Rock the Cradle (4), Turbid Station (1)
+- Where: Rock the Cradle (4), Road Rage (4), Turbid Station (1)
 - Samples:
   - `[Road Rage t=8s] self=SBZModifiableTimer SBZModifiableTimer_TransportArrival  NewState=1`
   - `[Road Rage t=78s] self=SBZModifiableTimer SBZModifiableTimer_TransportHack  NewState=1`

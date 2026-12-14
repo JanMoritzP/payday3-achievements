@@ -1,0 +1,16 @@
+{{SkillPD3New||Hacker|Hitman|3|2|3|While you are holding a human shield and wielding a Handgun, take {{color|skillpd3|40%}} less damage.|Shooting stunned enemies with a Handgun deals double damage.|image=Cheap Trick Icon.png}}
+
+== Mechanics ==
+The Basic version raises damage reduction of the heister '''while holding a human shield and using a Handgun''' by 40%.
+
+The Aced version doubles the damage done by Handguns to stunned enemies.
+
+== Strategy ==
+The Basic version of this skill is a cornerstone to survivability for a Hacker in the Hitman branch. Resistant Plates offer 40% damage reduction, which means the having these plates with a human shield is on par with the survivability of a Commando invested into the Juggernaut branch. 
+
+The Aced version is one of the most potent skills in the entire Hitman tree. Should one invest in skills that stun enemies, such as the Flashpoint subtree, which prioritizes flashbangs, in addition to existing points already invested in the rest of the Hitman subtree, Cheap Trick grants most handguns near one-shot-kill capabilities and efficient crowd control when enemies are stunned. This also applies to [[Shock Grenade|Shock Grenades]] and [[ECM Jammer (Payday 3)|ECM Jammer]] skills that stun enemies, making Cheap Trick an excellent choice for weapons such as the [[Dual Outlaw]].
+
+Depending on your loadout and the skills allocated, this can also serve as a way to efficiently kill [[Bulldozer (Payday 3)|Bulldozers]], though executing such risky moves comes with the obvious caveat of having to face a Bulldozer.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

@@ -1,0 +1,16 @@
+{{SkillPD3
+|name = Soft Assets
+|tree = CQC Specialist 
+|tier = 2
+|exp  = 500
+|basic=  If you have {{color|rush|RUSH}} and shove away a SWAT you held as a human shield, {{color|rush|RUSH}} is consumed, and you repair your current armor chunk if it's damaged. This ability only triggers once per enemy.
+You move {{color|positive|5}}% faster while holding a human shield.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active, grabbing a human shield and then shoving them away will result in your currently damaged armor chunk to become fully repaired. Additionally, the movement speed with a human shield will become {{color|positive|5}}% faster.
+
+== Strategy ==
+Since the base skill is required to unlock skills further in the tree, grabbing a human shield will most definitely have {{color|rush|RUSH}} activated. The only two ways of getting a SWAT human shield are by either stunning with a [[Flashbang Grenade]] or forcing them to surrender with the Menacing. However, it's recommended against using Menacing since once a SWAT surrenders, they are considered a civilian, meaning cleaning costs will become applicable.  
+
+This is particularly useful when paired with Resistant Plates, and SWAT is stunned by a Flashbang Grenade. Since the regeneration of armor plates is one-time use per SWAT, grabbing a SWAT human shield and then immediately shoving them is the best way to make use of this skill. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

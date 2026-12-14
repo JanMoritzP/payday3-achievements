@@ -1,0 +1,11 @@
+{{SkillPD3New
+||image=Stockpile Assault Icon.png|Solider|Commando|2|1|2|Carry {{color|skillpd3|30%}} more Assault Rifle and LMG reserve ammo.|Raise your Assault Rifle and LMG ammo bonus to {{color|skillpd3|80%}}.
+}}
+==Mechanics==
+The Basic version raises the total amount of reserve ammo for all Assault Rifles and LMGs by {{color|skillpd3|30%}}.
+
+The Aced version raises the total amount of ammo gained from ammo boxes by {{color|skillpd3|80%}} for all Assault Rifles and LMGs.
+==Strategy==
+Assault Rifles that contain less ammo in exchange for higher damage, such as the [[VF-7S]], can have their total amount of ammo greatly increased. Additionally, the Aced version pairs well with [[Ammo Funnel]].
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

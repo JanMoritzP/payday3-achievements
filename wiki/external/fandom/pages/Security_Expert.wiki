@@ -1,0 +1,18 @@
+{{SkillPD3New||Hacker|Black Hat|2|1|2|Spend {{color|skillpd3|1}} Runtime to make a hacked camera automatically mark all guards or law enforcement.<br/>Targets stay marked for {{color|skillpd3|12}} seconds after leaving the camera's field of view.|Hack drones for {{color|skillpd3|1}} Runtime. Once a hack wears off, the Runtime you spent will be refunded.<br/>Stealth drones stop moving and go blind for {{color|skillpd3|15}} seconds. Combat drones fight on your side for {{color|skillpd3|15}} seconds, then self-destruct.|image=Security Expert Icon.png}}
+
+== Mechanics ==
+The Basic version allows the heister to spend 1 Runtime on a CCTV camera to mark any guards and law enforcement officers within its view, keeping them marked for 12 seconds should they exit the camera's field of view.
+
+The Aced version allows the heister to use 1 Runtime (which is refunded when the operation is no longer being performed) to hack [[Techie#The Drones|combat drones]] (both the one that shoots and the one that debuffs the heister and their crewmates) that will force it to fight on behalf of the crew for 15 seconds and then will explode. Stealth drones are also affected for 15 seconds and they stop moving and are not able to sense the heister and crew for that duration.
+
+== Strategy ==
+This skill, while niche, is a good boon for an aspiring Hacker. While the Aced version is something that can be overlooked, the Basic version is nigh-mandatory for keeping track of guards that are outside of the heister's view. However, this is only remarkably true on Normal and Hard difficulties, as on Very Hard and Overkill, CCTVs are replaced by Titan Cameras which automatically cancel and refund Runtime operations once every five seconds.
+
+== Trivia ==
+*A black hat hacker is a term referred to and used to describe someone breaking into a digital system in which they have no prior knowledge of how the system(s) is set up. This is the opposite of a white hat hacker, which is erroneously used to describe a "good" hacker (where a 'black hat' is a "bad" or malicious hacker, which is also incorrect.) A white hat hacker is someone with extensive knowledge of the system they are intruding in.
+* The original skill in Update 3.1 is as follows:{{SkillPD3New||Hacker|Black Hat|1|1|1|Hack cameras to view their CCTV network. Gain {{color|skillpd3|1}} Runtime to spend on Black Hat operations. For every two skills equipped in the branch beyond the first, receive {{color|skillpd3|1}} additional Runtime. You can obtain a maximum of 4 Runtimes.|Hack drones by spending {{color|skillpd3|1}} Runtime. Once a hack wears off, the Runtime you spent will be refunded. Stealth drones stop moving and go blind for {{color|skillpd3|15}} seconds. Combat drones fight on your side for {{color|skillpd3|15}} seconds, then self-destruct.|image=Security Expert Icon.png}}
+
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

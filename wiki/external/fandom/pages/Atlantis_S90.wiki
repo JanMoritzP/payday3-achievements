@@ -1,0 +1,77 @@
+{{Weapon-Tabs|pd2=Kobus 90|pd3=Atlantis S90|akimbo=Akimbo Kobus 90}}
+{{Infobox weapon pd3
+|name           = Atlantis S90
+|image          = Atlantis S90 Icon.png
+|caption        = '''[[High-Tech Crimebond|{{color|dlc|THIS IS A HIGH-TECH CRIMEBOND ITEM!}}]]'''
+|slot           = 1
+|wtype          = 4
+|type           = 1
+|damage         = 
+|armor_pen      = 0
+|rpm            = 
+|mag            = 
+|max_ammo       = 
+|ammo_b_min     = 
+|ammo_b_max     = 
+|reload_min     = 
+|reload_max     = 
+|equip_time     = 
+|unequip_time   = 
+|falloff_1_dam  = 
+|falloff_1_dist = 
+|falloff_2_dam  = 
+|falloff_2_dist = 
+|falloff_3_dam  = 
+|falloff_3_dist = 
+|crit_mult_1    = 
+|crit_dist_1    = 
+|crit_mult_2    = 
+|crit_dist_2    = 
+|crit_mult_3    = 
+|crit_dist_3    = 
+|recoil         = 
+|stability      = 
+|accuracy       = 
+|handling       = 
+|int_name    = N/A}}
+{{Description|[placeholder blah blah blah when the corazon is p90]}}
+The '''Atlantis S90''' is an upcoming primary submachine gun available in ''[[PAYDAY 3]]'' and can be purchased from the High-Tech Crimebond.
+
+== Overview ==
+TBA
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* Good damage
+* Fast reload
+|cons= 
+* Very low magazine capacity
+* Incredibly inconvenient to use when holding a human shield}}
+
+== Available Modifications ==
+<!-- This weapon is likely going to use SMG perks, other mods unknown (for now). -->
+<tabber>
+Perk=
+{{UniPerSMG}}
+</tabber>
+
+== Iconic ==
+<!-- A new infobox that's more compact may be needed :P -->
+
+== Trivia ==
+* The Atlantis S90 is based on the FN P90.
+* The name of the weapon is a reference to ''Stargate'', specifically ''Stargate: Atlantis'', which popularized the P90 in pop-culture.
+
+== Gallery ==
+<tabber>
+In-Game=
+<gallery>
+File:Atlantis S90 Preview.jpg|Inventory preview of the Atlantis S90.
+</gallery>
+|-|Render=
+<gallery>
+File:HT CB Atlantis S90.jpg|Render of the Atlantis S90 from the High-Tech Crimebond collection's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

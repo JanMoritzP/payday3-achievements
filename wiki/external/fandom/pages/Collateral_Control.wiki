@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Collateral Control
+|tree = Sharpshooter
+|tier = 2
+|exp  = 1000
+|basic=  If you destroy an environmental hazard or a Special enemy's weak point, like the [[Zapper]]'s battery or the [[Nader]]'s belt, the explosion will only affect enemies.}}
+==Mechanics==
+The explosion from shooting environmental hazards, such as oil barrels and fire extinguishers, [[Zapper]]'s battery or the [[Nader]]'s belt, will only affect enemies. 
+
+== Strategy ==
+This skill is great for getting up close to the special enemies mentioned. Now, in close encounters with a Zapper, their battery pack can be the main focus, same goes with the Nader and their grenade belt. The addition of other environmental hazards, such as fire extinguishers and oil barrels, only being able to damage enemies, allows for the environmental hazards to be fully utilized as makeshift crowd control. While not directly mentioned, an environmental hazard explosion that would usually result in the deaths of civilians/hostages also does not damage them.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

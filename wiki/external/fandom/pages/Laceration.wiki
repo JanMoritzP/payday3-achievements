@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Cutthroat|2|1|1|Throwing Knives cause Bleeding on targets. Over a duration of {{color|skillpd3|8}} seconds, Bleeding enemies will suffer twice the damage of a Throwing Knife directly to their health.|The time it takes for an enemy to suffer their full Bleeding damage shortens to {{color|skillpd3|3}} seconds.|image=Laceration Icon.png}}
+
+== Mechanics ==
+The Basic version gives Throwing Knives the ability to cause a 'Bleed' effect. Over 8 seconds, the target takes this damage directly to their health. If a Bleeding target is hit by another Throwing Knife, said target takes twice the damage of a Throwing Knife '''directly to their health.'''
+
+The Aced version shortens the times it takes for an enemy to take the full damage from 8 seconds of Bleed down to only 3 seconds.
+
+== Strategy ==
+The Bleed effect is actually a great way to compensate for the lack of one-hit kill potential since Throwing Knives were changed as of the Skills 2.0 update. It's very possible with this perk to throw a knife (however debatable in its reliability to) and let Bleed finish an enemy caught by the knife. The Aced version of this skill boosts the quality-of-outcome in doing so.{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Conman Skills]]

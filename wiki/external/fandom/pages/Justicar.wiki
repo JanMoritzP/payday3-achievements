@@ -1,0 +1,230 @@
+{{Weapon-Tabs|pd2=The Judge|akimbo=Akimbo Judge|pd3=Justicar}}
+{{Infobox weapon pd3
+|name           = Justicar
+|image          = JusticarIcon.png
+|purchase       = 565,000
+|variant        = 75,000
+|unlock         = 69
+|slot           = 2
+|wtype          = 2
+|type           = 2
+|damage         = 49.13
+|pellets        = 8
+|armor_pen      = 0
+|ap             = 0
+|rpm            = 75
+|mag            = 5
+|max_ammo       = 35
+|ammo_b_min     = 1
+|ammo_b_max     = 1
+|reload_min     = 2.667
+|reload_max     = 2.667
+|equip_time     = 0.400
+|unequip_time   = 0.567
+|falloff_1_dam  = 49.13
+|falloff_1_dist = 1300
+|falloff_2_dam  = 31
+|falloff_2_dist = 2100
+|falloff_3_dam  = 22
+|falloff_3_dist = 2900
+|crit_mult_1    = 2.00
+|crit_dist_1    = 1300
+|crit_mult_2    = 1.40
+|crit_dist_2    = 2100
+|crit_mult_3    = 1.00
+|crit_dist_3    = 2900
+|recoil         = 64
+|stability      = 59
+|accuracy       = 23
+|handling       = 41
+|int_name    = Justicar}}{{Description|Up close, this thing will shred anyone who stands in your way. I would say it's more of a lethal statement than a weapon. It's a revolver shotgun. What did you expect?}}
+The '''Justicar''' is a secondary shotgun in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]'' and added in Update 2.1.2 on May 26, 2025.
+
+== Overview ==
+The Justicar is, as expected, an incredibly powerful revolver shotgun. Having incredible damage and fire rate, the Justicar can be used to effectively crowd control and eliminate [[Bulldozer (Payday 3)|Bulldozers]] in quick succession.
+
+The Justicar's most obvious drawback is its low magazine capacity and ammo pool. While ammo is usually plentiful, the Justicar has a terrible ammo pickup rate and difficulties above Hard proves to be the Justicar's downfall, as the limited ammo pickup rate on Very Hard and Overkill difficulties - combined with its low pickup rate - completely cripples the Justicar's ammo economy. The Justicar should ideally be used sparingly to avoid severe ammo loss.
+
+As per most shotguns, it also lacks armor penetration, making this weapon perform with great difficulties against enemies with high amounts of armor layers.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage
+*Accurate hipfire
+*Low recoil
+*High spread
+*High fire rate
+|cons=
+*Extremely low ammo pickup 
+*Inaccurate at long ranges
+*Lengthy reload
+*No armor penetration}}
+
+== Available Modifications ==
+<tabber>
+Barrel=
+{{Infobox weapon mod pd3
+|name         = 12G Snub Barrel
+|image        = J 12G Snub Barrel.png
+|source       = Base Game
+|stat_1       = Reload Speed
+|stat_1_value = 5
+|stat_2       = Recoil Recovery Speed
+|stat_2_value = 10
+|stat_3       = Overall Spread
+|stat_3_value = -5
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|trivia       = *The 12G Snub Barrel is based on the Taurus 2.5" Barrel.
+*The icon for the 12G Snub Barrel shows the default barrel for the Justicar. Possibly suggesting that originally, the Justicar's default barrel was supposed to be the stock Taurus 2.5" barrel.
+|int_name     = Barrel_Justicar_Snub
+|}}
+{{Infobox weapon mod pd3
+|name         = Big Game Barrel
+|image        = J Big Game Barrel.png
+|source       = Base Game
+|stat_1       = Damage Distance
+|stat_1_value = 5
+|stat_2       = Overall Spread
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -10
+|trivia       = *The Big Game is based on the Taurus 6.5" Barrel.
+|int_name     = Barrel_Justicar_BigGame
+|}}
+{{Infobox weapon mod pd3
+|name         = Potshot Barrel
+|image        = J Potshot Barrel.png
+|source       = Base Game
+|stat_1       = Damage Distance
+|stat_1_value = 10
+|stat_2       = Overall Spread
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Overall Gunkick
+|stat_4_value = -5
+|trivia       = *The Potshot Barrel is based on the Taurus Home Defender Barrel.
+|int_name     = Barrel_Justicar_Potshot
+|}}
+
+|-|Barrel Extension=
+{{UniExtSG}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Bluewood Grip
+|image        = J Bluewood Grip.png
+|source       = Base Game
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|trivia       = *The Bluewood Grip is based on a custom Tactical Diamond Pattern Grip.
+|int_name     = Grip_Justicar_Bluewood
+|}}
+{{Infobox weapon mod pd3
+|name         = Gorge Grip
+|image        = J Gorge Grip.png
+|source       = Base Game
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|trivia       = *The Gorge Grip is based on the Pachmayr Diamond Pro Grip.
+|int_name     = Grip_Justicar_Gorge
+|}}
+{{Infobox weapon mod pd3
+|name         = Greenwood Grip
+|image        = J Greenwood Grip.png
+|source       = Base Game
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Targeting Soeed
+|stat_2_value = 5
+|stat_3       = Vertical Recoil
+|stat_3_value = -5
+|trivia       = *The Greewood Grip is based on a custom Hogue Hardwood inspired Grip.
+|int_name     = Grip_Justicar_Greenwood
+|}}
+
+|-|Sight=
+{{UniSigPis}}
+
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+J Mordida Venenosa Icon.png|{{color|white|'''{{Tooltip|Mordida Venenosa|“How sharper than a serpent's tooth it is to have a thankless child!” This beautiful piece challenges all of that pain-wise. This is a testament to astounding craftsmanship. Heavy and dependable—its awe-inspiring aesthetics are only surpassed by its lethality.}}'''}}<br>'''[[Crimebonds#Guns_Blazin'|{{color|crimebond|Desperado Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,260,000<br><br>[[File:Icon Barrel Mod.png|24px]]12G Snub Barrel<br>[[File: Icon Grip Mod.png|24px]]Gorge Grip<br>[[File: Icon Barrel Ext Mod.png|24px]]12G Jaw Choke<br>[[File:Icon Sight Mod.png|24px]]LED RDS<br>[[File: Icon Perk Mod.png|24px]]{{tooltip|Viper Strike|Every critical hit has a 25% chance to deal damage to an enemy within a 5 meter radius.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Mordida Venenosa
+|damage_base=49.13 / 2
+|ammo_base=5 / 35
+|accuracy_base=23
+|handling_base=41
+|recoil_base=64
+|stability_base=59
+|damage_preset=49.13 / 2
+|ammo_preset=5 / 35
+|accuracy_preset=16
+|handling_preset=44
+|recoil_preset=66
+|stability_preset=59
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|negative|-7}}
+|handling_diff={{color|positive|+3}}
+|recoil_diff={{color|positive|+2}}
+|stability_diff={{color|gray|0}}
+|positive_stats=
+{{color|positive|+5}} Overall Swap Speed<br>
+{{color|positive|+10}} Recoil Recovery Speed<br>
+{{color|positive|+5}} Reload Speed<br>
+{{color|positive|+5}} Targeting Speed<br>
+{{color|positive|+15}} Vertical Spread Radius
+|negative_stats=
+{{color|negative|-5}} Hipfire Spread<br>
+{{color|negative|-10}} Horizontal Spread Radius<br>
+{{color|negative|-5}} Overall Spread<br>
+{{color|negative|-5}} Sprint to Fire Speed
+}}
+</tabber>
+
+== Trivia ==
+* The Justicar is based on Taurus Judge 4510PLYFS.
+** Equipping the Potshot Barrel makes the Justicar resemble the Taurus Home Defender. 
+* On the '''Justicar''''s barrel, the caliber is labeled as ".45/419" instead of ".45/.410".
+* The Justicar, like most of ''PAYDAY 3''<nowiki/>'s weapons returning from previous ''PAYDAY'' games, received a new name change (The Judge > Justicar).
+** Presumably, this is either because of the ''PAYDAY 3'' development team's desire to change gun model name to fit the ''PAYDAY'' universe, or to avoid potential copyright problems, as its prior incarnation as [[The Judge]] was directly named after the weapon it was based on.
+** The term "Justicar" is a 13th century term, it is the alternate form of "justiciar" and was the English form of the Medieval Latin term ''justiciarius'' or ''justitiarius'' (meaning judge or justice respectively).<ref>https://www.britannica.com/topic/justiciar</ref>
+* The name of the Mordida Venenosa Iconic is Spanish for "venomous bite."
+* The description of the Mordida Venenosa Iconic includes a line spoken by King Lear during Act 1, Scene 4, in Shakespeare's ''King Lear''.
+
+== Gallery ==
+<tabber>
+In-Game=
+<gallery>
+File:Justicar Preview.jpg|Inventory preview of the Justicar.
+File:Mordida Venenosa Preview.jpg|Inventory preview of the Mordida Venenosa Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:Justicar promotional image.jpeg|Promotional image of the Justicar.
+File:GB CB Mordida Venenosa.jpg|Render of the Mordida Venenosa Iconic from the Guns Blazin' Crimebond collection's store page.
+</gallery>
+</tabber>
+
+== References ==
+<references />
+{{Navbox PD3 Weapons}}

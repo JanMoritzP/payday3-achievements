@@ -1,0 +1,42 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em"
+! colspan=3 style="background-color:hsla(133, 79%, 19%, 0.5); text-align:center; font-size:120%; padding:0.4em;" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="2" style="padding:0em;" | {{#tag:tabber|
+{{{left tab|Inventory}}}=[[File:{{{image}}}|256px|center]]<div style="line-height:1.4em; ; text-align:center"><small>{{{caption|}}}</small></div>
+{{!}}-{{!}}
+{{{right tab|HUD}}}=[[File:{{{image hud}}}|64px|center]]
+}}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Gameplay
+|-
+| style="width:35%;" | '''Unlock Level'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{#if:{{{unlock|}}}|{{{unlock}}}|''N/A'' <small>(Always Available)</small>}}
+|-
+| '''Inventory Slot'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{#switch:{{lc:{{{slot|}}}}}
+ | throwable = [[:Category:Throwables (Payday 3)|Throwable]]
+ | #default = {{{slot|Unknown}}}
+}}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Statistics
+|-
+| '''Damage'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{damage|0}}}
+|-
+| '''Armor Penetration'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{arm pen|0}}}
+|-
+| '''Capacity'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{capacity|0}}}
+|-
+| '''Explosion Radius'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{radius|N/A}}}
+|-
+| '''Detonation Time'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{time|N/A}}}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Other
+|-
+| '''Internal Name'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | <code>{{{int|N/A}}}</code>
+|}

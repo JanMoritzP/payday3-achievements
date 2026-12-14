@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Assassin's Mettle
+|image = AssassinsMettle
+|tree = Assassin
+|tier = 6
+|exp  = 10000
+|basic=  If you have one armor chunk or less, killing a marked enemy with a suppressed weapon will heal you for {{color|positive|5}} health, or {{color|positive|10}} health if you are also below {{color|positive|50}}% of your max health. If you are already at max health, you will receive adrenaline.}}
+==Mechanics==
+When you're left on a single armor chunk, killing a marked enemy with a suppressed weapon will heal you for five total health, with the total increasing to ten if you are below {{color|positive|50}}% total health, with that health converting to adrenaline if your heath bar is full.
+
+== Strategy ==
+An absolute must have for any type of build that leans into the [[Fortitude]] playstyle. With the already plentiful benefit a single plate offers to builds that utilize adrenaline, having a method of saying onto of adrenaline while maintaining armor. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,12 @@
+{{SkillPD3New||Hacker|Flashpoint|4|2|2|Enemies affected by your Flashbang Grenades take 10% more damage for every skill equipped in this branch. If multiple heisters apply this skill to a single enemy, only the highest value will count.|Enemies affected by your Flashbang Grenades will lose half of their armor layers. This effect can only happen once per enemy.|image=Sunburn Icon.png}}
+
+== Mechanics ==
+The Basic version makes enemies take 10% more damage for every skill equipped in the Flashpoint tree. If multiple heisters use and affect an enemy with this skill, the highest value is taken and applied.
+
+The Aced version makes enemies affected by your Flashbang Grenades lose half of their armor layers. This is permanent but can only be applied to an enemy one time. 
+
+== Strategy ==
+The Basic version of this skill is excellent for making sure targets go down hard and fast. With the typically semi-automatic and smaller magazine capacity of Handguns, this skill can make an enemy go down much faster with heavy investment into the Flashpoint branch. The Aced version goes a step further by removing half of the armor layers (whether current or based on the enemies' total is unknown) permanently, benefitting the whole crew, but only one time per enemy.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

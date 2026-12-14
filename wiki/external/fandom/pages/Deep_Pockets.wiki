@@ -1,0 +1,12 @@
+{{SkillPD3
+|name = Deep Pockets
+|tree = Transporter
+|tier = 4
+|exp  = 5000
+|basic= If you have a deployable bag in your loadout, you start the heist with {{color|positive|1}} extra deployable of that type, but all your deployable bags have {{color|negative|2}} less charges (minimum {{color|positive|1}}).}}
+==Mechanics==
+Each of the bag deployables (Ammo Bag, Medic Bag, and Ammo Bag) will provide {{color|positive|1}} extra deployable, however each of the {{color|positive|2}} deployables will have {{color|negative|2}} less total charges.
+==Strategy==
+This skill allows for the ability to carry the most amount of charges for [[Ammo Bag (Payday 3)|Ammo Bags]], [[Medic Bag|Medic Bags]], and [[Armor Bag (Payday 3)|Armor Bags]]. If using each of the corredsponding skill lines for the deployables and [[Stockpile]], then a total of {{color|positive|6}} per deployable can be carried. Allowing for the ability {{color|positive|12}} total charges.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

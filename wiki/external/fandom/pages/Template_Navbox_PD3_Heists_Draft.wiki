@@ -1,0 +1,33 @@
+<onlyinclude>
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC;"
+|-
+!style="text-align:center;background-color: #0a561a; padding:2px;"|<div class="navbox-header-pd3">
+    <div style="float: left">{{Navbar|Navbox PD3 Heists}}</div>
+    {{color|white|''PAYDAY 3'' Heists}}{{#if:{{IsDesktop}}||<br/>[[:Template:Navbox PAYDAY 3|{{color|white|Gameplay}}]]{{•}} [[:Category:PAYDAY 3 heists|{{color|white|Heists}}]]{{•}} [[:Template:Payday 3 skills|{{color|white|Skills}}]]{{•}} [[Weapons (Payday 3)|{{color|white|Weapons & Equipment}}]]{{•}} [[Downloadable content (Payday 3)|DLC]]}}</div>
+|}
+<div class="mobile-hidden">
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC"|}
+|-
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle" colspan="5"|[[:Template:Navbox PAYDAY 3|Gameplay]]{{•}} [[:Category:PAYDAY 3 heists|Heists]]{{•}} [[:Category:Skills_(Payday_3)|Skills]]{{•}} [[Weapons (Payday 3)|Weapons & Equipment]]{{•}} [[Downloadable content (Payday 3)|DLC]]
+|}</div>
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; margin:-1px 0px; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)"
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Retail'''
+| colspan=2 align="left" | [[No Rest For The Wicked|{{Color|White|No Rest For The Wicked}}]]{{•}}[[Road Rage|{{Color|White|Road Rage}}]]{{•}}[[Dirty Ice|{{Color|White|Dirty Ice}}]]{{•}}[[Rock The Cradle|{{Color|White|Rock The Cradle}}]]{{•}}[[Under The Surphaze|{{Color|White|Under The Surphaze}}]]{{•}}[[Gold and Sharke|{{Color|White|Gold & Sharke}}]]{{•}}[[99 Boxes|{{Color|White|99 Boxes}}]]{{•}}[[Touch The Sky|{{Color|White|Touch The Sky}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''{{Color|White|Syntax Error}}'''
+| colspan=2 align="left" | 
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''{{Color|White|Boys In Blue}}'''
+| colspan=2 align="left"| 
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''{{Color|White|The Land Of The Free}}'''
+| colspan=2 align="left"| 
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''{{Color|White|Fear And Greed}}'''
+| colspan=2 align="left"|  
+|}</onlyinclude>
+<noinclude>
+<big>{{color|event|WIP draft for heist template. This may work better for Payday 3 than sorting by contractor. Retail heists sorted by story order.}}</big>
+[[Category:Navigational templates]]
+</noinclude>

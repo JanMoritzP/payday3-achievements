@@ -1,0 +1,685 @@
+{{Game-Tabs|pdth=Challenges|pd2=Side Jobs|pd3=Challenges (Payday 3)}}
+'''Challenges''' are personal tasks that, upon completion, reward the player with either in-game currency, cosmetics or optional changes in gameplay in ''[[PAYDAY 3]]''.
+
+== Daily ==
+''Every 24-hours, a set of {{color|skillpd3|3}} challenges will be assigned to the player. A single challenge can be selected to be replaced with a different daily challenge.''
+<tabber>
+Heist Completions=
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|2}} different heists on Very Hard or higher difficulty.
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|2}} heists after surviving {{color|skillpd3|3}} assaults.
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|2}} different heists after the assault has started..
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|2}} different heists after the assault has started.
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|3}} different heists before the alarm is raised.
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|3}} heists after getting 30 headshot kills.
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|3}} before the alarm is raised without having a silencer equipped.
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|4}} heists without going into custody.
+}}
+{{Pd3challengesdaily
+|desc = Complete {{color|skillpd3|5}} different heists.
+}}
+{{Pd3challengesdaily
+|desc = Use {{color|skillpd3|4}} heist lures.
+}}
+|-|Heist-Specific Completions=
+{{Pd3challengesdaily
+|desc = Complete [[99 Boxes]] before the alarm is raised without killing a single security guard.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Cook Off (Payday 3)|Cook Off]] after securing {{color|skillpd3|10}} bags.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Dirty Ice]] after cleaning at least {{color|skillpd3|6}} jewelry bags.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Gold & Sharke]] having secured all loot on Hard or higher difficulty.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[No Rest For The Wicked]] without a single dye pack exploding.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Road Rage]] on Hard or higher difficulty without getting downed once.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Rock The Cradle]] after securing the crypto wallet.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Touch The Sky]] having secured all loot on Hard or higher difficulty.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Turbid Station]] without a security guard dying.
+}}
+{{Pd3challengesdaily
+|desc = Complete [[Under The Surphaze]] on Very Hard or higher.
+}}
+|-|In-Game=
+{{Pd3challengesdaily
+|desc = Cut open {{color|skillpd3|10}} window or glass panels.
+}}
+{{Pd3challengesdaily
+|desc = Destroy {{color|skillpd3|10}} locks.
+}}
+{{Pd3challengesdaily
+|desc = Lockpick {{color|skillpd3|10}} locks.
+}}
+{{Pd3challengesdaily
+|desc = Hack {{color|skillpd3|10}} different cameras.
+}}
+{{Pd3challengesdaily
+|desc = Pick up a total of {{color|skillpd3|40}} ammo boxes dropped by [[Enemies (Payday 3)|law enforcers]].
+}}
+{{Pd3challengesdaily
+|desc = Pick up a total of {{color|skillpd3|60}} ammo boxes dropped by [[Enemies (Payday 3)|law enforcers]].
+}}
+{{Pd3challengesdaily
+|desc = Secure {{color|skillpd3|10}} [[Loot (Payday 3)|artwork bags]].
+}}
+{{Pd3challengesdaily
+|desc = Secure {{color|skillpd3|10}} after the assault has started.
+}}
+{{Pd3challengesdaily
+|desc = Secure {{color|skillpd3|10}} before the alarm is raised.
+}}
+{{Pd3challengesdaily
+|desc = Secure {{color|skillpd3|10}} [[Loot (Payday 3)|bags]].
+}}
+{{Pd3challengesdaily
+|desc = Secure {{color|skillpd3|10}} [[Loot (Payday 3)|cocaine bags]].
+}}
+{{Pd3challengesdaily
+|desc = Secure {{color|skillpd3|10}} [[Loot (Payday 3)|money bags]].
+}}
+{{Pd3challengesdaily
+|desc = Secure a total of {{color|skillpd3|30}} [[Loot (Payday 3)|money bags]] personally on completed heists.
+}}
+|-|Loadout Items=
+{{Pd3challengesdaily
+|desc = Place {{color|skillpd3|10}} [[Armor Bag (Payday 3)|Armor Bags]].
+}}
+{{Pd3challengesdaily
+|desc = Place {{color|skillpd3|10}} [[Medic Bag|Medics Bags]].
+}}
+{{Pd3challengesdaily
+|desc = Place {{color|skillpd3|4}} [[Ammo Bag (Payday 3)|Ammo Bags]].
+}}
+{{Pd3challengesdaily
+|desc = Place {{color|skillpd3|4}} [[Armor Bag (Payday 3)|Armor Bags]].
+}}
+{{Pd3challengesdaily
+|desc = Place {{color|skillpd3|4}} [[Medic Bag|Medics Bags]].
+}}
+{{Pd3challengesdaily
+|desc = Place [[ECM Jammer (Payday 3)|ECM Jammer]] {{color|skillpd3|4}} times.
+}}
+{{Pd3challengesdaily
+|desc = Place [[Micro Cam|Micro Cams]] {{color|skillpd3|4}} times.
+}}
+{{Pd3challengesdaily
+|desc = Place [[Motion Sensor|Motion Sensors]] {{color|skillpd3|4}} times.
+}}
+{{Pd3challengesdaily
+|desc = Place [[Infrasonic Mine|Infrasonic Mines]] {{color|skillpd3|10}} times.
+}}
+|-|NPCs=
+{{Pd3challengesdaily
+|desc = Affect {{color|skillpd3|4}} different [[Enemies (Payday 3)|enemies]] with a [[Smoke Grenade]].
+}}
+{{Pd3challengesdaily
+|desc = Get {{color|skillpd3|10}} double kills with a non-OVK marksman rifle.
+}}
+{{Pd3challengesdaily
+|desc = Get {{color|skillpd3|4}} kills with a single grenade.
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|10}} rappelling [[Enemies (Payday 3)|law enforcers]].
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|10}} [[Sniper (Payday 3)|Snipers]] with a marksman rifle.
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|15}} [[Enemies (Payday 3)|enemies]] with a [[Throwing Knife (Payday 3)|Throwing Knife]].
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|20}} [[Enemies (Payday 3)|enemies]] with grenades.
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|25}} [[Enemies (Payday 3)|enemies]] with an OVERKILL Weapon.
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|40}} [[Enemies (Payday 3)|enemies]] using [[Sentry Turret|Sentry Turrets]].
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|40}} [[Enemies (Payday 3)|enemies]] with a silenced weapon.
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|5}} [[Enemies (Payday 3)|enemies]] using the last bullet in the gun.
+}}
+{{Pd3challengesdaily
+|desc = Kill {{color|skillpd3|8}} [[Enemies (Payday 3)|enemies]] with a single magazine.
+}}
+{{Pd3challengesdaily
+|desc = Kill a special enemy while holding a [[Civilians (Payday 3)#Huamn Shield|human shield]].
+}}
+{{Pd3challengesdaily
+|desc = Manually mark {{color|skillpd3|10}} different [[Enemies (Payday 3)|enemies]].
+}}
+{{Pd3challengesdaily
+|desc = Mark {{color|skillpd3|10}} different [[Enemies (Payday 3)|enemies]].
+}}
+{{Pd3challengesdaily
+|desc = Mark {{color|skillpd3|10}} different [[Enemies (Payday 3)|enemies]] through a camera.
+}}
+{{Pd3challengesdaily
+|desc = Mark {{color|skillpd3|10}} different [[Enemies (Payday 3)|enemies]] through a [[Micro Cam]].
+}}
+{{Pd3challengesdaily
+|desc = Mark {{color|skillpd3|10}} different special enemies.
+}}
+{{Pd3challengesdaily
+|desc = Stun {{color|skillpd3|20}} [[Enemies (Payday 3)|enemies]].
+}}
+{{Pd3challengesdaily
+|desc = Trade {{color|skillpd3|8}} [[Civilians (Payday 3)#Hostages|hostages for resources]].
+}}
+{{Pd3challengesdaily
+|desc = Zip-tie {{color|skillpd3|20}} [[Civilians (Payday 3)|civilians]].
+}}
+</tabber>
+== Heists ==
+''These challenges are based on completing a certain heist to the heist-specific favor, which then can be activated during a heist, costing [[C-Stacks]] ''
+=== Favors ===
+<tabber>
+Family Ties=
+{{Pd3challenges
+|desc  = Complete [[No Rest For The Wicked]] on Normal or higher in Stealth.
+|image = NRFTW Code Breaker 
+|name  = Code Breaker
+}}
+{{Pd3challenges
+|desc  = Complete [[No Rest For The Wicked]] on Hard or higher in Loud.
+|image = NRFTW Garbage Day 
+|name  = Garbage Day
+}}
+{{Pd3challenges
+|desc  = Complete [[No Rest For The Wicked]] on Very Hard or higher in Loud.
+|image = NRFTW Keycard Location 
+|name  = Keycard Location
+}}
+{{Pd3challenges
+|desc  = Complete [[No Rest For The Wicked]] on Overkill or higher in Stealth.
+|image = NRFTW Equipment Dead Drop 
+|name  = Equipment Dead Drop
+}}
+{{Pd3challenges
+|desc  = Complete [[Dirty Ice]] on Normal or higher in Stealth.
+|image = DI Distracted Manager
+|name  = Distracted Manager
+}}
+{{Pd3challenges
+|desc  = Complete [[Dirty Ice]] on Hard or higher in Loud.
+|image = DI Escape Van
+|name  = Escape Van
+}}
+{{Pd3challenges
+|desc  = Complete [[Dirty Ice]] on Very Hard or higher in Loud.
+|image = DI Rooftop Chopper
+|name  = Rooftop Chopper
+}}
+{{Pd3challenges
+|desc  = Complete [[Dirty Ice]] on Overkill or higher in Stealth.
+|image = DI Employee Entrance 
+|name  = Employee Entrance
+}}
+{{Pd3challenges
+|desc  = Complete [[Delivery Charge]] on Normal or higher in Stealth.
+|image = DC Boat Arrival
+|name  = Boat Arrival
+}}
+{{Pd3challenges
+|desc  = Complete [[Delivery Charge]] on Hard or higher in Loud.
+|image = DC Max Capacity
+|name  = Max Capacity
+}}
+{{Pd3challenges
+|desc  = Complete [[Delivery Charge]] on Very Hard or higher in Loud.
+|image = DC Chilled Tech
+|name  = Chilled Tech
+}}
+{{Pd3challenges
+|desc  = Complete [[Delivery Charge]] on Overkill or higher in Stealth.
+|image = DC Road Rage Redux 
+|name  = Road Rage Redux
+}}
+{{Pd3challenges
+|desc  = Complete [[Cook Off (Payday 3)|Cook Off]] on Normal or higher in Loud.
+|image = CO Faster Supply Drop
+|name  = Faster Supply Drop
+}}
+{{Pd3challenges
+|desc  = Complete [[Cook Off (Payday 3)|Cook Off]] on Hard or higher in Loud.
+|image = CO More Hostages
+|name  = More Hostages
+}}
+{{Pd3challenges
+|desc  = Complete [[Cook Off (Payday 3)|Cook Off]] on Very Hard or higher in Loud.
+|image = CO Permanent Escape Van
+|name  = Permanent Escape Van
+}}
+{{Pd3challenges
+|desc  = Complete [[Cook Off (Payday 3)|Cook Off]] on Overkill or higher in Loud.
+|image = CO Longer Purity Window 
+|name  = Longer Purity Window
+}}
+{{Pd3challenges
+|desc  = Complete [[Diamond District]] on Normal or higher in Stealth.
+|image = DD Faster Jewelry Scanner
+|name  = Faster Jewelry Scanner
+}}
+{{Pd3challenges
+|desc  = Complete [[Diamond District]] on Hard or higher in Loud.
+|image = DD Inside Man
+|name  = Inside Man
+}}
+{{Pd3challenges
+|desc  = Complete [[Diamond District]] on Very Hard or higher in Stealth.
+|image = DD Police Van
+|name  = Police Van
+}}
+{{Pd3challenges
+|desc  = Complete [[Party Powder]] on Normal or higher in Loud.
+|image = PP Train Roof Helo Escape
+|name  = Train Roof Helo Escape
+}}
+{{Pd3challenges
+|desc  = Complete [[Party Powder]] on Hard or higher in Stealth.
+|image = PP Rooftop Helo Escape
+|name  = Rooftop Helo Escape
+}}
+{{Pd3challenges
+|desc  = Complete [[Party Powder]] on Very Hard or higher in Stealth.
+|image = PP Sewer Access
+|name  = Sewer Access
+}}
+{{Pd3challenges
+|desc  = Complete [[Party Powder]] on Overkill or higher in Loud.
+|image = PP Marked Crates
+|name  = Marked Crates
+}}
+{{Pd3challenges
+|desc  = Complete [[Shopping Spree]] on Normal or higher in Loud.
+|image = SS Grand Opening
+|name  = Grand Opening
+}}
+{{Pd3challenges
+|desc  = Complete [[Shopping Spree]] on Hard or higher in Stealth.
+|image = SS Fire Sale
+|name  = Fire Sale
+}}
+{{Pd3challenges
+|desc  = Complete [[Shopping Spree]] on Very Hard or higher in Stealth.
+|image = SS Stealing Pietro
+|name  = Stealing Pietro
+}}
+{{Pd3challenges
+|desc  = Complete [[Shopping Spree]] on Overkill or higher in Loud.
+|image = SS Limited Edition
+|name  = Limited Edition
+}}
+|-|Reckoning=
+{{Pd3challenges
+|desc  = Complete [[Rock The Cradle]] on Normal or higher in Loud.
+|image = RTC Additional Secure Point
+|name  = Additional Secure Point
+}}
+{{Pd3challenges
+|desc  = Complete [[Rock The Cradle]] on Hard or higher in Stealth.
+|image = RTC Vault Code Access
+|name  = Vault Code Access
+}}
+{{Pd3challenges
+|desc  = Complete [[Rock The Cradle]] on Very Hard or higher in Loud.
+|image = RTC Crypto Wallet
+|name  = Crypto Wallet
+}}
+{{Pd3challenges
+|desc  = Complete [[Rock The Cradle]] on Overkill or higher in Stealth.
+|image = RTC Additional Keycard
+|name  = Additional Keycard
+}}
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Normal or higher in Loud.
+|image = BIB Sewer Entrance
+|name  = Sewer Entrance
+}}
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Hard or higher in Stealth.
+|image = BIB Fake 911 Calls
+|name  = Fake 911 Calls
+}}
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Very Hard or higher in Loud.
+|image = BIB Mechanic Bribe
+|name  = Mechanic Bribe
+}}
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Overkill or higher in Stealth.
+|image = BIB Inside Man
+|name  = Mechanic Bribe
+}}
+{{Pd3challenges
+|desc  = Complete [[Houston Breakout]] on Normal or higher in Loud.
+|image = HB Elevator Access
+|name  = Elevator Access
+}}
+{{Pd3challenges
+|desc  = Complete [[Houston Breakout]] on Hard or higher in Stealth.
+|image = HB Closer Oxygen Canisters
+|name  = Closer Oxygen Canisters
+}}
+{{Pd3challenges
+|desc  = Complete [[Houston Breakout]] on Very Hard or higher in Loud.
+|image = HB Start in the Garage
+|name  = Start in the Garage
+}}
+{{Pd3challenges
+|desc  = Complete [[Houston Breakout]] on Overkill or higher in Stealth.
+|image = HB Press Badge
+|name  = Press Badge
+}}
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Normal or higher in Loud.
+|image = RR Additional Secure Point
+|name  = Additional Secure Point
+}}
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Hard or higher in Loud.
+|image = RR Unlocked Lockboxes
+|name  = Unlocked Lockboxes
+}}
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Very Hard or higher in Loud.
+|image = RR Additional Explosives
+|name  = Additional Explosives
+}}
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Overkill or higher in Loud.
+|image = RR Stronger Signal 
+|name  = Stronger Signal
+}}
+{{Pd3challenges
+|desc  = Complete [[First World Bank (Payday 3)|First World Bank]] on Normal or higher in Loud.
+|image = FWB Magnetic Lock Disabled
+|name  = Magnetic Lock Disabled
+}}
+{{Pd3challenges
+|desc  = Complete [[First World Bank (Payday 3)|First World Bank]] on Hard or higher in Stealth.
+|image = FWB Extra Thermite Bags
+|name  = Extra Thermite Bags
+}}
+{{Pd3challenges
+|desc  = Complete [[First World Bank (Payday 3)|First World Bank]] on Very Hard or higher in Loud.
+|image = FWB Metal Detectors Disabled
+|name  = Metal Detectors Disabled
+}}
+{{Pd3challenges
+|desc  = Complete [[First World Bank (Payday 3)|First World Bank]] on Very Hard or higher in Stealth.
+|image = FWB Elevator Equipment Drop
+|name  = Elevator Equipment Drop
+}}
+{{Pd3challenges
+|desc  = Complete [[First World Bank (Payday 3)|First World Bank]] on Overkill or higher in Stealth.
+|image = FWB Visitor Pass at Inside Man
+|name  = Visitor Pass at Inside Man
+}}
+{{Pd3challenges
+|desc  = Complete [[Touch The Sky]] on Normal or higher in Loud.
+|image = TTS Window Cleaning Platform
+|name  = Window Cleaning Platform
+}}
+{{Pd3challenges
+|desc  = Complete [[Touch The Sky]] on Hard or higher in Stealth.
+|image = TTS Stash of Explosives
+|name  = Stash of Explosives
+}}
+{{Pd3challenges
+|desc  = Complete [[Touch The Sky]] on Very Hard or higher in Stealth.
+|image = TTS VIP Keycard
+|name  = VIP Keycard
+}}
+{{Pd3challenges
+|desc  = Complete [[Touch The Sky]] on Overkill or higher in Loud.
+|image = TTS Window Cleaning Platform
+|name  = Window Cleaning Platform
+}}
+{{Pd3challenges
+|desc  = Complete [[Under The Surphaze]] on Normal or higher in Loud.
+|image = UTS Dumpster Secure Point
+|name  = Dumpster Secure Point
+}}
+{{Pd3challenges
+|desc  = Complete [[Under The Surphaze]] on Hard or higher in Stealth.
+|image = UTS Additional QR Key
+|name  = Additional QR Key
+}}
+{{Pd3challenges
+|desc  = Complete [[Under The Surphaze]] on Very Hard or higher in Loud.
+|image = UTS Open Main Entrance
+|name  = Open Main Entrance
+}}
+{{Pd3challenges
+|desc  = Complete [[Under The Surphaze]] on Overkill or higher in Stealth.
+|image = UTS Faster Chopper
+|name  = Faster Chopper
+}}
+|-|SINS of the Future=
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Normal or higher in Stealth.
+|image = 9B No Night Shift
+|name  = No Night Shift
+}}
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Hard or higher in Loud.
+|image = 9B Prototype Bags
+|name  = Prototype Bags
+}}
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Very Hard or higher in Stealth.
+|image = 9B Additional Explosives
+|name  = Additional Explosives
+}}
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Overkill or higher in Loud.
+|image = 9B Container C4
+|name  = Container C4
+}}
+{{Pd3challenges
+|desc  = Complete [[Gold & Sharke]] on Normal or higher in Stealth.
+|image = G&S Teller Door
+|name  = Teller Door
+}}
+{{Pd3challenges
+|desc  = Complete [[Gold & Sharke]] on Hard or higher in Loud.
+|image = G&S Café Celebration
+|name  = Café Celebration
+}}
+{{Pd3challenges
+|desc  = Complete [[Gold & Sharke]] on Very Hard or higher in Loud.
+|image = G&S Thermal Lance Parts
+|name  = Thermal Lance Parts
+}}
+{{Pd3challenges
+|desc  = Complete [[Gold & Sharke]] on Overkill or higher in Stealth.
+|image = G&S Elevator Access
+|name  = Elevator Access
+}}
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Normal or higher in Stealth.
+|image = TS Fewer Drones
+|name  = Fewer Drones
+}}
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Hard or higher in Loud.
+|image = TS Time Flies
+|name  = Time Flies
+}}
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Very Hard or higher in Stealth.
+|image = TS Open Door Policy
+|name  = Open Door Policy
+}}
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Overkill or higher in Loud.
+|image = TS More Lures
+|name  = More Lures
+}}
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Normal or higher in Loud.
+|image = SE Scrambled Drones
+|name  = Scrambled Drones
+}}
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Hard or higher in Stealth.
+|image = SE QR Code Access
+|name  = QR Code Access
+}}
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Very Hard or higher in Stealth.
+|image = SE Security Laser Glitch
+|name  = Security Laser Glitch
+}}
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Overkill or higher in Loud.
+|image = SE Faster Escape Helicopter
+|name  = Faster Escape Helicopter
+}}
+{{Pd3challenges
+|desc  = Complete [[Fear & Greed]] on Normal or higher in Loud.
+|image = F&G Start Inside the Exchange
+|name  = Start Inside the Exchange
+}}
+{{Pd3challenges
+|desc  = Complete [[Fear & Greed]] on Hard or higher in Stealth.
+|image = F&G Relocated Stockbrokers
+|name  = Relocated Stockbrokers
+}}
+{{Pd3challenges
+|desc  = Complete [[Fear & Greed]] on Very Hard or higher in Loud.
+|image = F&G Shutters Control (LOUD)
+|name  = Shutters Control (LOUD)
+}}
+{{Pd3challenges
+|desc  = Complete [[Fear & Greed]] on Overkill or higher in Stealth.
+|image = F&G Sleeping Gas
+|name  = Sleeping Gas
+}}
+</tabber>
+=== Hardcore Challenges ===
+''These challenges are tied to a specific difficult challenge in a specific heist.''
+{{Pd3challenges
+|desc  = Complete [[Cook Off (Payday 3)|Cook Off]] after cooking and securing {{color|skillpd3|19}} pure batches on Overkill or higher.
+|image = It Is Not Meth Icon
+|name  = It Is Not Meth
+}}
+{{Pd3challenges
+|desc  = Complete [[Gold & Sharke]] on Overkill in under {{color|skillpd3|11}} minutes, secure all loot, and finish without anyone masking up.
+|image = Loan Sharke Icon
+|name  = Loan Sharke
+}}
+{{Pd3challenges
+|desc  = Complete [[Houston Breakout]] on Overkill while holding the judge as a human shield.
+|image = Scales of Justice Icon
+|name  = Scales of Justice
+}}
+
+== Risks ==
+''These challenges are tied to standard progression. Once a challenge is complete, the associated risk can activated for a heist.''
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|20}}.
+|image = Risks Icon
+|name  = Shrinkflation 1}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|31}}.
+|image = Risks Icon
+|name  = Ultra Fast Fashion 1}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|42}}.
+|image = Risks Icon
+|name  = Bad Habits 1}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|53}}.
+|image = Risks Icon
+|name  = Zero Tolerance 1}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|63}}.
+|image = Risks Icon
+|name  = Scrawny 1}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|74}}.
+|image = Risks Icon
+|name  = Shrinkflation 2}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|85}}.
+|image = Risks Icon
+|name  = Ultra Fast Fashion 2}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|96}}.
+|image = Risks Icon
+|name  = Bad Habits 2}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|107}}.
+|image = Risks Icon
+|name  = Zero Tolerance 2}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|118}}.
+|image = Risks Icon
+|name  = Scrawny 2}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|128}}.
+|image = Risks Icon
+|name  = Shrinkflation 3}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|139}}.
+|image = Risks Icon
+|name  = Bad Habits 3}}
+{{Pd3challenges
+|desc  = Reach [[Infamy Levels|Infamy Level]] {{color|skillpd3|150}}.
+|image = Risks Icon
+|name  = Zero Tolerance 3}}
+{{Pd3challenges
+|desc  = Hack {{color|skillpd3|100}} cameras.
+|image = Risks Icon
+|name  = Enhanced Electronics}}
+{{Pd3challenges
+|desc  = Secure {{color|skillpd3|250}} bags.
+|image = Risks Icon
+|name  = Picky Ziplines}}
+{{Pd3challenges
+|desc  = Kill {{color|skillpd3|500}} [[Enemies (Payday 3)|enemies]] using OVERKILL weapons.
+|image = Risks Icon
+|name  = Police Drills}}
+{{Pd3challenges
+|desc  = Kill {{color|skillpd3|250}} special enemies.
+|image = Risks Icon
+|name  = Realistic Experience}}
+{{Pd3challenges
+|desc  = Mark {{color|skillpd3|50}} guards.
+|image = Risks Icon
+|name  = Sensory Overload}}
+==Trivia==
+*Challenges were originally the only way of progressing and earning gameplay items, which was subject to great controversy among the community.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

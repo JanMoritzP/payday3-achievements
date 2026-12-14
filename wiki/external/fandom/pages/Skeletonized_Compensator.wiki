@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = Skeletonized Compensator
+|image        = Skeletonized Compensator.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Horizontal Recoil
+|stat_1_value = 15
+|stat_2       = Vertical Recoil
+|stat_2_value = -5
+|comp         =
+<small>'''Marksman Rifles:'''</small><br>[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Signature 403|{{color|white|Signature 403}}]]{{•}}[[SP Model 11|{{color|white|SP Model 11}}]]{{•}}[[Stryk 7|{{color|white|Stryk 7}}]]{{•}}[[Tribune 32|{{color|white|Tribune 32}}]]{{•}}[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]<br><small>'''Revolvers:'''</small><br>[[J&M Castigo 44|{{color|white|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|white|Sforza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[SG Compact-7|{{color|white|SG Compact-7}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[Russell JB-9|{{color|dlc|Russell JB-9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Skeletonized Compensator is based on the JMac RRD-2C SLIM 1/2x36 9MM Compensator.
+|int_name     = BarrelExt_SkeletonizedComp
+|}}

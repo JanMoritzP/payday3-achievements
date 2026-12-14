@@ -1,0 +1,15 @@
+{{Infobox weapon mod pd3
+|name         = Snapshot Clear-Tag
+|image        = B500 Snapshot Clear-Tag.png
+|source       = Boys In Blue Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|special      = 1.15
+|comp         = <small>'''Revolvers:'''</small><br>[[Bullkick 500|{{color|dlc|Bullkick 500}}]]
+|trivia       = *The Snapshot Clear-Tag is based on the C-MORE RTS2 Red Dot Sight.
+|int_name     = Sight_Snapshot
+|}}

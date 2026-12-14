@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Pill Pusher|1|1|1|For every skill equipped in this branch, revive crewmates {{color|skillpd3|5%}} faster.|Immediately after you revive a crewmate, both of you are immune to damage for a finite period: {{color|skillpd3|0.5}} seconds for every skill equipped in this branch.|image=Doctor's Orders Icon.png}}
+
+== Mechanics ==
+The Basic version allows the heister to revive teammates faster at a bonus of 5% per skill invested in the Pill Pusher branch.
+
+The Aced version grants full damage immunity at 0.5 seconds per skill invested in this branch to be the reviver and the revived.
+
+== Strategy ==
+The Basic version of this skill is mostly aesthetics. It already doesn't take very long to revive another player, but where this perk shines a bit more is in the Aced Version. Depending on whether Aced skills count as their own, a heister revived and the other reviving gain at least a solid 3 seconds of total invulnerability. This is increasingly useful depending on the level of chaos present in a situation.{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

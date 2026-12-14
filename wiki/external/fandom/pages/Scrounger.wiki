@@ -1,0 +1,22 @@
+{{SkillPD3
+|name= Scrounger
+|tree= Ammo Specialist
+|tier= 2
+|exp= 500
+|basic= As long as you have {{color|edge|EDGE}}, ammo drops have a {{color|value|10}}% chance of replenishing one of your throwables.}}
+== Strategy ==
+As stated in the skill's description, each ammo box collected by the player has a {{color|value|10}}% chance of replenishing a single throwable. Unlike the [[Fully_Loaded|similar skill from PAYDAY 2]], the chance never changes with the amount of boxes picked up and will always remain consistent.
+
+This skill is essential for any players using skills from the [[Demolitionist]] or [[Tactician]] skill trees, as it is one of only [[Top Up|two]] ways to regain throwables. Without it, explosive skills will have limited use.
+
+As the skill requires the player to have {{color|edge|EDGE}} active, it's best to invest at least a single point into any skill that provides edge easily. The following skills require a single point and can trigger {{color|edge|EDGE}}:
+*[[Ammo Specialist|Ammo Specialist (Aced)]] will give the player {{color|edge|EDGE}} if their weapon's magazine is full when collecting ammo. This depends on the player having enough ammo in either weapon to have a full magazine, and will consume an extra ammo box to start {{color|edge|EDGE}}.
+*[[Mower|Mower (Basic)]] will give the player {{color|edge|EDGE}} after firing {{color|value|35}} bullets. As the player will need to have a weapon missing ammo to pick up ammo boxes, this can be a useful way to trigger {{color|edge|EDGE}} and empty a weapon at the same time.
+*[[Sharpshooter|Sharpshooter (Basic)]] will give the player {{color|edge|EDGE}} after standing still while ADS for {{color|value|1.5}} seconds. This is a good alternative for players not using Gunslinger to trigger {{color|edge|EDGE}}.
+*[[Gunslinger|Gunslinger (Basic)]] will give the player {{color|edge|EDGE}} after switching weapons. This is the '''easiest''' and '''most reliable''' way to trigger {{color|edge|EDGE}} on demand.
+*[[Tactician|Tactician (Basic)]] will give the player {{color|edge|EDGE}} after stunning or staggering an enemy. This can easily be achieved by punching an enemy.
+
+The skill also requires players to pick up ammo boxes to replenish a throwable, and as such the player must have at least one weapon that does not have full ammo. This can be a problem for builds with single-shot weapons, or weapons with small clip sizes. It's recommended to bring a weapon that can quickly empty a magazine to let the player quickly pick up ammo boxes while {{color|edge|EDGE}} is active.
+
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

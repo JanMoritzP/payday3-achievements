@@ -1,0 +1,11 @@
+{{SkillPD3New||Professional|Head Games|1|1|1|For every skill equipped in this branch, your headshot multiplier with Sniper and Marksman Rifles increases by {{color|skillpd3|0.1}}.|For each headshot you land with a Sniper or Marksman Rifle, your next shot will deal 10% more damage. Missing a shot reduces the total bonus by 10%.|image=Head Games Icon.png}}
+
+== Mechanics ==
+The Basic version raises the headshot multiplier of a Sniper or Marksman Rifle being used by 0.1. 
+
+The Aced version confers a stacking bonus of 10% more damage per successful headshot. *Note: the bonus is reduced by 10% on a completely missed shot, '''but does not increase or decrease on body shot.''' 
+
+== Strategy ==
+The Basic version of this skill is more useful the less damage that a given Marksman Rifle or Sniper Rifle does. However, since the damage rebalances, there is currently no non-Overkill Sniper/Marksman Rifle that can perform one-shots to the body without the use of the Aced version of this skill. That being said, the Aced version of this skill can be used to stack a suitable enough damage bonus to one-shot to the body, then as long as the heister doesn't completely miss their shot, the bonus should maintain the level or stack it is at.{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

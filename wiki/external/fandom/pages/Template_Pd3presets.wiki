@@ -1,0 +1,63 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; table-layout: fixed; float:left; border-collapse:separate; border-spacing:1px; margin:0px; font-size:85%; line-height:1.5em;"
+|-
+! colspan=4 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:center; font-size:110%;" | '''{{{name}}}'''
+|-
+! style="width:34%; font-weight:normal; background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left; padding-left: 4px;" | '''Stat'''
+! style="width:22%; font-weight:normal; background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:center;" | '''Base'''
+! style="width:22%; font-weight:normal; background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:center;" | '''Iconic'''
+! style="width:22%; font-weight:normal; background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:center;" | '''Difference'''
+|-
+| style="background-color:hsla(0,0%,50%,.1); padding-left: 4px;" | '''{{Tooltip|Ammo|Magazine / Reserve}}'''
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{ammo_base|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{ammo_preset|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{ammo_diff|0}}}
+|-
+| style="background-color:hsla(0,0%,50%,.1); padding-left: 4px;" | '''Recoil'''
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{recoil_base|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{recoil_preset|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{recoil_diff|0}}}
+|-
+| style="background-color:hsla(0,0%,50%,.1); padding-left: 4px;" | '''Stability'''
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{stability_base|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{stability_preset|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{stability_diff|0}}}
+|-
+| style="background-color:hsla(0,0%,50%,.1); padding-left: 4px;" | '''Accuracy'''
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{accuracy_base|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{accuracy_preset|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{accuracy_diff|0}}}
+|-
+| style="background-color:hsla(0,0%,50%,.1); padding-left: 4px;" | '''Handling'''
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{handling_base|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{handling_preset|0}}}
+| style="background-color:hsla(141, 60%, 14%, 0.25); text-align:center;" | {{{handling_diff|0}}}
+|-
+| colspan=4 style="padding: 0px;" |
+{| class="mw-collapsible mw-collapsed" width="100%" cellpadding=2 style="background: transparent; font-size:100%; line-height: 1.5em;"
+|-
+! colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left; padding-left: 4px;" | Extra Stat Changes
+|-
+| colspan=2 style="padding: 0px;" |
+<table width="100%" cellpadding="2" style="background: transparent; font-size:100%; line-height: 1.5em; border-collapse: collapse; margin: 0px;">
+<tr>
+  <th style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; width:50%; border-right: 1px solid #3c3c3c;">{{color|positive|'''Positive'''}}</th>
+  <th style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; width:50%;">{{color|negative|'''Negative'''}}</th>
+</tr>
+<tr>
+  <td style="vertical-align:top; background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px; padding-right: 4px; border-right: 1px solid #3c3c3c;">{{{positive_stats|}}}</td>
+  <td style="vertical-align:top; background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px; padding-right: 4px;">{{{negative_stats|}}}</td>
+</tr>
+</table>
+{{#if: {{{notes|}}} | 
+<tr>
+  <th colspan="2" style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; padding-left: 4px; border-top: 1px solid #3c3c3c;">Notes</th>
+</tr>
+<tr>
+  <td colspan="2" style="vertical-align:top; background-color:hsla(0,0%,50%,.1); padding: 4px; text-align: left;">
+<div>
+{{{notes}}}
+</div></td>
+</tr>
+}}
+|}
+|}

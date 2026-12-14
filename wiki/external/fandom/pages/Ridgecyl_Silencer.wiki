@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = Ridgecyl Silencer
+|image        = Ridgecyl Silencer.png
+|source       = Houston Breakout Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Damage Distance
+|stat_2_value = -5
+|comp         = <small>'''SMGs:'''</small><br>[[M7 Pursuivant|{{color|DLC|M7 Pursuivant}}]]
+|trivia       = *The Ridgecyl Silencer is based on the HuxWrx Ventum 12K Suppressor.
+|int_name     = BarrelExt_Ridgecyl
+|}}

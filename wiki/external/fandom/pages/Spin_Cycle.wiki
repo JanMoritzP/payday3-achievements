@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Spin Cycle
+|tree = Engineer 
+|tier = 5
+|exp  = 5000
+|basic= Your sentry turret can now rotate 360 degrees to acquire its targets.}}
+==Mechanics==
+[[Sentry Turret|Sentry Turrets]] can now rotate a 360 degrees.
+
+==Strategy==
+An absolute must have of a skill for builds using Sentry Turret, this skill eliminates the chance of SWAT or Tactical Drones from approaching the Sentry Turret from behind and disabling it without any resistance. Pairing this skill with [[Targeted Fire]] can be especially useful. 
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

@@ -1,0 +1,84 @@
+[[File:Overkill logo.png|center|500px]]
+'''OVERKILL Software''' is a privately held company that was founded in 2009 in Stockholm, Sweden by Ulf & Bo Andersson, the former founders and owners of [[Wikipedia:Grin (company)|GRIN]].
+
+They are the creators and developers of ''[[PAYDAY: The Heist]]'', ''[[PAYDAY 2]]'', the upcoming Sci-fi co-op game, ''Storm'' <ref>http://www.vg247.com/2013/01/21/starbreeze-quietly-debuts-new-co-op-shooter-storm/</ref> and ''Overkill's The Walking Dead'', a co-op zombie survival game. Overkill was bought out and folded into [[Wikipedia:Starbreeze Studios|Starbreeze Studios]] in June 2012.
+==Background==
+Overkill Software was founded in 2009 in Stockholm, Sweden by the Andersson brothers, who have previously founded GRIN. Alongside them was Simon Viklund, who became the company's head music composer. 
+
+Their first project as Overkill, ''PAYDAY: The Heist'' (2011) was a major success for both PC and PlayStation 3, which led to a sequel, ''PAYDAY 2'', released in 2013 to an even bigger praise. Overkill was bought and folded into Swedish game studio Starbreeze Studios in 2012.
+
+Former ''Battlefield 3'' and ''Battlefield: Bad Company 2'' lead designer David Goldfarb joined Overkill for ''PAYDAY 2''<nowiki>'</nowiki>s development. In 2014 he left Overkill to start his own studio.<ref>http://en.wikipedia.org/wiki/Overkill_Software#Development_and_success</ref>
+
+The company is currently affiliated with Croatian studio [[Lion Game Lion]], which was founded and staffed by former Overkill members in July 2014.<ref>http://starbreeze.com/2014/10/starbreeze-announces-payday-collaboration-with-independent-studio-lion-game-lion/</ref>
+
+In August 2014 Overkill announced their new game ''OVERKILL's The Walking Dead'' for 2016. The game is a collaboration between Overkill and the creators of ''The Walking Dead'' franchise, [http://www.skybound.com/ Skybound].<ref>https://www.youtube.com/watch?v=mn9cp_IMXhI</ref><ref>http://www.skybound.com/new-twd-game-coming-from-overkill/</ref>
+
+Their long time project ''Storm'', a sci-fi co-op FPS, was planned to be released in 2017, though with the shifted focus to StarVR and ''The Walking Dead'', the project was indefinitely postponed. Initially starting development as a "''PAYDAY'' in space", the original concept was partly shelved before being merged with Starbreeze's own ill-fated free-to-play project ''Cold Mercury'', and to be released as a team-based VR shooter. As of current, it is unknown if the game is in development hell or has been cancelled, but due to Starbreeze's recent financial problems (and Overkill's, by extension), further work seems unlikely.<ref>http://www.overkillsoftware.com/games/storm/</ref>
+
+From May 2015 to November 2018, the studio was owned solely by Bo Andersson after a falling out between him and Ulf. Despite no longer being a member of the board and Creative Director, Ulf Andersson had remained on board as a primary consultant and was the voice actor for Wolf for a remainder of PAYDAY 2's support period.
+
+After the acquisition of the PAYDAY IP from 505 Games in May 2016, studio executive Almir Listo have confirmed the development of a third ''PAYDAY'' game, to be released at an undetermined date.
+
+==Games Developed==
+*{{w|Payday:_The_Heist|''PAYDAY: The Heist''}} (2011)
+*{{w|Payday_2|''PAYDAY 2''}} (2013)
+*{{w|Overkill%27s_The_Walking_Dead|''Overkill's The Walking Dead''}} (2018)
+*''[[PAYDAY 3]]'' (2023)
+
+==Members==
+<tabber>Current members=
+*Adolf Kristjansson - Current CEO of Starbreeze Studios as of April 2025<ref>https://www.linkedin.com/in/adolf-kristjansson/</ref>.
+*Sadir Samir - Game writer<ref>https://twitter.com/Sadir_S_Samir/status/669898737351831552</ref>
+*Ilija Petrusic - Co-Founder, lead level designer (currently working for [[Lion Game Lion|''Lion Game Lion'']])<ref>https://se.linkedin.com/pub/ilija-petrusic/9/790/458</ref>
+*Melanie Schneider - Level designer and lead POS
+*Patrick Murphy - Level designer<ref>https://se.linkedin.com/pub/patrick-murphy/34/b58/227</ref>
+*Tobias Remmers - Senior QA for Starbreeze Studios<ref>https://www.linkedin.com/pub/tobias-remmers/4a/650/b19</ref>
+*Jules Marquez - Game desinger<ref>http://se.linkedin.com/pub/jules-marquez/89/290/32</ref>
+* Hampus Gross - QA<ref>https://youtu.be/tsZezuX05E4?t=1m14s</ref>
+*Max Elmberg - Creative artist<ref>https://youtu.be/3Ck-QKSiu2c?t=16s</ref>
+*Pär Antonsson - 3D artist, weapon designer<ref>https://se.linkedin.com/in/parantonsson</ref>
+*Jacob Andersson - Animator<ref>https://www.linkedin.com/pub/jacob-andersson/b4/281/911?trk=pub-pbmap</ref>
+*Jonas Wallin - Animator<ref>http://www.overkillsoftware.com/games/animations-update/</ref>
+*Eddie "Coyote" Eklund - Animator<ref>https://www.linkedin.com/pub/eddie-eklund/a3/73a/5b5?trk=pub-pbmap</ref>
+*Tor Helmstein - Cinematics director<ref>https://se.linkedin.com/in/torhelmstein</ref>
+*Andreas Rönnberg - Level designer<ref>https://www.linkedin.com/in/andreas-r%25C3%25B6nnberg-1bbb6b100</ref>
+*Carl Norén - Composer<ref>http://www.overkillsoftware.com/games/halloween2016/</ref>
+*"Joe" - Writer<ref>http://steamcommunity.com/app/218620/discussions/27/1696040635911708633/</ref>
+*and more unlisted members.
+|-|Former members=
+*Almir Listo - Producer at Overkill Software and Global Brand Director of Starbreeze Studios. Departed from Starbreeze Studios in June 2025.<ref>http://se.linkedin.com/in/almirlisto</ref>
+*Andreas Häll-Penninger - Game producer<ref>https://se.linkedin.com/pub/andreas-h%C3%A4ll-penninger/61/943/a05</ref>
+*Mikael Nermak - Former Deputy CEO of Starbreeze Studios. Operated as Acting CEO of Overkill Software and Starbreeze following Bo Andersson's departure<ref>https://www.eurogamer.net/articles/2018-12-03-things-are-looking-grim-for-starbreeze-after-overkills-the-walking-dead-flop</ref> Left in October 2020. Passed away from cancer in 2021.
+*Bo Andersson - Founder, former CEO of Overkill and Starbreeze Studios<ref>https://www.linkedin.com/pub/bo-andersson/4/61a/793?trk=pub-pbmap</ref>. Left in November 2018<ref>https://www.eurogamer.net/articles/2018-12-03-things-are-looking-grim-for-starbreeze-after-overkills-the-walking-dead-flop</ref>.
+*Richard Blom - Composer, character model and voice actor of [[Hoxton|''Hoxton'']] in [[PAYDAY: The Heist|''PAYDAY: The Heist'']]. Left Overkill Software in 2012.
+*Ludvig Kingfors - Level designer. Left in 2013.<ref>https://se.linkedin.com/in/ludvigkingfors</ref>
+*David Goldfarb - Lead game designer. Left in 2014.<ref>https://twitter.com/locust9/status/488586785728241664</ref>
+*Tomislav Spajic - Senior Artist. Left in 2014.<ref>https://se.linkedin.com/in/tomislavspajic</ref>
+*Ulf Andersson - Founder, head developer, creative director, voice actor and face of [[Wolf|''Wolf'']]. Left Overkill Software/Starbreeze Studios in May 2015, but remained as a consultant for Starbreeze Studios until May 2017 <ref>http://starbreeze.com/2015/05/starbreeze-ceo-bo-andersson-klint-indirectly-increases-his-holding-in-starbreeze-ab/</ref>. Even though Almir Listo promised that Ulf will still be the voice actor and the face of Wolf, Ulf confirmed that he won't do voice acting for Overkill Software/Starbreeze Studios anymore.<ref>http://www.reddit.com/r/paydaytheheist/comments/34t4bo/ulf_andersson_leaving_starbreeze/</ref><ref>https://www.facebook.com/Shonuffian/posts/187263621607220?pnref=story</ref>
+*Gustav Holmström - 3D artist. Left Overkill in August 2015<ref>https://www.linkedin.com/pub/gustav-holmstr%C3%B6m/39/40/8b?trk=pub-pbmap</ref>
+*Sebastian "Caret Caret" Evefjord - Level designer. Left Overkill in August 2015. <ref>http://se.linkedin.com/in/sebastianevefjord</ref>
+*Simon Viklund - Founder, musical composer, audio/voice director and voice actor of [[Bain|''Bain'']].<ref>http://se.linkedin.com/pub/simon-viklund/15/154/a9b</ref> Left Overkill Software/Starbreeze Studios in October 2015. <ref>https://www.youtube.com/watch?v=ItyKLw0vHko</ref><ref>https://twitter.com/SimonViklund/status/652603912390881281</ref>
+*Jason Mojica - Level designer. Left Overkill in December 2017.
+</tabber>
+
+==Gallery==
+<gallery position="center" widths="325">
+Overkill Software.png|Pre-Starbreeze Overkill logo.
+</gallery>
+
+==References==
+{{Reflist}}
+
+==External links==
+*[[wikipedia:Overkill Software|Overkill Software]] at Wikipedia
+*[http://www.overkillsoftware.com/ Official Website]
+*[https://twitter.com/#!/Overkill_tm Official Twitter account]
+*[http://www.payday-theheist.com/ Official SOE Website]
+*[https://www.facebook.com/OVERKILLSoftware/ Official Facebook account]
+
+{{Navbox PAYDAY 1}}
+{{Navbox PAYDAY 2}}
+[[Category:PAYDAY 1]]
+[[Category:PAYDAY 2]]
+[[Category:Game Developer]]
+[[Category:PAYDAY 3]]

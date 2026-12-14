@@ -1,0 +1,13 @@
+{{Pd3deployable
+|image=Snowy Icon.png
+|imagehud=Snowy HUD
+|slot=Deployable
+|capacity=TBA
+|caption='''{{color|dlc|THIS IS A HIGH-TECH CRIMEBOND ITEM!}}'''}}
+The '''Snowy''' is a deployable in ''[[PAYDAY 3]]'', and can be purchased through the [[High-Tech Crimebond]]. 
+== Overview ==
+The '''Snowy''' is a drone that flies over players and dispenses cocaine onto them, supplying buffs.
+
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]
+[[Category:Deployables (Payday 3)]]

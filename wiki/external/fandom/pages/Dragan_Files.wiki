@@ -1,0 +1,346 @@
+{{Retcon|Reason=With the addition of PAYDAY 3's campaign and a rewritten storyline, the Dragan Files have become outdated and there has been no official stance on what will happen to the ARG}}[[File:Dragan Files Teaser PD3.png|thumb|346x346px]]
+The Dragan Files was a ''[[PAYDAY 3]]'' ARG. Named after the titular heister, [[Dragan]] is on a quest to find all of the missing Payday gang members, working behind-the-scenes and occasionally contacting [[Shade]] on any updates.
+
+Due to Update 3.9's rewrite, any lore associated with the Dragan Files has been [[PAYDAY 3 Original Timeline|potentially retconned]], making the veracity of the ARG dubious.
+
+== Overview ==
+Similar to the [[FBI Files]] from ''PAYDAY 2'', users are able to access Dragan's hidden computer (this time through a password that must be found instead of it being automatically breached) and read his files.
+
+Dragan's files are intended to provide a sneak peek into upcoming characters being added, preview upcoming content, such as heists or further develop certain characters in ''PAYDAY 3''. The previews could be provided in text documents, images, Dragan's emails, or straight up confirmations in associated Dragan Files episodes. Currently, Dragan has located the following heisters:
+* [[Clover]]
+* [[Houston]] (indirectly)
+* [[Jacket]]
+
+Beyond these previews, there are other images featuring Dragan in a variety of scenarios and backdrops, either him vacationing in some unknown tropical location, posing with his mask and suit, or showing images of his old life from when he still lived in Croatia. These are entirely miscellaneous, and some of the emails Dragan receives are somewhat humorous, either be it scam/junk email or arguments between the Payday gang.
+
+== Passwords ==
+
+=== Current Password ===
+
+* LimeShake399
+
+=== The Secret Folder Password ===
+
+* MarcusAurelius
+
+=== {{Color|negative|Expired Passwords}} ===
+*FreshFish
+*GoldenTaste
+
+== ARG ==
+At the start of the Dragan Files, a curious folder simply labeled "The Secret" was available for users to open, but was encrypted behind a password. Although it was later disabled, December 2024 would see the folder be open for users to attempt cracking open once again. The ''PAYDAY'' community later discovered the password for folder was "marcusaurelius", in reference to a quote from Marcus Aurelius.
+
+The contents of the folder revealed three more locked folders, the two of the files, "V.S." and "C.B.", currently being fully accessible, with users having to solve a series of riddles to solve the puzzles.
+
+{{Color|negative|Note: the passwords to each riddle and secret are listed below.}}
+
+== The Secret Folder - Riddles & Passwords (SPOILERS) ==
+{{Color|negative|Remember: the current password to access The Secret folder is "MarcusAurelius" (not capslock sensitive).}}
+
+The following riddles and passwords are part of the ARG in the folder "The Secret", revealing parts of ''PAYDAY''<nowiki/>'s ongoing lore. Clues and secrets can be found in The Gateway Report, Dragan's emails, and in various heists across ''PAYDAY 3''.
+
+=== V.S. ===
+{| class="fandom-table"
+|'''Riddle'''
+|'''Password'''
+|'''Solution'''
+|-
+|Please enter the password required to continue.
+|HardestStreet
+|Rearranging the bolded letters of the three spam emails from V. Pike in Dragan's junk folder (ESTD, EEARH, STTR). ''{{Color|negative|Note: the last spam email was missing an extra R.}}''
+|-
+|Who is Marta’s Partner?
+|BrianOstin
+|A "FOR LEASE" sign with the names Marta Brown and Brian Ostin in the [[Diamond District]] heist.
+|-
+|When is the voice of reason?
+|1897
+|A newspaper from Sitwell Gazette has the slogan "The Voice of Reason Since 1897" that spawns in some heists.
+|-
+|Follow the map, left to right, firsts only. 
+|GGSLAI
+|Derived from the first letters from each highlighted location in the IDE diamond mining map seen in the heists Diamond District and [[Dirty Ice]] ('''G'''uinea-Bissau, '''G'''uinea, '''S'''ierra Leone, '''L'''iberia, '''A'''ngola, '''I'''vory Coast).
+|-
+|The Home of Lux Noir
+|AshtonFine
+|Derived from an advertisement for a luxury watch named Lux Noir in the store of Dirty Ice (Ashton Fine jewelry store).
+|-
+|A Denizen of the hells in Faded Red
+|PinkyDemon
+|A sign named "Pinky Demon" located in the Diamond District heist.
+|-
+|[???]
+|LOTSOFAMMO
+|An email that can be found in Dragan's inbox found after answering the previous riddle, listing the orders of multiple ammo types. The password is derived from simply how much ammo Dragan ordered.
+|}
+
+
+=== C.B. ===
+{| class="fandom-table"
+|'''Riddle'''
+|'''Password'''
+|'''Solution'''
+|-
+|The odd one out, unscrambled 
+|bankrobbery
+|An anagram of the name Robyn B. Baker, found in an email received by Dragan. 
+|-
+|... with a degree
+|drjava
+|Dr. Java advertisement on The Gateway Report.
+|-
+|A Phoenix would have them
+|crimsonwing
+|Derived a poster for an artist named “Crimson Wing” found in [[Syntax Error]].
+|-
+|12
+|redqueen
+|The name of a club room in the Neon Cradle Nightclub, it’s near set of two dice that when added up equal 12.
+|-
+|Look at the saucecode
+|3221111112
+|An article from The Gateway Report showcases a Dan Dan Noodle recipe. The first ingredient, the sauce, has a series of numbers that must be taken to form the code.
+|-
+|Third from the top
+|zerosweet
+|A vending machine in [[No Rest For The Wicked]] has a drink option named "Zero Sweet" three cans from the top.
+|-
+|When is it leaving?
+|6951
+|A train in [[Rock The Cradle]] has the numbers 6951.
+|-
+|No one selling seashells?
+|suttonplacepark
+{{Color|negative|Note: typing "Sutton Place Park" instead also works.}}
+|In [[Dirty Ice]], the usual extraction area used in loud should [[Bile]] be forced to leave (without any favors) has a sign that reads "Sutton Place Park".
+|-
+|Decypher the cypher 
+|rockthecradle
+|A majority of the hints were found on [[Rock The Cradle]].
+|-
+|Where? 
+|ryanpark
+|Image is taken near the spawn on [[Syntax Error]], in Ryan Park.
+|-
+|Call 555-971-3335
+|chris
+|Chris' number on a sign advertising a room for rent on [[Dirty Ice]].
+|-
+|Image of colored dots.
+|bdfm7ac23fm
+|Dots correlated to train stations on heists. 
+|-
+|Nonogram puzzle.
+|5283
+|Provided when nonogram is solved.
+|-
+|M????? 
+|M61031
+|The paint spots are near a piece of graffiti that reads "M61031" on [[No Rest For The Wicked]].
+|-
+|Bend the knee.
+|kingofrats
+|The piece of graffiti has the name "King of Rats" under it on [[Turbid Station]].
+|-
+|HG???
+|hgj5656001
+|Characters written on the dumpster.
+|- 
+| Crack | Drip, blast, buzz | Flick, wink | Punch, click, slam, tap | Smash, clink, crash
+| trick
+| The set of sound based words with no other connections is meant to be a red herring.
+|-
+| 18:46
+| newyork
+| The image is of the clock on [[Under The Surphaze]], with the clock's hands pointing to New York.
+|- 
+| Nice to mat you
+| artseason
+| The painting seen is named "Art Season" on [[Under The Surphaze]]
+|-
+| Voice of the blind
+| voxviridis
+| Image is taken near the Vox viridis lounge on [[Under The Surphaze]].
+|-
+| 🤓🚔⬅️🔢🏏🐔
+| 4123
+| The use of emojis and specific emoji contains the numbers "4123" is the first clue, but the solution is to find the numbers in the Don't Be A Hero game by beating it and read the blood-spattered numbers on the police car once Miller is struck by it.
+|-
+| I should try one
+| chrysanthemum 
+|A chalkboard in [[Under The Surphaze]] advertising Chrysanthemum.
+|-
+| I feel oddly insulted.
+| hoodlum
+| Hoodlum is often used as an insult.
+|-
+| A view to die for
+| oricoshotel
+| The Oricos Hotel is visible from the roof on [[Fear & Greed]].
+|-
+| ???-???-??-??
+| 579-754-20-14
+| Image is of a power generator with the numbers "579-754-20-14".
+|}
+
+==Gallery==
+
+<tabber>
+
+Best Hideout =
+<gallery>
+File:Beach party.jpg
+File:Beach party 1.jpg
+File:Sunny day at the beach.jpg
+File:Sunny day at the beach 1.jpg
+File:Sunny day at the beach 2.jpg
+</gallery>
+
+|-| Private Pictures =
+<gallery>
+File:APK7 test session 1.jpg
+File:APK7 test session 2-2 smooch.webp
+File:APK7 test session 2 smells like home.jpg
+File:APK7 test session 4 nice sounds.jpg
+File:APK7 test session 5 great quality.jpg
+File:APK7 test session 6 test with mask.jpg
+File:APK7 test session 7 first love.jpg
+File:APK7 test session 8 speak into the mic.jpg
+File:APK7 test session 9 new linkedIn profile.jpg
+File:Movie poster 1 - They should make a movie about me.jpg
+File:Movie poster 2 - leading man.jpg
+File:Movie poster 3 - handsome devil.jpg
+</gallery>
+
+|-| Worst Hideout = 
+<gallery>
+File:Worst hideout 2023 cant feel my nose.jpg
+File:Worst hideout 2023 cold 1.jpg
+File:Worst hideout 2023 frozen.jpg
+File:Worst hideout 2023 hate this place.jpg
+</gallery>
+
+|-| Old Life = 
+<gallery>
+File:Aftonbladet1.jpg
+File:Aftonbladet2.jpg
+File:DNA1.jpg
+File:Expressen1.jpg
+File:Rymde1.jpg
+</gallery>
+
+|-| Prospect 1 = 
+<gallery>
+File:FBI single on codename Clover.jpg
+File:Order Sheet Queens Revenge.jpg
+File:CloverDraganFiles.jpg
+File:Spotted or Copycat Investigation needed.jpg
+</gallery>
+
+|-| Prospect 2 =
+<gallery>
+File:FBI single on Franklin Steele.jpg
+File:Houston Files.jpg
+File:Additional Charges.jpg
+File:Interrogation Transcript 1.jpg
+File:Interrogation Transcript 2.jpg
+File:Subpoena.jpg
+File:Bail Request.jpg
+File:BAIL DENILE.jpg
+File:Receipt.jpg
+</gallery>
+
+|-| Prospect 3 = 
+<gallery>
+File:prospect_3_text_1.png
+File:prospect_3_text_2.png
+File:prospect_3_text_3.png
+File:jacket_article2.jpg
+File:jacket_receipt.jpg
+File:jacket_receipt2.jpg
+File:jacket-blessings.jpg
+</gallery>
+
+|-| V.S. =
+<gallery>
+File:cps-case-pearl-1.jpg
+File:cps-case-pearl-2.jpg
+File:cps-case-pearl-3.jpg
+File:NYPD_homocide_report_mparker_1.jpg
+File:NYPD_homocide_report_mparker_2.jpg
+</gallery>
+
+|-| C.B. =
+<gallery>
+File:shadePDV1.jpg
+File:shadePDV2.jpg
+File:shadePDV3.jpg
+File:shadePDV4.jpg
+File:beckettarrest1.jpg
+File:beckettarrest2.jpg
+File:beckettarrest3.jpg
+File:beckettarrest4.jpg
+</gallery>
+
+|-| Other =
+
+<gallery>
+File:Dragan Files Teaser PD3.png
+File:DraganARGPD3.png
+File:King-of-heisting.jpg|''{{Color|negative|Note: the attached image is content creator and former Starbreeze Partner Troy (Red Archer). The image was removed around February 10th for unknown reasons, although it could possibly be because of Troy's departure from the program alongside other famous PAYDAY content creators' exit.}}''
+File:patent_tech-sifie-2.jpg
+File:j-capucci-policebadge.jpg
+File:milton-med.jpg
+</gallery>
+
+|-| Audio =
+{| class="article-table" cellspacing="1" cellpadding="1" border="1"
+!File Name
+!Audio
+|-
+| align="center" |mc102_payday_prev02.mp3
+| align="center" |[[File:Mc102_payday_prev02.mp3]]
+|-
+| align="center" |lilguyg_dontbeahero.mp3
+| align="center" |[[File:Lilguyg_dontbeahero.mp3]]
+|-
+| align="center" |joey_voicememo01.mp3
+| align="center" |[[File:JoeyMemo1.mp3]]
+|-
+| align="center" |joey_voicememo02.mp3
+| align="center" |[[File:JoeyMemo2.mp3]]
+|-
+| align="center" |joey_voicememo03.mp3
+| align="center" |[[File:JoeyMemo3.mp3]]
+|-
+| align="center" |joey_voicememo04.mp3
+| align="center" |[[File:JoeyMemo4.mp3]]
+|-
+| align="center" |joey_voicememo05.mp3
+| align="center" |[[File:JoeyMemo5.mp3]]
+|-
+| align="center" |joey_voicememo06.mp3
+| align="center" |[[File:JoeyMemo6.mp3]]
+|-
+| align="center" |joey_voicememo07.mp3
+| align="center" |[[File:JoeyMemo7.mp3]]
+|-
+| align="center" |joey_voicememo08.mp3
+| align="center" |[[File:JoeyMemo8.mp3]]
+|}
+
+</tabber>
+
+==Videos==
+<gallery>
+File:PAYDAY 3- Dragan Files - Episode 1
+File:PAYDAY 3- Dragan Files - Episode 2
+File:PAYDAY 3- Dragan Files - Episode 3
+</gallery>
+
+==Trivia==
+*The Dragan Files' computer layout is similar to the one used in the FBI Files, if not the very same (with obvious artistic changes).
+*The Dragan Files ARG led to the discovery of [[The Gateway Report]] website.
+*Although Prospect 1 and 2 teased the upcoming characters (Clover and Houston respectively) months before their release, Prospect 3 (Jacket's reveal) was not unlocked for public viewing until after the character's unveiling.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

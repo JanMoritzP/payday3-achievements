@@ -1,0 +1,16 @@
+{{SkillPD3New
+||image=Beast Of Burden Icon.png|Solider|Juggernaut|3|2|3|You can carry {{color|skillpd3|2}} bags at once. This will incur a movement penalty.|You no longer suffer a movement penalty while carrying {{color|skillpd3|2}} bags. This will not negate movement penalties from heavy bags.
+}}
+==Mechanics==
+The Basic version allows for the ability to carry {{color|skillpd3|2}} total bags, which incurs a movement penalty.
+
+The Aced version allows for this movement penalty to be circumvented. Except for the following bag types:
+*Body
+*Drone Data
+*Gold
+==Strategy==
+The nature of this skill has made it an almost near-necessity in most builds. On bag heavy heists, such as [[First World Bank (Payday 3)|First World Bank]] and [[Delivery Charge]], this can greatly ease the process of moving bags. Additionally, on any stealth heists, this skill will decrease the amount of times needed to move loot. Due to the point allocation needed to obtain this skill, however, it maybe ideal to simply get the Basic version instead, as the movement penalty can be safely ignored under most circumstances. 
+
+Alternatively, despite its usefulness, one can forgo the skill entirely if they so desire to dedicate more points to other trees, as '''Beast Of Burden''' requires a hefty skill point investment. 
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]
+{{Payday 3 skills}}

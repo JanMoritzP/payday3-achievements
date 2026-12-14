@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Groundskeeper
+|tree = CQC Specialist 
+|tier = 3
+|exp  = 1000
+|basic=  You perform takedowns {{color|positive|60}}% faster.}}
+==Mechanics==
+Takedowns are performed {{color|positive|60}}% faster.
+
+== Strategy ==
+There is not much inherent skill; having greatly decreased the amount of time needed for takedowns. Its recommended to have if there excess skill points.  
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

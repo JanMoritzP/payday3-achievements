@@ -1,0 +1,53 @@
+{{Infobox character
+|image =File:Shade.png 
+|imagewidth =250 
+|caption =Shade on the mission prompts for [[No Rest For The Wicked|her]] [[Gold & Sharke|various]] [[Houston Breakout|heists]] [[Fear & Greed|in]] [[PAYDAY 3]]. 
+|class = Crime.Net server manager<br>Mission Coordinator
+|age = Unknown
+|country = [[File:Flag of the United States.svg|22px|USA]] American
+|portrayed = N/A
+|voiced =Kosha Engler
+|hair=Black|ethnicity=Caucasian|eyes=Blue
+|quotes=Shade/Quotes}}{{Quote|Let's get you back in the saddle.|Shade debriefing the player on [[No Rest For The Wicked]].}}
+'''Shade''' is a supporting character, contractor, and mission coordinator in ''[[PAYDAY 3]]''. She is the new handler of the [[Payday Gang]] and former associate of [[Bain]], currently responsible for maintaining Crime.Net's servers.
+
+== Background ==
+Aside from being an associate of Bain's and having been acquainted with [[Dallas]] in the past, most of Shade's prior history is shrouded in mystery. Regardless, Shade works alongside [[Houston]] on a crime spree in New York before [[Minor characters (Payday 3)#Luca_Romano|Luca Romano]] kidnaps him on behalf of [[Mason Laurent]]. She contacts Dallas and the rest of the [[Chains|original]] [[Hoxton|four]] [[Wolf|members]] of the gang to rescue him. 
+
+Throughout the gang's spree in New York, she calls upon other associates of the gang to assist in jobs, along with solving how to destroy [[SINS]].
+
+==Contracts==
+*[[No Rest For The Wicked]]
+*[[Delivery Charge]]
+*[[Cook Off (Payday 3)|Cook Off]]
+*[[Rock The Cradle]]
+*[[Houston Breakout]]
+*[[Gold & Sharke]]
+*[[Turbid Station]]
+*[[Fear & Greed]]
+*[[Bank Withdrawal]]
+*[[Search And Seizure]]
+*[[Feeding Frenzy]]
+
+== Trivia ==
+* Compared to Bain and [[Vernon Locke]], Shade is less professional and more prone to swearing.
+** In a similar vein, she is less popular among the ''PAYDAY'' community compared to the Payday Gang's two previous handlers, primarily due to criticism regarding the delivery of some <nowiki/>of Shade's voicelines or players simply missing Bain and Locke.
+* Shade has a significant portion of unused dialogue displaying her attitude and personality much more prominently, with most of the dialogue not being implemented due to ''PAYDAY 3''<nowiki/>'s development making certain voicelines 'unusual'. It has been stated that some of the unused dialogue will be implemented in the future.
+** Unused dialogue implies Shade consider civilian casualties to be more of a business expense compared to [[Bain]] and [[Vernon Locke|Locke]].
+** Shade has dialogue regarding civilians pressing the panic button. She also has unused dialogue whenever a heist goes loud.
+** Unused [[Road Rage]] heist dialogue has Shade having fun remotely controlling a [[GenSec]] truck.
+** Some unused dialogue related to ''PAYDAY 3'''s dialogue wheel system suggests that Shade would've gotten annoyed at the players for spamming the system, often demanding they re-focus on the heist.
+** A few heist has intro dialogue, similar to how Bain, Locke and some of the Payday crew members would have special dialogue during the intro to a heist.
+*Shade's appearance in the first cutscene and heist selection slightly differ, with differing hair color and the direction her hair faces.
+**Shade's appearance in the first cutscene may have been her initial design, as the file for her heist selection portrait is labeled as "new".
+
+== Gallery ==
+<gallery>
+File:Shade cutscene1.jpg|Shade in ''[[PAYDAY 3]]'''s first cutscene (retconned)
+</gallery>
+
+== Videos ==
+{{Navbox PAYDAY 3}}
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+[[Category:Characters]]

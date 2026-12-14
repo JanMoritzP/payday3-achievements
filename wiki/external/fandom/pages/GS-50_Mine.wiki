@@ -1,0 +1,68 @@
+{{stub}}{{Pd3throwable
+|image = GS-50 Mine Icon.png
+|image hud = GS-50 HUD.png
+|slot = Throwable
+|arm pen = 2.0
+|damage = 900
+|falloff_1_dam  = 900.0
+|falloff_1_dist = 15.0
+|falloff_2_dam  = 570.0
+|falloff_2_dist = 200.0
+|falloff_3_dam  = 350.0
+|falloff_3_dist = 300.0
+|falloff_4_dam  = 200.0
+|falloff_4_dist = 500.0
+|capacity = 4
+|time = 4s
+|int = Brick
+}}{{description|The slightest hint of this nasty piece of hardware being on the field is enough to give most advancing troops pause. It’s as much about psychological warfare as it is about the sheer explosive and destructive defense it provides. Area denial in a small package.<br>The mine activates 4 seconds after deploying. It will detonate immediately on contact with a special, or a group of SWATs. The explosion causes friendly-fire. Uses Frag Grenade skills.}}
+The '''GS-50 Mine''' is a lethal explosive throwable in ''[[PAYDAY 3]]'', added as part of the [[Tom Clancy's Ghost Recon Crimebond]]. It can be purchased from the [[Crimebonds#Tom Clancy's Ghost Recon Crimebond|Nomad Crimebond]].
+
+==Overview==
+
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros= 
+* TBA
+|cons= 
+* TBA
+}}
+
+==Skill Upgrades==
+<!-- Needs in-game testing for good measure, just in case there's any noticeable differences to note ~Niritulm -->
+{{SkillPD3New
+|Bombs Away|image=Bombs Away Icon.png|Soldier|Grenadier|1|1|1|For every skill equipped in this branch, Frag Grenades deal {{color|skillpd3|7.5%}} more damage.|The explosion radius of Frag Grenades increases by {{color|skillpd3|0.25}} meters for every skill equipped in this branch.
+}}
+{{SkillPD3New
+|Burn Damage|image=Burn Damage Icon.png|Soldier|Grenadier|2|1|1|Enemies injured by your Frag Grenades suffer an additional {{color|skillpd3|15%}} damage from all sources.|Raise your Frag Grenade damage bonus to {{color|skillpd3|30%}}.
+}}
+{{SkillPD3New
+|Stockpile: Frag Grenades|image=Stockpile Frag Grenades Icon.png|Soldier|Grenadier|2|1|1|If your loadout contains Frag Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Frag Grenade.|You now gain {{color|skillpd3|3}} additional Frag Grenades at the start of a heist.
+}}
+{{SkillPD3New
+|Scavenger|image=Scavenger Icon.png|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.|The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+}}
+{{SkillPD3New
+|Sudden Impact|image=Sudden Impact Icon.png|Soldier|Grenadier|3|1|1|Frag Grenades now explode on impact.|If a Frag Grenade explodes by colliding with an enemy, it deals an additional {{color|skillpd3|40%}} damage.
+}}
+{{SkillPD3New
+|Mad Bomber|image=Mad Bomber Icon.png|Soldier|Grenadier|4|2|2|When your Frag Grenade explodes, it grants a {{color|skillpd3|25%}} chance to restore {{color|skillpd3|1}} Frag Grenade.|After exploding, your Frag Grenade will break into {{color|skillpd3|2}} smaller grenades that each deal {{color|skillpd3|30%}} of the original grenade's damage. Smaller grenades have a {{color|skillpd3|10%}} chance to restore {{color|skillpd3|1}} Frag Grenade.
+}}
+
+==Trivia==
+*The GS-50 Mine is based on the TS-50 anti-personnel mine.
+*The GS-50 Mine is the only weapon within the Tom Clancy's Ghost Recon Crimebond to have been taken from any ''Ghost Recon'' games.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:GS-50 Mine Preview.jpg|Inventory preview of the GS-50 Mine.
+</gallery>
+|-|Render=
+<gallery>
+File:GR CB GS-50 Mine.jpg|Render of the GS-50 Mine from the Tom Clancy's Ghost Recon Crimebond store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

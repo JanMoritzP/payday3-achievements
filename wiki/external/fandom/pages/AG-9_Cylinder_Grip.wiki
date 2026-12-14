@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = AG-9 Cylinder Grip
+|image        = SAG9 AG-9 Cylinder Grip.png
+|source       = Swedish Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Vertical Recoil
+|stat_1_value = 15
+|stat_2       = Hipfire Spread
+|stat_2_value = 5
+|stat_3       = Overall Swap Speed
+|stat_3_value = -10
+|stat_4       = Sprint To Fire Speed
+|stat_4_value = -10
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]
+|trivia       = *The AG-9 Cylinder Grip is based on the vertical grip on Ak 5C.
+|int_name     = VerticalGrip_Julius_AG9Grip
+|}}

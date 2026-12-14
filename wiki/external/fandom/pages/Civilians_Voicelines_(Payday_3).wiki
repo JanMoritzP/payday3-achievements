@@ -1,0 +1,5 @@
+[[File:VO_Archives.png|thumb|250px|Page used to storage audio files for any possible future projects by the community.]]
+Page used for the archival of the voice line files used by the entity [[Civilians (Payday 3)]].<br />
+
+There are a total of {{color|skillpd3|8}} unique civilian voices, {{color|skillpd3|4}} male and {{color|skillpd3|4}} female.
+[[Category:PAYDAY 3]]

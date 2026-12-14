@@ -1,0 +1,134 @@
+{{Infobox Heist PD3|image=9B SELECT.png|contract=6|loud or stealth=3|loot=Prototype<br>Money|contractpayout=$300,000-$600,000 <b>(Normal)</b><br>$350,000-$700,000 <b>(Hard)</b><br>$450,000-$900,000 <b>(Very Hard)</b><br>$500,000-$1,000,000 <b>(Overkill)</b>|baglimit=8|int_name=CargoDocks|bagbonus=+600|loudstealthbonus=TBA (Loud)<br>+300 (Stealth)|realcontractpayout=$986,000 (Overkill)}}
+{{Quote|The clock starts ticking as soon as the components are out in the open, so you need to haul ass to get 'em to the transport. Take too long, and they'll start to degrade and lose value.|Mac debriefing the player}}
+'''99 Boxes''' is the first heist within Act 3 of ''[[PAYDAY 3]]'', contracted by [[Mac]].
+
+[[Shade]] struggles make progress in decrypting [[Mason Laurent]]'s SSD. She contacts Mac and has the [[Payday Gang]] steal quantum components in order to make a substainable progress.
+==Mission Briefing==
+===Description===
+There's a shipment of experimental electronic equipment sitting in a cargo dock in New York harbor. The components are part of a deal with the Wixia corporation and are worth an absolute fortune. Get inside the storage yard and steal them. 
+
+Just make sure to handle them with care. They need to be kept cool, or they'll deteriorate and lose their worth.
+===Heist Selection Screen===
+
+==Overview==
+Taking place in a Roger Wilson warehouse and shipping yard, the Payday gang must traverse through the area locating the prototype components needed to ruin [[Ralph Garnet]]'s deal with Wixia.
+
+The location contains three areas: the main area surrounding the warehouse, the west yard, and the east yard. The main area is full of trucks and containers, with multiple guards patrolling the area at once.
+
+The warehouse contains a few employees performing duties and security guards patrolling the interior. The right side of the warehouse has a camera room locked behind a blue keycard.
+
+The west and east yards are identical, with shipping containers stacked on top of each other or strewn all over the place, providing some form of cover or tactical advantage for both the Payday gang and the SWAT that attempts to apprehend them (on loud). A few employees and guard roam the area.
+
+==Objectives==
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=9B
+|name=Additional Explosives 
+|desc=Additional hazards will spawn around the heist.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=9B
+|name=Container C4 
+|desc=Explosives will be placed and can be used to quickly open the containers.
+|price=7
+}}
+{{Pd3favorsrows
+|heist=9B
+|name=No Night Shift 
+|desc=Civilians will not be present in the heist, guards will remain though.
+|price=7
+}}
+{{Pd3favorsrows
+|heist=9B
+|name=Prototype Bags 
+|desc=The components will degrade at a slower rate.
+|price=14
+}}
+|}
+{{clr}}
+
+==Strategy==
+
+==Variations==
+
+*If the spawn is outside the warehouse or inside the storage yard. If the latter happens, the players will start off with their masks on instead of unmasked.
+* The white containers that hold the Prototypes and the money loot will either alternate between the west and east wing.
+* The computer inside the warehouse that needs to be hacked will either spawn in the left or right side of the interior.
+* The loot inside the white containers will either hold money bags or the Prototypes needed to continue with the objective.
+
+==Difficulty Changes==
+
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|No Stone Unturned|jpg|Complete 99 Boxes having secured the maximum amount of bags on Hard or above.}}
+{{Achievement|Tech Mogul|jpg|On 99 Boxes secure both hi-tech devices at their maximum value on Very Hard or above.}}
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Normal or higher in Stealth.
+|image = 9B No Night Shift
+|name  = No Night Shift
+}}
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Hard or higher in Loud.
+|image = 9B Prototype Bags
+|name  = Prototype Bags
+}}
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Very Hard or higher in Stealth.
+|image = 9B Additional Explosives
+|name  = Additional Explosives
+}}
+{{Pd3challenges
+|desc  = Complete [[99 Boxes]] on Overkill or higher in Loud.
+|image = 9B Container C4
+|name  = Container C4
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete [[99 Boxes]] before the alarm is raised without killing a single security guard.
+}}
+
+==Gallery==
+
+==Video==
+
+==Trivia==
+* The cargo docks are based on the Port Jersey Port Authority Marine Terminal.
+** Interestingly, the warehouse and port seem to be privately owned by the in-game company Roger Wilson. In reality, Port Jersey only employs workers from privately owned companies, but still managed by the Port Authority.
+** This is the only ''PAYDAY 3'' heist that doesn't take place in New York, instead taking place off the shore of New Jersey.
+* The name of the heist is likely a reference to Ice-T's song "99 Problems".
+* This is so far the only heist contracted by Mac. Due to recent (non-controversial) statements regarding Ice-T's involvement in ''PAYDAY 3'', it is unlikely he will return.
+* 99 Boxes is, by some community-run surveys and in recurring community memes, an extremely unpopular heist due to its design, both in map layout and objectives.
+*Originally the heist was set to be contracted by [[Blaine Keegan]] before being replaced by Mac.
+
+==Bugs==
+
+* '''(Fixed)''' Originally, the escape sequence of this heist awarded an exorbitant amount of weapon XP by repeatedly moving in and outside of the escape area, allowing players to effectively skip majority of the grinding for various weapons' attachments if they repeat the movement several times.
+* '''(Fixed)''' Using the [[Battering Ram]] skill allowed players to run at the container's inner door containing the QUANTZ prototype to skip the Wi-Fi circle hacking process after gaining the {{Color|edge|EDGE}}, {{Color|grit|GRIT}} or {{Color|rush|RUSH}} buff.
+
+==References==
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

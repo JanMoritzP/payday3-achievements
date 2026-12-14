@@ -1,0 +1,62 @@
+'''Consumables''' are a feature in ''[[PAYDAY 3]]'' that serves as heist pickups, either spawning in random locations of a set heist, bonus from [[Civilians (Payday 3)|trading hostages]], or dropping upon eliminating a special enemy.
+
+== Gameplay ==
+'''Consumables''' are designed to help players survive a heist, either it be healing them or repairing their damaged armor. They are essentially smaller versions of the [[Armor Bag (Payday 3)|Armor Bag]], [[Ammo Bag (Payday 3)|Ammo Bag]], and the [[Medic Bag]]  though with the caveat of being far more limited in how much it refills a player's ammo reserve, armor bar, and health. can be distinguished between two types:
+=== Types ===
+<tabber>
+First Aid Kits=
+{{Pd3consumables
+|type=Health, Adrenaline
+|amount=25 Total Health
+|slot=Consumables
+|carry=Yes
+|trade=Yes}}
+|-|Armor Repair Kits=
+{{Pd3consumables
+|type=Armor Chunks
+|amount=1 Chunk
+|slot=Consumables
+|carry=Yes
+|trade=Yes}}
+|-|Ammo Kits=
+{{Pd3consumables
+|type=Ammo
+|amount={{color|skillpd3|15%}} Of Max Ammo
+|slot=N/A
+|carry=No
+|trade=No}}
+|-|Donuts=
+{{Pd3consumables
+|type={{color|edge|EDGE}}, {{color|grit|GRIT}}, {{color|rush|RUSH}} Buffs
+|amount={{color|skillpd3|20}} Seconds Long Buffs.
+|slot=N/A
+|carry=No
+|trade=No}}
+</tabber>
+
+Both FAKs and ARKs can be picked up and be safely kept in a player's inventory, though both cannot occupy the same inventory space, thus players should carefully consider picking up which resource. A minimum of {{color|skillpd3|2|}} '''Consumables''' can be carried, with the maximum capacity being {{color|skillpd3|7}}.
+
+=== Obtaining resources ===
+<gallery type="slideshow" widths="250" position="right" hideaddbutton="true">
+Consumables Example.png
+Consumables Example 2.png
+Consumables Example 3.png
+Consumables Example 4.png
+Consumables Example 5.png
+</gallery>
+Ordinarily, consumables can spawn naturally in heists, usually located inside of green first aid boxes (FAK) or in lockers (ARK). Natural spawns of consumables are limited, and new ones can only be spawned through trading hostages or eliminating special units.
+
+Trading hostages during a Control phase of a heist will guarantee one FAK or ARK, with each alternating for every hostage traded. The amount traded can be increased through the use of skills in the [[Skills (Payday 3)|Puppet Master Subtree in the Professional Tree]], such as [[Trade Broker]] and [[Magnetic Charm]]. Resulting a possible maximum of a single civilian hostage counting as {{color|skillpd3|23}} hostages, or a law enforcement hostage counting as {{color|skillpd3|24}} hostages.
+
+Theoretically, an infinite amount of consumables can spawn, as long as there is a steady supply of hostages (primarily maintained through [[Scare Tactics]], a skill that allows light or heavy SWAT units to be taken hostage). Heists such as [[Rock The Cradle]] and [[First World Bank (Payday 3)|First World Bank]] have large groups of civilians, allowing heisters to trade in dozens of hostages in exchange for large swathes of FAKs and ARKs. This method stops working once a heist reaches a Final Assault phase, which locks out any opportunity to trade in hostages as Control phases will no longer happen.
+
+Outside of hostage trading, consumables can also spawn by killing two special units: [[Bulldozer (Payday 3)|Bulldozers]] and [[Techie|Techies]]. These two will always drop an ARK upon death. However, unlike trading hostages with the necessary skills, both special units will only drop one ARK upon death, limiting the amount of consumables that can be obtained.
+
+== Achievements ==
+{{Achievement|Unlimited Power|jpg|Have the {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}} buffs active at the same time.<br>''{{color|negative|Eating a donut is the only way to gain the buffs.}}''}}
+
+== Trivia ==
+* Upon ''PAYDAY 3''<nowiki/>'s launch, FAKs were the only consumable that could be obtained from trading hostages.
+* Until [[Houston Breakout]]'s release, consumables could not be picked up.
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

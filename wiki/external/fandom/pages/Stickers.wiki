@@ -1,0 +1,140 @@
+'''Stickers''' are a form of customization for weapons in ''[[PAYDAY 3]]''.
+
+==Blackmarket==
+===Weapons Vendor===
+''These stickers are bought from [[Gage]] for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Australia Sticker.png|{{Pd3infotip|Australia|color=#ffffff||It seems like every animal wants to eat you or is so poisonous or venomous that talking a walk in the outback can get you killed. But it might be worth the risk. The country is, after all, ranked number two globally when it comes to gold mining output.}}
+Brazil Sticker.png|{{Pd3infotip|Brazil|color=#ffffff||Enjoy a churrasco, a true Brazilian BBQ. Then, kick back on the beach with a classic caipirinha. But when night comes, head over to Leblon in Rio de Janerio. That place brims with fat-cat millionaires and high-end beach properties. It's a work trip, after all.}}
+Burger Robber Sticker.png|{{Pd3infotip|Burger Robber|color=#ffffff||Sure, the burger is stacked but tends to panic a bit more.}}
+Canada Sticker.png|{{Pd3infotip|Canda|color=#ffffff||The Canadian wilds are some of the most beautiful and roughest terrain you'll ever see. But I constantly get distracted by its enormous output of natural gas, oil, and minerals. Don't even get me started on the cash flow all that generates.}}
+Fat Stacks Sticker.png|{{Pd3infotip|Fat Stacks|color=#ffffff||It's a bit on the nose, but this sums up the entire reason you're doing what you're doing. Sometimes, simple is better.}}
+France Sticker.png|{{Pd3infotip|France|color=#ffffff||You should head for Paris.  Ah, la ville de l'amour! Imagine the food, the cafes, the romance, and the fine arts. And speaking of fine arts, there's a depiction of a mysterious lady that hangs in the Louvre. Maybe you should see if you can get away with an $860 million five-finger discount.}}
+Dynasty Sticker.png|{{Pd3infotip|Dynasty|color=#ffffff||If aromatized fortified wine is your thing, why not show off your favorite brand? It shows that you believe in rewarding yourself with a little treat after a job well done.}}
+Germany Sticker.png|{{Pd3infotip|Germany|color=#ffffff||Beer! That's the number one reason to visit Germany-at least for many people. Though, I have a recommendation. After you're done getting your drink on, head to Frankfurt. It's the home of the European Central Bank and over one hundred thousand milestones.}}
+Hawt Dog Sticker.png|{{Pd3infotip|Hawt Dog|color=#ffffff||Few people will say no to a tasty hot god. If you're in a firefight or if you're a hostage, it's important to keep your energy up. This serves as a reminder.}}
+Hazardous Product Sticker.png|{{Pd3infotip|Hazardous Product|color=#ffffff||Eerily fitting. This symbol shows that the product can cause poisoning or death. In this case, it probably refers to the high risk of ballistic lead poisoning. }}
+Helmet Pop Sticker.png|{{Pd3infotip|Helmet Pot|color=#ffffff||Helmet popping is the favorite pastime of a heister who prefer a direct approach. But headshotting all those SWATs? It's a chore. Take a load off and enjoy a nice, refreshing drink of Helmet Pop soda. It'll steady your aim, so you can keep those helmets flying!}}
+Ireland Sticker.png|{{Pd3infotip|Ireland|color=#ffffff||The Giant's Causeway, Rock of Cashel, Blarney Castle-the reasons to visit are many. Though personally, I'd head over there for the whisky. If you're looking for a side job, I recommend you pay Clover visit if she's there. But don't show up at her place unannounced. She might just blow your fucking head off...}}
+Japan Sticker.png|{{Pd3infotip|Japan|color=#ffffff||Japan has a rich cultural heritage that runs deep. From the bustling cities to the beautiful countryside, there is so much to see and experience. Osaka Castle alone is worth the trip. Something that might be of interest is the fact that Japan's banks rank very high globally when it comes to handling and storing actual cash.}}
+Leafy Koala Sticker.png|{{Pd3infotip|Leafy Koala|color=#ffffff||It's not really clear what kind of leaf this furball is chewing, but it sure as hell doesn't look like it's having a calming effect.}}
+Mexico Sticker.png|{{Pd3infotip|Mexico|color=#ffffff||A lot of tourists head straight to Tijuana and get shitfaced. I would recommend you go Zacatecas, a UNESCO World Heritage site known for its rich and well-preserved architecture. It's also home to the Peñasquito silver mine, which happens to be the fifth most lucrative on in the world.}}
+Pixelled Jalopy Sticker.png|{{Pd3infotip|Pixelled Jalopy|color=#ffffff||We're had them or seen them. That old rat rod of a car that, no matter what, keeps on trucking. The brakes might be shot, and instead of a steering wheel there is a wrench, but it will get you there in the end.}}
+Sforza Sticker.png|{{Pd3infotip|SFORZA|color=#ffffff||Plaster a weapon with the sticker of a weapon brand? Who cares if it's stuck on a weapon from another brand? Cross-promotion!}}
+Slice Robber Sticker.png|{{Pd3infotip|Slice Robber|color=#ffffff||Does he just want his slice of life? He's not cut for this? He won't rob you if he shows up thirty minutes late? I know, I know...}}
+Spain Sticker.png|{{Pd3infotip|Spain|color=#ffffff||If you ever go to Spain, visit the municipality of Calpe. There's a family-owned restaurant by the beach that makes fantastic paella. Eat your fill, get some sleep, and then travel to the Bank of Spain in Madrid. It holds nearly 9% of the ECB's capital in gold. I remember this Spanish crew that caused quite a stir there a while back...}}
+Spirits & Spritzers Sticker.png|{{Pd3infotip|Spritis & Spritzers|color=#ffffff||Do you need a drink after rampaging through a heist? Yeah, you and me both, buddy.}}
+Sweden Sticker.png|{{Pd3infotip|Sweden|color=#ffffff||The Swedish winters are cold and dark, but the summers are fantastic. So you have to decide if you want the vacation vibe or the cover of darkness when you head to the National Museum of Fine Arts in Stockholm. You know, just to "look" at Gustav III's Gold Box...}}
+UFO Down Sticker.png|{{Pd3infotip|UFO Down|color=#ffffff||We're not saying it was aliens...}}
+United Kingdom Sticker.png|{{Pd3infotip|United Kingdom|color=#ffffff||I've heard that most people don't go there for the food. But you can't beat the historical landmarks. They have the All Hallows-by-the-Tower, for fuck's sake! There's also a bank with over 156 billion U.S. dollars mark capitalization. Just saying.}}
+USA Sticker.png|{{Pd3infotip|USA|color=#ffffff||Yeah, so it's the world center of capitalism, where the use of cold hard cash is still a big thing. You're professional robber. C'mon, you know where to go and what to do. Fucking get to it!}}
+Wiener Robber Sticker.png|{{Pd3infotip|Weiner Robber|color=#ffffff||This is a sneaky fast food item. And after you order it, it will rob you blind.}}
+Zero Sweet Sticker.png|{{Pd3infotip|Zero Sweet|color=#ffffff||I don't think people are gonna care about their sugar intake while they being shot at. But the sugar-free version of Slam Ten is pretty damn good!}}
+</gallery>
+===Renown Vendor===
+''These stickers are bought from [[Sergeant Johnson]] for [[Renown|Renown Levels]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Alien Conspiracy Sticker.png|{{Pd3infotip|Alien Conspiracy|color=#ffffff||Eh....reflections from a… weather balloon… Um, simple test flight of a new crop duster… You know what, fuck this. Can you do me a favor and look into this thing real quick? Don’t mind the bright flash...}}
+Bullseye Santa Sticker.png|{{Pd3infotip|Bullseye Santa|color=#ffffff||Sheesh, someone blew Santa's brains out. That's not a very jolly attitude to have. I have guess it adds some contextually fitting Christmas cheer when plater on a gun...}}
+Constant & Sharp Sticker.png|{{Pd3infotip|Constant & Sharp|color=#ffffff||There isn't a question of what you are and what you have done. At this point, you're happy to wear your intentions on your sleeve. If people don't get out of your way, it's their problem.}}
+Double Scoop Sticker.png|{{Pd3infotip|Double Scoop|color=#ffffff||Because one scoop of ice is never, ever enough. Eat it before it melts!}}
+Gotcha Sticker.png|{{Pd3infotip|Gotcha|color=#ffffff||Ah, yes, the finger gun. A playful gesture. But when this sticker is on the gun that is aimed at them, most people don't see it as a particularly playful.}}
+Heartbroken Sticker.png|{{Pd3infotip|Heartbroken|color=#ffffff||Love cuts deep if you let it. Was it worth it, or do you have regrets? Since you're putting this sticker on a gun, I think I have my answer.}}
+Heister 4-Life Sticker.png|{{Pd3infotip|Heister 4-Life|color=#ffffff||Yeah, what do you want me to say about it? You’re here, right? You came back out of retirement. You’re a lifer, baby!}}
+Houston's Homecoming Sticker.png|{{Pd3infotip|Houston's Homecoming|color=#ffffff||Freedom is worth celebrating. Here's a small token to commemorate this big breakout.}}
+Long Island Sticker.png|{{Pd3infotip|Long Island|color=#ffffff||The signature drink of any summer vacation. Please get plastered responsibly!}}
+Mini Dallas Sticker.png|{{Pd3infotip|Mini Dallas Sticker|color=#ffffff||Those proportions right there are an indicator of peak heister physicality! (Original Credit: Leg4Me)}}
+Payday 2 Sticker.png|{{Pd3infotip|Payday 2|color=#ffffff||It's important to pay homage to one's history.}}
+North Pole Funeral Sticker.png|{{Pd3infotip|North Pole Funeral|color=#ffffff||What the hell! First someone blew Santa away, and now they put a bullet in his gravestone. What are we dealing with here? A pissed off elf?}}
+Pillow Talk Sticker.png|{{Pd3infotip|Pillow Talk|color=#ffffff||Alluring, I know, but be mindful. It's all too easy to get turned around in certain circumstances. It happens to the best of us.}}
+Potatisgris Sticker.png|{{Pd3infotip|Potatisgris|color=#ffffff||The name of this thing means Potato Pig in Swedish. The more you know. It's part of a rhyme children use to mock the cops, especially when playin cops and robbers. So why not stick this on your gun to show some solidarity with your younger heists in the making?}}
+Rad Trefoil Sticker.png|{{Pd3infotip|Rad Trefoil|color=#ffffff||I have a great tip if you want some privacy: go out and buy some green glowing paint, slather it on your door, and slap on this sticker. Trust me on this-people will stay far away from your place.}}
+Sand Castle Sticker.png|{{Pd3infotip|Sand Castle|color=#ffffff||Inevitably, some jerk is going to kick down your sand masterpiece. My suggestion? Fill the castle with fire ants. Turn this into a teachable moment.}}
+Sunny Side Sticker.png|{{Pd3infotip|Sunny Side|color=#ffffff||Combine this with the potato pig and the bacon, you've got a full-on healthy breakfast. Heisting is a very physically demanding gig. Shouting at people, lugging bags around, shooting cops in the face-it's taking, man. So don't forget to keep up with your nutrition!}}
+Third Eye Of Smile Sticker.png|{{Pd3infotip|Third Eye of Smile|color=#ffffff||Spiritual insight can take many forms. And the methods to reach enlightenment are varied. However, if this is the symbol for your spiritual journey, I’ll bet there were a lot of psychedelics involved in your awakening.}}
+What Remains Sticker.png|{{Pd3infotip|What Remains|color=#ffffff||That's one spectacular view--front-row seats at the nuclear testing grounds. Oh, and a bonus! I glow in the dark now.}}
+</gallery>
+
+==Renown==
+''These stickers are earned through progressing to another Renown Level.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Sticky BCD Sticker.png|{{Pd3infotip|Sticky BCD|color=#00A9ff||You don't like taking from the man? Hell, you're out here robbing banks, so that's a given. When chains quit the special forces, he swore to never take shit from anyone ever again. Slap this badass sticker on your gear to let everyone know you're cut from the same cloth.}}
+Sticky Breacher Sticker.png|{{Pd3infotip|Sticky Breacher|color=#00A9ff||You don't need to wear Joy's mask to showcase that your tech skills are top-notch. This sticker will do the trick. And if you are Joy, wear the mask and slap this thing on your weapon to double down.}}
+Sticky Edged Grin Sticker.png|{{Pd3infotip|Sticky Edged Grin|color=#00A9ff||While Pearl excels at the con, there's nothing subtle about her skills with a firearm. This sticker says that you're just as at talking your way past guards as you are blasting through them.}}
+Sticky Owl Or Blade Sticker.png|{{Pd3infotip|Sticky Owl Or Blade|color=#00A9ff||You know this stickah belongs to, yeah? 'Course you do, guv. Just slap it on your shooter, and let's get to bloody work. There's dosh to be earned}}
+Sticky Sectioned Sticker.png|{{Pd3infotip|Sticky Sectioned|color=#00A9ff||With this one, it's kind of hard to tell. Are you celebrating an iconic member of the Payday Gang, or is it a reminder to take your meds? Either way, this sticker's got crazy written all over it.}}
+Sticky Star-Spangled Sticker.png|{{Pd3infotip|Sticky Star-Spangled|color=#00A9ff||The man, the myth, the legend. It's only a sticker, but it represents a heister career the like sof which the world had never seen. Even if you don't wear the iconic mask, this will remind everyone how it all started.}}
+</gallery>
+
+==Contracts==
+''These '''Stickers''' are earned through the [[Contracts]] system.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Almighty Dollar Icon.png|{{Pd3infotip|Almighty Dollar|color=#3e684e||Remember what you're fighting for.}}
+Baggy Blues Icon.png|{{Pd3infotip|Baggy Blues|color=#3e684e||Even heisters can have a bad day. The blues come for the best of us.<br><br>'''{{color|contract|COMPLETE DIRTY LAUNDRY}}'''}}
+Chicken Dinner Feast Icon.png|{{Pd3infotip|Chicken Feast Dinner|color=#3e684e||The heister behind that visor sure is happy with himself. That’s a bunch of wins right there!<br><br>'''{{color|contract|COMPLETE QUALITY CONTROL}}'''}}
+Clownware Sticker.png|{{Pd3infotip|Clownware|color=#3e684e||Big money in cyber crime, but some of the biggest scores still take a personal trip to the bank. Luckily, the Payday Gang can do it all. Whether it’s cash or crypto, nothing’s safe when the clowns show up.<br><br>'''{{color|contract|COMPLETE MOVING UP}}'''}}
+C-Stacked Sticker.png|{{Pd3infotip|C-Stacked|color=#3e684e||C-Stacks are the lifeblood of modern CrimeNet. Can’t trace it. Can’t lose it. All you have to worry about is spending it!<br><br>'''{{color|contract|COMPLETE MOVING UP}}'''}}
+Lionheart Sticker.png|{{Pd3infotip|Lionheart|color=#3e684e||Lions never give up, and they never ask permission. Or say thank you. Don’t say much of anything, really. They’re lions.<br><br>'''{{color|contract|COMPLETE ENEMY TACTICS}}'''}}
+Orange Spetsnaz Icon.png|{{Pd3infotip|Orange Spetsnaz|color=#3e684e||Needs no introduction. Reliable and iconic.<br><br>'''{{color|contract|COMPLETE QUALITY CONTROL}}'''}}
+PUBG Battlegrounds Icon.png|{{Pd3infotip|PUBG: Battlegrounds|color=#3e684e||If you have this, you probably have a thousand-yard stare and keep worrying about a certain circle closing in.<br><br>'''{{color|contract|COMPLETE QUALITY CONTROL}}'''}}
+Ratata! Icon.png|{{Pd3infotip|Ratata!|color=#3e684e||The gat, the burner, the iron. A playful version of a classic.<br><br>'''{{color|contract|COMPLETE DIRTY LAUNDRY}}'''}}
+Wolf Kiss Icon.png|{{Pd3infotip|Wolf Kiss|color=#3e684e||It's not a matter of whether someone lets Wolf cook; it’s whether or not they survive trying to stop him.<br><br>'''{{color|contract|COMPLETE CLOAK & BAGGER}}'''}}
+Your Majesty Sticker.png|{{Pd3infotip|Your Majesty|color=#3e684e||Hail to the king, baby!<br><br>'''{{color|contract|COMPLETE ENEMY TACTICS}}'''}}
+</gallery>
+
+==Crimebonds==
+===Brute Force===
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each sticker can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Chains the Saw Man Icon.png|{{Pd3infotip|Chains the Saw Man|color=#fd6800||Battle your inner demons, and avoid putting sawblades in your mouth.<br><br>'''{{color|crimebond|THIS IS AN OVE9050 CRIMEBOND ITEM!}}'''}}
+Let it Rip Icon.png|{{Pd3infotip|Let it Rip|color=#fd6800||Ride or die!<br><br>'''{{color|crimebond|THIS IS AN ANARCHIST CRIMEBOND ITEM!}}'''}}
+Sawbreeze Icon.png|{{Pd3infotip|Sawbreeze|color=#fd6800||A sinister smile exposes the true intentions of a seemingly friendly visage.<br><br>'''{{color|crimebond|THIS IS AN OVE9050 CRIMEBOND ITEM!}}'''}}
+Warning Saw! Icon.png|{{Pd3infotip|Warning: Saw!|color=#fd6800||One would hope that it comes naturally to most to watch out for the business end of a running saw. But it’s best to slap a warning on there, just in case.<br><br>'''{{color|crimebond|THIS IS AN OVE9050 CRIMEBOND ITEM!}}'''}}
+</gallery>
+===Guns Blazin'===
+''Requires the [[Guns Blazin' Crimebond]] DLC. Once purchased, each sticker can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bullseye Sticker Icon.png|{{Pd3infotip|Bullseye|color=#fd6800||Getting shot dead, and then painted up to become target practice. Harsh.<br><br>'''{{color|crimebond|THIS IS A GUNSLINGER CRIMEBOND ITEM!}}'''}}
+Tin-Pinned Cactus Icon.png|{{Pd3infotip|Tin-Pinned Cactus|color=#fd6800||There’s a new sheriff in town... a bit prickly, but he'll do.<br><br>'''{{color|crimebond|THIS IS A BOUNTY HUNTER CRIMEBOND ITEM!}}'''}}
+</gallery>
+
+==Weapon Packs==
+===Syntax Error Weapon Pack===
+''Requires the [[Syntax Error Weapon Pack]] DLC. Once purchased, the sticker will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+BSOD Sticker.png|{{Pd3infotip|BSOD|color=#ffd400||Ah, yes, the Blue Screen of Death. Feared by gamers and software developers alike. The tiniest error can set this off, and here you are, flipping circuit breakers and slinging bullets around a high-tech environment. IT's gonna love you!<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR WEAPON PACK ITEM!}}'''}}
+</gallery>
+
+===Boys In Blue Weapon Pack===
+''Requires the [[Boys In Blue Weapon Pack]] DLC. Once purchased, the sticker will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Copnut Icon.png|{{Pd3infotip|Copnut|color=#ffd400||Don't let the name put you off... It's delicious... I promise!<br><br>'''{{color|DLC|THIS IS A BOYS IN BLUE WEAPON PACK ITEM!}}'''}}
+</gallery>
+
+===Houston Breakout Weapon Pack===
+''Requires the [[Houston Breakout Weapon Pack]] DLC. Once purchased, the sticker will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Gavel Sticker.png|{{Pd3infotip|Gavel|color=#ffd400||This trust hammer has its uses outside the courtroom. Whenever someone in your life gets out of line, bang this on the nearest surface as hard as you can. That will shut them up!<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT WEAPON PACK ITEM!}}'''}}
+</gallery>
+
+===Fear & Greed Weapon Pack===
+''Requires the [[Fear & Greed Weapon Pack]] DLC. Once purchased, the sticker will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Moneybags Sticker.png|{{Pd3infotip|Moneybags|color=#ffd400||Digital currency is cool and all, but nothing beats the satisfying heft of a big 'ol bag of cash!<br><br>'''{{color|dlc|THIS IS A FEAR & GREED WEAPON PACK ITEM!}}'''}}
+</gallery>
+
+==Character Packs==
+===Jacket Character Pack===
+''Requires the [[Jacket Character Pack (Payday 3)|Jacket Character Pack]] DLC. Once purchased, the sticker will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Richard 1989 Sticker.png|{{Pd3infotip|Richard 1989|color=#ffd400||When you meet this rooster in your dreams, listen very closely to what he has to say...<br><br>'''{{color|dlc|THIS IS A JACKET CHARACTER PACK ITEM!}}'''}}
+</gallery>
+
+==Nebula==
+''These stickers were part of a community reward. They are automatically added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Yours For The Taking Sticker.png|{{Pd3infotip|Yours For The Taking|color=#0a561a||Indeed. So get the hell out there and make a name for yourself!}}
+Criminal Selection Sticker.png|{{Pd3infotip|Criminal Selection|color=#0a561a||Even heisters have to undergo their own kind of evolution and natural selection.}}
+</gallery>
+[[Category:PAYDAY 3]]
+{{Navbox PD3 Weapons}}

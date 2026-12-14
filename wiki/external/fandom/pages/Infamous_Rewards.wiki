@@ -1,0 +1,68 @@
+'''Infamous Rewards''' are in-game rewards in ''[[PAYDAY 3]]'', offering exclusive various cosmetics for completing various difficult [[Achievements (Payday 2)|Achievements]] in ''[[PAYDAY 2]]''. 
+
+[[File:Infamous Rewards Banner.jpg|right|thumb|500px|Banner on the Infamous Rewards announcement site.]]
+== Steps ==
+# Complete the given achievement. <br>
+# Have your Nebula account linked to Steam or Epic Games account. ''(Achievements earned before linking Nebula will still work.)'' <br>
+# Claim items from the Starbreeze Nebula Dashboard. <br>
+# Ensure the Nebula connected to ''PAYDAY 2'' and ''PAYDAY 3'' are the same. <br>
+# Open ''PAYDAY 3'', the items should be in your inventory. 
+
+Do note, once an achievement has been reached in ''PAYDAY 2'', the game must be restarted and relaunched in order for Nebula to properly synchronize. 
+
+== Rewards ==
+{| class="fandom-table"
+|'''''PAYDAY 2'' Achievement'''
+|'''''PAYDAY 3'' Reward'''
+|-
+|{{Achievement|PAYDAY 2 Veteran|jpg|Own ''PAYDAY 2'' on either Steam or Epic Store.}}
+|<gallery columns="1" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="square" bordercolor="transparent" bordersize="none"> OG American Dream.png|{{Pd3infotip|OG American Dream|color=#0a561a||The newer mask might be a bit swankier, but damn, does this one take me down memory lane!}}
+</gallery>
+|-
+|{{Achievement|Becoming Infamous|jpg|Reach the first rank of Infamy.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+CAR4 Old Faithful Icon.png|{{Pd3infotip|Old Faithful Preset|color=#0a561a||When the old mixes with the new, wonderful things can happen. This classic gets shit done! Fitted with some quality-of-life additions, the Old Faithful will keep you mowing and stealing in just about any situation.}}
+</gallery>
+|-
+|{{Achievement|Becoming Monstrous|jpg|Reach the twenty-fifth rank of Infamy.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Echelon Outfit.png|{{Pd3infotip|Echelon|color=#0a561a||I once knew a guy who worked in the intelligence community. He told me they mostly made up their own missions. They usually amounted to getting their hands on untraceable cash to keep for themselves. And they dressed kind of cool.}}
+</gallery>
+|-
+|{{Achievement|Shit Just Got Real|jpg|Complete all contracts on the Very Hard difficulty or above.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Very Hard Charm.png|{{Pd3infotip|Very Hard Skull|color=#0a561a||Yeah, you’ve done an alright job, I guess. You deserve a little something.}}
+</gallery>
+|-
+|{{Achievement|Completely OVERKILL!|jpg|Complete all contracts on the OVERKILL difficulty or above.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Overkill Charm.png|{{Pd3infotip|Overkill Skull|color=#0a561a||I’ll trust you to be the lookout while I do the heavy lifting. Seems like you know a thing or two about the heisting business.}}
+</gallery>
+|-
+|{{Achievement|Master of Mayhem|jpg|Complete all contracts on the Mayehm difficulty or above.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Mayhem Charm.png|{{Pd3infotip|Mayehm Skull|color=#0a561a||Okay, I’ll put some respect on your name. You’re on crowd control, and I’ll take the vault.}}
+</gallery>
+|-
+|{{Achievement|OVERKILL Salutes You!|jpg|Complete all contracts on the Death Wish difficulty or above.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Death Wish Charm.png|{{Pd3infotip|Death Wish Skull|color=#0a561a||Fuck yeah, now we’re talking! I know that you've got my back! We got this, no problem!}}
+</gallery>
+|-
+|{{Achievement|A Heister of Legend|jpg|Complete all contracts on the Death Sentence difficulty or above.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Death Sentence Charm.png|{{Pd3infotip|Death Sentence Skull|color=#0a561a||Hey, this is your show. Just tell me what to do, and I’m on it. I trust you with my life.}}
+</gallery>
+|-
+|{{Achievement|One More Down, No More To Go|jpg|Complete all contracts on the Death Sentence difficulty with the One Down mechanic activated.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Death Sentence, One Down Charm.png|{{Pd3infotip|Death Sentence, One Down Skull|color=#0a561a||Alright, you’re the best heister I’ve ever seen, hands down. If you want to add some extra risk to get the adrenaline going, I’m with you all the way.}}
+</gallery>
+|-
+|{{Achievement|The End|jpg|Complete a certain feat in ''PAYDAY 2''.}}
+|<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="256" orientation="rectangle" bordercolor="transparent" bordersize="none">
+Gants Fleur-De-Lys Gloves.png|{{Pd3infotip|Gants Fleur-De-Lys|color=#0a561a||From adorning Gaulish coins to gracing the helmets of Scythian kings, this ancient symbol persists. Some believe it holds secrets, but in the end, the mystery it might reveal is in the eye of the beholder.}}
+</gallery>
+|-
+|}
+{{Navbox PAYDAY 3}}

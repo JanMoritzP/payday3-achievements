@@ -1,0 +1,103 @@
+<onlyinclude>
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC;"
+|-
+!style="text-align:center;background-color: #0a561a; padding:2px;"|<div class="navbox-header-pd3">
+    <div style="float: left">{{Navbar|Navbox PD3 Weapons}}</div>
+    {{color|white|Player gear in ''PAYDAY 3''}}{{#if:{{IsDesktop}}||<br/>[[:Template:Navbox PAYDAY 3|{{color|white|Gameplay}}]]{{•}} [[:Category:PAYDAY 3 heists|{{color|white|Heists}}]]{{•}} [[:Template:Payday 3 skills|{{color|white|Skills}}]]{{•}} [[Weapons (Payday 3)|{{color|white|Weapons & Equipment}}]]{{•}} [[Downloadable content (Payday 3)|DLC]]}}</div>
+|}
+<div class="mobile-hidden">
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC"|}
+|-
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle; margin-top: -15px; " colspan="5"|[[:Template:Navbox PAYDAY 3|{{color|white|Gameplay}}]]{{•}} [[:Template:Navbox PD3 Heists|{{color|white|Heists}}]]{{•}} [[:Template:Payday 3 skills|{{color|white|Skills}}]]{{•}} [[:Template:Navbox PD3 Weapons|{{color|white|Weapons & Equipment}}]]{{•}}[[:Template:Payday 3 DLC|{{color|white|DLC}}]]
+|}</div>
+<tabber>Primary=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; margin:-1px 0px; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)"
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Assault Rifles'''
+| colspan=2 align="left" | [[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S]]}}{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Pilum MPAR|{{color|crimebond|Pilum MPAR}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Dual'''
+| colspan=2 align="left" | {{color|White|''Revolvers:''}} [[Dual Outlaw|{{color|dlc|Outlaw}}]]<br>{{color|white|''Shotguns:''}} [[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''LMGs'''
+| colspan=2 align="left" | [[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Marksman Rifles'''
+| colspan=2 align="left"| [[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[Gila LRR|{{color|crimebond|Gila LRR}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Shotguns'''
+| colspan=2 align="left"| [[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Mosconi 12 Classic|{{color|crimebond|Mosconi 12 Classic}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''SMGs'''
+| colspan=2 align="left" | [[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[Atlantis S90|{{color|crimebond|Atlantis S90}}]]{{•}}[[SG Compact-7|{{color|crimebond|SG Compact-7}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|-
+| style="font-size:75%; text-align: center; background-color:hsla(133, 75%, 40%, 0.2); padding:4px; vertical-align: middle; margin:-2px;" colspan="5" | {{color|crimebond|{{tooltip|Crimebond Weapons |Requires purchase from associated Crimebond}}}} &nbsp; | &nbsp; {{color|dlc|{{tooltip|Paid DLC Weapons |Requires purchase to use}}}} 
+|-|Secondary=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; margin:-1px 0px; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)"
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Pistols'''
+| colspan=2 align="left" | [[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Tribune 32|{{color|white|Tribune 32}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]{{•}}[[SP Model 11|{{color|crimebond|SP Model 11}}]]{{•}}[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE]]}}{{•}}[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Revolvers'''
+| colspan=2 align="left" | [[J&M Castigo 44|{{color|crimebond|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|crimebond|Sforza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Shotguns'''
+| colspan=2 align="left" | [[Justicar|{{color|white|Justicar}}]]{{•}}[[Locomotive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''SMGs'''
+| colspan=2 align="left" | [[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|-
+| style="font-size:75%; text-align: center; background-color:hsla(133, 75%, 40%, 0.2); padding:4px; vertical-align: middle; margin:-2px;" colspan="5" | {{color|crimebond|{{tooltip|Crimebond Weapons |Requires purchase from associated Crimebond}}}} &nbsp; | &nbsp; {{color|dlc|{{tooltip|Paid DLC Weapons |Requires purchase to use}}}} 
+|
+|-|Overkill=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; margin:-1px 0px; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)"
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Explosive'''
+| colspan=2 align="left" | [[Marcom Mamba MGL|{{color|white|Marcom Mamba MGL}}]]{{•}}[[Karl Alfred M606|{{color|dlc|Karl Alfred M606}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Sniper'''
+| colspan=2 align="left" | [[HET-5 Red Fox|{{color|crimebond|HET-5 Red Fox}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Heavy'''
+| colspan=2 align="left" | [[M135 Arges|{{color|crimebond|M135 Arges}}]]
+|-
+|style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Stealth'''
+| colspan=2 align="left" | [[Interceptor|{{color|crimebond|Interceptor}}]]
+|-
+|style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Melee'''
+| colspan=2 align="left" | [[OVE9050|{{color|crimebond|OVE9050]]}}{{•}}[[Sociopath|{{color|dlc|Sociopath}}]]
+|-
+|style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Other'''
+| colspan=2 align="left" | [[Bessy|{{color|cyan|Bessy}}]]
+|-
+| style="font-size:75%; text-align: center; background-color:hsla(133, 75%, 40%, 0.2); padding:4px; vertical-align: middle; margin:-2px;" colspan="5" | {{color|crimebond|{{tooltip|Crimebond Weapons |Requires purchase from associated Crimebond}}}} &nbsp; | &nbsp; {{color|dlc|{{tooltip|Paid DLC Weapons |Requires purchase to use}}}} | &nbsp; {{color|cyan|{{tooltip|Limited Availability |Only available in certain heist in limited capacity}}}} 
+|}
+|-|Utility=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; margin:-1px 0px; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)"
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Throwables'''
+| colspan=2 align="left" | [[Frag Grenade (Payday 3)|{{color|white|Frag Grenade}}]]{{•}}[[Flashbang Grenade|{{color|crimebond|Flashbang Grenade}}]]{{•}}[[GS-50 Mine|{{color|crimebond|GS-50 Mine}}]]{{•}}[[Shock Grenade|{{color|crimebond|Shock Grenade}}]]{{•}}[[Smoke Grenade|{{color|crimebond|Smoke Grenade}}]]{{•}}[[Snitch|{{color|crimebond|Snitch}}]]{{•}}[[Throwing Knife (Payday 3)|{{color|crimebond|Throwing Knife}}]]{{•}}[[Studsgranat S18|{{color|dlc|Studsgranat S18}}]]{{•}}[[Tomahawk|{{color|dlc|Tomahawk}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Deployables'''
+| colspan=2 align="left" | [[Medic Bag|{{color|white|Medic Bag}}]]{{•}}[[Ammo Bag (Payday 3)|{{color|crimebond|Ammo Bag}}]]{{•}}[[Armor Bag (Payday 3)|{{color|crimebond|Armor Bag}}]]{{•}}[[Sentry Turret|{{color|crimebond|Sentry Turret}}]]{{•}}[[Snowy|{{color|crimebond|Snowy}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Tools'''
+| colspan=2 align="left" | [[Micro Cam|{{color|white|Micro Cam}}]]{{•}}[[Bola Wrangler|{{color|crimebond|Bola Wrangler}}]]{{•}}[[ECM Jammer (Payday 3)|{{color|crimebond|ECM Jammer}}]]{{•}}[[Infrasonic Mine|{{color|crimebond|Infrasonic Mine}}]]{{•}}[[Motion Sensor|{{color|crimebond|Motion Sensor}}]]{{•}}[[Trip Laser|{{color|crimebond|Trip Laser}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Other'''
+| colspan=2 align="left" | [[Armor Lining|{{color|white|Armor Frames}}]]{{•}}[[Consumables|{{color|white|Consumables}}]]
+|-
+| style="font-size:75%; text-align: center; background-color:hsla(133, 75%, 40%, 0.2); padding:4px; vertical-align: middle; margin:-2px;" colspan="5" | {{color|crimebond|{{tooltip|Crimebond Items |Requires purchase from associated Crimebond}}}} &nbsp; | &nbsp; {{color|dlc|{{tooltip|Paid DLC Items |Requires purchase to use}}}} 
+|}
+|-|Cosmetics=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; margin:-1px 0px; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)"
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Appearance'''
+| colspan=2 align="left" | [[Emotes|{{color|white|Emotes}}]]{{•}}[[Gloves|{{color|white|Gloves}}]]{{•}}[[Masks (Payday 3)|{{color|white|Masks}}]]{{•}}[[Outfits|{{color|white|Outfits}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Customization'''
+| colspan=2 align="left" | [[Charms (Payday 3)|{{color|white|Charms}}]]{{•}}[[Colors (Payday 3)|{{color|white|Colors}}]]{{•}}[[Patterns (Payday 3)|{{color|white|Patterns}}]]{{•}}[[Stickers|{{color|white|Stickers}}]]{{•}}[[Weapon Paint Schemes|{{color|white|Weapon Paint Schemes}}]]
+|-
+|}
+</tabber></onlyinclude>
+<noinclude>[[Category:Navigational templates]]</noinclude>

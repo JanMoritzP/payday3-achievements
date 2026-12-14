@@ -1,0 +1,200 @@
+{{Stub}}{{Infobox Heist PD3|image=BIB SELECT.png|contract=4|loud or stealth=3|loot=Gold<br>Rare elements<br>Money<br>Cocaine|contractpayout=$125,000-$300,000 <b>(Normal)</b><br>$200,000-$450,000 <b>(Hard)</b><br>$325,000-$550,000 <b>(Very Hard)</b><br>$450,000-$650,000 <b>(Overkill)</b>|baglimit=10|loudstealthbonus=+550/TBA|int_name=Fort|int=Fort}}
+{{Quote|That Blythe pig keeps my gold in evidence lockup. It sits in some shitty soon-to-be decommission police depot out in The Bronx.|Vlad debriefing the player.}}
+'''Boys in Blue''' is the second heist within Act 2 of ''[[PAYDAY 3]]'', contracted by [[Vlad]].
+
+[[Mason Laurent]] leads the [[Payday Gang]] to the 51st Precinct, coaxing them into exposing the precinct and [[Minor characters (Payday 3)#Captain Blythe|Captain Blythe]], with Vlad financing the heist because the precinct seized his gold.
+
+==Overview==
+The heist takes place in the Bronx at a corrupt police station. The players start near the main entrance facing the station from across the street.
+
+There are two main floors, with the second floor consisting of cubicle offices and the first floor being the reception and backrooms. Near the reception is the evidence room, where - during stealth - only one player (without a bag, hostage or any other obstructive items) can enter at a time.
+
+The back lot contains impounded cars, one of which contains explosives smuggled in by Vlad.
+
+==Objectives==
+
+===Stealth===
+
+#Enter the police station
+#Access the evidence room
+#*Find and enter the captain's office
+#*Distract or subdue the captain
+#*Hack the captain's computer
+#*Get security clearance
+#Optional: Place listening devices
+#*Optional: Bug the lieutenant's car
+#*Optional: Bug the lieutenant's locker
+#* Optional: Bug the lieutenant's office
+#Get the evidence room sec-keys  
+#*Get a fingerprint from Jeramy Benton
+#*Locate the locker you found on the captain's computer
+#Enter the evidence room
+#Steal the gold
+#Secure the gold (6 bags)
+#Escape 
+#Optional: Secure all loot
+
+=== Loud ===
+TBA
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=BIB
+|name=Fake 911 Calls 
+|desc=Less Patrol Officers will be inside the precinct.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=BIB
+|name=Inside Man 
+|desc=A QR code will be marked.
+|price=2
+}}
+{{Pd3favorsrows
+|heist=BIB
+|name=Mechanic Bribe 
+|desc=The keys to the DOC van will be left inside a box rather than a safe.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=BIB
+|name=Sewer Entrance
+|desc=Players will spawn behind the precinct and escape there in stealth.
+|price=5
+}}
+|}
+{{clr}}
+==Walkthrough==
+
+===Stealth===
+This heist can be done easily maskless, though depending on RNG factors, it may cause trouble regardless if one chooses to do it entirely maskless or masked on.
+
+As almost all of the guards have been replaced with cops, it is highly recommended you avoid getting cuffed, as while ordinarily it would simply begin a search mode, a player getting cuffed during stealth for acting suspicious will instead cause the stealth portion to fail entirely. As such, having the '''Fake 911 Calls''' favor contributes to stealthing the heist significantly, as it reduces the guards present in the station, lowering the chances of getting caught. The '''Inside Man''' favor could also be of potential benefit to a team, though its usability is somewhat questionable, as a QR code already spawns inside the private reception room, or on a nearby guard in the next room. 
+
+When entering the police station, a box of donuts can be found sitting on the reception desk. While this is marked as an illegal action, with cameras and employees watching, it is easy to avoid suspicion by simply crouching and grabbing the box of donuts, or to position yourself so as to freely take the donuts without being detected.
+
+Upon reaching the second-floor cubicle offices, there will be multiple cameras and several guards patrolling the area. Two offices and an empty podium room will alternate between three areas on the second floor. You will have to access the captain's computer. Locate the captain's office, then place down the donuts. This may prove to be difficult, as there will be many cameras, employees, and guards watching. The donuts will cause the captain and any second-floor guard to beeline towards the donuts, creating a massive distraction that never ends and freeing the second floor of any threats, aside from the usual cameras.
+
+While you can mask up and take the captain hostage or just kill him to quickly access his computer, this will make the heist considerably harder to navigate when not in casing mode. Additionally, it will make distracting the guards impossible, as placing down the donuts will have no effect on them if the captain is taken hostage or eliminated. Be warned that guards escorting you will not go to the donuts; they will continue to patrol the offices if they're alerted to your presence before you place down the donuts.
+
+Once the Captain is dealt with, access his computer; there's a safe with a money bag for optimal loot in his office. It jams halfway due to a redundancy, requiring you to hack a randomly marked computer in the offices to continue. Once done and hacking resumed, you must take a fingerprint of the worker with access to the fingerprint scanner; it's always the same, Jeremy Benton, but his desk changes with every playthrough. In addition, a secondary objective is triggered to wiretap the lieutenant by tapping the desk on his office, his locker, which always changes, and his car.
+
+The Red keycard is always in locker 40 of the downstairs locker room, but 2 civilians are present, so care must be taken for maskless, especially if going for the secondary objective.
+
+On lower difficulties, a civilian is present in the evidence office room but is replaced by a cop on higher difficulties, with a camera in the corridor. A pressure plate activates a gate if a bag is carried, so players must place the bags into a hatch to access it from the other side. The van will either arrive outside the station, favoring maskless (and ironically blocking a fire hydrant), or next to a fence behind the impound lot, requiring careful travel to avoid cops and cameras, the escape being the sewer next to it.
+
+===Loud===
+TBA
+
+== Variations==
+*The person sitting between the evidence room and the reception is randomized. It will either be a civilian or a cop guarding the room.
+* The lieutenant's car parked outside of the station will change locations.
+*The lieutenant's locker needed to place an audio bug (during stealth) will change.
+*The red keycard will spawn in a different locker.
+*The second floor locations of the lieutenant's office, the captain's office, and the room containing a podium will change.
+*The security room and the server room will spawn in either the first floor construction area or next to one of the offices in the second floor.
+==Difficulty Changes/[[Modifiers (Payday 3)|Modifiers]]==
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Normal or higher in Loud.
+|image = BIB Sewer Entrance
+|name  = Sewer Entrance
+}}
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Hard or higher in Stealth.
+|image = BIB Fake 911 Calls
+|name  = Fake 911 Calls
+}}
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Very Hard or higher in Loud.
+|image = BIB Mechanic Bribe
+|name  = Mechanic Bribe
+}}
+{{Pd3challenges
+|desc  = Complete [[Boys In Blue]] on Overkill or higher in Stealth.
+|image = BIB Inside Man
+|name  = Mechanic Bribe
+}}
+==Trivia== 
+*The setting of the heist is a fictional combination of the real NYPD 41st and 44th precincts and their surrounding area, from the exterior of the station to the overall setting of the heist.
+**The front exterior and back garage are all features of the 44th Precinct building. The subway line and style of apartments present match the local area.
+**Street signs present place the heist on Drucker (a spoof on Bruckner) Boulevard and Longwood Avenue, which match up with the address of the 41st Precinct. Along with a similar side gate being seen on the station.
+***In the article from The Gateway Report, they refer to the street as the real "Bruckner Boulevard "
+***The name Drucker may also be a reference to the character Jamal Drucker from the movie ''Heat''.
+*Boys in Blue was originally released as paid DLC in Update 1.2.0 on June 28, 2024, before being delisted on August 23, 2026, in Update 3.8.
+**Owners of the DLC prior to it being listed were compensated with the [[Masks (Payday 3)#Compensation_Items|Dusted Iconic mask]].
+*This heist is unique in that all security guards are street cops. They share the same behavior as regular GenSec guards, but upon cuffing a player or spotting anything suspicious, will sound the alarm and immediately break stealth. Shade at the start will also warn of this. 
+**The lead guard, as such, is also a cop, just wearing the signature vest with Radio over the uniform.
+**Despite this, the camera operator is still a normal GenSec security guard.
+*If players are using the Mechanic Bribe favor and going loud, and reach the police van without grabbing the car keys beforehand, Shade will complain that the mechanic she bribed was meant to leave the key in the car itself rather than in the offices' evidence boxes.
+*It appears the Payday gang canonically completed this heist via loud, as [[The Gateway Report]] article establishes that the evidence room was breached via explosives and the gang has the opportunity to use the same stolen police van in favors for [[Houston Breakout]] and [[Diamond District]].
+*The internal name used for the heist "Fort" is a reference to a format of nicknames given to certain NYPD Police Stations. 
+*Composer Gustavo Coutinho stated to have taken a more "gritty" approach with the heist track. Along with being heavily inspired by the setting. The stealth sections feature 70s cop funk, to the assault, then switching to 90s rap rock. All of which is complemented with many inspirations from early hip-hop, because of the prominence of hip-hop in The Bronx area.
+**Composer Gustavo Coutinho stated rap rock bands like ''Rage Against the Machine'' and ''Beastie Boys'' were used as inspiration for the track.
+*Level designers wanted to take a more "Hollywood" approach to the heist. With an emphasis on Michael Bay-esque explosions and using more inspiration from movies.
+**Movies inspired the heist were ''Assault on Precinct 13'', ''Terminator,'' and ''Fort Apache, The Bronx.''
+***''Fort Apache, The Bronx'' being the most influential. As both feature the 41st (or 41st inspired) police station as extremely corrupt and on the brink of being decommissioned. 
+*It's possible the name of Lieutenant Stan Andersen is a reference to [https://detroit-become-human.fandom.com/wiki/Hank_Anderson Lieutenant Hank Anderson] from ''Detroit: Become Human''.
+*On the detectives' whiteboard on the second floor, a sticky note has "Pepe Silvia" written on it. This is a reference to an infamous scene from ''It's Always Sunny in Philadelphia'', in which Charlie Kelly attempts to piece together a conspiracy around someone named Pepe Silvia.  
+*Internal files show that Boys In Blue was planned to have Challenges similar to the ones at launch.
+**This is peculiar as by this time the Challenges system was entirely removed from the game.
+
+===The Two Cops ===
+<div class="mw-collapsible mw-collapsed">
+*Two cops outside the station can be heard discussing several topics, with two notable ones:
+**A topic referencing Jacket and Hotline Miami is brought up, bringing up a recent case involving a group of Russian mobsters brutally attacked by an unidentified perpetrator in the southern parts of the United States, with them wondering whether it is related to a case "in '89", the year that Hotline Miami takes place. 
+*** This is further referenced in the [[Dragan Files]], where [[Dragan]] and [[Shade]] briefly discuss the possibility of another surviving Payday member killing mobsters in the same region, with the added detail that the location was looted clean by the perpetrator, which both of them believe to be a 'hallmark' of a former Payday member.
+**A conspiracy theory about the [[Kataru]] business, a group prominently featured throughout ''[[PAYDAY 2]]''.
+***However, while the conspiracy they discuss correctly identifies certain functions of the Kataru, several mistakes are made:
+****They believes the conspiracy to be headed by interdimensional beings (still led by kings) spying on the world's population, entering the world via a portal underneath the Washington Monument, the Lincoln Memorial, the Capitol Building, or the Pentagon. These portals do not exist and is actually underneath the [[The White House|White House]], as seen in its associated heist. 
+*****The portals may be a reference to an unused ''PAYDAY 2'' concept where, after Bain becomes the 46th President of the United States, the heisters would've been transported to another universe.
+****They identify one of the kings as holding an "ordinary day job", such as an orthodontist, a veterinarian, a gynaecologist or a pediatrician. It was actually a dentist.
+***The dialogue implies that the general populace was made aware of the Kataru business after the Payday gang's dealings underneath the White House, though in such obscure detail that many people generally consider it to be a mere conspiracy theory rather than a real event. 
+****Interestingly, The Dentist (or at least a position related to medicine) is the only Kataru king ever 'identified' by one of the cops (even if the assumed occupation is incorrect), indicating that Vlad and The Elephant may have evaded detection from conspiracy theorists.
+****It also appears they are unaware the Kataru's influence has long since faded and the Dentist was killed after confronting the Payday Gang underneath the White House.<!-- This section was kind of massive, so I've minimised it. -->
+</div>{{Clear}}
+
+==Gallery==
+<gallery>
+File:Boys in blue keyart.jpg|Boys In Blue keyart
+</gallery>
+
+==Videos==
+<gallery>
+File:PAYDAY 3- Chapter 2 - Boys in Blue - Launch Trailer|Boys In Blue trailer
+</gallery>
+
+==Bugs==
+*'''(Fixed)''' In the evidence room, an odd lighting issue causes any paint schemes on players' masks or guns (customised or part of the gun by default) to temporarily lose colour until they leave the area. This only happens should the wall to the evidence room be blown up during Loud.
+==References==
+<references />
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

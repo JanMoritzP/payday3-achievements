@@ -1,0 +1,108 @@
+[[File:VO_Archives PD3.png|thumb|250px|Page used for storage of audio files.]] The '''Nader''' is voiced by Ryan Forde Iosco.
+
+==Combat==
+{{VL1|t=General|g=
+{{VL2|l=0|m=|s1=Got something I wanna show you!}}
+{{VL2|l=0|m=|s1=Flash, burn, and smoke 'em out!}}
+{{VL2|l=0|m=|s1=This is one hell of a field test!}}
+{{VL2|l=0|m=|s1=Can't wait to gas you out!}}
+{{VL2|l=0|m=|s1=You're in the shitstorm now, fucker!}}
+{{VL2|l=0|m=|s1=Tell me where to send it!}}
+{{VL2|l=0|m=|s1=I'm feeling weirdly focused!}}
+{{VL2|l=0|m=|s1=Cops or a coffin? Your choice!}}
+{{VL2|l=0|m=|s1=This will only hurt for a bit!}}
+{{VL2|l=0|m=|s1=Come on! Come on! Let's do this!}}
+{{VL2|l=0|m=|s1=It'll be over soon enough!}}
+{{VL2|l=0|m=|s1=I've been waiting for this!}}
+{{VL2|l=0|m=|s1=Don't worry, I'm a professional!}}
+{{VL2|l=0|m=|s1=You don't stand a CHANCE!!}}
+{{VL2|l=0|m=|s1=It's toooo late for you!!!}}
+{{VL2|l=0|m=|s1=Try me, fuckface!}}
+{{VL2|l=0|m=|s1=Are we having fun yet?!}}
+{{VL2|l=0|m=|s1=I've got a belt full of toys!}}
+{{VL2|l=0|m=|s1=Ready to pull some pins!}}
+{{VL2|l=0|m=|s1=Now the fun begins!}}
+{{VL2|l=0|m=|s1=You've seen NOTHING yet.}}
+{{VL2|l=0|m=|s1=Time to get my hands dirty!}}
+{{VL2|l=0|m=|s1=Canisters are good to go!}}
+{{VL2|l=0|m=|s1=We're not letting you leave!}}
+{{VL2|l=0|m=|s1=I'm ready for some SERIOUS 'nading!}}
+{{VL2|l=0|m=|s1=Running WON'T HELP!!!}}
+{{VL2|l=0|m=|s1=I'm fully loaded!}}
+{{VL2|l=0|m=|s1=Cover won't help <u>you</u>!}}
+{{VL2|l=0|m=|s1=Line of sight is for suckers!}}
+{{VL2|l=0|m=|s1=Your end...will be slow...and PAINFUL!}}
+}}
+
+{{VL1|t=Taunts|g=
+{{VL2|l=0|m=|s1=You getting choked up!?!?}}
+{{VL2|l=0|m=|s1=You're crying like a little BITCH!!}}
+{{VL2|l=0|m=|s1=That's a BAD cough you got!}}
+{{VL2|l=0|m=|s1=It will all be over soon!}}
+{{VL2|l=0|m=|s1=Geneva Convention got nothing on me!!!}}
+{{VL2|l=0|m=|s1=What? Short of '''breath'''?!}}
+{{VL2|l=0|m=|s1=Burns all the way down, doesn't it?!?}}
+{{VL2|l=0|m=|s1=I guess my new blend works!}}
+{{VL2|l=0|m=|s1=Painful, but HIGHLY effective!!!}}
+{{VL2|l=0|m=|s1=Too strong? Naaah!!!}}
+}}
+
+==Throwing Grenade==
+{{VL1|t=Gas Grenade|g=
+{{VL2|l=0|m=|s1=Special mix, just for you!}}
+{{VL2|l=0|m=|s1=Take a DEEP BREATH!!}}
+{{VL2|l=0|m=|s1=Try my special blend!}}
+{{VL2|l=0|m=|s1=CS can going out!}}
+{{VL2|l=0|m=|s1=Smoking out the vermin!}}
+{{VL2|l=0|m=|s1=Got some CHOKE SMOKE for ya!}}
+{{VL2|l=0|m=|s1=Breathe it all in!}}
+{{VL2|l=0|m=|s1=*COUGH* Strong mix, going out!}}
+{{VL2|l=0|m=|s1=Smoking kills!}}
+{{VL2|l=0|m=|s1=Here, catch!}}
+}}
+
+{{VL1|t=Flashbang|g=
+{{VL2|l=0|m=|s1=Burning some eyeballs, nyaHAHAH!!!}}
+{{VL2|l=0|m=|s1=Bye bye, retinas!}}
+{{VL2|l=0|m=|s1=Get stunned, dickhead!}}
+{{VL2|l=0|m=|s1=Head scrambler, going out!}}
+{{VL2|l=0|m=|s1=This flash is gonna sting!}}
+{{VL2|l=0|m=|s1=Eight million Candelas!}}
+{{VL2|l=0|m=|s1=I'll light up your world!}}
+{{VL2|l=0|m=|s1=It's beauty is BLINDING!! Huhuh!}}
+{{VL2|l=0|m=|s1=Take a closer look, fuckface!}}
+{{VL2|l=0|m=|s1=Get flashed to shit!}}
+}}
+
+{{VL1|t=Dropped Grenade|g=
+{{VL2|l=0|m=|s1=Aww crap.}}
+{{VL2|l=0|m=|s1=What the fuck?}}
+{{VL2|l=0|m=|s1=SHIT!}}
+{{VL2|l=0|m=|s1=Aww, come on!}}
+{{VL2|l=0|m=|s1=For fuck's sake!}}
+{{VL2|l=0|m=|s1=You kidding me?}}
+{{VL2|l=0|m=|s1=What the shit?}}
+{{VL2|l=0|m=|s1=Motherfucker!}}
+{{VL2|l=0|m=|s1=This sucks...}}
+{{VL2|l=0|m=|s1=Seriously?}}
+{{VL2|l=0|m=|s1=Aww shit.}}
+{{VL2|l=0|m=|s1=NOT GOOD!!!}}
+{{VL2|l=0|m=|s1=This is bad!}}
+{{VL2|l=0|m=|s1=Oh...}}
+{{VL2|l=0|m=|s1=This is gonna sting!}}
+{{VL2|l=0|m=|s1=HOLY SHIT!}}
+{{VL2|l=0|m=|s1=Jesus Christ...}}
+{{VL2|l=0|m=|s1=FFFUUUUCK!!!}}
+{{VL2|l=0|m=|s1=NononONONONONO!!!!!}}
+{{VL2|l=0|m=|s1=Oh no!!!}}
+}}
+
+==Trivia==
+*It has been confirmed the Nader uses illegal blends and chemicals in their gas grenades. With his line about the Geneva Convention referencing this.
+===Terminology===
+*"CS Can" refers to 2-chlorobenzalmalononitrile, a tear gas.
+*"Eight Million Candelas" references Candela, a measure of luminosity. Real M84 Stun Grenades produce a roughly similar amount.
+*"Line of Sight is for suckers." references indirect fire, unlike firearms that require a direct line of sight to be effective against the enemy; grenades can be thrown behind cover, without directly seeing the enemy.
+[[Category:Quotes]]
+[[Category:PAYDAY 3]]
+[[Category:Enemies]]

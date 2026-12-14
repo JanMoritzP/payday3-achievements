@@ -1,0 +1,210 @@
+{{Weapon-Tabs|pd2=Frenchman Model 87|akimbo=Akimbo Frenchman Model 87|dual=Dual Outlaw}}{{Infobox weapon pd3
+|name           = Dual Outlaw
+|image          = Dual Outlaw Icon.png
+|caption        = '''[[Guns Blazin' Crimebond|{{color|dlc|THIS IS A GUNS BLAZIN' CRIMEBOND ITEM!}}]]'''
+|slot           = 1
+|wtype          = 7
+|type           = 2
+|purchase       = 1,450,000<br>[[File:Renown Icon.png|18px]]55
+|variant        = 225,000
+|damage         = 125
+|armor_pen      = 2.0
+|rpm            = 500
+|mag            = 12
+|max_ammo       = 72
+|reload_min     = 2.4999998
+|reload_max     = 2.4999998
+|ammo_b_min     = 3
+|ammo_b_max     = 5
+|equip_time     = 0.466667
+|unequip_time   = 0.56665
+|falloff_1_dam  = 125.0
+|falloff_1_dist = 1500
+|falloff_2_dam  = 100.0
+|falloff_2_dist = 2500
+|falloff_3_dam  = 80.0
+|falloff_3_dist = 10000
+|falloff_4_dam  = 60.0
+|falloff_4_dist = 2500
+|crit_mult_1    = 2.00
+|crit_dist_1    = 1500
+|crit_mult_2    = 1.50
+|crit_dist_2    = 5000
+|crit_mult_3    = 1.25
+|crit_dist_3    = 10000
+|recoil         = 38
+|stability      = 50
+|accuracy       = 55
+|handling       = 56
+|int_name = Outlaw<br>Dual_Outlaw}}{{Description|It takes two to dance. Dual-wielding these top-breaking six-shooters with deadly accuracy is the sign of a true gunslinger. Beyond one-on-one dueling situations, this combo will let you face off against multiple lawmen and come out the winner. It’s always high noon somewhere.}}
+The '''Dual Outlaw''' is a primary weapon available in ''[[PAYDAY 3]]'' and can be purchased from the [[Crimebonds#Guns Blazin'|Desperado Crimebond]].
+
+== Overview ==
+The Dual Outlaw is a pair of powerful semi-automatic revolvers boasting high firerate, decent ammo economy, and good statistics in general. The Dual Outlaw is best used to prioritize dangerous special units, and its high accuracy means it can deal with Snipers with little issue. Naturally, being a pair of handguns, the Dual Outlaw greatly benefits from [[Skills (Payday 3)#Hitman|pistol skills in the Hitman tree]], greatly increasing its power when combined with synergizing skills such as [[Cheap Trick]] and [[Skills (Payday 3)#Flashpoint|any skills in the Flashpoint tree]].
+
+Unique to the Dual Outlaw, the firerate can be variably controlled with each individual shot on each revolver. Additionally, [[Civilians (Payday 3)#Human Shield|when grabbing a human shield]], only one of the Outlaw revolvers will be used instead of your chosen secondary.
+
+Despite how powerful it is and what the description it suggests, the Dual Outlaw tends to struggle against targets with high amounts of armor layers (such as [[Enemies (Payday 3)#SWAT|heavy SWAT units]], the [[Shield (Payday 3)|Shield]], and the [[Bulldozer (Payday 3)|Bulldozer]]) and maximizing its damage requires a user to prioritize headshots to make the most out of the Dual Outlaw. Its 12-bullet magazine capacity, deceivingly large as it may be, runs out quick, especially in high intensity situations, forcing you to reload often. The Dual Outlaw is horrible in crowd-clearing and, as such, should be kept to dispatching priority targets first and foremost and require skills from the Hitman tree to truly flourish.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* Good damage
+* Decent reload speed
+* Decent ammo pickup rate
+* Can be used as the weapon of choice when grabbing a human shield
+|cons= 
+* Low ammo capacity
+** Will force you to reload often
+* Terrible at dealing with crowds
+* Requires precise headshots to maximize damage}}
+
+==Available Modifications==
+<tabber>Barrel=
+{{Infobox weapon mod pd3
+|name         = Ranged Barrel
+|image        = O Ranged Barrel.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Damage Distance
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Overall Gunkick
+|stat_4_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Barrel_Long
+|}}
+
+{{Infobox weapon mod pd3
+|name         = CQC Barrel
+|image        = O CQC Barrel.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Damage Distance
+|stat_3_value = -5
+|stat_4       = Overall Recoil
+|stat_4_value = - 5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Barrel_Short
+|}}
+
+|-|Barrel Extension=
+{{UniExtRev}}
+
+|-|Magazine=
+{{Infobox weapon mod pd3
+|name         = Brute Cylinder
+|image        = O Brute Cylinder.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Cycle Speed
+|stat_1_value = 15
+|stat_2       = Overall Gunkick
+|stat_2_value = -10
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Mag_Brute
+|}}
+
+{{Infobox weapon mod pd3
+|name         = Engraved Cylinder
+|image        = O Engraved Cylinder.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Reload Speed
+|stat_2_value = 5
+|stat_3       = Spread Increase
+|stat_3_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Mag_Engraved
+|}}
+
+{{Infobox weapon mod pd3
+|name         = Smooth Cylinder
+|image        = O Smooth Cylinder.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Reload Speed
+|stat_2_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Mag_Unfluted
+|}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Biofit Grip
+|image        = O Ivory Grip.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 5
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Grip_Ivory
+|}}
+
+{{Infobox weapon mod pd3
+|name         = Tac Grip
+|image        = O Tactical Grip.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Grip_Tactical
+|}}
+
+{{Infobox weapon mod pd3
+|name         = Hardwood Grip
+|image        = O Timber Grip.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Targeting Spread
+|stat_2_value = 5
+|stat_3       = Vertical Recoil
+|stat_3_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Outlaw|{{color|dlc|Outlaw}}]]
+|int_name     = Outlaw_Grip_Timber
+|}}
+
+|-|Perk=
+{{UniPerRev}}
+</tabber>
+
+== Trivia ==
+* The Dual Outlaw is based on the Smith & Wesson Model 3, evident from the spring-loaded latch being on the barrel rather than the frame.
+* The Dual Grimshot and the Dual Outlaw were the first dual-wielding weapons added to ''PAYDAY 3'', marking a return of the [[:Category:Akimbo|akimbo weapon type]] from ''PAYDAY 2''.
+* The description references the ''Overwatch'' character Cole Cassidy's quote: "It's High Noon."
+* During release, the Dual Outlaw erroneously used the description of the [[J&M Castigo 44]].
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Dual Outlaw Preview.jpg|Inventory preview of the Dual Outlaw.
+</gallery>
+|-|Render=
+<gallery>
+File:GB CB Dual Outlaw.jpg|Render of the Dual Outlaw from the Guns Blazin' Crimebond collection's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

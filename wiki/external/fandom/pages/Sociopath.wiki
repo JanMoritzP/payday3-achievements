@@ -1,0 +1,109 @@
+{{For|OVERKILL weapon in [[PAYDAY 3]]|the [[PAYDAY 2]] perk deck|Perk Decks#Sociopath}}
+{{Game-Tabs|pd2=Baseball Bat|pd3=Sociopath}}{{Pd3sociopathinfo
+|image = Sociopath Icon.png
+|caption      = {{color|DLC|'''THIS IS A JACKET CHARACTER PACK ITEM!'''}}<br>Behind your cold gaze lies untapped violence and rage. But you control when it comes out to play. You can channel it in times of need. However, when you let loose, you become primal, dealing with enemies up close and personal, swinging away at them.
+|variant      = 300,000
+|slot         = 1
+|wtype        = 1
+|type         = 1
+|damage       = 1
+|lattackd     = 300
+|hattackd     = 400
+|lattackr     = 3
+|hattackr     = 7
+|armorpen     = 1
+|meter        = 45 Seconds
+|int_name     = The_Punch}}
+'''Sociopath''' is an OVERKILL weapon in ''[[PAYDAY 3]]'', added as part of the [[Jacket Character Pack (Payday 3)|Jacket Character Pack]] DLC.
+
+==Overview==
+A seemingly normal baseball bat made out of wood, the Sociopath's baseball bat is one of [[Jacket]]'s iconic weapons used throughout the Hotline Miami series.
+
+Once the OVERKILL meter is full, players can equip the bat and begin a adrenaline-fueled melee rampage, draining the meter and only stopping if the player manually unequips the bat, is stunned by a [[Cloaker (Payday 3)|Cloaker]], or the OVERKILL meter runs out. The player's sprinting speed also increases dramatically. The meter acts as a replacement health bar, draining only when taking damage or after a certain period of time has passed, but the meter (and thereby the duration of the Sociopath's bat) can be extended a little bit more per kill if a certain Overskill level is achieved.
+
+Although looking somewhat pitiful as a weapon, the Sociopath's baseball bat is an incredibly potent OVERKILL weapon capable of mowing down waves of enemies with each swing. The baseball bat can be swung in a light and heavy attack dependent on whether the user uses the left or right mouse button, though both attack types have the ability to hit multiple enemies if aimed correctly. The heavy attack is especially deadly, as although the weapon regularly one-shots most normal and special units, the heavy attack is almost always guaranteed to strike multiple enemies at once, and will always stagger [[Shield (Payday 3)|Shield]] units.
+
+At its strongest with all Overskill levels achieved, the Sociopath's baseball bat becomes a nearly-unstoppable force that constantly regenerate its meter on kill. Due to its high-damage annihilating most enemy units, this will more often than not turn players into nearly invulnerable heisters incapable of being downed (outside of Cloakers and potentially [[Bulldozer (Payday 3)|Bulldozers]]) and wiping out swathes of enemies.
+
+While powerful, the Sociopath's baseball bat suffers a unique drawback not seen from other OVERKILL weapons: it cannot be dropped, and once unequipped, the OVERKILL meter will immediately become empty, forcing players to refill the meter again. This also means that, if downed by a Cloaker, the meter will be immediately drained, the bat unequipped and the players will be forced to refill the OVERKILL meter from the beginning.
+
+The addition of armor layers for all SWAT units means that it will take at least two heavy attack swings to dispatch one heavy SWAT unit, making this somewhat inconvenient. Additionally, the bat's light attack is incapable of staggering Shield units, forcing a heavy attack or to simply flank around them.
+
+Attacking a Bulldozer with this baseball bat is also an extremely risky and borderline suicidal move; although you'll likely survive getting kicked or shot at by a Bulldozer, unless you have achieved a certain Overskill perk, you are wasting your Sociopath skill by having the entire meter drain almost in an instant.
+
+==Summary==
+{{Pros&Cons
+|pros=
+*One shots most normal and special units
+*Can alternate between light and heavy attacks
+**Both attacks can hit multiple enemies at once
+**Heavy attacks can be charged
+*Heister's sprinting and walking speed increases immensely while under the Sociopath's effects
+*Usefulness of the skill increases tremendously as players progress on the Overskill line
+*OVERKILL meter can be regenerated on kill
+|cons=
+*Ill-advised to use against Bulldozers
+*Struggles against Shield units
+*Cloakers severely stunt your Sociopath streak
+*No ranged options (obviously)
+*OVERKILL meter drains faster the longer you use it and the more enemies you kill
+**Can be partially counteracted with an Overskill level that allow users to regenerate the meter on kill
+*Automatically drains the meter in full once unequipped
+}}
+
+==Customization==
+<tabber>
+Perk 1=
+{{Pd3weaponperks
+|name=Frenzy
+|image=Sociopath Perk 1
+|description=When there are {{color|skillpd3|3}} or more enemies within {{color|skillpd3|5}} meters of you while using this ability, you take {{color|skillpd3|20%}} less damage.
+}}
+
+{{Pd3weaponperks
+|name=Master Of Mayhem
+|image=Sociopath Perk 1
+|description=Whenever you kill an enemy with a bat, enemies within 5m of that enemy will enter a panic and miss all their shots for {{color|skillpd3|5}} seconds.
+}}
+|-|Perk 2=
+{{Pd3weaponperks
+|name=Rabid
+|image=Sociopath Perk 2
+|description=As long as you are wielding your baseball bat, you are immune to stagger, stagger, stun, slow, disabling effects, and effects that prevent you from sprinting.
+}}
+
+{{Pd3weaponperks
+|name=Berserker
+|image=Sociopath Perk 2
+|description=Killing an enemy while this ability is active will restore {{color|skillpd3|5}} health points.
+}}
+|-|Perk 3=
+{{Pd3weaponperks
+|name=Killer Instinct
+|image=Sociopath Perk 3
+|description=When ability isn’t active killing enemies add an additional {{color|skillpd3|20%}} buildup to your OVERKILL meter.
+}}
+
+{{Pd3weaponperks
+|name=Bloodlust
+|image=Sociopath Perk 3
+|description=Killing an enemy while this ability is active will restore an additional {{color|skillpd3|20%}} of your OVERKILL meter.
+}}
+</tabber>
+
+==Trivia==
+*The Sociopath's baseball bat is currently the only melee weapon in ''PAYDAY 3''.
+**A melee weapon system has been one of the game's most highly requested features, after offline mode, skill rework and the Armor 2.0 rework.
+*Prior to the Sociopath's addition, there was debate as to how such an Overkill weapon could be implemented, including community memes about how Shade will call Bile to drop a baseball bat for players to use, mostly noting the nonsensical nature of such request as wasting helicopter fuel just to deliver a regular bat rather than a heavy weapon (such as the [[HET-5 Red Fox]]).
+*The Sociopath's baseball bat is prominently featured in Jacket's promotional trailers.
+*The internal name is a reference to a sticker seen on the end that reads "El Puñetazo". This directly translates to "The punch".
+*When equipped with the bat as Jacket, there are several unique things specifically tailored to him. 
+**Lines that directly reference the bat play during both the activation and ending of Sociopath.
+**The idle animation seen in the loadout screen.
+**Upon activation, the track "Arms Outstretched" will play until the meter runs out.
+***The track "Arms Outstretched" references both the iconic Jacket quote, and the ''Hotline Miami'' soundtrack. 
+
+== Bugs ==
+
+* If a player is experiencing terrible connection while using the Sociopath's bat, killing a Shield unit will become inconvenient as, occasionally, Shields will inexplicably survive a random amount of heavy attacks before finally being considered dead, and will even ragdoll (but will suddenly spring back up) when hit.
+{{Navbox PD3 Weapons}}

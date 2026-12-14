@@ -1,0 +1,125 @@
+{{Quote|The Old West, known as much for its boundless spirit as its many horrors, lives on in legend to this day, inspiring generations of young heisters to follow in the footsteps of their ancestors. Grab your six-shooters and become a legend.|The Shop Description}}
+{{Pd3dlc
+|name       = Guns Blazin' Crimebond
+|image      = File:GB Crimebond.jpg
+|caption    = Guns Blazin' Crimebond DLC art.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertaiment
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X&#124;S
+|release    = October 26, 2026
+|price      = $9.99 USD
+|type       = 6
+|store      = [https://store.steampowered.com/app/5367280/PAYDAY_3_Guns_Blazin_Crimebond/ Steam Store]<br>[https://store.epicgames.com/p/payday-3-payday-3-guns-blazin-crimebond-51764b?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=gunsblazin Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PAYDAY3CRIME02NA PlayStation Store]<br>[https://www.xbox.com/en-US/games/store/payday-3-guns-blazin-crimebond/9NKRN53KSJJ6/?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=gunsblazin Xbox Store]
+}}
+The '''Guns Blazin' Crimebond''' is the ninth paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]'', released on October 26, 2026, alongside Update 3.10.
+
+Once purchased, every item in the three sets will be available for purchase with in-game money in the Blackmarket's [[Crimebonds]] menu.
+
+Items marked in '''{{color|crimebond|orange}}''' <u>DO NOT</u> require DLC ownership to be purchased, instead being bought through [[Renown|Renown Levels]] - ownership of the DLC will cause these items to be purchasable with in-game cash instead. Items marked in '''{{color|dlc|yellow}}''' can only be purchased or acquired with DLC ownership.
+==Weapons==
+<tabber>
+Primary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Dual Grimshot Icon.png|link=Dual Grimshot|'''[[Dual Grimshot|{{color|crimebond|Dual Grimshot}}]]'''
+Dual Outlaw Icon.png|link=Dual Outlaw|'''[[Dual Outlaw|{{color|crimebond|Dual Outlaw}}]]'''
+</gallery>
+|-|Iconic=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+S1895 Lawman Icon.png|link=Spearfish 1895#Iconic|'''[[Spearfish 1895#Iconic|{{color|dlc|Spearfish 1895 "Lawman"}}]]'''
+JMC44 Judge's Hammer Icon.png|link=J&M Castigo 44#Iconic|'''[[J&M Castigo 44#Iconic|{{color|crimebond|J&M Castigo 44 "Judge's Hammer"}}]]'''
+J Mordida Venenosa Icon.png|link=Justicar#Iconic|'''[[Justicar#Iconic|{{color|dlc|Justicar "Mordida Venenosa"}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>
+Shared=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+12G Grim Compensator.png|link=Template:UniExtSG|'''[[Template:UniExtSG|{{color|dlc|12G Grim Compensator}}]]'''
+Brute Compensator.png|link=Template:UniExtRev|'''[[Template:UniExtRev|{{color|dlc|Brute Compensator}}]]'''
+Double-Cross Perk Icon.png|link=Template:UniPerSG|'''[[Template:UniPerSG|{{color|dlc|Double-Cross}}]]'''
+Trickshot Perk Icon.png|link=Template:UniPerRev|'''[[Template:UniPerRev|{{color|crimebond|Trickshot}}]]'''
+</gallery>
+|-|Dual Grimshot=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+G CQC Barrel.png|link=Dual Grimshot#Available Modifications|'''[[Dual Grimshot#Available Modifications|{{color|crimebond|CQC Barrel}}]]'''
+G Medium Barrel.png|link=Dual Grimshot#Available Modifications|'''[[Dual Grimshot#Available Modifications|{{color|crimebond|Medium Barrel}}]]'''
+G Octagon Barrel.png|link=Dual Grimshot#Available Modifications|'''[[Dual Grimshot#Available Modifications|{{color|crimebond|Octagon Barrel}}]]'''
+G Stable Charging Handle.png|link=Dual Grimshot#Available Modifications|'''[[Dual Grimshot#Available Modifications|{{color|crimebond|Stable Charging Handle}}]]'''
+G Swift Charging Handle.png|link=Dual Grimshot#Available Modifications|'''[[Dual Grimshot#Available Modifications|{{color|crimebond|Swift Charging Handle}}]]'''
+G Birdhead Grip.png|link=Dual Grimshot#Available Modifications|'''[[Dual Grimshot#Available Modifications|{{color|crimebond|Birdhead Grip}}]]'''
+G Ranger Grip.png|link=Dual Grimshot#Available Modifications|'''[[Dual Grimshot#Available Modifications|{{color|crimebond|Ranger Grip}}]]'''
+</gallery>
+|-|Dual Outlaw=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+O CQC Barrel.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|CQC Barrel}}]]'''
+O Ranged Barrel.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|Ranged Barrel}}]]'''
+O Brute Cylinder.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|Brute Cylinder}}]]'''
+O Engraved Cylinder.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|Engraved Cylinder}}]]'''
+O Smooth Cylinder.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|Smooth Cylinder}}]]'''
+O Ivory Grip.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|Ivory Grip}}]]'''
+O Tactical Grip.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|Tactical Grip}}]]'''
+O Timber Grip.png|link=Dual Outlaw#Available Modifications|'''[[Dual Outlaw#Available Modifications|{{color|crimebond|Timber Grip}}]]'''
+</gallery>
+</tabber>
+===Weapon Cosmetics===
+<tabber>
+Charms=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Skinflint Skull Icon.png|link=Charms (Payday 3)#Guns_Blazin'_Crimebond|'''[[Charms (Payday 3)#Guns_Blazin'_Crimebond|{{color|dlc|Skinflint Skull}}]]'''
+Trail Compass Icon.png|link=Charms (Payday 3)#Guns_Blazin'_Crimebond|'''[[Charms (Payday 3)#Guns_Blazin'_Crimebond|{{color|dlc|Trail Compass}}]]'''
+</gallery>
+|-|Stickers=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bullseye Sticker Icon.png|link=Stickers#Guns_Blazin'_Crimebond|'''[[Stickers#Guns_Blazin'_Crimebond|{{color|dlc|Bullseye}}]]'''
+Tin-Pinned Cactus Icon.png|link=Stickers#Guns_Blazin'_Crimebond|'''[[Stickers#Guns_Blazin'_Crimebond|{{color|crimebond|Tin-Pinned Cactus}}]]'''
+</gallery>
+|-|OVERKILL Skins=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+M135 Brass Gatling Icon.png|link=M135 Arges#Skin|'''[[M135 Arges#Skin|{{color|dlc|Brass Gatling}}]]'''
+</gallery>
+</tabber>
+==Throwable==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Tomahawk Icon.png|link=Tomahawk|'''[[Tomahawk|{{color|dlc|Tomahawk}}]]'''
+</gallery>
+
+==Appearance==
+<tabber>
+Emotes=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Pour One Out Icon.png|link=Emotes#Guns_Blazin'_Crimebond|'''[[Emotes#Guns_Blazin'_Crimebond|{{color|dlc|Pour One Out}}]]'''
+Quick Draw Emote Icon.png|link=Emotes#Guns_Blazin'_Crimebond|'''[[Emotes#Guns_Blazin'_Crimebond|{{color|dlc|Quick Draw}}]]'''
+</gallery>
+|-|Gloves=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Desert Ropers Icon.png|link=Gloves#Guns_Blazin'_Crimebond|'''[[Gloves#Guns_Blazin'_Crimebond|{{color|crimebond|Desert Ropers}}]]'''
+Día de los Muertos Gloves Icon.png|link=Gloves#Guns_Blazin'_Crimebond|'''[[Gloves#Guns_Blazin'_Crimebond|{{color|dlc|Día de los Muertos Gloves}}]]'''
+</gallery>
+|-|Masks=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Calavera de Azúcar Icon.png|link=Masks (Payday 3)#Guns_Blazin'_Crimebond|'''[[Masks (Payday 3)#Guns_Blazin'_Crimebond|{{color|dlc|Calavera de Azúcar}}]]'''
+Desert Scoundrel Icon.png|link=Masks (Payday 3)#Guns_Blazin'_Crimebond|'''[[Masks (Payday 3)#Guns_Blazin'_Crimebond|{{color|crimebond|Desert Scoundrel}}]]'''
+Regulator Mask Icon.png|link=Masks (Payday 3)#Guns_Blazin'_Crimebond|'''[[Masks (Payday 3)#Guns_Blazin'_Crimebond|{{color|dlc|Regulator Mask}}]]'''
+</gallery>
+|-|Outfits=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Día de los Muertos Mariachi Icon.png|link=Outfits#Guns Blazin' Crimebond|'''[[Outfits#Crimebonds|{{color|dlc|Día de los Muertos Mariachi}}]]'''
+Desert Duster Icon.png|link=Outfits#Guns_Blazin'_Crimebond|'''[[Outfits#Guns_Blazin'_Crimebond|{{color|dlc|Desert Duster}}]]'''
+Frontier Denim Icon.png|link=Outfits#Guns_Blazin'_Crimebond|'''[[Outfits#Guns_Blazin'_Crimebond|{{color|crimebond|Frontier Denim}}]]'''
+</gallery>
+</tabber>
+===Customization===
+<tabber>
+Colors=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Spray of the Dead Icon.png|link=Colors (Payday 3)#Guns_Blazin'_Crimebond|'''[[Colors (Payday 3)#Guns_Blazin'_Crimebond|{{color|crimebond|Spray of the Dead}}]]'''
+</gallery>
+|-|Mask Patterns=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Azúcar Skull Icon.png|link=Patterns (Payday 3)#Guns_Blazin'_Crimebond|'''[[Patterns (Payday 3)#Guns_Blazin'_Crimebond|{{color|crimebond|Azúcar Skull}}]]'''
+</gallery>
+</tabber>
+==External Links==
+*[https://https://www.paydaythegame.com/payday3/updates/gunsblazin/ Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Guns Blazin' Crimebond DLC]]

@@ -1,0 +1,21 @@
+{{Infobox character
+|image=File:Sergeant Johnson Portrait.png
+|imagewidth=250
+|caption=Sergeant Johnson in the Vendors menu.
+|class=Crime.NET Vendor
+|name=Johnson
+|age=Unknown
+|country=[[File:Flag of the United States.svg|22px|USA]] American|voiced=N/A
+|portrayed=N/A
+|hair=Brown|ethnicity=Caucasian|eyes=Unknown}}
+{{Quote|Working with dirty cops is not ideal, but Big Blue can help you get your hands on things no one else can. Just don't ask how he does it. Keep your enemies close.|Crime.NET Vendor description of Sergeant Johnson.}}
+'''Sergeant Johnson''' is a Blackmarket Vendor in ''[[PAYDAY 3]]'', specializing in providing exclusive items at the cost of [[Renown|Renown Levels]] to the [[Payday Gang]].
+
+==Background==
+As a vendor, Sergeant Johnson offers various once-limited-edition Twitch Drop items and Compensation Items, Including Iconics, [[Charms (Payday 3)#Renown|charms]], [[Masks (Payday 3)#Renown|masks]], [[Stickers#Renown|stickers]] and [[Outfits#Renown|suits]].
+==Trivia==
+*The patch seen on Sergeant Johnson's shoulder appears to be the real New York City Police Department patch instead of the fictionalized design typically seen in ''PAYDAY 3''.
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+{{Navbox PAYDAY 3}}

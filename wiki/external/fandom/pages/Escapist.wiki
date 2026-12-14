@@ -1,0 +1,21 @@
+{{SkillPD3
+|name= Escapist 
+|basic= 
+Whenever you are masked-up and sprint for at least 3 seconds gain {{color|rush|RUSH}}.
+<br/>
+|ace= If you have {{color|rush|RUSH}} available and slide, it's consumed, and you gain or refresh {{color|edge|EDGE}}.|}}
+
+==Mechanics==
+
+Sprinting for 3 seconds while masked up grants you {{color|rush|RUSH}}.
+<br>
+
+Having {{color|rush|RUSH}} active and sliding will covert that {{color|rush|RUSH}} into either gaining or refreshing {{color|edge|EDGE}}.
+
+==Strategy== 
+
+Using the base version of this skill is one of the easiest and most reliable ways to gain and maintain {{color|rush|RUSH}}. 
+<br>
+Using the aced version of this skill is one of many methods to gain or refresh {{color|edge|EDGE}}, however it will cause the player to lose {{color|rush|RUSH}} along there being other methods to maintain {{color|edge|EDGE}}.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

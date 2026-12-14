@@ -1,0 +1,74 @@
+{{Quote|Just as one bad apple spoils the bunch, the wrong equipment can spell doom for a heister on the job. To prevent such pitfalls, the Syntax Error Weapon Pack provides you with 3 brand new weapons to help beef up your arsenal.|The Shop Description}}
+{{Pd3dlc
+|name       = Syntax Error Weapon Pack
+|image      = File:Syntax Error Weapon Pack.jpg
+|caption    = Syntax Error Weapon Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertainment 
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X/S
+|release    = December 12, 2023
+|price      = $3.99 USD
+|type       = 2
+|store      = [https://store.steampowered.com/app/2450691/PAYDAY_3_Syntax_Error_Weapon_Pack/ Steam Store]<br>[https://store.epicgames.com/p/payday-3--syntax-error-weapon-pack?lang=en-US: Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PAYDAY3DLCII0000 PlayStation Store]<br>[https://www.xbox.com/en-US/games/store/payday-3-syntax-error-weapon-pack/9NWT03PQ7Z9F Xbox Store]
+}}
+The '''Syntax Error Weapon Pack''' is the second paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]''. Released on December 12th, 2023, alongside the [[Downloadable Content (Payday 3)#Syntax_Error_Heist|Syntax Error heist]] and [[Syntax Error Tailor Pack]], it is a part of the [[Downloadable Content (Payday 3)#Chapter_1_-_Syntax_Error|Chapter 1 - Syntax Error]] bundle.
+
+Once purchased, {{color|skillpd3|1}} blank variant of each weapon and cosmetic will be added to the player's inventory, with further weapon variants able to be purchased.
+==[[Weapons (Payday 3)|Weapons]]==
+<tabber>Primary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+FSA-12G Icon.png|link=FSA-12G|'''[[FSA-12G|{{color|dlc|FSA-12G}}]]'''
+FIK-22 TLR Icon.png|link=FIK-22 TLR|'''[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]'''
+WAR-45.png|link=WAR-45|'''[[WAR-45|{{color|dlc|WAR-45}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>Universal=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Flat-Side_STAB_Grip.png|link=Flat-Side STAB Grip|'''[[Flat-Side STAB Grip|{{color|dlc|Flat-Side STAB Grip}}]]'''
+Light Holographic Sight.png|link=Light Holographic Sight|'''[[Light Holographic Sight|{{color|dlc|Light Holographic Sight}}]]'''
+Minimized Hook Stock.png|link=Minimized Hook Stock|'''[[Minimized Hook Stock|{{color|dlc|Minimized Hook Stock}}]]'''
+</gallery>
+|-|FSA-12G=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+FSA12G CQC Barrel.png|link=CQC Barrel|'''[[CQC Barrel|{{color|dlc|CQC Barrel}}]]'''
+FSA12G Ranged Barrel.png|link=Ranged Barrel|'''[[Ranged Barrel|{{color|dlc|Ranged Barrel}}]]'''
+FSA12G Compact Mag.png|link=Compact Mag|'''[[Compact Mag|{{color|dlc|Compact Mag}}]]'''
+FSA12G Extended Mag.png|link=Extended Mag (Payday 3)|'''[[Extended Mag (Payday 3)|{{color|dlc|Extended Mag}}]]'''
+FSA12G Quick-Pull Mag.png|link=Quick-Pull Mag|'''[[Quick-Pull Mag|{{color|dlc|Quick-Pull Mag}}]]'''
+</gallery>
+|-|FIK-22 TLR=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+FIK22TLR CQC Barrel.png|link=CQC Barrel|'''[[CQC Barrel|{{color|dlc|CQC Barrel}}]]'''
+FIK22TLR Ranged Barrel.png|link=Ranged Barrel|'''[[Ranged Barrel|{{color|dlc|Ranged Barrel}}]]'''
+FIK22TLR Compact Mag.png|link=Compact Mag|'''[[Compact Mag|{{color|dlc|Compact Mag}}]]'''
+FIK22TLR Extended Mag.png|link=Extended Mag (Payday 3)|'''[[Extended Mag (Payday 3)|{{color|dlc|Extended Mag}}]]'''
+FIK22TLR Quick-Pull Mag.png|link=Quick-Pull Mag|'''[[Quick-Pull Mag|{{color|dlc|Quick-Pull Mag}}]]'''
+</gallery>
+|-|WAR-45=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+WAR45 Compact Mag.png|link=Compact Mag|'''[[Compact Mag|{{color|dlc|Compact Mag}}]]'''
+WAR45 Extended Mag.png|link=Extended Mag (Payday 3)|'''[[Extended Mag (Payday 3)|{{color|dlc|Extended Mag}}]]'''
+WAR45 Quick-Pull Mag.png|link=Quick-Pull Mag|'''[[Quick-Pull Mag|{{color|dlc|Quick-Pull Mag}}]]'''
+</gallery>
+</tabber>
+==Cosmetics==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Whistleblower Charm.png|link=Charms (Payday 3)#DLC|'''[[Charms (Payday 3)#DLC|{{color|dlc|Whistleblower}}]]'''
+BSOD Sticker.png|link=Stickers#DLC|'''[[Stickers#DLC|{{color|dlc|BSOD}}]]'''
+</gallery>
+
+==Gallery==
+<gallery>
+File:SE WP FIK-22 TLR.jpg|Render of the FIK-22 TLR from the store page.
+File:SE WP FSA-12G.jpg|Render of the FSA-12G from the store page.
+File:SE WP WAR-45.jpg|Render of the WAR-45 from the store page.
+</gallery>
+==Trivia==
+*Although the common theme of included weapons is less defined than other weapon packs, according to the developers in Dev Update #2, the weapons chosen were to fill fields not covered by the base game's roaster of weapons.
+**Although possibly coincidental, the real models are all manufactured by American companies. This ties back to the [[Syntax Error]] heist, as it takes place on the famous Avenue of the Americas in New York.
+**The weapons themselves are also fairly modern, all of them starting production in 2019.
+==External Links==
+*[https://www.paydaythegame.com/payday3/updates/syntaxerror/?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=syntaxerror&utm_term=website-syntax-error&utm_content=website&gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1#weaponpack Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Syntax Error DLC]]

@@ -1,0 +1,20 @@
+{{SkillPD3New||Hacker|Black Hat|1|1|1|Gain {{color|skillpd3|1}} Runtime to spend on Black Hat operations. Spend {{color|skillpd3|1}} to make a hacked security camera loop its footage for {{color|skillpd3|10}} seconds, stopping it from detecting your crew.<br/>Once a hack wears off, the runtime you spent will be refunded.<br/>For every two skills equipped in this branch beyond the first, receive {{color|skillpd3|1}} additional Runtime, to a maximum of {{color|skillpd3|4}}.|Looping camera footage is now {{color|skillpd3|permanent}}.<br/>If a looped camera is destroyed, the Runtime you spent will be refunded.|image=Playback Icon.png}}
+
+== Mechanics ==
+The Basic version allows the heister to use 1 Runtime to set the targeted CCTV's camera footage on a loop for 10 seconds, which renders it incapable of seeing any of the crew or what they're doing. If the looping footage of a camera expires, the Runtime is given back to the player. For every two skills equipped in the Black Hat branch beyond this first one, the heister gains 1 additional Runtime, up to a maximum of 4.
+
+The Aced version allows the heister's looping camera footage to last permanently for as long as the looped camera does not get destroyed. Additionally, when a looped camera is destroyed, the heister's spent Runtime will be refunded.
+
+If the limit of Runtimes is reached, the first camera set to loop will become 'un-looped' and the Runtime is then applied to the latest camera.
+
+Note: CCTV cameras can be both set to loop and set to mark targets, but it does cost 2 Runtimes (one for each effect.) 
+
+== Strategy ==
+Both the Basic and Aced versions of this skill are paramount to making stealth runs much less stressful with the help of an attentive Hacker. However, this is only remarkably true on Normal and Hard difficulties, as on Very Hard and Overkill, CCTVs are replaced by Titan Cameras which automatically cancel and refund Runtime operations once every five seconds. On higher difficulties, taking out the Security Guard managing the camera room is a much more preferable option.
+
+== Trivia ==
+* The original skill in Update 3.1 is as follows:{{SkillPD3New||Hacker|Black Hat|2|1|2|Spend {{color|skillpd3|1}} Runtime to make a hacked security camera loop its footage. Looping cameras cannot detect your crew. If a hacked camera is destroyed, the Runtime you spent will be refunded.|Spend {{color|skillpd3|1}} Runtime to make a hacked camera automatically mark all guards or law enforcement within range. Targets stayed marked for {{color|skillpd3|5}} seconds after the leaving the camera's field of view.|image=Playback Icon.png}}
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = CQC Stock
+|image        = {{{2|R880 CQC Stock}}}.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 15
+|stat_2       = Overall Swap Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -10
+|stat_4       = Overall Gunkick
+|stat_4_value = -10
+|comp         =
+<small>'''Shotguns:'''</small><br>[[Mosconi 12 Classic|{{color|white|Mosconi 12 Classic}}]]{{•}}[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]
+|trivia       = *The CQC Stock is based on {{{3|the Shockwave Technologies 870 Raptor Grip}}}.
+|int_name     = Stock_{{{4|R880}}}_CQC
+|}}

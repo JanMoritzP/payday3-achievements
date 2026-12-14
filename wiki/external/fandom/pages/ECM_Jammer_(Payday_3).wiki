@@ -1,0 +1,51 @@
+{{Game-Tabs|pd2=ECM Jammer|pd3=ECM Jammer (Payday 3)}}
+
+The '''ECM Jammer''' is a tool in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''.
+{{Pd3tool
+|name = ECM Jammer
+|slot = tool
+|unlock = Level 20
+|image = ECM Jammer Icon.png
+|image hud = ECM Jammer HUD.png
+|caption = Pump up the jam! While active, all cameras and radios work stupid slow. Stack for stronger effects.
+|capacity = 1
+|charge = 1
+|time = 15s
+|int = ECMJammer
+}}
+
+== Overview ==
+The '''ECM Jammer''' can be placed on any hard surface, such as the wall, floor, or even on NPCs. Once placed, the ECM Jammer can be activated through the use of the phone. Once activated, the ECM Jammer emits a signal for {{color|skillpd3|15}} seconds.
+
+The base version of the signal produced will create multiple effects, usually involving electronic systems in a heist. In stealth, all cameras will detect the player at a slower rate, dye packs will not activate until the signal stops, ATMs can be opened and looted without raising suspicion. While in loud, the [[Techie|Techie's]] deployed drones will be destroyed.
+== Summary ==
+{{Pros&Cons
+|pros=
+* Placeable on most surfaces
+* Accessible at any time
+* Remotely accessible
+* Utility in both loud and stealth
+* Active for an extended amount of time
+|cons=
+* Low capacity count
+* Requires multiple skills to become viable on loud
+}}
+
+== Skill Upgrades ==
+{{SkillPD3New
+|Pump The Jam|image=Pump The Jam Icon.png|Black Hat|Hacker|2|1|2|Active ECM Jammers mark cameras, FBI vans, and all Special-type enemies for your crew.|If your loadout contains ECM Jammers at the start of a heist, receive {{color|skillpd3|1}} additional ECM Jammer.
+}}
+{{SkillPD3New
+|Electrical Interference|image=Electrical Interference Icon.png|Black Hat|Hacker|4|3|4|While your ECM Jammer is active, enemies become stunned for {{color|skillpd3|5}} seconds after anyone in your crew shoots them. This does not apply to Dozers.|When you destroy a Zapper’s battery, regain {{color|skillpd3|1}} ECM Jammer.
+}}
+== Strategy ==
+While in stealth, ECM Jammers can provide a massive amount of utilities. First and foremost is their basic ability to prevent the dye packs on [[No Rest For The Wicked]] or [[Delivery Charge]] from exploding. This allows for a single person to take all the bags of money for their maximum value. Their other basic ability allows for ATMs to be opened without raising suspicion.
+
+[[Pump The Jam]] and [[Electrical Interference]] both increase both the total amount of ECM Jammers' as well as allowing for one method of restoring used ECM Jammers.
+
+Using Pump The Jam Aced and the [[Armor Lining#Specialist_Frame|Specialist Frame]] allows for the ability to carry a total of {{color|skillpd3|4}} ECM Jammers.
+
+[[Bounty Hunter]] is another method that allows for the ability to replenish tools. With its Basic version restoring {{color|skillpd3|1}} ECM Jammer after killing a marked [[Zapper]].
+[[Category:Tools]]
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

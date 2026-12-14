@@ -1,0 +1,11 @@
+{{SkillPD3New
+||image=Armored Up I Icon.png|Soldier|Juggernaut|2|1|2|Armor Bags come with {{color|skillpd3|1}} additional charge.|Armor Bags gain {{color|skillpd3|2}} more charges.
+}}
+==Mechanics==
+The Basic version raises the total amount of charges in an [[Armor Bag (Payday 3)|Armor Bag]] by {{color|skillpd3|1}}.
+
+The Aced version raises the total amount of charges in an Armor Bag by an additional {{color|skillpd3|2}}.
+==Strategy==
+When Aced and [[Armored Up II]] are equipped, the total amount of charges in an Armor Bag is increased to {{color|skillpd3|7}} charges per Armor Bag. Otherwise there is not much inherit strategy.
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]
+{{Payday 3 skills}}

@@ -1,0 +1,78 @@
+<onlyinclude>
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC;"
+|-
+!style="text-align:center;background-color: #0a561a; padding:2px;"|<div class="navbox-header-pd3">
+    <div style="float: left">{{Navbar|Navbox PAYDAY 3}}</div>
+    ''[[PAYDAY 3|{{color|white|PAYDAY 3}}]]''</div>
+|-
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC"|}
+|-
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle; margin-top: -15px; " colspan="5"|[[:Template:Navbox PAYDAY 3|Gameplay]]{{•}} [[:Template:Navbox PD3 Heists|Heists]]{{•}} [[Template:Payday 3 skills|Skills]]{{•}} [[:Template:Navbox PD3 Weapons|Weapons & Equipment]]{{•}}[[:Template:Payday 3 DLC|DLC]]{{•}} [[:Template:Navbox PD3 Skills|Legacy Skills]]
+|-
+|<tabber>Characters & Enemies=
+{| class="navbox" style="width:100%; margin:-7px 0px;"
+|-
+| class="navboxgroup" align="right" style="background-color:hsla(133, 40%, 50%, 0.35);text-shadow: 1px 1px black;padding-right: 10px; padding-left: 10px" rowspan="6" | '''{{color|white|Characters}}'''
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" | '''[[Payday Gang|Heisters]]'''
+|[[Chains|{{color|white|Chains}}]]{{•}} [[Clover|{{color|white|Clover}}]]{{•}} [[Corazón|{{color|dlc|Corazón}}]]{{•}} [[Dallas|{{color|white|Dallas}}]]{{•}} [[Houston|{{color|white|Houston}}]]{{•}} [[Hoxton|{{color|white|Hoxton}}]]{{•}} [[Joy|{{color|white|Joy}}]]{{•}} [[Pearl|{{color|white|Pearl}}]]{{•}} [[Wolf|{{color|white|Wolf}}]]{{•}} [[Jacket|{{color|dlc|Jacket}}]]{{•}} [[Dragan|{{color|green|Dragan}}]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''[[Contractor (gameplay)|Contractor]]'''
+|[[Beckett|{{color|white|Beckett}}]]{{•}} [[The Butcher|{{color|white|Butcher}}]]{{•}} [[Blaine Keegan|{{color|white|Keegan}}]]{{•}} [[Vernon Locke|{{color|white|Locke}}]]{{•}} [[Mac|{{color|white|Mac}}]]{{•}} [[Shade|{{color|white|Shade}}]]{{•}} [[Shayu|{{color|white|Shayu}}]]{{•}} [[Vlad|{{color|white|Vlad}}]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Partners'''
+|[[Bile]]{{•}}[[Twitch]]{{•}}[[Gage]]{{•}}[[Gleam]]{{•}}[[Mr. Wright]]{{•}}[[Pedro Vicario]]{{•}}[[Sergeant Johnson]]{{•}}[[Setaggi]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Antagonists'''
+|[[Rebecca Stone]]{{•}} [[Mason_Laurent|Mason Laurent]]{{•}} [[Gangs & Mafias#Palatucci_Family|Palatucci Family]] {{•}} [[Companies#Scry_Digital|Scry Digital]] {{•}} [[SINS]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Miscellaneous'''
+|[[Patricia J. Sharke]]{{•}} [[Ralph Garnet]]{{•}} [[John Concord|{{color|green|John Concord}}]] {{•}} [[Companies#Treaty|{{color|green|Treaty}}]]
+|-
+| class="navboxgroup" align="right" style="background-color:hsla(133, 40%, 50%, 0.35);text-shadow: 1px 1px black;padding-right: 10px; padding-left: 10px" rowspan="3"| '''{{color|white|Enemies}}'''
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''[[Enemies (Payday 3)|Regular]]'''
+|[[Enemies (Payday 3)#Security Guards|Security Guards]]{{•}} [[Enemies (Payday 3)#First Responders|First Responders]]{{•}} [[Enemies (Payday 3)#SWAT|SWAT Team]]{{•}} [[Enemies (Payday 3)#Hostage Rescue Team|Hostage Rescue Team]]{{•}} [[Enemies (Payday 3)#Sabotage Squad|Sabotage Squad]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''[[:Category:Special enemies (Payday 3)|Special]]'''
+|[[Bulldozer (Payday 3)|Bulldozer]]{{•}} [[Cloaker (Payday 3)|Cloaker]]{{•}} [[FBI Van]]{{•}} [[Nader]]{{•}} [[Shield (Payday 3)|Shield]]{{•}} [[Sniper (Payday 3)|Sniper]]{{•}} [[Techie]]{{•}} [[Zapper]]
+|-
+| style="font-size:75%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle; margin:-2px;" colspan="5" | {{color|dlc|{{tooltip|Paid DLC|Must be purchased on the Steam or Epic Games stores}}}} &nbsp; | &nbsp; {{color|green|{{tooltip|Unavailable|Unknown status due to retcons, lore reasons, or otherwise}}}}
+|}
+|-|Game Mechanics=
+{| class="navbox" style="width:100%; margin:-7px 0px;"
+|-
+| class="navboxgroup" style="background-color:hsla(133, 40%, 50%, 0.35);text-shadow: 1px 1px black;padding-right: 10px; padding-left: 10px" rowspan="6"| '''{{color|white|Mechanics}}'''
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Gamemodes'''
+|[[Risk Level|Difficulties]]{{•}}[[Social Stealth]]{{•}}[[Tutorial]]{{•}}[[Smash & Grab]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Leveling'''
+|[[Infamy Levels]] {{•}} [[Infamy Points]]{{•}}[[Renown]] {{•}} [[Challenges (Payday 3)|Challenges]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Heists'''
+|[[Phone]]{{•}} [[Breaching Equipment]]{{•}} [[Favors]]{{•}} [[Doors (Payday 3)|Doors]]{{•}} [[Environmental Hazards (Payday 3)|Environmental Hazards]]{{•}} [[Access Items]]{{•}} [[Locks & Safes]]{{•}}[[Modifiers (Payday 3)|Modifiers]]{{•}}[[Risks]]
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Combat'''
+|[[Assault Waves]]{{•}} [[Civilians (Payday 3)|Civilians]]{{•}} [[Crew AI (Payday 3)|Crew AI]]{{•}} [[Police Custody (Payday 3)|Police Custody]]{{•}} [[Shout (Payday 3)|Shout]]{{•}}[[OVERKILL Weapons]]{{•}} [[Health & Adrenaline]] 
+|-
+| align="right" style="padding-right: 10px; padding-left: 10px" |'''Rewards'''
+|[[Achievements (Payday 3)|Achievements]]{{•}}[[Infamous Rewards]]{{•}}[[C-Stacks]]{{•}}[[Loot (Payday 3)|Loot]]{{•}}[[Results]]{{•}}[[Contracts]]
+|}
+|-|Miscellaneous=
+{| class="navbox" style="width:100%; margin:-7px 0px;"
+|-
+| class="navboxgroup" align="right" style="background-color:hsla(133, 40%, 50%, 0.35);text-shadow: 1px 1px black;padding-right: 10px; padding-left: 10px" |'''{{color|white|In-Game}}'''
+| colspan=2 align="left" |[[Masks (Payday 3)|Mask Customization]]{{•}}[[Music (Payday 3)|Music]]{{•}}[[Crimebonds]]
+|-
+| class="navboxgroup" align="right" style="background-color:hsla(133, 40%, 50%, 0.35);text-shadow: 1px 1px black;padding-right: 10px; padding-left: 10px" |'''{{color|white|Lore}}'''
+| colspan=2 align="left" |[[Companies]] (''[[GenSec]]{{•}} [[Companies#Treaty|Treaty]]''){{•}} [[Dragan Files|{{color|green|Dragan Files}}]]{{•}} [[The Gateway Report|{{color|green|The Gateway Report}}]]{{•}}[[FBI]]{{•}}[[NYPD]]{{•}} [[Gangs & Mafias]]{{•}} [[Timeline]]{{•}}[[PAYDAY 3 Original Timeline|{{color|green|PAYDAY 3 Original Timeline}}]]
+|-
+| class="navboxgroup" align="right" style="background-color:hsla(133, 40%, 50%, 0.35);text-shadow: 1px 1px black;padding-right: 10px; padding-left: 10px" |'''{{color|white|Meta}}'''
+| colspan=2 align="left" |[[PAYDAY 3 Community Events|Community Events]]{{•}} [[:Category:Game Developer|Developers]] (''[[Dennaton Games]]{{•}}[[Lion Game Lion]]{{•}}[[Overkill Software]]''){{•}}[[PAYDAY 3 mods and tools|Mods & Tools]]{{•}}[[Steam Trading Cards]]{{•}} [[PC update history (Payday 3)|Update History]]
+|-
+| style="font-size:75%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle; margin:-2px;" colspan="5" | {{color|green|{{tooltip|Unavailable|Unknown status due to retcons, lore reasons, or otherwise}}}}
+|}
+</tabber>
+|}</onlyinclude>
+<noinclude>[[Category:Navigational templates]]</noinclude>

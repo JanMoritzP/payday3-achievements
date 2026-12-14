@@ -1,0 +1,24 @@
+{{Infobox weapon mod pd3
+|name         = CQC Barrel
+|image        = CQC Barrel 880 pd3.png
+|slot         = Barrel
+|level        = 5
+|stat_1       = Reload Speed
+|stat_1_value = 5
+|stat_1_type  = handling
+|stat_2       = Recoil Recovery Speed
+|stat_2_value = 10
+|stat_2_type  = recoil
+<!-- |stat_3       = Overall Recoil
+|stat_3_value = -5
+|stat_3_type  = recoil
+|stat_4       = Overall Spread
+|stat_4_value = -5
+|stat_4_type  = accuracy -->
+|stat_5       = item 5 debug
+|stat_5_value = 5
+|stat_5_type  = silencer
+|notes        = debug
+|trivia       = Numbers are used to display stats for a reason
+|int_name     = WPD_R880_Barrel_CQC
+|}}

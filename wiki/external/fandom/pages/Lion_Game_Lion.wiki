@@ -1,0 +1,44 @@
+[[File:Logo-light-100px.png|thumb]]'''Lion Game Lion''' is a privately held game development company that was founded in July 2014. The studio is located in Zagreb, Croatia. Most of LGL's current staff members were formerly Overkill employees.<ref>http://www.liongamelion.com/team/</ref>
+
+It is the first, and until 2025 the only, developer other than [[Overkill Software]] to create official ''[[PAYDAY 2]]'' content.
+
+==Members==
+* Ilija Petrusic - CEO and Creative Director
+<!-- * Nikica Petrusic - CEO of LionGameLion<ref>https://www.linkedin.com/pub/nikica-petrusic/15/457/887?trk=pub-pbmap</ref> --> <!--Unknown-->
+* Matevz Stular - Lead Level Designer<ref>https://youtu.be/dl38OjZM4WA?t=1m3s</ref>
+* Mitja Roskaric - Senior Level Designer<ref>https://youtu.be/dl38OjZM4WA?t=1m22s</ref>
+* Dinko Pavicic - Senior 3D Artist<ref>http://hr.linkedin.com/in/dinkopavicic</ref>
+* Marko Cepin - Technical Artist<ref>https://www.linkedin.com/pub/marko-cepin/29/43b/87a?trk=feed-liker</ref>
+
+==Games/Content Developed==
+* ''for [[PAYDAY 2]]'' (since fall 2014)
+**[[The Bomb Heists (DLC)]]
+*** [[Contractor (gameplay)|Contractor]]: [[The Butcher]]
+*** [[Weapons (Payday 2)|Weapon]]: [[LEO]]
+*** [[:Category:PAYDAY 2 heists|Heists]]
+**** [[The Bomb: Forest]]
+**** [[The Bomb: Dockyard]]
+** [[The Butcher's BBQ Pack]]
+** [[Dragan Character Pack]]
+*** [[:Category:Characters (Payday 2)|Character]]: [[Dragan]]
+*** [[Weapons (Payday 2)|Weapons]]: [[Lion's Roar]], [[Dragan's Cleaver Knife]]
+** [[Car Shop]]
+** [[Golden Grin Casino]]
+* [[RAID: World War II]] (Sep 27, 2017)<ref>http://www.liongamelion.com/press-release/</ref>
+
+* ''for [[PAYDAY 3]] 
+**[[Diamond District]]
+**[[First World Bank (Payday 3)|First World Bank]]
+
+==Trivia==
+* The [[Masks (Payday 2)#Community Masks|Mad Lion Mask]] was given for free to all community members when The Bomb heist was announced during CrimeFest 2014. It was modelled after the logo and name of the company that created it.
+
+==External Links==
+*[https://www.linkedin.com/company/lion-game-lion LinkedIn Profile of LGL]
+*[http://www.liongamelion.com/ Official Website]
+
+==References==
+<references />
+
+{{Navbox PAYDAY 2}}
+[[Category:Game Developer]]

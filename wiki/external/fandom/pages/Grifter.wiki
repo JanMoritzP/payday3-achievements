@@ -1,0 +1,16 @@
+{{SkillPD3
+|name=Grifter
+|exp=500
+|basic=As long as you are masked off, if you are within 1 meter of a civilian or employee, gain {{color|rush|RUSH}}.
+|ace= When you mask on, any civilians and employees within 10 meters that can see you will become intimidated.
+}}
+
+== Mechanics ==
+The basic version of Grifter allows players to gain {{color|rush|RUSH}} within 1 meter of a [[Civilians (Payday 3)|civilian or an employee]], as long as you are in [[Social Stealth|Casing Mode]]. The aced version intimidates all civilians and employees nearby, with all of them immediately surrendering rather than attempting to run.
+
+== Strategy ==
+While Grifter is a stealth-oriented skill, especially for those who seek to complete a heist in Casing Mode (as in without masking up), it is a hilariously useful skill that synergises with other skills in the Grifter skill line. The basic version can be abused by simply running into a civilian to gain {{color|rush|RUSH}}. Other stealth skills that are dependent on an active {{color|rush|RUSH}} buff, such as [[Walk the Walk]] and [[Social Engineering]], allow players to dominate most stealth heists without too much concern for getting caught.
+
+The Aced version of Grifter is not particularly useful, as generally, you can simply shout or shove them to force civilians to surrender.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

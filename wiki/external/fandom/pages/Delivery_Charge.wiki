@@ -1,0 +1,232 @@
+{{Infobox Heist PD3
+|name=Delivery Charge
+|image=DC SELECT.png
+|contract=1
+|loud or stealth=3
+|ep_normal=140,000-1,400,000
+|ep_hard=175,000-1,650,000
+|ep_veryhard=220,000-2,100,000
+|ep_overkill=350,000-2,350,000
+|loot=Money Pile<br>Small Money Pile<br>Artwork<br>Component Prototype 
+|time=8:45 PM
+|place=Columbia Street Waterfront District 
+
+|int=Shiya<br>lvl0015|baglimit=22 (Standard)<br>30 (Max Capacity favor)|alb_overkill=900|sb_overkill=300|ll_overkill=26,314|map_overkill=1,667,700 [Stealth]}}
+'''Delivery Charge ''' is third heist within Act 1 of ''[[PAYDAY 3]]'', contracted by [[Shade]].
+
+After receiving a tip about the possible location of [[Houston]] from [[The Butcher|The Butcher's]] contact Capshaw, the [[Payday Gang]] raid the GenSec depot in order to search for clues by hacking the depot's security system.
+== Objectives ==
+TBA
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=DC
+|name=Boat Arrival 
+|desc=Players spawn and escape behind the GenSec depot.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=DC
+|name=Chilled Tech 
+|desc=Degradable components can be secured.
+|price=4
+}}
+{{Pd3favorsrows
+|heist=DC
+|name=Max Capacity 
+|desc=The amount of money bags increases and will be stored within the depot's vault or counting cages.
+|price=8
+}}
+{{Pd3favorsrows
+|heist=DC
+|name=Road Rage Redux 
+|desc=An armored transport can stolen.
+|price=3
+}}
+|}
+{{clr}}
+== Walkthrough ==
+The loot within the heist is primarily held in two different modes: transports or the vault and counting rooms.
+
+<tabber>
+Stealth=
+Because a majority of the heist is within a Secure Area, and many of the transports require mantling in, it is highly recommended to mask up. 
+
+Each one of the transports is locked behind a QR code. Ranging from {{color|skillpd3|8}} to {{color|skillpd3|9}} total QR Codes, being found in the following locations:
+*In each guard booth.
+*{{color|skillpd3|2}} in the upstairs office.
+*{{color|skillpd3|2}} in the loading bay.
+*In the office of the maintenance building.
+*In the camera room.
+*In one of the counting cages.
+
+The Red Keycard can be found in one of the following places.
+*The first floor locker room.
+*The armory is either on the first floor or the third.
+*In the storage area on the third floor.
+*In the safe on the third floor offices.
+<!--Get around to adding images me-->
+Loot can be secured inside various manholes or in the van. 
+
+|-|Loud=
+Upon going loud, most of the main entrances into the depot will be locked down, requiring doors to be drilled open. However, there are some other methods of getting into the depot. Upon entering, there are multiple methods of getting the loot quota. 
+
+First is searching through the armored transports. Upon locating one, they must have a device planted on the back to be hacked open. Additionally, some transports will be parked in an area that allows for access to the underbelly, allowing for the ability to also drill them open and shut down their locking system. Transports in the maintenance garage can also have their rear door ripped off via a winch. 
+
+Second is through breaching the counting rooms. Each door will need to be drilled open. Once inside, there is a chance for a money pile to be inside. Additional loose Cash will be present, and will slightly contribute to the quota.
+
+Third is through looting the vault, the vault itself is locked behind a Red Keycard and number pad. First, the Red Keycard must be located. It can be found in the basement level bathroom, usually on the bench. Once gained, the second floor office must be breached in order to find the selection of codes. Once gathered, the vault can be opened and loot can be taken.
+
+Once a bag has been taken, 3 random, 1 forced, escape can happen.
+
+The first is through a loot cage dropped off by Bile. The parts will be dropped off and must be assembled. Once completed, loot can be thrown in. The second is a shipping container in the back will be moved into position to allow for loot to be secured. Once the quota is reached, the container becomes the escape. The third is that Bile can be called and will land on the roof of the maintenance garage. Once the quota is reached, these secure points will become the escape.
+
+If the Refrigerated Tech asset is used, then the specially prepared truck will become the main loot secure and escape point.
+|-|All Loot= 
+With no favors, there are 22 bags on the heist. If Max Capacity, then the total amount of bags is increased to 30, and if the Refrigerated Tech favor is used then the total amount increases to 32. The this total value can fluctuate to about 34 if Road Rage Redux is also equipped. Either way, all the loot spawns remain the same. 
+
+Only 3 bags of loot are other than cash, those being 3 rare paintings. There are 3 main areas cash piles will spawn. First are inside transports, second are the counting rooms on the first floor, and the third is inside the vault. For additional help in locating cash, a whiteboard on the second floor office will have sticky notes that correspond to both the location and which specific armored transports contain money.
+
+The other 3 bags consist of rare paintings, which will be found inside crates. These crates are either found on the first floor in the main parking area, on the second floor storage rack near, or outside in one of the shipping containers.  
+
+The extra transport that has the chance to enter or leave will not affect the all loot variable. 
+
+|-|Favor-Specific=
+===Max Capacity===
+The biggest setback to Max Capacity comes during stealth, as Security Drones will patrol both the outside and the loading dock of the depot. However, while this is active, all required loot will be inside the vault or counting rooms, areas out of sight from the drones. Overall, the drones can be circumvented by using the side entrance near the alley of the depot to move loot. 
+
+Additionally, more money bags (if on higher difficulties) will also have dye packs.
+
+===Road Rage Redux===
+The Road Rage Redux favor is slightly misleading. Although you do escort a hacked GenSec armored truck, as the original heist entailed, heisters no longer have to steal the contents inside of the truck. Instead, once the truck has been loaded onto a trailer, which is its intended destination, the favor's objective will be completed, as the target is to steal the entire truck itself.
+
+In order to properly use Road Rage Redux on stealth, the office must be accessed in order to not raise suspicion on an unscheduled transport leaving. 
+
+When escorting the truck, be wary that once the truck has left the warehouse, there is little to no cover for players to hide behind (aside from using the truck itself as cover). In stealth this makes it harder to move the transport without getting detected, and in loud, leading to swarms of enemies (especially special units on Overkill difficulty) and [[Sniper (Payday 3)|snipers]] quickly overwhelming players.
+
+=== Refrigerated Tech ===
+The liquid nitrogen canister needed to store the Wixia loot will have its location randomized. As such, care must be taken to locate the canister before obtaining the Wixia tech. The canisters are hidden in the same area as the Rare Paintings.
+
+In order to unlock the Wixia containers, a Red Keycard and Thumbprint must be obtained. While Red Keycards can either be found on guards or in a hidden safe behind a painting in the top floor offices, thumbprints can only be obtained by scanning random cups or locker items in either the aforementioned offices or in the basement lockers. There is no indicator of which of the correct thumbprint is located, and as such, the only option is to take time taking thumbprints to discover the thumbprint. However, it is likely that more than one thumbprint exists, either in the locker or in the offices, and so two players can hold a thumbprint at a time.
+
+'''BEFORE OR AFTER GRABBING THE THUMBPRINT AND RED KEY CARD, REMEMBER TO GRAB THE LIQUID NITROGEN CANISTER BEFORE OBTAINING THE REFRIGERATED TECH.''' Unlike 99 Boxes, where heisters must obtain and place the liquid nitrogen canister in the loot container, in Delivery Charge, the game does not lock players out of grabbing the quantum device from the WIXIA containers. As such, it is entirely possible to deliver the degradable device to the truck without liquid nitrogen ready, which causes the loot to continue degrading and will not be properly secured until the liquid nitrogen is placed, ruining the value of the loot.
+</tabber>
+
+== Variations ==
+*The initial spawn location can vary.
+*An additional armored transport can enter or leave while in stealth.
+*A pallet can spawn that leads to an accessible vent.
+*The amount of cash that spawns in the vault varies.
+*The amount of money that spawns varies between multiple transport trucks.
+*Some cash bags may spawn with dye packs, like in [[No Rest For The Wicked]], requiring players to deactivate the dye packs before it ruins the loot value.
+*The location of the liquid nitrogen canisters needed for the Refrigerated Tech favor is randomized.
+*Cups in the top floor office or items locked within the basement locker room contain fingerprints needed to open the WIXIA containers when using the Refrigerated Tech favor.
+*Some voicelines won’t play on harder difficulties.
+*The randomization of the sewer lids are fairer on lower difficulties.
+*Some gates and doors are already open on easier difficulties; otherwise, it is randomized.
+*Some extra steps for objectives only exist on harder difficulties.
+*Some doors require drilling in loud on higher difficulties.
+*Some doors are locked on harder difficulties but not on easier ones.
+*Some traversal points might be randomly inaccessible on harder difficulties.
+*There are more randomized key items on easier difficulties.
+*Which loud escape can occur.
+*Which of the counting rooms contain money.
+*Which window is open. 
+*If money piles spawn in the counting room.
+
+== Difficulty Changes==
+
+===Very Hard===
+*Money bags may spawn with dye packs
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Delivery Charge on Normal or higher in Stealth.
+|image = DC Boat Arrival
+|name  = Boat Arrival
+}}
+{{Pd3challenges
+|desc  = Complete Delivery Charge on Hard or higher in Loud.
+|image = DC Max Capacity
+|name  = Max Capacity
+}}
+{{Pd3challenges
+|desc  = Complete Delivery Charge on Very Hard or higher in Loud.
+|image = DC Chilled Tech
+|name  = Chilled Tech
+}}
+{{Pd3challenges
+|desc  = Complete Delivery Charge on Overkill or higher in Stealth.
+|image = DC Road Rage Redux 
+|name  = Road Rage Redux
+}}
+== Gallery ==
+<gallery>
+File:DC Teaser.png|Teaser image of '''Delivery Charge'''.
+File:P3y2-dc.png|Heist Keyart
+File:P3y2-dc-nologo.png|Heist Keyart (no logo)
+</gallery>
+
+== Video ==
+<gallery>
+File:PAYDAY 3- Delivery Charge Sneak Peak
+File:PAYDAY 3- Delivery Charge Teaser Trailer-2
+</gallery>
+
+== Trivia ==
+*The GenSec depot is based on the D&M Lumber Pier 8 building.
+**Interestingly, the Brooklyn Bridge can be seen, despite the Columbia Street Waterfront being very far away from the landmark and to the area's Northeast, while the in-game landmark is seen from the Northwest.
+*Delivery Charge was originally released as paid DLC in Update 2.2.0 on September 10, 2025, before being delisted on August 23, 2026, in Update 3.8.
+**Owners of the DLC prior to it being listed were compensated with the [[Masks (Payday 3)#Compensation_Items|Grillz Iconic mask]].
+*'''Delivery Charge''' was the first heist where its heist-specific favors could be purchased from the shop, rather than earned through random rewards for completing other heists.
+*The heist keyart features [[Chains]] using the [[Zokas-17]], which was unimplemented at the time.
+*The heist teaser trailer and emails from the Dragan Files indicate that, canonically, the Payday crew completed this heist loud with the Road Rage Redux favor.
+**[[Minor characters (Payday 3)#Joey Capucci|Joey Capucci]], a corrupt informant for the Palatucci Family, was accidentally kidnapped by the Payday gang and heard gunfire while being "transported". The emails also indicate he was set loose by [[Dallas]], much to [[Shade|Shade's]] chagrin.
+*Two versions of the teaser and gameplay trailer exist.
+**The original teaser trailer erroneously has Chains missing his forearms. 
+**The original gameplay trailer<ref>https://www.youtube.com/watch?v=J1r-UQEWTbU</ref> erroneously played a clip of Pearl running into a vault five separate times.
+*'''Delivery Charge''' shares a lot of similarities to [[Shadow Raid]]. 
+**Both take place at a waterfront depot at night. 
+**Both have very open-ended objectives.
+**Both have a chance of an additional vehicle containing loot during the heist.
+**Both target a specific company working against the gang.
+**Both have a vault. 
+**Both use Japanese words as their internal names.
+
+== Bugs ==
+*The stealth phases of this heist's soundtrack does not properly progress, and is stuck on the first stealth phase track.
+
+== References ==
+<references />
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]
+[[Category:PAYDAY 3 Side Hustle heists]]
+[[Category:Palatucci Campaign]]
+[[Category:Paid DLC (Payday 3)]]

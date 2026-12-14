@@ -1,0 +1,30 @@
+{{Infobox character
+|image = File:Unknown Portrait.png 
+|class = FBI Special Agent
+|name = Agent Rebecca Stone
+|age =
+|country = [[File:Flag of the United States.svg|22px|USA]] American
+|portrayed = Unknown
+|voiced = [https://www.imdb.com/title/tt28418375/characters/nm2722784?ref_=ttfc_fc_cl_t17&#124; Jill Winternitz]}}{{Quote|FBI Special Agent Rebecca Stone. From now on, '''I'm''' making the decisions.|Rebecca Stone upon arrival}}
+'''Rebecca Stone''' is an FBI Special Agent first mentioned in ''[[PAYDAY 2]]'s'' Lost Tape #4 who went on to become a major antagonist in ''[[PAYDAY 3]]''.
+
+==Background==
+Sometime during ''PAYDAY 2'', FBI agent Rebecca Stone came upon the Payday gang Clown Case, and soon began requesting more information on it.
+
+After the Payday gang's re-emergence in ''PAYDAY 3'', Rebecca Stone becomes more active in attempting to apprehend the Payday gang, even personally driving in an FBI Van equipped with a special antenna to bolster the police's effort to apprehend or eliminate the gang. When active, Stone is hellbent on taking down the Payday gang, to the point of verbally abusing units for failing to stop the heisters from escaping the scene and praising special units for successfully downing a heister.
+
+==Gameplay==
+Agent Stone is the person driving the [[FBI Van]] that can spawn on the Hard, Very Hard and Overkill difficulties. Relevant details to how the FBI Van functions is in the associated page.
+
+Otherwise, she does not influence gameplay as she never leaves the van, nor does she drive the van out of the map once the antenna is destroyed.
+
+==Quotes==
+{{Main|Rebecca Stone/Voicelines (Payday 3)}}
+==Trivia ==
+*Rebecca Stone is briefly mentioned in the final [[The Lost Tapes|Lost Tapes]], where two FBI agents discuss the Payday gang's case and mention Stone's apparent "obsession" with the Payday gang.
+**This explains why, upon the Payday gang's re-emergence in New York after their retirement ended, Rebecca Stone is always the FBI agent to arrive on scene in some ''PAYDAY 3'' heists.
+***Given that the Lost Tapes take place before ''PAYDAY 3'', Rebecca Stone has been on the Payday gang's case even when they were publicly believed to have been killed (as [[Solomon Garrett|Commissioner Solomon Garrett]] mistakenly believed).
+*Rebecca Stone has yet to make a physical appearance.
+{{Navbox PAYDAY 3}}
+[[Category:Characters (Payday 3)]]
+[[Category:Antagonists]]

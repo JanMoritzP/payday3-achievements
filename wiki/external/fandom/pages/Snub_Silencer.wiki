@@ -1,0 +1,13 @@
+{{Infobox weapon mod pd3
+|name         = Snub Silencer
+|image        = Snub Silencer.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Gunkick
+|stat_1_value = -5
+|special      = S
+|comp         =
+<small>'''Marksman Rifles:'''</small><br>[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Signature 403|{{color|white|Signature 403}}]]{{•}}[[SP Model 11|{{color|white|SP Model 11}}]]{{•}}[[Stryk 7|{{color|white|Stryk 7}}]]{{•}}[[Tribune 32|{{color|white|Tribune 32}}]]{{•}}[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[SG Compact-7|{{color|white|SG Compact-7}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[Russell JB-9|{{color|dlc|Russell JB-9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Snub Compensator is based on the SilencerCo Omega 9K Suppressor.
+|int_name     = BarrelExt_SnubSilencer
+|}}

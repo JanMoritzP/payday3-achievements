@@ -1,0 +1,15 @@
+{{SkillPD3New||Professional|Scare Tactics|2|2|3|Shout at nearby guards, SWAT, or Heavy SWAT and force them to surrender. If the enemy stays in your sights, they will go down on their knees and drop their weapon. Dealing damage or looking away will cancel their surrender. Once taken hostage, the SWAT obeys all of the rules of a civilian. You cannot have more than one SWAT hostage at a time.|Command up to {{color|skillpd3|3}} SWAT hostages at a time.|image=Scare Tactics Icon.png}}
+
+== Mechanics ==
+The Base version allows the heister to force guards, SWAT, and Heavy SWAT to surrender and them become negotiable as any other hostage/civilian. They also take on all the rules of a civilian, including a cash penalty for killing them after they surrender. Only one SWAT enemy can be taken hostage at a time, but a theorectically infinite amount of guards and first responders can be taken hostage.
+
+The Aced version raises the amount of SWAT hostages that can be intimidated from 1 to 3.
+
+== Strategy ==
+This skill is useful when there aren't any more civilians to deal in hostage negotiations with. When breaking out of stealth and when an assault wave is about to commence, taking hostage of the significant presence of (still living) guards and first responders greatly contribute to trading [[consumables]].
+
+During assault waves, forcing a SWAT to surrender makes them eligible to trade for Consumables while there's a lieu in between assault waves. At its base and depending on skill investment, you can secure anywhere from 1 to 8 Consumable Kits of one variety. With the Aced version, you can secure anywhere from 3 to 24 Consumable Kits of both varieties, as two more SWAT hostages can be taken. As such, while this skill can be excessive, it greatly contributes to a team's survival in the scenario armor or medic bags are unavailable.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

@@ -1,0 +1,316 @@
+{{Infobox Heist PD3
+|image=NRFTW Preview New Icon.png
+|contract=1
+|loud or stealth=3
+|loot=Money Pile<br>Gold
+|bag={{Tooltip|10-15|RNG Based}}
+|llt=TBA
+
+|mic_nom=125
+|mic_har=177
+|mic_ver=349
+|mic_ovk=676
+|mac_nom=305
+|mac_har=349
+|mac_ver=510
+|mac_ovk=959
+|alb_nom=250
+|alb_har=250
+|alb_ver=350
+|alb_ovk=400
+|llp_nom=3,136
+|llp_har=3,752
+|llp_ver=4,704
+|llp_ovk=5,376
+
+|sc_nom=150
+|sc_har=150
+|sc_ver=250
+|sc_ovk=300
+|smip_nom=99,000
+|smip_har=158,400
+|smip_ver=199,500
+|smip_ovk=283,900
+|smap_nom=266,000
+|smap_har=319,200
+|smap_ver=399,000
+|smap_ovk=452,000
+
+|lc_nom=250
+|lc_har=300
+|lc_ver=400
+|lc_ovk=500
+|lmip_nom=108,000
+|lmip_har=172,800
+|lmip_ver=217,500
+|lmip_ovk=309,400
+|lmap_nom=290,000
+|lmap_har=348,000
+|lmap_ver=435,000
+|lmap_ovk=493,000
+
+|time=2:00 PM
+|place=Bowery
+|int=Branch Bank<br>BB<br>BEBE<br>lvl06
+|achievement=[[File:Color Me Surprised.jpg|Complete No Rest For The Wicked without letting a dye pack explode on Very Hard or above.|22px]] [[File:Just... One... More....jpg|Complete No Rest For The Wicked having opened all deposit boxes.|22px]]
+}}{{Quote|Let's get you back in the saddle.|Shade offering the heist in the original briefing, prior to [[:Category:Retcon|retcons]].}} {{Voice|Sha lvl06 brf 03.wav}}
+
+'''No Rest For The Wicked''' is a Core Heist in ''[[PAYDAY 3]],'' and the first heist in the game.
+
+Facing difficulty in accessing GenSec's servers at the [[First World Bank]], [[Shade]] has the crew rob the Secure Capital Bank in order to access the network via a less secure method located in the bank's main vault. Robbing the bank gives them the perfect cover of a simple heist.<!--
+==Mission Briefing==
+===Description===
+This branch of Secure Capital Bank is currently holding an unusually large amount of cash in its vault, awaiting transport. Because of this, there is an increased presence of security guards on-site, but I'm sure you can handle it.
+
+Decide the best way to approach this. You can either sneak in and disable the security systems or go in loud and burn your way into the vault with thermite.
+
+That cash is not going to stay in the vault for long.
+
+===Heist Selection Screen===
+
+''"This small bank has an unusually large amount of cash in its vault. Breach it and steal everything inside."''
+
+[[File:Sha lvl06 hss 02.wav]]
+
+''"There's a lotta cash just sitting in this branch bank, waiting to be stolen."''
+
+[[File:Sha lvl06 hss 03.wav]]
+Not sure if most of this is needed 
+-->
+==Objectives==
+<tabber>Stealth=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Stealth'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+# Enter the bank
+# Open the gate
+## Find the power room
+## Disable the security system
+## Turn off the power to the gate
+## Flip the right switches
+# Open the vault
+## Grab an executive
+## Shove hostage into eye scanner
+## Unlock the manager's computer
+## Open the vault with the correct code
+## OPTIONAL: Find the Executive's deposit box
+# Loot the vault
+## Disarm the dye packs
+# Steal and secure the money
+# Escape
+## OPTIONAL: Secure all loot
+{{#if:{{IsDesktop}}||</div></div>}}
+|-|Loud=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Loud'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+# Enter the bank
+# Find the vault
+# Hold for equipment drop
+# Set up the thermite
+## Place the thermite
+# Burn through the floor
+## Don't let cops pull fire alarm
+## OPTIONAL: Add thermite to the fire
+## Enter the vault
+# Loot the vault
+## Disarm the dye packs
+# Reach the rendezvous point 
+# Clear the area 
+## Lower the bollards 
+## Hold out until getaway arrives
+# Escape
+## OPTIONAL: Secure all loot
+{{#if:{{IsDesktop}}||</div></div>}}
+</tabber>
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=NRFTW 
+|name=Code Breaker 
+|desc=The correct code for the vault will be left on a note near the vault's keypad.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=NRFTW 
+|name=Equipment Dead Drop 
+|desc=Thermite or thermal lance parts will be left behind the bank.
+|price=8
+}}
+{{Pd3favorsrows
+|heist=NRFTW 
+|name=Garbage Day 
+|desc=A garbage truck parks closer to the bank's side entrance. If the alarm goes off on Very Hard or higher, it will leave.
+|price=8
+}}
+{{Pd3favorsrows
+|heist=NRFTW 
+|name=Keycard Location 
+|desc=A Red Keycard will be marked in the heist.
+|price=5
+}}
+|}
+{{clr}}
+==Walkthrough==
+<tabber>Stealth=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Stealth'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+In stealth, the gang starts unmasked, out front of the bank. They must enter the bank. After doing so, Shade tells them to turn off the vault gate power. The power switch can spawn in many randomized positions, but there is a guaranteed spawn inside the teller room, which can be accessed by opening the left-side door (next to the vault).
+
+Next, the lock must be bypassed by hacking a computer inside the server room, which is also randomized and can be found either on the second floor or the roof. The player needs a red keycard to access the room, which can be obtained by stealing it from a roaming guard. A blue keycard may also be found, used to open the camera room.
+
+After hacking the computer and the console, a random switch with its corresponding color code and symbol will need to be pulled from the two access panels outside the vault. Once the switch has been correctly pulled, the pre-vault room will open.
+
+The next objective is arguably the hardest to complete, as it requires the player to carry an employee with vault access from the first floor down to the vault. This can be especially tricky if playing on overkill difficulty, as the stair guard will be constantly patrolling the only way down. A good strategy is to place a microcam on the stairway and monitor the guard’s movements. While one can circumvent this with the Code Breaker favor, this is the most difficult task to perform when doing this without any heist-specific favors, especially given that the ability to brute force the code has since been removed after the Update 3.4 rework.
+
+With the keypad unlocked, the player can now hack a final computer to obtain 4 codes, with only one of them being the correct code. It can be found by the fingerprints on the keypad: codes that have digits with no fingerprints can be ruled out.
+
+If the vault was opened in stealth, the loot drop off point will activate as soon as the player picks up a bag after defusing (or not) the ink bomb rigged to it. It can either spawn on the parking lot or near the back alley, in front of the bank. If the player found info on the location of the deposit box containing the Wixia documents, it will be highlighted.
+{{#if:{{IsDesktop}}||</div></div>}}
+|-|Loud=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Loud'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+As the alarm goes off, the vault keypad will be locked and civilians will begin to evacuate. It is advisable to tie as many of them up, as they will be useful for the negotiation phase and the assault breaks.
+
+Shade will call in Bile for periodic equipment drops of thermite to burn the floor above the vault. The first drop will occur one minute after this dialog, and the first thermite bag will be dropped in the parking lot. The player can safely go out and collect it while other teammates trade civilians to delay the assault, if it hasn’t started yet. The bag can be set up on the first floor. Bile will continue dropping bags in other parts of the map during the first assault, and the player can decide whether to use them to speed up the burning process.
+
+Drop in a thermite bag every 30 seconds. Once the thermite has finished burning (takes about 6 minutes with no extra thermite boosts), a  hole will open that leads to the vault. It is important to stay as little as possible in the vault, as enemies will rapidly flood in from the hole and the vault door, possibly causing downs due to the little cover there is inside the vault.
+
+
+Alternatively, depending on the heist's stealth progression, Shade may direct players to use a thermal lance instead, with the mandatory oxygen tank refills needed.
+
+
+The next objective tasks players with going out to the Main Street and lowering the bollards preventing the escape van from arriving. Once these have been taken out with the power boxes around the street, the van will come in and start acting as the loot drop off point. Players should aim to complete this objective quickly, as the bollards will come back up eventually. After all the required loot has been secured, the escape will become available. This is by far the most difficult part of the heist on loud, as you will be constantly bombared by cop spawns, especially on harder difficulties such as Overkill.
+
+In rare occasions, Shade may direct players to deliver the bags via helicopter instead, which saves the risk of having to go out in the open and be exposed to swarms of cops closing in. However, snipers remain a risk, and cops will quickly surround the rooftops.
+
+During the FBI Assault, a van will arrive in front of the bank, carrying an antenna. If this antenna is destroyed, the assault will be stopped prematurely.
+{{#if:{{IsDesktop}}||</div></div>}}
+</tabber>
+
+== Variations==   
+*The method for breaching the vault can vary, either using a thermal lance or by using thermite to burn through the floor.
+*The location of the Wixia deposit box (and the papers with its location) will be random.
+*The breaker box can be in three different locations (IT Office, side offices, and roof).
+*The power room can spawn in one of three locations(Roof, second floor near the kitchen, or second floor near the stairwell).
+*The security room can spawn in one of two locations(second floor near the kitchen or second floor near the stairwell).
+* The breaker color for the vault gate will be random(Green ⊙, Blue ⊕, White Ø, Red ⦵).
+*The vault code will be random.
+*The escape van can drive in from two different locations on loud.
+*The Manager can be in one of several locations.
+*The escape may either be the usual van or, on rare occasions, via the helicopter.
+
+==Difficulty Changes/[[Modifiers (Payday 3)|Modifiers]]==
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Mayhem+'''</big></br></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+===Hard===
+*[[FBI Van]] may arrive.
+*The ground floor staff area door will be locked.
+*The door inside the bank to access the employees area may be locked. 
+*During loud, three power boxes must be disabled to lower the bollards.
+===Very Hard===
+*The Tactical Flashlights modifier will be active in loud.
+*The Cerberus Core Modifier will be active in stealth.
+*The ground floor staff area door will be locked.
+*There is a chance for the second floor staircase door to be locked with a QR code.
+*An extra guard will patrol on the roof.
+*During loud, four power boxes must be disabled to lower the bollards.
+===Overkill===
+*The Calling Backup Modifier will be active in loud.
+*The Lead Guard Modifier will be active in stealth. 
+*The second floor staircase door will be locked with a QR code.
+*Two extra guards will be added to the map.
+*During loud, four power boxes must be disabled to lower the bollards.
+{{#if:{{IsDesktop}}||</div></div>}}
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|Color Me Surprised|jpg|Complete No Rest For The Wicked without letting a dye pack explode on Very Hard or above.}}
+{{Achievement|Just... One... More...|jpg|Complete No Rest For The Wicked having opened all deposit boxes.}}
+
+==[[Challenges_(Payday_3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete No Rest For The Wicked on Normal or higher in Stealth.
+|image = NRFTW Code Breaker 
+|name  = Code Breaker
+}}
+{{Pd3challenges
+|desc  = Complete No Rest For The Wicked on Hard or higher in Loud.
+|image = NRFTW Garbage Day 
+|name  = Garbage Day
+}}
+{{Pd3challenges
+|desc  = Complete No Rest For The Wicked on Very Hard or higher in Loud.
+|image = NRFTW Keycard Location 
+|name  = Keycard Location
+}}
+{{Pd3challenges
+|desc  = Complete No Rest For The Wicked on Overkill or higher in Stealth.
+|image = NRFTW Equipment Dead Drop 
+|name  = Equipment Dead Drop
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete No Rest For The Wicked without a single dye pack exploding.
+}}
+
+==Gallery==
+<gallery>
+File:Victor-bravo-branch-bank-v-1.jpg|Heist concept art by Victor Bravo
+File:Victor-bravo-branch-bank-v-3.jpg|Stealth heist concept art by Victor Bravo
+File:Victor-bravo-branch-bank-v-2.jpg|Loud heist concept art by Victor Bravo
+File:Samat-khovtioonkij-branchbank-interior.jpg
+File:Samat-khovtioonkij-branchbank-facade.jpg|Unused concept art
+</gallery>
+
+==Videos==
+<gallery widths="200" captionalign="center">
+File:PAYDAY 3- Gameplay Trailer|thumb|PAYDAY 3 Gameplay Trailer
+File:PAYDAY 3- Launch Trailer|thumb|PAYDAY 3 Launch Trailer
+File:PAYDAY 3 -- NO REST FOR THE WICKED Music
+</gallery>
+==Trivia==  
+*No Rest For The Wicked was the first heist officially revealed for ''PAYDAY 3''.
+**Additionally, it is the first ''PAYDAY 3'' majority reworked.
+*Despite what the loading screen reads, the heist would not be set in The Bowery neighborhood. Instead, it would be set in the Lower East Side neighborhood based on the point at which Essex and East Houston intersect.
+**Additionally, while Essex and East Houston Street do intersect, it is likely more like that the escape area is based on where Essex and Delancey meet. Evident by the Essex Market being visible at the corner.
+*Concept art for No Rest For The Wicked were made by Victor Bravo<ref>https://www.artstation.com/artwork/qe51NR</ref> and Samat Khovtioonkij<ref>https://www.artstation.com/artwork/9Eadyv</ref>.
+**Unused concepts showcase the heist being located next to a Chinatown-like environment and underneath a bridge.
+*In the [[PAYDAY 3 Original Timeline|original story]] of ''PAYDAY 3'', the crew are on the run and desperate for cash. They take a job from their new handler, [[Shade]], to intercept a large money transfer being held at a small branch bank in the heart of the city.
+*During the launch of ''PAYDAY 3'' and before Update 3.9's retcons, this heist gained significant notoriety due to server errors that led to long matchmaking times and a lack of players. As players were not able to play any other heists, Shade's briefing ("Let's get you back in the saddle.") was repeated every time an individual attempted to matchmake, leading to players to negatively associate the mission briefing.
+
+==Bugs ==
+*During loud, if players are standing directly on top of the area where the thermite is meant to be placed, they will remain stuck there until the thermite has burnt through the floor to the vault.
+*The escape van may struggle to reach the extraction point and fall through the map without the Van Will Not Leave favor.
+
+==References==
+<references />
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

@@ -1,0 +1,6 @@
+<tabview>
+Weapons (Payday 3)/WPStatistics|Statistics|true
+Weapons (Payday 3)/WPMechanics|Mechanics
+Weapons (Payday 3)/List of Weapons|List of Weapons
+</tabview>
+[[Category:PAYDAY 3]]

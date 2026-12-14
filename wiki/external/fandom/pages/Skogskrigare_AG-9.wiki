@@ -1,0 +1,225 @@
+{{Game-Tabs|pd2=AK5|pd3=Skogskrigare AG-9}}
+{{Infobox weapon pd3
+|name           = Skogskrigare AG-9
+|image          = Skogskrigare AG-9 Icon.png
+|caption        = '''{{color|dlc|THIS IS A SWEDISH WEAPON PACK ITEM!}}'''
+|variant        = 225,000
+|unlock         = 0
+|slot           = 1
+|wtype          = 1
+|type           = 1
+|damage         = 100
+|armor_pen      = 1
+|rpm            = 650
+|mag            = 30
+|max_ammo       = 360
+|reload_min     = 2.548
+|reload_max     = 3.43
+|ammo_b_min     = 5
+|ammo_b_max     = 9
+|equip_time     = 0.467
+|unequip_time   = 0.667
+|falloff_1_dam  = 100
+|falloff_1_dist = 1500
+|falloff_2_dam  = 90
+|falloff_2_dist = 3500
+|falloff_3_dam  = 75
+|falloff_3_dist = 10000
+|crit_mult_1    = 4.15
+|crit_dist_1    = 1000
+|crit_mult_2    = 3.4
+|crit_dist_2    = 3000
+|crit_mult_3    = 3
+|crit_dist_3    = 4000
+|recoil         = 63
+|stability      = 53
+|accuracy       = 69
+|handling       = 30
+|int_name    = Julius}}
+{{Description|Modified to kick ass in extreme climates, this heavy-hitter offers better stability and lower recoil than most other rifles in its class. Dependability is the AG-9's forte, making it a favorite on both sides of the law. Command, conquer, and make your enemies feel the heat!}}
+The '''Skogskrigare AG-9''' is an assault rifle in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]'', and available to players who purchased the [[Swedish Weapon Pack]] DLC, released on May 29, 2026.
+
+==Overview==
+The Skogskrigare AG-9 acts as a bridge between the two major assault rifles in-game, the [[CAR-4 (Payday 3)|CAR-4]] and [[KU-59]]. Like the CAR-4, the Skogskrigare AG-9 has excellent recoil control and overall good handling, all while having similar damage stats to the KU-59. Overall, the Skogskrigare AG-9 excels in most areas, with not too many pitfalls. 
+
+However, it is often outclassed by other assault rifles. Because of how it remains in the middle of good handling and damage stats, weapons more specialized in these areas, such as the [[Northwest B-9]] focuses on recoil control, while the [[VF-7S]] focuses on damage with higher recoil, are often able to perform better and more effectively.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*Good damage
+*Low recoil
+*Good accuracy
+*Highly customizable
+|cons=
+*Somewhat lengthy reload
+*Outclassed by other assault rifles in terms of raw damage or low recoil
+*Lowest armor penetration in its class
+}}
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{Infobox weapon mod pd3
+|name         = Ranged Barrel
+|image        = SAG9 Ranged Barrel.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Damage Distance
+|stat_1_value = 30
+|stat_2       = Overall Recoil
+|stat_2_value = 15
+|stat_3       = Overall Gunkick
+|stat_3_value = -15
+|stat_4       = Targeting Speed
+|stat_4_value = -15
+|trivia       = *The Ranged Barrel is based on the 17.7 inch barrel for the Ak 5C.
+|int_name     = Barrel_Julius_Ranged
+|}}
+{{Infobox weapon mod pd3
+|name         = Ultralight Barrel
+|image        = SAG9 Ultralight Barrel.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 30
+|stat_2       = Targeting Speed
+|stat_2_value = 15
+|stat_3       = Damage Distance
+|stat_3_value = -15
+|stat_4       = Overall Recoil
+|stat_4_value = -15
+|trivia       = *The Ultralight Barrel is based on a fluted version of the standard Ak 5C barrel.
+|int_name     = Sight_Julius_Ultralight
+|}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Bound Grip
+|image        = SAG9 Bound Grip.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 15
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 15
+|stat_3       = Gun Kick Back Distance
+|stat_3_value = -15
+|trivia       = *The Bound Grip is based on a DIY wrap added to the standard Ak 5C grip.
+|int_name     = Grip_Julius_Wrap
+|}}
+{{Infobox weapon mod pd3
+|name         = Grained Grip
+|image        = SAG9 Grained Grip.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 15
+|stat_2       = Overall Swap Speed
+|stat_2_value = 15
+|stat_3       = Hipfire Spread
+|stat_3_value = -15
+|trivia       = *The Grained Grip is based on a custom TALON grip adhesive attached onto the default Ak 5C pistol grip.
+|int_name     = Grip_Julius_Grained
+|}}
+{{Infobox weapon mod pd3
+|name         = Lined Grip
+|image        = SAG9 Lined Grip.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 30
+|stat_2       = Vertical Gunkick
+|stat_2_value = 15
+|stat_3       = Horizontal Recoil
+|stat_3_value = -15
+|trivia       = *The Lined Grip is based on the FN USGI M249 Forward Grip.
+|int_name     = Grip_Julius_Saw
+|}}
+
+|-|Magazine=
+{{UniMagWpn|SAG9|Julius|a custom 20-round magazine for the Ak 5C|a custom 40-round magazine for the Ak 5C|the Magpul Original 5.56x45mm mag loop attached on the default 30-round Ak 5C magazine|30|360|20|400|40|360|Swedish Weapon Pack|Y|Speed Mag|10|The ammo-pick up rate {{color|positive|increases}} from {{color|skillpd3|5-9}} to {{color|skillpd3|10-12}}|remains at {{color|skillpd3|360}}}}
+
+|-|Sight=
+{{UniSigAR}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Campaigner Stock
+|image        = SAG9 Campaigner Stock.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 30
+|stat_2       = Targeting Speed
+|stat_2_value = 30
+|stat_3       = Hipfire Spread
+|stat_3_value = -30
+|stat_4       = Overall Recoil
+|stat_4_value = -15
+|trivia       = *The Campaigner Stock is based on the Ak 5A Factory Buttstock.
+|int_name     = Stock_Julius_Albert
+|}}
+{{Infobox weapon mod pd3
+|name         = Primus Stock
+|image        = SAG9 Primus Stock.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 30
+|stat_2       = Overall Recoil
+|stat_2_value = 30
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -30
+|stat_4       = Targeting Speed
+|stat_4_value = -30
+|trivia       = *The Primus Stock is based on a custom cheek riser added to the standard Ak 5C stock.
+|int_name     = Stock_Julius_Reinforced
+|}}
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{Infobox weapon mod pd3
+|name         = AG-9 Cylinder Grip
+|image        = SAG9 AG-9 Cylinder Grip.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 15
+|stat_2       = Hipfire Spread
+|stat_2_value = 5
+|stat_3       = Overall Swap Speed
+|stat_3_value = -10
+|stat_4       = Sprint To Fire Speed
+|stat_4_value = -10
+|trivia       = *The AG-9 Cylinder Grip is based on the vertical grip made for the Ak 5C.
+|int_name     = VerticalGrip_Julius_AG9Grip
+|}}
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerAR}}
+</tabber>
+
+==Trivia==
+*The Skogskrigare AG-9 is based on the Ak 5C.
+*The name of the weapon "Skogskrigare", when translated from Swedish, means "Forest Warrior". This is a reference to how the Ak 5 was specifically developed to handle Sweden's subarctic conditions. 
+*The Skogskrigare AG-9 was the first weapon to use a unique inspect animation when completely out of ammo.
+*Like the [[Russell JB-9]] and [[Zokas-17]], the Skogskrigare AG-9 features currently unimplemented modifications.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Skogskrigare AG-9 Preview.jpg|Inventory preview of the Skogskrigare AG-9.
+</gallery>
+|-|Render=
+<gallery>
+File: S WP Skogskrigare AG-9.jpg|Render of the Skogskrigare AG-9 from the store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

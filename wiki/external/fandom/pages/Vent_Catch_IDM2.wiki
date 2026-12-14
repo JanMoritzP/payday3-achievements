@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Vent Catch IDM2
+|image        = Vent Catch IDM2.png
+|source       = Houston Breakout Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -10
+|comp         = <small>'''Pistols:'''</small><br>[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]
+|trivia       = *The Vent Catch IDM2 is based on the TSS COMPETITION Pistol Muzzle Brake.
+|int_name     = BarrelExt_IDM2
+|}}

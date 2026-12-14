@@ -1,0 +1,15 @@
+{{Infobox weapon mod pd3
+|name         = Torque Silencer
+|image        = Torque Silencer.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Gunkick
+|stat_1_value = -5
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|special      = S
+|comp         =
+<small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[SA A144|{{color|white|SA A144}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The Torque Silencer is based on the Silencer Central Banish 30 Suppressor.
+|int_name     = BarrelExt_Torque
+|}}

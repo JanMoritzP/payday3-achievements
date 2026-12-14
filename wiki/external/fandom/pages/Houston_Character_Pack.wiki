@@ -1,0 +1,39 @@
+{{For|DLC in [[PAYDAY 3]]|the character included|Houston}}
+{{Quote|Houston joined the Payday Gang back in PAYDAY 2 when his brother, Dallas, brought him in. While bold and forceful when bullets are flying, his meticulous nature ensured his spot as a mainstay in the gang. After Concord attacked the gang, Houston was arrested by the police and brought to Rikers. While in court, he did all he could to grab the attention of the rest of the gang, who promptly broke him out. He has now recovered from his injuries and is ready to get back to heisting.|The Shop description}}
+{{Pd3dlc
+|name       = Houston Character Pack
+|image      = File:Houston Character Pack Art.png
+|caption    = Houston Character Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Deep Silver
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X/S
+|release    = September 16, 2024
+|price      = '''Free'''
+|type       = 3
+|store      = [https://store.steampowered.com/app/3214920/PAYDAY_3_Houston_Character_Pack/ Steam Store]<br>[https://store.epicgames.com/p/payday-3--houston-character-pack?lang=en-US Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PD3CHARPACKCH4US PlayStation Store]<br>[https://www.xbox.com/en-US/games/store/payday-3-houston-character-pack/9PCDV4QCJQ5R Xbox Store]
+}}
+The '''Houston Character Pack''' is free [[Downloadable Content (Payday 3)|DLC]] for ''[[PAYDAY 3]]'', released on September 16th, 2024. It is the second character pack to be released, but the first character pack available in stores.
+
+Items from the '''Houston Character Pack''' can either be found under "Houston Contraband" in the Vendors menu or already added to the player's inventory.
+==Characters==
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="portrait" bordercolor="transparent" bordersize="none">
+File:Houston Portrait.png|link=Houston|'''[[Houston|{{color|white|Houston}}]]'''
+</gallery>
+==Cosmetics==
+<tabber>Mask=
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="portrait" bordercolor="transparent" bordersize="none">
+File:Facelift Icon.png|link=Masks (Payday 3)|'''[[Masks (Payday 3)#Houston_Contraband|{{color|white|Facelift}}]]'''
+</gallery>
+|-|Charm=
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="portrait" bordercolor="transparent" bordersize="none">
+The Mechanic Charm.png|link=Charms (Payday 3)|'''[[Charms (Payday 3)#DLC|{{color|white|The Mechanic}}]]'''
+</gallery>
+</tabber>
+==Weapons==
+<tabber>Preset=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+SPM11 Freedom's Fortune Icon.png|link=SP Model 11|'''[[SP Model 11#Preset|{{color|white|Freedom's Fortune}}]]'''
+</gallery>
+</tabber>
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]]

@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Stockpile
+|tree = Fortitude 
+|tier = 7
+|exp  = 10000
+|basic=  If you have a deployable bag in your loadout, it has {{color|positive|2}} additional charges.}}
+==Mechanics==
+Each of the three deployable bags, [[Medic Bag]], [[Ammo Bag (Payday 3)|Ammo Bag]], and [[Armor Bag (Payday 3)|Armor Bag]], will have an additional {{color|positive|2}} charges.
+
+== Strategy ==
+There is not much inherit strategy with this skill, however it can be useful since this skill is both application to all Deployable bags and an end of line of skill. With this skill, the maximum of {{color|positive|8}} charges can be reached.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

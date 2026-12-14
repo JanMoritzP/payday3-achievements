@@ -1,0 +1,67 @@
+{{Infobox character|image=File: 2014-11-05 00003 6190.jpg|caption=Twitch as he appears in PAYDAY 2|name=Twitch (nickname)<br>Neil Mcauley|language=English|voiced=Ronan Summers|portrayed=N/A|class=Getaway Driver|hair=Black|build=Slim|ethnicity=American|series=[[PAYDAY 2]]<br>[[PAYDAY 3]]}}
+{{Quote|If you've got a God, I'd start praying!|Twitch in the OST release of the track Where's the Van.}}
+'''Twitch''' is the [[Payday Gang|Payday Gang's]] dedicated ground escape vehicle driver. He often transports the crew to and from a heist location, usually driving a van or, on some occasions, a stolen vehicle from either the police or civilians. He appears in ''[[PAYDAY 2]]'' and ''[[PAYDAY 3]]'' and is voiced by Ronan Summers.
+
+== Background ==
+=== ''PAYDAY 2'' ===
+At some point, Twitch became the main escape driver for the Payday Gang, having likely replaced the previous driver (due to the difference in escape driver's voice between the [[Jewelry Store]] heist and the [[Nightclub]] heist).
+
+Although Twitch can meet a grim fate during [[Escape]] days or, during [[Watchdogs]], be unceremoniously killed off by ensuing cops during his attempt to reach the gang, he always inexplicably shows up perfectly fine in later heists, indicating that Twitch more often than not survived his encounters, or at the very least was canonically saved by the Payday gang.
+
+=== ''PAYDAY 3'' ===
+By ''PAYDAY 3'', Twitch has returned as the Payday gang's main getaway driver. Unlike his appearance in ''PAYDAY 2'', however, Twitch is more hesitant to stay around during loud heists and will almost always drive away from the scene once stealth goes loud. If he is incentivized to stay or has a convenient means of escape (usually by riding a stolen police van), such as using specific favors in [[No Rest For The Wicked]], [[Dirty Ice]], [[Cook Off (Payday 3)|Cook Off]] and [[Diamond District]], Twitch will instead remain behind. {{clr}}
+== Heist Appearances ==
+<tabber>PAYDAY 2=
+In ''PAYDAY 2'', Twitch makes appearances in the following heists:
+* [[Safe House]] – He drops the player outside their safe house and instructs them to head inside and talk to [[Bain]].
+* [[Four Stores]] – He is called in by Bain once the crew has stolen the required amount of money. He will generally appear within a few minutes of being called.
+* [[Brooklyn Bank]] -- Drives boat/van away with the gang with the gold and amulet immediately after being called
+* [[Jewelry Store]] – He drops the crew off and waits across the road from the store to allow the crew to load the jewelry into his van. If the alarm is sounded, he will immediately be forced to relocate due to the police presence. After several minutes he will return in a new position, allowing the crew to secure any bags of jewelry and escape.
+* [[Bank Heist]] – He drops the crew off and waits until all of the objectives are completed.
+* [[Nightclub]] – He drops the crew off across the street from the nightclub and then leaves. Once the crew finds the money in the safe, Bain either instructs the crew to take it to an incoming transport vehicle or wait for Twitch to return. Once he has returned the group can take the bags of money to him and escape.
+* [[GO Bank]] – He drops the crew off in front of the bank. He flees the scene once the alarm has been raised.
+* [[Hoxton Breakout]] - He drives the armored vehicle carrying [[Hoxton|old Hoxton]] through the city, as well as ramming the vehicle into the FBI headquarters at Hoxton's behest. Because the car is ruined, he bails and locates an FBI car to act as an alternate escape vehicle and helps the crew escape.
+* [[Hoxton Revenge]] - He drops the crew off at the FBI safehouse. He flees the scene after the alarm is triggered.
+* In several of the escapes, Twitch is the escape driver or has a chance to be the escape driver.
+* [[Goat Simulator]] - At the end of Day 2, Twitch arrives with a truck parked in the tunnel.
+* Prior to [[PC update history (Payday 2, 2014)#Update #24|Update #24]], Twitch drove the gang into and out of [[Mallcrasher]]. Twitch would stay for only a few minutes after going loud. Afterwards, Bile would fly in to pick them up. Overkill removed Twitch from the heist, as the addition of grenades made it much easier to rush the mission.
+{{clr}}
+|-|PAYDAY 3=
+In ''PAYDAY 3'', Twitch makes appearances in the following heists:
+* [[No Rest For The Wicked]] - He serves as the crew's primary escape on stealth and loud, parking in the bank's parking lot. Should the crew go loud, Twitch will flee the scene; however, a heist-asset will have him stay parked near the bank. No matter if the asset is chosen or not, the crew must lower the bollards in order to escape.
+* [[Dirty Ice]] - He serves as the crew's stealth escape, parking in a back alley near the jewelry store. Should the crew go loud, Twitch will drive off. However, a heist-asset will have him stay until first responders arrive on the scene.
+* [[Rock The Cradle]] - While the heist's stealth escape is actually within the nightclub, it can be presumed that Twitch is the one to aid in the crew's escape. However, he still assists the crew if things go loud, the bags used to create the loot cage coming from the back of the van.
+* [[Under The Surphaze]] - He serves as the crew's stealth escape, parking behind a shed and set of dumpsters. If the alarm is sounded, he'll flee the scene.
+* [[Gold & Sharke|Gold & Sharke]] - He serves as the crew's stealth escape, parking in the bank's private parking garage. If the alarm is sounded, he'll flee the scene.
+* [[Turbid Station]] - He serves as the crew's escape, parking near the entrance of the train yard. If the alarm is sounded, he'll flee the scene.
+* [[Cook Off (Payday 3)|Cook Off]] - He serves as the crew's primary escape. Once three bags have been cooked, he'll periodically arrive on the scene to pick up the loot. After a certain amount of time, he'll drive off. This can be circumvented if the Armored Van heist asset is used. 
+* [[Syntax Error]] - He serves as the crew's stealth escape, parking near the data center. Should the heist go loud, he'll flee the scene.
+* [[Boys In Blue]] - He serves as the crew's stealth escape, parking behind the garage of the police station. Should the heist go loud, he'll flee the scene.
+* [[Houston Breakout]] - He serves as the stealth escape; however, he is not parked on the scene when Houston is brought out. This requires the gang to go into the security booth and open the door, allowing him into the courthouse's parking garage. If the Police Van heist-asset is used, then he will already be parked.
+*  [[Diamond District]] - He serves primarily as the stealth escape, parking in the back alley. If the alarm is sounded, he'll flee the scene. Using the Police Van heist-asset will have him permanently parked instead. 
+* [[First World Bank (Payday 3)|First World Bank]] - He serves as one of the possible loud escapes. After the crew blows a hole into another building to access the garage, Twitch will be driving in to pick the crew up.
+* [[Party Powder]] - Twitch serves as both the stealth and a possible loud escape. He will initially leave once the heist goes loud, but will eventually return and reposition himself in a random location. 
+* [[Delivery Charge]] - He serves as the stealth escape. Parking outside the depot. Should the heist go loud, he'll flee the scene.
+* [[Bank Withdrawal]] - He serves as both the stealth and loud escape, parking outside the bank in the front. Should the heist go loud, he will initially flee the scene before returning.
+* [[Search And Seizure]] - He serves as both the stealth and loud escape, parking outside the police station in the front. Should the heist go loud, he will initially flee the scene before returning.
+</tabber>
+==Quotes==
+{{Main|Twitch/Quotes}}
+{{Main|Twitch/Quotes (Payday 3)}} 
+
+== Trivia ==
+=== General ===
+*His name likely comes from his impatient and finicky personality.
+=== ''PAYDAY 2'' ===
+* Twitch's suit shares the texture used by [[Houston]], and any mods that change Houston's suit will affect Twitch's as well.
+* According to the preview image for the Expert Driver asset, Twitch goes by the name Neil Mcauley, as printed on his driver's license. This is another reference to ''{{w|Heat (1995 film)|Heat}}'', as a character of a very similar name was played by Robert De Niro in the movie. [[File:Twitch License.png|thumb|Twitch's fake license.]]
+**Interestingly, the license has the name "Neil Mcauley" and not "Neil McCauley", the character from ''Heat''.
+*Despite appearing to die during escapes, he reappears in heists that take place long after the escape scenarios occur. It is possible for Twitch to reappear in the same escape he was supposedly killed in. This can be attributed to the escapes being an old feature that was not built upon nor updated.
+*Twitch has two recorded lines for the track Where's the Van, one of which going unused while the other was added into the track.
+=== ''PAYDAY 3'' ===
+*Despite sharing the same voice actor in both games, in ''PAYDAY 3'', Twitch's voice is slightly pitched up.
+*Twitch has yet to make a physical appearance in ''PAYDAY 3'' and only has in-heist dialogue, a trait shared with the Payday gang's designated pilot, [[Bile]].
+{{Navbox PAYDAY 2}}{{Navbox PAYDAY 3}}
+[[Category:Characters]]
+[[Category:Characters (Payday 2)]]
+[[Category:Characters (Payday 3)]]

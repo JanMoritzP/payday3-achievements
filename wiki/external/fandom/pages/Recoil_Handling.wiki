@@ -1,0 +1,12 @@
+{{SkillPD3
+|name= Recoil Handling
+|tree= Mower
+|tier= 2
+|exp= 500
+|basic= As long as you have {{color|edge|EDGE}}, your weapon recoil is reduced.}}
+==Mechanics==
+While {{color|edge|EDGE}} is active, all weapons have their recoil reduced by {{color|positive|15}}%.
+==Strategy==
+Overall, this skill can be somewhat useful for weapons with high recoil, such as the [[SA A144]] and [[Reinfeld 900S]]. But overall, the buff is will not be noticeable on most weapons.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

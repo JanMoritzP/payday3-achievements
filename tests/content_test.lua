@@ -52,8 +52,12 @@ for _ = 1, 100 do E.emit("enemy.killed", { weapon = "frag_grenade" }) end
 check(P.status("throwable_frag_grenade") == "completed", "frag kills")
 E.emit("throwable.affected", { throwable = "flashbang", count = 4 })
 check(P.get("throwable_flashbang") == 4 and P.get("throwable_all") == 1, "flashbang counts per enemy, meta counts")
-for _ = 1, 20 do E.emit("enemy.killed", { weapon = "smoke_grenade" }) end
-check(P.status("throwable_smoke_grenade_kills20") == "completed", "smoke 20 kills")
+check(Core.Registry.get("throwable_smoke_grenade_kills20") == nil, "no smoke grenade kills (it deals no damage)")
+check(Core.Registry.get("melee_kills_1") == nil, "no melee kill ladder (melee does not kill)")
+for _ = 1, 10 do E.emit("enemy.killed", { enemyType = "sniper", weaponCat = "marksman" }) end
+check(P.status("counter_sniper_1") == "completed" and P.get("special_kills_1") == 10, "counter-sniper + special kills")
+E.emit("enemy.killed", { enemyType = "guard" })
+check(P.get("special_kills_1") == 10, "guards are not specials")
 for _ = 1, 20 do E.emit("enemy.killed", { weapon = "shock_grenade" }) end
 check(P.status("throwable_shock_grenade_kills20") == "completed" and P.get("throwable_shock_grenade") == 20, "shock 20 done, 100 tier counts from start")
 -- heist tasks

@@ -1,0 +1,12 @@
+{{SkillPD3New||Ghost|Fog Machine|1|1|1|For every skill equipped in this branch, the range of Smoke Grenades increases by {{color|skillpd3|4%}}.|The duration of Smoke Grenades increases by {{color|skillpd3|6%}} for every skill equipped in this branch.|image=Heavy Smoker Icon.png}}
+
+== Mechanics ==
+The Basic version increases the area that a Smoke Grenade covers by 4% for every skill equipped in the Fog Machine branch.
+
+The Aced version increases the duration of a Smoke Grenade by 6% for every skill equipped in the Fog Machine branch.
+
+== Strategy ==
+A simple skill for Tier 1, but as further skills are invested into, these fundamental mechanics serve to increase the potency of every Smoke Grenade generously.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

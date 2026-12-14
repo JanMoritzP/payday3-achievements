@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Imposter|2|1|2|Cameras detect you {{color|skillpd3|35%}} slower in Private areas while unmasked.|Employees detect you {{color|skillpd3|35%}} slower in Secure areas while unmasked.|image=Plain Sight Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill makes cameras take 35% longer to fully detect a heister while in a Private area.
+
+The Aced version makes employees take 35% longer to fully detect a heister while in a Secure area.
+
+== Strategy ==
+The Basic and Aced version extend the amount of time it takes for elements of security to become fully aware of your presence and respond. It also gives the heister more time to evade detection should they ever need to get out of line of sight. However, this skill does not apply to cameras in Secure Areas, so appropriate stealth techniques are still needed in heists such as [[Under The Surphaze]].{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

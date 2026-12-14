@@ -1,0 +1,63 @@
+{{Infobox enemy pd3
+|name=Nader
+|type=Urban Pacification Officer
+|image=PD3 Nader New.png
+|hb_nom=500
+|hb_har=550
+|hb_ver=625
+|hb_ovk=700
+|ma_nom=300
+|ma_har=450
+|ma_ver=600
+|ma_ovk=1200
+|ap_nom=4
+|ap_har=6
+|ap_ver=8
+|ap_ovk=10
+|int_name=grenadier
+|va=[https://www.imdb.com/title/tt28418375/characters/nm3460239?ref_=ttfc_fc_cl_t14&#124; Ryan Forde Iosco]
+}}
+{{Quote|Geneva Convention got nothing on me!|Nader taunting the player}}{{Voice|Gnd Taunt Gaz Con 05.wav}}
+The '''Nader''' is a special enemy in ''[[PAYDAY 3]]'', he is voiced by Ryan Forde Iosco.
+
+== Behavior ==
+The Nader will throw two types of grenades, either a tear gas or frag grenade. The tear gas grenade will spawn a cloud of smoke that if walked into, will both damage and prevent the ability for the player to sprint. The frag grenade deals a significant amount of damage to anything caught in the blast radius. Naders will often flush out players who are remaining in smaller rooms or areas of a heist. In open settings, Naders will primarily remain behind groups of [[Enemies (Payday 3)|SWAT]] and throw their grenades from a distance. 
+
+The presence of [[Civilians (Payday 3)|hostages]] prevents Naders from using their gas and frag grenades to prevent civilian causalities. However, Naders will still use flashbang grenades against players, either if a hostage is nearby or if the player is holding a human shield. 
+
+==Strategies==
+Hostages completely invalidate the Nader's main offensive tools. 
+
+Shooting their grenade belt located on the front of their armor plates also causes an explosion that can effect both the player and SWAT.
+
+If the player shoots a Nader while they are preparing to throw a grenade, the Nader will drop the grenade and cause it to go off.
+
+==Quotes ==
+{{main|Nader/Voicelines (Payday 3)}}
+
+==Trivia==
+*According to [[SINS]] in [[Syntax Error]], the in-universe classification of Naders is "'''U'''rban '''P'''acification '''O'''fficer" (U.P.O.).
+**Interestingly, this acroynm is used across other law enforcement agencies as "Uniformed Police Officer" or "University Police Officer".
+*The Nader is the first new special enemy to be added to ''PAYDAY 3'' who did not originally appear in [[PAYDAY: The Heist|''PAYDAY: The Heist'']] or [[PAYDAY 2|''PAYDAY 2'']].
+*The Nader appears to be throwing [https://en.wikipedia.org/wiki/Zinc_chloride gaseous zinc chloride], or Hexite Gas, as Hexite has a green appearance similar to the gas shown in game.
+* Strangely, Naders don’t throw the canisters that are already on his chest rig.
+*Despite wearing a gas mask, Naders will tend avoid their gas clouds.
+*The Nader is seen wearing a balaclava underneath the mask, which would in reality break the seal and expose him to his own chemical attacks.
+*As quoted above, the Nader references the [https://en.m.wikipedia.org/wiki/Geneva_Conventions Geneva Convention] in a mocking tone.
+**There is, indeed, a Geneva Convention treaty signed in 1925 titled the "Protocol for the Prohibition of the Use in War of Asphyxiating, Poisonous or other Gases, and of Bacteriological Methods of Warfare" (or more simply the Geneva Protocol), prohibiting the usage of chemical weapons in international warfare. The protections were extended to civilians as well<ref>https://en.wikipedia.org/wiki/Geneva_Protocol</ref><ref>https://disarmament.unoda.org/wmd/bio/1925-geneva-protocol/</ref>.
+***Ironically, the Geneva Convention quite literally has no effect on the Nader's actions, as fighting the Payday gang is technically not considered an internationally armed conflict. Furthermore, the Nader avoids using tear gas grenades on hostages, making him technically abide by the restrictions of the Geneva Convention (perhaps unintentionally). Similar to killing [[Medic|Medics]] in the prequel.
+*Although the Nader is meant to use flashbangs instead of gas grenades while hostages are near, occasionally, Naders may ignore hostages entirely and deploy gas grenades anyway.
+*The [[Cloaker (Payday 3)|Cloaker]] has certain [[Cloaker/Voicelines (Payday 3)|voicelines]] where he berates the Nader for accidentally blinding him via flashbang, although possible to happen in game, albeit at a rare chance.
+*According to the 2024 Starbreeze Studios Reddit AMA, the Nader's gas grenade is intended to be tear gas with illegal experimentations, with the Nader's odd taunts toward the Payday gang originating from experiencing chemical-induced psychotic behaviour. The full quote from the narrative designer of ''PAYDAY 3'' can be read below<ref>https://www.reddit.com/user/PAYDAYgame/comments/1g4xop5/comment/lsiz6th/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button</ref>:<br><br>“''The Nader is supposed to throw tear gas (CS-gas, also known as 2-chlorobenzalmalononitrile), which he sometimes states in his VO ("CS can, going out!"). However, they often experiment, creating illegal and, at times, highly deadly mixes that they use, which is also referenced in his VO ("Special mix, just for you!"). Through their experimentation, they have breathed in a lot of this shit, and if they were unstable before, many of them are semi-psychotic due to the exposure to these chemicals. If you look closely at his concept art, you can even see that his eyes are red due to the exposure to these chemicals. Their instability is even mentioned by the cops when they banter in Boys in Blue. So we actually have an abundance of lore for this, that can be picked up by players that pay close attention. I also wrote in this line to his VO. "Geneva Convention got nothing on me!" It's a reference to the fact that chemical warfare is illegal in war, but is available for urban pacification of civilians when used by law enforcement.''“
+==Gallery==
+<gallery>
+File:Pd3 nader trading card.jpg|Steam Trading Card art of the Nader.
+File:PD3 nader.jpg|The Nader's original design in-game.
+File:Nader PD3.png|Ditto.
+</gallery>
+==References==
+<references />
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]
+[[Category:Enemies (Payday 3)]]
+[[Category:Special enemies (Payday 3)]]

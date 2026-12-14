@@ -92,7 +92,7 @@
 `/Script/Starbreeze.SBZPawnAttributeSet:OnRep_Armor`
 
 - Calls: 35 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Rock the Cradle (13), Party Powder (11), Turbid Station (11)
+- Where: Rock the Cradle (13), Turbid Station (11), Party Powder (11)
 - Samples:
   - `[Rock the Cradle t=43s] self=SBZSentryGunAttributeSet SBZSentryGunAttributeSet  OldValue=ScriptStruct GameplayAttributeData`
   - `[Rock the Cradle t=46s] self=SBZSentryGunAttributeSet SBZSentryGunAttributeSet  OldValue=ScriptStruct GameplayAttributeData`

@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = Whisper Wrap Silencer
+|image        = ATK7 Whisper Wrap Silencer.png
+|source       = Boys In Blue Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Overall Spread
+|stat_1_value = 5
+|stat_2       = Damage Distance
+|stat_2_value = -5
+|comp         = <small>'''SMGs:'''</small><br>[[ATK-7|{{color|DLC|ATK-7}}]]
+|trivia       = *The Whisper Wrap Silencer is based on the Gemtech Lunar 9 Suppressor with a Dasiyoki Heat Cover.
+|int_name     = BarrelExt_WhisperWrap
+|}}

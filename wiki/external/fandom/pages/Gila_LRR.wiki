@@ -1,0 +1,193 @@
+{{Infobox weapon pd3
+|image          = Gila LRR Icon.png
+|caption        = '''[[Tom Clancy's Ghost Recon Crimebond|{{color|crimebond|THIS IS A WALKER CRIMEBOND ITEM!}}]]'''
+|purchase       = 1,210,000<br>[[File:Renown Crimebond Icon.png|18px]]45
+|variant        = 225,000
+|slot           = 1
+|wtype          = 6
+|type           = 4
+|damage         = 450
+|armor_pen      = 7.0
+|rpm            = 45
+|mag            = 5
+|max_ammo       = 50
+|ammo_b_min     = 1
+|ammo_b_max     = 2
+|reload_min     = 2.4999998
+|reload_max     = 2.9999998
+|equip_time     = 0.41715267
+|unequip_time   = 0.6666667
+|falloff_1_dam  = 450.0
+|falloff_1_dist = 3000
+|falloff_2_dam  = 430.0
+|falloff_2_dist = 1000000000
+|crit_mult_1    = 2.0
+|crit_dist_1    = 1000000
+|recoil         = 98
+|stability      = 59
+|accuracy       = 102
+|handling       = 23
+|int_name = Osiris}}{{Description|One shot, one kill, huh? The Gila is a high-tier sniper rifle that is as well-suited to rough wilderness warfare as it is to the concrete jungle of the city. It requires precision and patience, which makes it the perfect tool for the professional marksman..}}
+The '''Gila LRR''' is a marksman rifle in ''[[PAYDAY 3]]'', added as part of the Update 3.11 on November 24, 2026. It can either be purchased with [[Renown|Renown Levels]], or for in-game money if the [[Tom Clancy's Ghost Recon Crimebond]] is purchased.
+
+==Overview==
+The Gila LRR is extremely similar to the [[Reinfeld 900S]], both dealing a high amount of damage, being accurate, and working most effectively at long ranges. Where the Gila LRR surpasses the Reinfeld 900S is through its damage stat and equal armor penetration stat. As well, the Gila LRR features more customization than the Reinfeld 900S. 
+
+Given how slow shots are between each other, this makes killing crowds of enemies very difficult. This can be alleviated by [[Skills (Payday 3)#Longshot|Skills within the Longshot tree]]. Specifically, the Gila LRR benefits most from [[Return Policy]] and [[Ricochet]]. 
+{{clr}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage and armor penetration
+*Extremely accurate, both ADS and hip firing
+|cons=
+*Lengthy cycling and reload speed
+*Slow reload speed
+*Low ammo capacity
+}}
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{Infobox weapon mod pd3
+|name         = CQC Barrel
+|image        = GLRR CQC Barrel.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Targeting Speed
+|stat_2_value = {{{10|5}}}
+|stat_3       = Damage Distance
+|stat_3_value = -5
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|trivia       = *The CQC Barrel is based on the Orsiris 20 inch barrel for the T-5000 in .308 Winchester.
+|int_name     = Orsiris_Barrel_Short
+|}}
+{{Infobox weapon mod pd3
+|name         = Ranged Barrel
+|image        = GLRR Ranged Barrel.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Damage Distance
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = 5
+|stat_3       = Overall Recoil
+|stat_3_value = -5
+|stat_4       = Targeting Speed
+|stat_4_value = -5
+|trivia       = *The Ranged Barrel is based on the Orsiris 27.5 inch barrel for the T-5000 in .338 Lapua Magnum.
+|int_name     = Orsiris_Barrel_Long
+|}}
+
+|-|Barrel Extension=
+{{UniExtMR}}
+
+|-|Forend=
+{{Infobox weapon mod pd3
+|name         = Slitted Handguard
+|image        = GLRR Slitted Handguard.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Hipfire Spread
+|stat_1_value = 15
+|stat_2       = Overall Recoil
+|stat_2_value = 10
+|stat_3       = Sprint to Fire Speed
+|stat_3_value = -10
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|trivia       = *The Ranged Barrel is based on a custom slitted handguard for the Orsiris T-5000.
+|int_name     = Orsiris_ForeGrip_Slitted
+|}}
+{{Infobox weapon mod pd3
+|name         = Vented Handguard
+|image        = GLRR Vented Handguard.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 15
+|stat_2       = Sprint to Fire Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -10
+|stat_4       = Hipfire Spread
+|stat_4_value = -15
+|trivia       = *The Vented Handguard is based on the Orsiris T-5000M Handguard from ''Escape from Tarkov''.
+|int_name     = Orsiris_ForeGrip_Vented
+|}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{Infobox weapon mod pd3
+|name         = Compact Mag
+|image        = GLRR Compact Mag.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = 5
+|note         = The Compact Mag {{color|negative|decreases}} the amount of ammo inside a magazine from {{color|skillpd3|6}} to {{color|skillpd3|{5}}}, while the maximum amount of reserve ammo {{color|positive|increases}} from {{color|skillpd3|60}} to {{color|skillpd3|65}}. This attachment does not affect the ammo pick-up rate.
+|trivia       = *The Compact Mag is based on the ORSIS 5 round magazine for the T-5000.
+|int_name     = Orsiris_Mag_Short
+|}}
+{{Infobox weapon mod pd3
+|name         = Extended Mag
+|image        = GLRR Extended Mag.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = -5
+|note         = The Extended Mag {{color|positive|increases}} the amount of ammo inside a magazine from {{color|skillpd3|5}} to {{color|skillpd3|8}}, while the maximum amount of reserve ammo {{color|negative|decreases}} from {{color|skillpd3|60}} to {{color|skillpd3|56}}. This attachment does not affect the ammo pick-up rate.
+|trivia       = *The Extended Mag is based on the ORSIS 8 round magazine for the T-5000.
+|int_name     = Orsiris_Mag_Long
+|}}
+
+|-|Sight=
+{{UniSigMR}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Slim Stock
+|image        = GLRR Slim Stock.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 15
+|stat_2       = Sprint to Fire Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -10
+|stat_4       = Hipfire Spread
+|stat_4_value = -15
+|trivia       = *The Slim Stock is based on the default stock for the ORSIS T-5000.
+|int_name     = Orsiris_Stock_Slim
+|}}
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perks=
+{{UniPerMR}}
+</tabber>
+
+==Trivia==
+*The Gila LRR is based on the ORSIS T-5000.
+*The store page render of the Gila LRR features the Alpha Scope, suggesting it originally may have been the default scope for the Gila LRR.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Gila LRR Preview.jpg|Inventory preview of the Gila LRR.
+</gallery>
+|-|Render=
+<gallery>
+File:GR CB Gila LRR.jpg|Render of the Gila LRR from the Tom Clancy's Ghost Recon Crimebond store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

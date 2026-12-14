@@ -12,6 +12,9 @@ After a Ctrl+R mid-heist the run is marked partial: kills and loot still count, 
 Add achievements in `Scripts/achievements/*.lua` and register them in `main.lua`.
 Other mods can add achievements: see [EXTENSIONS.md](EXTENSIONS.md).
 Tests: `pip install lupa && python3 tests/run.py`.
+Game facts from the fandom wiki (weapons with internal names, heists, loot values, enemies, challenges, skills):
+`python3 tools/scrape_fandom.py` downloads them to `wiki/external/`, `python3 tools/reference_check.py` writes
+[wiki/reference.md](wiki/reference.md) and checks the mod's lists against them (also part of the tests).
 
 ## Phase 2: finding the real game hooks (needs the game)
 No Payday 3 function names are verified yet, so `game/hookdefs.lua` has no candidates. In game (offline):

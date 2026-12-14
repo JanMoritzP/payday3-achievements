@@ -1,0 +1,35 @@
+The '''Motion Sensor''' is a tool in ''[[PAYDAY 3]]''.
+{{Pd3tool
+|slot = tool
+|unlock = Level 30
+|image = Motion Sensor Icon.png
+|image hud = Motion Sensor HUD.png
+|caption = Marks up to 15 enemies in a 3-meter range. If someone's voguing, you'll be the first to know.
+|capacity = 2
+|charge = 15
+|time = N/A (Active When Place)
+|int = SensorTool
+}}
+
+== Overview ==
+The Motion Sensor can be placed on any hard surface, such as the wall, floor, or even on civilians and enemies. Once placed, the Motion Sensor will remain active and mark any NPCs that walk by in a {{color|skillpd3|3}}-meter range. Once {{color|skillpd3|30}} NPCs have been marked, the Motion Sensor will become unusable.
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Placeable on most surfaces
+* Accessible at any time
+* Activating/accessing unneeded
+|cons=
+* Limited amount of uses
+* Short activation range
+}}
+
+== Strategy ==
+While in stealth, the Motion Sensor can be placed in areas that guards frequent. This allows for the ability to see when guards or civilians may enter and leave a given area. Additionally, the sensor can be placed on the Lead Guard in order to keep them marked throughout the entire heist.
+
+Using the [[Armor Lining#Specialist_Frame|Specialist Frame]] allows for the ability to carry a total of {{color|skillpd3|3}} Motion Sensors.
+
+[[Bounty Hunter]] allows for the ability to replenish tools. With its Basic version restoring {{color|skillpd3|1}} Motion Sensor and its Aced version restoring {{color|skillpd3|2}} Motion Sensors.
+[[Category:Tools]]
+{{Navbox PD3 Weapons}}

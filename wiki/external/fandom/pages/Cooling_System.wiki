@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Cooling System
+|tree = Engineer
+|tier = 3
+|exp  = 1500
+|basic= Reduce heat build-up from damage, electrical explosions or hack attempts by {{color|positive|30}}% for all turrets.}}
+==Mechanics==
+Sentries have {{color|positive|250}} health, which is lowered by both firing and from damage from enemy units and players. This skill reduces all external sources of damage by {{color|positive|30}}%. For clarification, this does not change the sentry's health or change how heat build-up functions.
+== Strategy ==
+This skill is perfect for players that place sentries in aggressive spots, or that regularly overheat from damage. For the average sentry user, [[Engineer]] aced will often provide a bigger benefit as it directly increases the health of the sentry.
+However, if the player is using the [[Detonation]] skill it is recommended to '''not''' use Cooling System. The reduced incoming damage will make it harder harder to trigger an explosion on demand.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

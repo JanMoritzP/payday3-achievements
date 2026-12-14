@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Combat Reload
+|image = Combat Reload
+|tree = Enforcer
+|tier = 5
+|exp  = 5000
+|basic=  Whenever you reload a weapon while the magazine still has ammo, refresh {{color|edge|EDGE}} and {{color|grit|GRIT}}.}}
+==Mechanics==
+When both {{color|edge|EDGE}} and {{color|grit|GRIT}} are active, the {{color|edge|EDGE}} and {{color|grit|GRIT}} whenever a new magazine is inserted into your equipped weapon.
+
+== Strategy ==
+Easily the most effective way of maintaining GRIT, and one of many methods of maintaining {{color|edge|EDGE}}. However, this can be most effectively seen on weapons that individually loaded rounds, such as the [[Reinfeld 880 (Payday 3)|Reinfeld 880]] and [[Spearfish 1895]]. Because these shotguns are reloaded a single shell at a time, reloading a single shell is equivalent to reloading a magazine. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

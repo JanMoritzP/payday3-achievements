@@ -1,0 +1,233 @@
+{{Infobox weapon pd3
+|name           = Zokas-17
+|image          = Zokas-17 Icon.png
+|purchase       = 
+|variant        = 225,000
+|unlock         = 0
+|slot           = 1
+|wtype          = 5
+|type           = 1
+|damage         = 110
+|armor_pen      = 1.0
+|rpm            = 650
+|mag            = 95
+|max_ammo       = 380
+|ammo_b_min     = 6
+|ammo_b_max     = 9
+|reload_min     = 2.8417866
+|reload_max     = 4.3477507
+|equip_time     = 0.40000004
+|unequip_time   = 0.53333336
+|falloff_1_dam  = 110
+|falloff_1_dist = 1500
+|falloff_2_dam  = 90.6
+|falloff_2_dist = 2500
+|falloff_3_dam  = 66
+|falloff_3_dist = 3500
+|crit_mult_1    = 2.0
+|crit_dist_1    = 1500
+|crit_mult_2    = 1.60
+|crit_dist_2    = 3000
+|crit_mult_3    = 1.20
+|crit_dist_3    = 10000
+|recoil         = 71
+|stability      = 27
+|accuracy       = 62
+|handling       = 18
+|int_name=PFLK}}{{Description|Rain, snow, mud, it doesn't matter. Throw anything at this machine gun, and it will keep on firing. Tried and true, the Zokas-17 is light enough to carry around but heavy enough to absolutely wreck anything down range. If you run around with one of these, people know you're serious.}}
+The '''Zokas-17''' is a light machine gun in ''[[PAYDAY 3]]'', released on May 19th, 2026.
+
+== Overview ==
+The Zokas-17 is the second ever LMG to be added to ''PAYDAY 3'', and serves to be a great alternative to the [[Blyspruta MX63]]. It boasts significantly better recoil control and faster reload due to its magazine-fed nature. Although the extra damage is minimal at best, it is highly capable of dispatching specials and large hordes of enemies.
+
+The greatest drawback to the Zokas-17 is its stability and handling. As it is heavy, aiming down its sight is incredibly slow, requiring attachments to alleviate the speed, and worse off, the stability of the gun is significantly worse than its Blyspruta counterpart, causing the gun to visually fly all over the screen while firing for extended periods of time. It is best to use this in bursts.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* Decent base damage
+* Good recoil control
+* Decently fast reload
+* Good ammo economy
+|cons= 
+* Horrible stability
+* Slow handling}}
+
+== Available Modifications ==
+<tabber>
+Barrel Extensions=
+{{UniExtAR}}
+
+|-|Forend=
+{{Infobox weapon mod pd3
+|name         = Custom Grip
+|image        = Z17 Custom Grip.png
+|source       = Base Game
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Targeting Speed
+|stat_2_value = 5
+|stat_3       = Overall Swap Speed
+|stat_3_value = -5
+|comp         = <small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Custom Grip is based on the ZentiCo Sport-5U Kit with B-2U Rails.
+|int_name     = ForeSight_PFLK_Custom
+|}}
+{{Infobox weapon mod pd3
+|name         = Optimal Grip
+|image        = Z17 Optimal Grip.png
+|source       = Base Game
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Custom Grip is based on the ZentiCo Sport-5U Kit with B-2U Rails.
+|int_name     = ForeGrip_PFLK_Optimal
+|}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Biofit Grip
+|image        = KU59 Biofit Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Biofit Grip is based on the ERGO Grips SureGrip Rubber Pistol Grip.
+|int_name     = Grip_PFLK_Biofit
+|}}
+{{Infobox weapon mod pd3
+|name         = Perforated Grip
+|image        = KU59 Perforated Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint to Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Perforated Grip is based on the Tyrant Designs Skeletonized MOD V2 Pistol Grip.
+|int_name     = Grip_PFLK_Perforated
+|}}
+{{Infobox weapon mod pd3
+|name         = Tac Grip
+|image        = KU59 Tac Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *Tac Grip is based on the HERA Arms H15G Pistol Grip.
+|int_name     = Grip_PFLK_Tac
+|}}
+{{Infobox weapon mod pd3
+|name         = Revenant Grip
+|image        = Z17 Revenant Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Ovearll Gunkick
+|stat_2_value = 5
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -10
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Revenant Grip is based on the FAB Defense Gradus Ergo AK Grip.
+|int_name     = Grip_PFLK_Revenant
+|}}
+
+|-|Sight=
+{{UniSigAR}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Adaptable Stock
+|image        = Z17 Adaptable Stock.png
+|source       = Base Game
+|stat_1       = Vertical Grip
+|stat_1_value = 5
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Overall Swap Speed
+|stat_3_value = -5
+|comp         = <small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Adaptable Stock is based on the Magpul Zhukov-S Stock.
+|int_name     = Stock_PFLK_Adaptable
+|}}
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerLMG}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+Zokas-17 Insurgent Icon.png|{{color|white|'''{{Tooltip|Insurgent|Repaired, jury-rigged, and battle-scarred. This thing has been Hell and back, and that's what gives it that deadly old-school charm.}}'''}}<br>'''[[Crimebonds#Brute_Force|{{color|crimebond|Anarchist Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,000,000<br><br>[[File:Icon Barrel Ext Mod.png|24px]]Express Muzzle Break<br>[[File:Icon Foregrip Mod.png|24px]]Optimal Grip<br>[[File:Icon Grip Mod.png|24px]]Perforated Grip<br>[[File:Icon Sight Mod.png|24px]]SM-2 Sight<br>[[File:Icon Stock Mod.png|24px]]Light Frame<br>[[File:Icon Perk Mod.png|24px]]{{Tooltip|Fog of War|When killing an enemy, other enemies with 3 meters of that enemy lose 15% accuracy for 10 seconds. This effect stacks to a maximum of 90%.}}</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Insurgent
+|damage_base=110 / 1
+|ammo_base=95 / 380
+|recoil_base=71
+|stability_base=27
+|accuracy_base=62
+|handling_base=18
+|damage_preset=110 / 1
+|ammo_preset=95 / 380
+|recoil_preset=71
+|stability_preset=27
+|accuracy_preset=60
+|handling_preset=22
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|gray|0}}
+|accuracy_diff={{color|negative|-2}}
+|handling_diff={{color|positive|+4}}
+|positive_stats={{color|positive|+5}} Horizontal Gunkick<br>{{color|positive|+15}} Sprint to Fire Speed<br>{{color|positive|+30}} Targeting Speed
+|negative_stats={{color|negative|-10}} Hipfire Spread<br>{{color|negative|-10}} Overall Gunkick<br>{{color|negative|-5}} Overall Swap Speed
+|notes=
+*{{color|skillpd3|1.15x}} sight magnification
+}}
+</tabber>
+
+== Trivia ==
+* The Zokas-17 is based on the RPK-16.
+** The Insurgent Iconic is based on the RPK-74.
+* The Zokas-17 was teased as far back as the trailer for the [[Smash & Grab]] heists and in the keyart for [[Delivery Charge]].
+* Like the [[Skogskrigare AG-9]] and [[Russell JB-9]], the Zokas-17 has mods that were likely scrapped before its final release. 
+** The most peculiar discovery was the possible planned addition of unique ammo round types. 
+*** This feature has more than likely been scrapped or shelved for much later in the future.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Zokas-17 Preview.jpg|Inventory preview of the Zokas-17.
+File:Zokas-17 Insurgent Preview.jpg|Inventory preview of the Insurgent Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:BF CB Insurgent.jpg|Render of the Insurgent Iconic from the Brute Force Crimebond collection's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

@@ -1,0 +1,195 @@
+{{Weapon-Tabs|pd2=Breaker 12G|dual=Dual Grimshot}}{{Infobox weapon pd3
+|name          = Dual Grimshot
+|image         = Dual Grimshot Icon.png
+|caption       = '''{{color|dlc|THIS IS A GUNS BLAZIN' CRIMEBOND ITEM!}}'''
+|slot          = 1
+|wtype         = 2
+|type          = 8
+|purchase      = 1,450,000<br>[[File:Renown Icon.png|18px]]55
+|variant       = 225,000
+|damage        = 63.0
+|pellets       = 6
+|armor_pen     = 0
+|rpm           = 200
+|mag           = 10
+|max_ammo      = 96
+|reload_min    = 1.333
+|reload_max    = 2.000
+|ammo_b_min    = 2
+|ammo_b_max    = 3
+|equip_time    = 0.417
+|unequip_time  = 0.667
+|falloff_1_dam  = 63.0
+|falloff_1_dist = 1500
+|falloff_2_dam  = 33.4
+|falloff_2_dist = 3500
+|falloff_3_dam  = 25.0
+|falloff_3_dist = 5000
+|crit_mult_1    = 2.00
+|crit_dist_1    = 2000
+|crit_mult_2    = 1.20
+|crit_dist_2    = 3000
+|recoil        = 26
+|stability     = 17
+|accuracy      = 23
+|handling      = 20
+|int_name      = Grimshot<br>Dual_Grimshot}}{{Description|"I need your duster, your boots, and your mustang." When you bushwack someone with those kinds of demands while holding two of these, they ain't gonna say no. These depndable lever-action shotguns show that you mean business. The clack of the shells being fed into place is enough to silence the staunchest of detractors.}}
+The '''Dual Grimshot''' is a primary weapon available in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]'', and can be purchased from the [[Crimebonds#Guns Blazin'|Gunslinger page in the Guns Blazin' Crimebond]].
+
+==Overview==
+The Dual Grimshot is a powerful pair of lever-action shotguns capable of dispatching large groups of enemies and benefits greatly from shotgun-related skills. The weapon can be customized to cycle each shotgun faster and benefits from unique weapon perks such as [[Template:UniPerSG|Double-Cross]], and with further specialization, can be used to counter tougher special units such as the [[Shield (Payday 3)|Shield]].
+
+Unique to the Dual Grimshots, the firerate can be variably controlled with each individual shot before having to cycle either one of the two shotguns, allowing for rapid-fire shotgun blasts or a more controlled and consistent burst of fire depending on the situation. Additionally, [[Civilians (Payday 3)#Human Shield|when grabbing a human shield]], only one of the Dual Grimshots will be used instead of your chosen secondary, though it comes with the caveat similar to the [[Locomotive 12G (Payday 3)|Locomotive 12G]] where each shot forces a lengthy delay where the heister must cycle the weapon first before being able to fire again.
+
+Although powerful, the Dual Grimshots suffer from comedically bad spread that gets worse the further you are from a target even compared to other shotguns, and as usual, combating [[Sniper (Payday 3)|Snipers]] is a not ideal. Additionally, while the heister will reload both shotguns simultaneously, it is an agonizingly slow process that makes running out of shells a dangerous situation. Using a [[Berserker (Payday 3)|skill]] or [[Template:UniPerSG|weapon perk]] that enables running and reloading can help with difficult scenarios where loading the gun and retreating to safer area is needed with the Dual Grimshot, but the weapon is best paired with the [[Speedloader]] skill for overall efficiency.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage
+**Excellent crowd control potential
+*(Technically) controllable firing speed
+|cons=
+*No armor penetration
+*Slow reload speed
+*Horrible spread
+*Inconvenient to use while having a human shield
+}}
+
+==Available Modifications==
+<tabber>Barrel=
+{{Infobox weapon mod pd3
+|name         = Medium Barrel
+|image        = G Medium Barrel.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 5
+|stat_2       = Reload Speed
+|stat_2_value = 5
+|stat_3       = Overall Spread
+|stat_3_value = -5
+|note         = The CQC Barrel {{color|negative|decreases}} the amount of ammo inside the magazine tubes from {{color|skillpd3|10}} to {{color|skillpd3|8}}, while the maximum amount of reserve ammo remains unchanged. This attachment does not affect the ammo pick-up rate.
+|comp         = <small>'''Dual:'''</small><br>[[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|int_name     = Grimshot_Barrel_Medium<br>Grimshot_Mag_Quick
+|}}
+
+{{Infobox weapon mod pd3
+|name         = Octagon Barrel
+|image        = G Octagon Barrel.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Damage Distance
+|stat_1_value = 5
+|stat_2       = Overall Spread
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -10
+|comp         = <small>'''Dual:'''</small><br>[[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|int_name     = Grimshot_Barrel_Octagon
+|}}
+
+{{Infobox weapon mod pd3
+|name         = CQC Barrel
+|image        = G CQC Barrel.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = 10
+|stat_2       = Overall Spread
+|stat_2_value = 10
+|stat_3       = Damage Distance
+|stat_3_value = -10
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|note         = The CQC Barrel {{color|negative|decreases}} the amount of ammo inside the magazine tubes from {{color|skillpd3|10}} to {{color|skillpd3|6}}, while the maximum amount of reserve ammo {{color|positive|increases}} from {{color|skillpd3|96}} to {{color|skillpd3|120}}. This attachment does not affect the ammo pick-up rate.
+|comp         = <small>'''Dual:'''</small><br>[[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|int_name     = Grimshot_Barrel_Small<br>Grimshot_Mag_Compact
+|}}
+
+|-|Barrel Extension=
+{{UniExtSG}}
+
+|-|Charging Handle=
+{{Infobox weapon mod pd3
+|name         = Swift Charging Handle
+|image        = G Swift Charging Handle.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Cycle Speed
+|stat_1_value = 15
+|stat_2       = Overall Gunkick
+|stat_2_value = -10
+|comp         = <small>'''Dual:'''</small><br>[[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|int_name     = Grimshot_ChargingHandle_Swift
+|}}
+
+{{Infobox weapon mod pd3
+|name         = Stable Charging Handle
+|image        = G Stable Charging Handle.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Spread
+|stat_1_value = 10
+|stat_2       = Spread Increase
+|stat_2_value = 10
+|stat_3       = Cycle Speed
+|stat_3_value = -15
+|comp         = <small>'''Dual:'''</small><br>[[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|int_name     = Grimshot_ChargingHandle_Stable
+|}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Birdhead Grip
+|image        = G Birdhead Grip.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|int_name     = Grimshot_Grip_Birdhead
+|}}
+
+{{Infobox weapon mod pd3
+|name         = Ranger Grip
+|image        = G Ranger Grip.png
+|source       = Guns Blazin' Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Targeting Spread
+|stat_2_value = 5
+|stat_3       = Vertical Recoil
+|stat_3_value = -5
+|comp         = <small>'''Dual:'''</small><br>[[Dual Grimshot|{{color|crimebond|Grimshot}}]]
+|int_name     = Grimshot_Grip_Ranger
+|}}
+
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+
+==Trivia==
+*Similar to its ''PAYDAY 2'' [[Breaker 12G|incarnation]], the Dual Grimshot was based on either a Winchester Model 1887 retrofitted to take smokeless powder or a Winchester Model 1901 which was designed to take smokeless powder as those are the only two ways you could have a family heirloom smokeless powder 1887 derivate.
+** The Grimshots' unique flip-cock cycling is a reference to ''Terminator 2: Judgment Day'', in which the titular character also performed the stunt while firing the shotgun and driving a motorcycle at the same time.
+*The Dual Grimshot and the Dual Outlaw were the first dual-wielding weapons added to ''PAYDAY 3'', marking a return of the [[:Category:Akimbo|akimbo weapon type]] from ''PAYDAY 2''.
+*The description references an adjusted version of the quote "I need your clothes, your boots and your motorcycle", said by the T-800 in ''Terminator 2: Judgment Day''.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Dual Grimshot Preview.jpg|Inventory preview of the Dual Grimshot.
+</gallery>
+|-|Render=
+<gallery>
+File:CB GB Dual Grimshot.jpg|Render of the Dual Grimshot from the Guns Blazin' Crimebond store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

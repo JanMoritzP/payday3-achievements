@@ -1,0 +1,58 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em"
+! colspan=3 style="background-color:hsla(133, 79%, 19%, 0.5); text-align:center; font-size:120%; padding:0.4em;" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="3" style="padding:0em;" | {{#tag:tabber|
+{{{left tab|Inventory}}}=[[File:{{{image}}}.png|256px|center]]
+{{!}}-{{!}}
+{{{right tab|HUD}}}=[[File:{{{imagehud}}}.png|64px|center]]
+}}<div style="line-height:1.4em; text-align:center;"><small>{{{caption}}}</small></div>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Gameplay
+|-
+| style="width:35%;" | '''Price'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | [[File:PD3 Cash Icon.png|18px]]{{{price}}}
+|-
+| '''Inventory Slot'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{#switch:{{lc:{{{slot|}}}}}
+| #default = [[:Category:Throwables (Payday 3)|Throwable]]
+}}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Statistics
+|-
+| '''Damage'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{damage}}}
+|-
+| '''Armor Penetration'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{ap}}}
+|-
+| '''Capacity'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{capacity}}}
+|-
+| colspan=3 |
+{| class="mw-collapsible mw-collapsed" width="300px" cellpadding=2 style="margin-left: -.4em; margin-bottom: -.3em; margin-right: -.4em; margin-top: -.4em; background: transparent; font-size:smaller; line-height: 1.5em"
+! style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" colspan=3 | Extra Statistics
+|-
+| style="width:35%" | '''Crit Multiplier'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{{crit}}}
+|-
+| style="width:35%" | '''Stun Weight'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{{stun}}}
+|-
+| style="width:35%" | '''Velocity'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{{velocity}}}m/s
+|-
+| style="width:35%" | '''Carry Encumberment'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{{encumber}}}
+|-
+| style="width:35%" | '''Arc Angle'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{{arc}}}
+|-
+| style="width:35%" | '''{{Tooltip|Fan Angle|Requires the Fan Throw skill}}'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{{fan}}}
+|}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Other
+|-
+| '''Internal Name'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | <code>{{{int|N/A}}}</code>
+|}

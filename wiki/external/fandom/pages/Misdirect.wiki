@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Misdirect
+|tree = Strategist 
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have {{color|rush|RUSH}}, you have a {{color|positive|20}}% chance of avoiding taking damage from shots fired by marked enemies.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active, there is a {{color|positive|20}}% that damage will be avoided.
+
+== Strategy ==
+This skill is a must-have with an [[Assassin]] build. Because of how accessible and large marking enemies is, having the ability to then use that marking for the ability to gain dodge is super useful on Overkill. 
+
+For Overkill, this skill may leave [[Threat Assessment]] as more of a safety net if damage is taken. Taking less damage is good, but for the same percentage chance to take zero damage is even better.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

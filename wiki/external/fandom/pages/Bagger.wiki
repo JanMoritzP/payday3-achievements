@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Bagger
+|tree = Infiltrator 
+|tier = 4
+|exp  = 1000
+|basic=  As long as you have {{color|rush|RUSH}}, you bag loot {{color|positive|50}}% faster.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active, initial bagging of loot speed is {{color|positive|50}}% faster.
+
+== Strategy ==
+There is not much inherent skill; this can be a time-saving and quality-of-life skill for when bagging loot. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

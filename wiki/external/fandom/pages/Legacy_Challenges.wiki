@@ -1,0 +1,844 @@
+'''Challenges''' were personal tasks that, upon completion, reward the player. The total of all is 639/89/408 respectively Heist/Career/Combat.
+
+== Overview ==
+Before May 2024, the Challenges system in ''PAYDAY 3'' were intended for players to complete in order to level up and progress. These could be achieved by replaying heists on certain difficulties, doing heist challenges/achievements, or levelling up weapons to unlock their respective attachments. The total of all these challenges was 639/89/408, respectively Heist/Career/Combat.
+
+After May 2024, '''most of the game's challenges have been removed''' due to its controversial progression system being revamped, no longer requiring challenges to be completed to level up, leaving only a tiny portion of challenges remaining, such as cooking 19 bags of pure meth on [[Cook Off (Payday 3)|Cook Off]].
+
+Daily Challenges were added as a part of the Houston Breakout update. These are challenges that can be completed every 24 hours. 3 challenges are given every day, with a chance to reroll a single challenge also being given. These challenges range from completing specific objectives on heists to using a certain weapon or tool. Every single one of these challenges reward both 400 Infamy Points (IP) and 30 C-Stacks.
+
+== Original Challenges ==
+These are challenges removed as of May 2024. A majority of these challenges were removed as part of the revamp of the progression system. However a few challenges were removed due to other updates, such as the original Armor Linings.
+<tabber>
+Heist (Any)=
+These specific '''Heist Challenges''' are completed based on total heist completion of a specific heist, the following heists were applicable:
+*[[No Rest For The Wicked]]
+*[[Road Rage]]
+*[[Dirty Ice]]
+*[[Rock The Cradle]]
+*[[Under The Surphaze]]
+*[[Gold & Sharke]]
+*[[99 Boxes]]
+*[[Touch The Sky]]
+*[[Turbid Station]]
+*[[Cook Off (Payday 3)|Cook Off]]
+*[[Syntax Error]]
+*[[Boys In Blue]]
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Rowdy & Smooth
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete (HEIST) on Normal or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |100 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Quiet & Smooth
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) on Normal or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |100 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Rowdy & Smooth (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) (15, 30, 45, 60, 80, 100, 120, 150) times on Normal or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(110, 130, 150, 170, 190, 210, 230, 250) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Quiet & Smooth (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) (15, 30, 45, 60, 80, 100, 120, 150) times on Normal or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(140, 160, 180, 200, 220, 240, 260, 280) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Rowdy & Harsh
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete (HEIST) on Hard or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |120 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Quiet & Harsh
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) on Hard or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |160 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Rowdy & Harsh (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) (10, 20, 30, 40, 55, 70, 85, 100) times on Hard or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(120, 140, 160, 180, 200, 220, 240, 260) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Quiet & Harsh (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) (10, 20, 30, 40, 55, 70, 85, 100) times on Hard or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(150, 170, 190, 210, 230, 250, 270, 290) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Rowdy & Relentless
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete (HEIST) on Very Hard or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |140  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Quiet & Relentless  
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) on Very Hard or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |180 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Rowdy & Relentless (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) (5, 10, 15, 25, 35, 50, 65, 80) times on Very Hard or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(120, 140, 160, 180, 200, 220, 240, 260) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Quiet & Relentless (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) (5, 10, 15, 25, 35, 50, 65, 80) times on Very Hard or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(160, 180, 200, 220, 240, 260, 280, 300) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Rowdy & Lethal 
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete (HEIST) on Overkill or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |160  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Quiet & Lethal  
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) on Overkill or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |200 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Rowdy & Lethal (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) ((3, 6, 10, 15, 20, 25, 30, 40) times on Overkill or higher difficulty after the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(140, 160, 180, 200, 220, 240, 260, 280) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Repeat Offender Quiet & Lethal (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Beat (HEIST) (3, 6, 10, 15, 20, 25, 30, 40) times on Overkill or higher difficulty before the Assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(170, 190, 210, 230, 250, 270, 290, 310) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(HEIST): Pay Dirt
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Escape with the maximum amount of bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(LOUD HEIST): Tough As Nails
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Escape without being downed after the assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|}
+|-|Heist (Specific)=
+These specific '''Heist Challenges''' were applicable on the following heists. These challenges can only be completed on their listed heist, 
+*[[No Rest For The Wicked]]
+*[[Road Rage]]
+*[[Dirty Ice]]
+*[[Rock The Cradle]]
+*[[Under The Surphaze]]
+*[[Gold & Sharke]]
+*[[99 Boxes]]
+*[[Touch The Sky]]
+*[[Turbid Station]]
+*[[Cook Off (Payday 3)|Cook Off]]
+*[[Syntax Error]]
+*[[Boys In Blue]]
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |No Rest For The Wicked: Proactive Kidnapper
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Tie up the bank manager before the objective where you need him.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |No Rest For The Wicked: Fast Worker
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Flee before the blockers come up again.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Road Rage: Traffic Control
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Do not let the Armored Transport come to a halt during the escort.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Dirty Ice: One Of A Kind
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Find the rare loot.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Dirty Ice: Quiet Persuasion
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Successfully blackmail the manager in stealth on any difficulty.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Dirty Ice: Ice Cold
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Control the public showroom, take all its loot, and escape without tripping the alarm on OVERKILL difficulty.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Dirty Ice: Quick & Clean
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Access the Jewelry Workshop in under 5 minutes in stealth on OVERKILL difficulty.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Rock The Cradle: Party Crasher
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Before the assault has started, access the VIP area without any VIP identification and complete the heist in stealth.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Rock The Cradle: Self-Made
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Before the assault has started, access the VIP area with a self-printed invitation and complete the heist in stealth.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Rock The Cradle: Slow Dance
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete in full stealth without raising any alarms.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Under The Surphaze: Eclectic Tastes
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Steal and extract the loot from all seven exhibition rooms, and complete the heist.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Under The Surphaze: True Connoisseur 
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Steal the centerpiece painting by Shanda Latrell in Under the Surphaze.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Gold & Sharke: Functional Training
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |In stealth, secure all the loot from the vault by using the staircases only (not the elevator).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |99 Boxes: Speedrun
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist in under 12 minutes.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |99 Boxes: Tech Mogul
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure both hi-tech devices at their maximum value.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |99 Boxes: Ghosting It
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the level in stealth without killing any guards or taking down the security camera operator on Overkill.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Touch The Sky: Cool Customer
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kidnap Mason while he is talking on the phone, scan his iris, and complete the level in stealth without harming him.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Touch The Sky: Grab & Crack
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete all mandatory objectives in loud and open the panic room by taking Mason to the Iris scanner.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Touch The Sky: Just A Whisper
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete in stealth without killing anyone on Overkill.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Turbid Station: Ghost Run
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist in less than 7 minutes.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Turbid Station: Pacifist
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist without any crew members killing anyone.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Turbid Station: Looting In The Dark
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist on Overkill with all loot secured and without any crew members killing anyone.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Cook Off: Now We're Cooking With Gas
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist without cooking a bad batch.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Cook Off: I Am The One Who Knocks
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist with the maximum amount of bags and no bad batches.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Cook Off: Full Measure 
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist after cooking and securing 7 pure batches on Overkill or higher.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Syntax Error: I Implore You
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Steal the SINS AI core and extract with it.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Syntax Error: Rush To Blow
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Blow through the wall within 20 seconds after picking up the bag containing the combined drone data if the alarm has gone off.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Syntax Error: No Data Loss
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Don't let the combined drone data bag touch the ground on Overkill difficulty or higher. The one carrying this bag must not be downed while carrying it.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Syntax Error: The Hard Hack
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Decrypt every server and extract with them on Very Hard difficulty or higher.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Syntax Error: Neither Vent Nor Beep
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist on the Very Hard difficulty or higher without having anyone in the crew use vents or raise the alarm.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Boys In Blue: Light As A Feather
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist without triggering the alarm and without activating the weight-sensitive floor sensor.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Boys In Blue: Here, Little Piggy
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Successfully use the box of donuts to distract law enforcement.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Boys In Blue: Bulking Season 
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |As a Crew, eat all the donuts that aren't in the donut box.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Boys In Blue: Paid Streaming Service
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |After the alarm has been raised, steal the police data that Vlad is looking for.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Boys In Blue: Bug Collection 
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Before the alarm has been raised, plant the audio bugs in the police station.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50  IP
+|}
+|-|Heist (Objectives)=
+These specific '''Heist Challenges''' are related to completing specific challenges during a heist. None of these challenges need to be done on a specific heist.
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Caught In 4K (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Mark (1, 50, 150, 300, 500) Security Camera(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |There You Are (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Mark (1, 50, 150, 300, 500) Security Guard(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Just Like Butter (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Cut (1, 10, 30, 60, 100)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Keymaster (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Pick (1, 10, 30, 60, 100) lock(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Quid Pro Quo (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Trade (1, 20, 50, 100, 300) hotsage(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Rush Job (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Sprint through (5, 20, 50, 100, 250) different doors.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Smash Hit (I, II, III, IV, V) 
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Break (5, 20, 50, 100, 300) different display cases.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |The Magic Word (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Hack (1, 10, 30, 60, 100) device(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Ad Hoc (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Revive a crewmate (1, 10, 30, 60) time(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100,) IP
+|}
+|-|Career (Loadout)=
+These specific '''Career Challenges''' were tied to unlocking Loadout equipment, such as Armor Linings.
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Combat Grade!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 8
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Medium Ballistic Lining
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Dressed To Kill!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 18
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Standard Lining
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Second Skin
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 26
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Adaptive Armor 
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Heavily Plated!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 34
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Heavy Ballistic Lining
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Shocking Revelation!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 39
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Shock Grenade Throwable
+|}
+|-|Combat (Weapons)=
+These '''Combat Challenges''' are related specially to weapons and their weapon mods. The following weapons are applicable in these challenges. 
+*[[CAR-4 (Payday 3)|CAR-4]]
+*[[Northwest B-9]]
+*[[KU-59]]
+*[[VF-7S]]
+*[[Adelig RG5]]
+*[[Reinfeld 880 (Payday 3)|Reinfeld 880]]
+*[[Mosconi 12 Classic]]
+*[[FSA-12G]]
+*[[SA A144]]
+*[[Reinfeld 900S]]
+*[[FIK-22 TLR]]
+*[[FIK PC9]]
+*[[Ziv Commando]]
+*[[SG Compact-7]]
+*[[WAR-45]]
+*[[Signature 40]]
+*[[Stryk 7]]
+*[[SP Model 11]]
+*[[Signature 403]]
+*[[J&M Castigo 44]]
+*[[Sforza Bison]]
+*[[Bullkick 500]]
+*[[Marcom Mamba MGL]]
+*[[HET-5 Red Fox]]
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Easy Pickings (I, II, III, IV, V, VI, VII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (50, 100, 200, 350, 500, 750, 1000) enemies with the (WEAPON).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 50, 60, 70, 80, 90, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Deadeye (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) enemy/enemies with a headshot using the (Weapon - ''Excluding all DLC weapons and Mabma MGL'').
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Target Sighted (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (20, 50, 100, 200, 400) enemies while aiming down sights with the (CAR-4, VF-7S, RG5, PC9, WAR-45 ATK-7, Reinfeld 880, 22 TLR, and Castigo 44).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Free-For-All (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (20, 50, 100, 200, 400) enemies while firing from the hip with the (KU-59, Ziv Commando, Mosconi 12, and FSA-12G).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Cheapskate (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat 3 enemies without reloading (5, 15, 30, 50, 75) times using the (Northwest, Bison, FSA-12 and Bullkick)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Takedown (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (10, 50, 100, 200, 400) Heavy SWAT with a headshot using the (A144, Compact-7, 22 TLR, RG5 and Bullkick)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Hush-Hush (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (10, 50, 100, 200, 400) with the suppressor equipped on the (Signature 40, Signature 403, Model 11, Stryk 7, WAR-45 and ATK-7)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Ranged Kill (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (10, 50, 100, 200, 400) enemies with the Reinfeld 900S from over 50 meters away.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Obliteration (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat 2 enemies with one Mamba grenade (5, 15, 30, 50, 75) times.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Spec Ops (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (10, 50, 100, 200, 400) special with the HET-5 Red Fox
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(60, 80, 100, 120, 140) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Starter Kit (I, II, III)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete a heist using the (WEAPON) with a mod equipped.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 80, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Geared Up (I, II, III)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete a heist with 4 mod slots filled on the (WEAPON) with the weapon equipped.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 80, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Invested (I, II, III)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete a heist with all base mods unlocked for the (WEAPON) with the weapon equipped.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 80, 120) IP
+|}
+|-|Combat (Loadout)=
+These specific '''Combat Challenges''' are tied to the use of loadout equipment, such as Deployables, Tools, and Throwables.
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Pirate Radio (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Use (2, 5, 10, 20, 35) ECMs.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 40, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |It's Stunning (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Stun (5, 15, 30, 50, 75) different enemies with the Infrasonic Mine.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Shutterbug (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Place (1, 10, 30, 60, 100) Micro Camera(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |X-Ray (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Mark (1, 50, 150, 300, 500) different guard(s) or law enforcement using the Motion Sensor. 
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Lead Dispenser (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Deploy (1, 10, 50, 100) Ammo Bag(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |King Of Kevlar (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Deploy (1, 10, 50, 100) Armor Bag(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Autokill (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Deploy a Sentry/Defeat (30, 70, 120) enemies with a Sentry Turret.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Fragged & Bagged (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 20, 50, 100) enemy/enemies with a Frag Grenade.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Senseless (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Affect (1, 20, 50, 100) different enemy/enemies with a Flash Bang.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Smoking 'Em If You Got 'Em (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Affect (1, 10, 50, 100) enemy/enemies with Smoke.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Wheel Of Death (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) enemy/enemies with a Throwing Knife.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|}
+|-|Combat (Enemies)=
+These specific '''Combat Challenges''' are tied to either killing regular SWAT enemies or specific Specials.
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Slip 'N Slide (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) enemy/enemies while sliding.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100,) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Keep Your Friends Close (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Use human shields for a total of (180, 600, 1500, 3600) seconds during an Assault.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Soft Cover Shootout (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 50, 100) enemy/enemies while using a human shield.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Soft Cover Deadeye (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 50, 100) enemy/enemies with Headshot while using a human shield.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(40, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Exit The Ninja (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) Cloaker(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |De-Cloaker (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Save a crewmate from (1, 10, 30, 60) Cloaker(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Wrecking Crew (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) Dozer(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Facelift (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Shoot off (1, 10, 30, 60) Dozer faceplate(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Choke On This! (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) Nader(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Warning Hazard (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Shoot (1, 10, 30, 60) grenade belt on a Nader.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Soft Underbelly (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) Shield(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Shoot The Glass (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Break the glass on (1, 10, 30, 60) enemy/enemies Riot Shield.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Tit For Tat (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) Sniper(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Electric Boogaloo (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Defeat (1, 10, 30, 60) Zapper(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Electroshock Thearpy (I, II, III, IV)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Destroy (1, 10, 30, 60) Zapper battery/batteries.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100) IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Grounded (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Save a crewmate from a Zapper (1, 10, 30, 60, 100) time(s).
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(20, 60, 80, 100, 120) IP
+|}
+</tabber>
+
+== Current Challenges == 
+These are challenges currently implemented in the game. Completing most of these challenges often give the reward of Infamy Points (IP) or C-Stacks.
+<tabber>
+Heist=
+'''Heist Challenges''' are tied to specific heists. As of now, the only applicable heists are the ''PAYDAY 3'' Tutorials and Cook Off legacy heist.
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Fire When Ready
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the Loud Combat Tutorial
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |25 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Too Cool For School
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the Social Stealth Tutorial
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |25 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Fox in the Henhouse
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the Stealth Detection Tutorial
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |25 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Not A Crowd Pleaser
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Crowd Control Tutorial
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |25 IP
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Cook Off: Kiss The Chief
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete the heist after cooking and securing 19 pure patches on Overkill or higher.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |It Is Not Meth Weapon Charm
+|}
+|-|Career (Levels)=
+These specific '''Career Challenges''' are tied to reaching Infamy Level milestones, these reward C-Stacks.
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Person Of Interest (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level (4, 14, 21, 34, 46)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |5 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Suspect (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level (52, 58, 62, 71, 75, 84, 90, 99)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |5 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Wanted (I, II, III, IV, V)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level (100, 101, 106, 111, 117)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Most Wanted (I, II, III, IV, V, VI, VII, VIII)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level (123, 127, 130, 134, 138, 142, 146, 149)
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |50 C-Stacks
+|}
+|-|Career (Loadout)=
+These specific '''Career Challenges''' are tied to unlocking Loadout equipment, such as Throwables and Tools.
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="20%" |Name
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Sentry Duty!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Research Engineer Skill Line
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Sentry Turret Deployable
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kevlar & Ceramics!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 2
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Armor Bag Deployable
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Flashy!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 7
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Flashbang Grenade Throwable
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Stunning It!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 10
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Infrasonic Mine Tool
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |To The Point!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 16
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Throwing Knife Throwable
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Intercept It!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 20
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |ECM Jammer Tool
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Smoke Screen!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 27
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Smoke Grenade Throwable
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Sensing It!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 30
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Motion Sensor Tool
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Overkill Munitions: III
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 40
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |HET-5 Red Fox Overkill Weapon
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Barrels Of Fun!
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Reach Infamy Level 100
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |M135 Agres Overkill Weapon
+|}
+
+|-|Daily= 
+These are all the '''Daily Challenges''' currently available. 
+{| style="margin:auto; border-collapse:collapse;" width="100%" 
+|-
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="40%" |Requirements 
+! style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" width="15%" |Reward
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Affect 4 different enemies with a smoke grenade.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 2 different heists on Very Hard or higher difficulty.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 2 heists after surviving 3 assaults.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 3 different heists after the assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 3 different heists before the alarm is raised.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 3 heists after getting 30 headshot kills
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 3 heists before the alarm is raised without having a silencer equipped.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 4 heists without going into custody.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 5 different heists.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete 99 Boxes before the alarm is raised without killing a single security guard.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Cook Off after securing 10 bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Dirty Ice after cleaning at least 6 jewelry bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Gold & Sharke having secured all loot on Hard or higher difficulty.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete No Rest for the Wicked without a single dye pack exploding.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Road Rage on Hard or higher difficulty without getting downed once.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Rock the Cradle after securing the crypto wallet.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Touch the Sky having secured all loot on Hard or higher difficulty.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Turbid Station without a security guard dying.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Complete Under the Surphaze on Very Hard or higher.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Cut open 10 windows or glass panels.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |(Destroy, Lockpick) 10 locks.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Gain the (Edge, Grit, Rush) buff 20 times.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Get 10 double kills with a non-OVK marksman rifle.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Get 4 kills with a single grenade.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Hack 10 different cameras.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 10 rappelling law enforcers.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 10 snipers with a marksman rifle.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 15 enemies with a throwing knife.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 20 enemies with grenades
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 25 enemies with an Overkill Weapon.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 40 enemies using Sentry Turrets.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 40 enemies with a silenced weapon.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 5 enemies using the last bullet in the gun.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill 8 enemies with a single magazine.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Kill a special while holding a human shield.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Manually mark 10 different enemies.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Mark 10 different enemies through a camera.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Mark 10 different enemies through a micro camera.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Mark 10 different specials
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Pick up a total of 40 ammo boxes dropped by law enforcement.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Pick up a total of 60 loose cash or valuables on completed heists.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Place 10 (Armor, Medic) Bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Place 4 (Ammo, Armor, Medic) Bags
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Place (ECM Jammer, Micro Camera, Motion Sensor) 4 Times.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Place Infrasonic Mine 10 Times.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure 10 artwork bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure 10 bags after the assault has started.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure 10 bags before the alarm is raised.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure 10 bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure 10 cocaine bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure 10 money bags.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Secure a total of 30 bags personally on completed heists.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Stun 20 enemies.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Trade 8 hostages for resources.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Use 4 heist lures.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|-
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |Zip-tie 20 civilians.
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" |400 IP and 30 C-Stacks
+|}
+</tabber>
+
+== Trivia ==
+*Despite the original challenge system being removed in May of 2024. There are files that show that Boys In Blue was meant to have its own set of challenges, along with the weapons featured in the Boys In Blue Weapon Pack.
+**This may be due to the fact that Boys In Blue was set to release some time in February, but was delayed due to Operation Medic Bag taking priority.
+*The names of various challenges are references to other media.
+**The name of the challenge "Fire When Ready", is a reference to the quote "You may '''fire when ready'''." said by Grand Moff Tarkin in ''Star Wars: A New Hope''.
+**The name of the challenge "I Am The One Who Knocks", is a reference to the quote "A guy opens his door and gets shot, and you think that of me? No. '''I am the one who knocks'''." said by Walter White in  the ''Breaking Bad'' series.
+**The name off the challenge "Full Measure", is another reference to the ''Breaking Bad'' series and the episode of the same name. 
+**The name of the set of challenges "The Magic Word", is a reference to the quote "Ah ah ah, you didn't say '''the magic word'''." said by Dennis Nerdy in the first ''Jurassic Park'' movie.
+**The name of the set of challenges "Exit The Ninja", is a reference to the movie ''Enter The Ninja''.
+*Some of the name of challenges are Latin phrases.
+**The name of the set of challenges "Quid Pro Quo" is phrase that means "An exchange of services or goods in return of something".
+**The name of the set of challenges "Ad Hoc" is a phrase that means "Done for a necessary purpose".
+== References ==
+Steam Community - Payday 3 - Guides - [https://steamcommunity.com/sharedfiles/filedetails/?id=3039004144 Payday 3 Complete Challenges List]
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

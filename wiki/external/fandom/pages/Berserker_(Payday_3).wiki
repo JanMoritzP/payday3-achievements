@@ -1,0 +1,14 @@
+{{SkillPD3New||Mechanic|Shotgunner|4|3|4|While reloading a Shotgun, and for {{color|skillpd3|1}} second afterward, you take {{color|skillpd3|50%}} less damage from enemies within {{color|skillpd3|5}} meters.|Reload and fire Shotguns while sprinting.|image=Berserker Icon.png}}
+
+== Mechanics ==
+The Base version confers a damage reduction from enemies within five meters while reloading, and for one second after reloading, a Shotgun.
+
+The Aced version allows the player to fire and reload shotguns while sprinting.
+
+== Strategy ==
+This skill is about being in thick of bad situation. When the numbers are stacked against a heister using this skill, and they're being swarmed from all angles, the Basic version of this skill offers a sizeable amount of survivability to get down and dirty with. It should be mentioned that this skill should not be relied on to become a "tank" of sorts. Rather, this just offers the heister a bit of a "berserking" period to clear an area, '''potentially''' hedging against taking crippling damage. 
+
+The Aced version is simply a quality-of-life upgrade, and at 4 skill points, is a sizeable investment to consider. However, while it could be considered a worthy investment and serves an arguably practical role of clearing objectives and handling other tasks (especially turrets in the Engineer subtree), the actual practicality of spending 4 skill points to gain the ability to reload and fire shotguns while sprinting is far more questionable than it appears. With the addition of the [[Template:UniPerSG|Run & Gun weapon perk]] that enables the same exact upgrade the Aced skill proposes, except '''applying universally to all weapon types''', makes this a questionable skill to invest in. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

@@ -1,0 +1,13 @@
+{{SkillPD3New
+||image=Utility Belt Icon.png|Professional|Ammo Specialist|3|1|1|Increase the total number of throwables you can carry by {{color|skillpd3|2}}.|The number of extra throwables you can carry raises to {{color|skillpd3|5}}.
+}}
+==Mechanics==
+The Base version raises the amount of throwables by {{color|skillpd3|2}}.
+
+The Aced version raises the amount of throwables by {{color|skillpd3|5}}.
+==Strategy==
+In this subtree alone, without any throwable Stockpile skills, equipping the Base and Aced version will increase the total amount of throwables to {{color|skillpd3|10}} (or {{color|skillpd3|9}} for the [[Throwing Knife (Payday 3)|Throwing Knife]]). When paired with throwable specific skills, this can greatly increase the total amount of carryable throwables.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

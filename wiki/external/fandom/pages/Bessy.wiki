@@ -1,0 +1,55 @@
+{{Game-Tabs|pd2=Flintlock Freddy|pd3=Bessy}}
+{{Pd3overkillweapons
+|name         = Bessy
+|caption      = The OG Freedom Fighter
+|slot         = 3
+|wtype        = 0
+|type         = 3
+|mag          = 1
+|max_ammo     = 1
+|rpm          = 1
+|damage=9001 (Ranged)<br>800 (Melee)
+|ap=4
+|image=Bessy Display Stand.png
+|unlock=N/A
+|int_name = Bessy
+}}
+The '''Bessy''' is an [[OVERKILL Weapons|OVERKILL Weapon]] in ''[[PAYDAY 3]]'', and found only within the [[Shopping Spree]] heist.
+
+== Overview ==
+The Bessy is a unique OVERKILL Weapon that can only be found within Shopping Spree, inside the Corvo Gunshop. Currently, the Bessy cannot be equipped in the player's loadout or customized.
+
+The Bessy comes with a single shot that deals an extremely large amount of damage, which also doesn't have any damage drop off. Nearly every enemy will be killed from the single-shot, with it even possible to kill [[Bulldozer (Payday 3)|Bulldozers]] in a single shot. Each shot can also penetration through enemies like the [[HET-5 Red Fox]], with the ability to penetration through {{color|skillpd3|3}} enemies.
+
+The other standout feature of the Bessy is its attached bayonet, with an infinite amount of uses, the bayonet is able to deal melee damage against enemies. Given its high damage output, it usually kills most SWAT - both standard and heavies - along with less armored special enemies like [[Zapper|Zappers]] and [[Cloaker (Payday 3)|Cloakers]].
+
+==Summary==
+{{Pros&Cons
+|pros= 
+*High damage and armor penetration
+**Can kill Bulldozers
+**No damage falloff 
+*Melee damage
+|cons= 
+*Can only be accessed if Corvo Gunshop is accessible
+*Single-shot use
+*Cannot be customized
+}}
+
+==Gallery==
+<gallery>
+File:AC25 Day 23.png|A heist teaser for Shopping Spree from the [[PAYDAY 3 Community Events#PAYDAY:_Advent_Calendar_2025|PAYDAY: Advent Calender 2025]], showcasing the Bessy with [[Chains]], [[Clover]], [[Dallas]], and [[Wolf]].
+</gallery>
+
+==Trivia==
+*The Bessy is based on the Brown Bess Flintlock Musket.
+*The Bessy is the only weapon to lack an official name or designation, with the name Bessy being only found internally within the game files.
+**Given how internal names are extremely similar to the final name given, it can be assumed that Bessy is most likely the name of the weapon.
+*Given its status as a heist exclusive OVERKILL Weapon, it has unique attributes. 
+**It is the only usable weapon not accessible in the loadout.
+**It is the first gun to be able to deal melee damage.
+*The specific amount of ranged damage dealt may be a reference to the ''Dragon Ball Z'' quote, "It's over 9000".
+*A majority of the code for the Bessy's melee damage was taken from the [[Sociopath]] OVERKILL Weapon.
+[[Category:PAYDAY 3]]
+[[Category:Overkill weapons]]
+{{Navbox PD3 Weapons}}

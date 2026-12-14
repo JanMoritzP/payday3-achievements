@@ -1,0 +1,36 @@
+{{Game-Tabs|pdth=DLC|pd2=Downloadable content (Payday 2)|pd3=Downloadable Content (Payday 3)}}
+This article page contains all '''pre-released''' and '''post-released''' content ('''DLC''') for ''[[PAYDAY 3]]'' on all platforms.{{/DLC List}}
+
+===Boys in Blue Tailor Pack===
+{{DLC Box|pack=outfit|price=2.99|no.2=2|image=Boys in Blue Tailor Pack DLC.jpg|steamid=2450695|PC=1|released=2024, June 27|mask=4|outfit=4|glove=4}}
+
+===Boys in Blue Weapon Pack===
+{{DLC Box|pack=weapon|price=3.99|no.2=2|image=Boys in Blue Weapon Pack DLC.jpg|steamid=2450694|PC=1|released=2024, June 27|primary=2|secondary=1|item1=One charm|item2=One sticker}}
+
+===Boys in Blue Heist===
+{{DLC Box|pack=heist|price=7.99|no.2=3|image=Boys in Blue Heist DLC.jpg|steamid=2450693|PC=1|released=2024, June 27|heist=1}}
+
+===Chapter 2 - Boys in Blue===
+{{DLC Box|pack=bundle|price=11.99|no.2=2|image=Chapter 2 - Boys in Blue Bundle.jpg|steamid=3055010|PC=1|released=2024, June 27|heist=1|primary=3|mask=4|outfit=4|glove=4|charm=1|sticker=1}}
+
+===Trifecta Lootbag===
+{{DLC Box|price=3.99|image=Trifecta Lootbag DLC.jpg|steamid=2438800|PC=1|released=2023, December 12|mask=1|outfit=1|glove=1}}
+
+===Syntax Error Tailor Pack===
+{{DLC Box|pack=outfit|price=4.99|no.2=1|image=Syntax Error Tailor Pack.jpg|steamid=2450692|PC=1|released=2023, December 12|mask=4|outfit=4|glove=4}}
+
+===Syntax Error Weapon Pack===
+{{DLC Box|pack=weapon|price=5.99|no.2=1|image=Syntax Error Weapon Pack.jpg|steamid=2450691|PC=1|released=2023, December 12|primary=3|item1=One charm|item2=One sticker}}
+
+===Syntax Error Heist===
+{{DLC Box|pack=heist|price=9.99|no.2=2|image=Syntax Error Heist DLC.jpg|steamid=2450690|PC=1|released=2023, December 12|heist=1}}
+
+===Chapter 1 - Syntax Error===
+{{DLC Box|pack=bundle|price=17.99|no.2=1|image=Chapter 1 - Syntax Error Bundle.jpg|steamid=2713010|PC=1|released=2023, December 12|heist=1|primary=3|mask=4|outfit=4|glove=4|charm=1|sticker=1}}
+
+===Legacy Heists===
+{{DLC Box|pack=heist|no.2=1|image=Legacy Heists DLC.png|PC=1|released=2023, November 30|contractor=1|heist=2}}
+
+===Trifecta Lootbag===
+{{DLC Box|pack=preorder|price=39.99|no.2=1|image=Trifecta Lootbag DLC.jpg|PC=1|released=2023, September 19|mask=1|outfit=1|glove=1}}
+[[Category:PAYDAY 3]]

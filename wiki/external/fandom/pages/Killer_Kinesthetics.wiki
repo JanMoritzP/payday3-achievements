@@ -1,0 +1,16 @@
+{{SkillPD3
+|name = Killer Kinesthetics 
+|image = KillerKinesthetics 
+|tree = Assassin 
+|tier = 5
+|exp  = 5000
+|basic=  Whenever you kill a marked enemy with a suppressed weapon, the nearest unmarked enemy within {{color|positive|10}} meters of the target will become marked.}}
+==Mechanics==
+Killing a marked enemy with a suppressed weapon will then mark the nearest enemy (non-special or special) within a range of ten meters.
+
+== Strategy ==
+One of the best ways to constantly mark enemies. Marking a single enemy, whether manually or through other skills like [[Death Knell]].
+
+Additionally, this pairs extremely well with [[Strategist]] skills that focus on buffing the set of {{color|edge|EDGE}}, {{color|grit|GRIT}}, and {{color|rush|RUSH}}, like [[Misdirect]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

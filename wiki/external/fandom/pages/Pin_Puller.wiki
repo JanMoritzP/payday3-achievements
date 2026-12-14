@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Pin Puller
+|tree = CQC Specialist 
+|tier = 4
+|exp  = 3000
+|basic=  If you have {{color|grit|GRIT}} and shove away a SWAT you held as a human shield, {{color|grit|GRIT}} is consumed, and the SWAT's [[Smoke Grenade|smoke grenade]] is triggered when they land. Only one grenade per SWAT can be triggered.
+You move {{color|positive|5}}% faster while holding a human shield.}}
+==Mechanics==
+While {{color|grit|GRIT}} is active, shoving away an enemy SWAT human shield will consume that {{color|grit|GRIT}} and activate a smoke grenade. Additionally, the movement speed with a human shield will become {{color|positive|5}}% faster.
+
+== Strategy ==
+Overall, there is not much use for this skill. Having a Smoke Grenade equipped in the throwable allows for more uses along with being able to choose the area it lands. The requirements to activate the skill and what the skill does are very impractical and mostly just lead to losing {{color|grit|GRIT}}.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Marked for Death
+|image = Marked For Death
+|tree = Strategist 
+|tier = 7
+|exp  = 10000
+|basic=  Whenever you are downed or disabled by an enemy, that enemy and up to {{color|positive|5}} enemies within {{color|positive|5}} meters of you are marked..}}
+==Mechanics==
+When either being zapped by a [[Zapper]], taken down by a [[Cloaker (Payday 3)|Cloaker]], or downed, the enemy inflicted the affect will be marked along with an additional enemies within a five meter radius.
+
+== Strategy ==
+This can be somewhat useful in situations of getting momentarily disabled by a Zapper or Cloaker. Since it'll mark the enemy and up to five other enemies. With other skills in this tree that involve either buffing the player against marked enemies. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

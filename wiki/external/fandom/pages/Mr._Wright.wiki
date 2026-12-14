@@ -1,0 +1,28 @@
+{{Infobox character
+|Box title=Mr. Wright
+|image=File:Mr. Wright Portrait.png
+|imagewidth=250
+|caption=Mr. Wright in the Vendors and Contracts menu.
+|class=Crime.NET Vendor and Contractor
+|name=Mr. Wright
+|age=Unknown
+|country=[[File:Flag of the United States.svg|22px|USA]] American|voiced=N/A
+|portrayed=Unknown
+|hair=White|ethnicity=African American|eyes=Brown}}
+{{Quote|Highly trustworthy and kind to the deserving, Mr. Wright is a tailor who specializes in designing covert ballistic suits. He never works with 'gutter trash', as he puts it, only true criminal professionals.|Crime.NET Vendor description of Mr. Wright.}}
+'''Mr. Wright''' is a Blackmarket Vendor and Contract assigner in ''[[PAYDAY 3]]'', specializing in being the personal tailor to the [[Payday Gang]].
+==Background==
+As a vendor, Mr. Wright offers various [[Outfits]] and [[Gloves]] to the player.
+
+The contracts he assigns often pertain to his tailoring profession. Currently, Mr. Wright offers a total of {{color|skillpd3|4}} contracts.
+==Trivia==
+*Mr. Wright was planned to be voiced by Chris Jarman.
+
+== Gallery ==
+<gallery>
+File:Mr. Wright Portrait old.webp|Mr. Wright's old contract portrait
+</gallery>
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+{{Navbox PAYDAY 3}}

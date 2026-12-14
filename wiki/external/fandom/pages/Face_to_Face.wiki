@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Face to Face
+|image = Face To Face
+|tree = Enforcer
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have both {{color|edge|EDGE}} and {{color|grit|GRIT}}, you deal {{color|positive|10}}% extra damage to targets within 5 meters of you.}}
+==Mechanics==
+While both {{color|edge|EDGE}} and {{color|grit|GRIT}} are active, all NPCs within five meters will take an additional {{color|positive|10}}% damage.
+
+== Strategy ==
+Benefiting most on tight indoor heists, like [[Touch The Sky]] and a majority of [[Syntax Error]]. This damage buff can also be utilized against [[Bulldozer (Payday 3)|Bulldozers]], although do be wary of the proximity required for the skill to be used.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

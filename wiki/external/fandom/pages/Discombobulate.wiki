@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Discombobulate 
+|tree = Tactician 
+|tier = 4
+|exp  = 3000
+|basic=  Enemies affected by your [[Flashbang Grenade|flashbangs]] suffer a {{color|positive|40}}% debuff for the duration of the stun and for 5 seconds after it wears off.
+Enemies affected by your [[Smoke Grenade|smoke grenade]] suffer a {{color|positive|40}}% damage debuff while in the smoke, and it has a duration of 5 seconds after they have escaped the smoke.}}
+==Mechanics==
+When stunned by a Flashbang Grenade, enemies will suffer a {{color|positive|40}}% debuff during the whole duration of the stun along with a five second period after. Enemies will also suffer the same debuff for the same amount of duration if affected by smoke from Smoke Grenades.
+== Strategy ==
+This is a great skill for the throwables that inflict a stun (except [[Shock Grenade|Shock Grenades]]). A {{color|positive|40}}% debuff on damage on something like Overkill is extremely useful.
+
+The second part of the skill that involves Smoke Grenades is a great buff for [[Assassin]] builds that rely on Smoke Grenades, as its very likely Smoke Grenades will be marking or affecting large groups of enemies. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

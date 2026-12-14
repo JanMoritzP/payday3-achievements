@@ -1,0 +1,83 @@
+'''C-Stacks''' are a form of in-game currency in ''[[PAYDAY 3]]''. [[File:C-Stack_Image.png|thumb|500px|Image of C-Stacks in the Vendors menu.]]
+
+== Overview ==
+'''C-Stacks''' can be bought using in-game cash, with the exchange rate of '''C-Stacks''' increasing after each purchase. This rate resets weekly. Once '''C-Stacks''' have been purchased, there is no way to convert them back into cash. '''C-Stacks''' can be purchased in either groups of 1, 5, and 10.
+
+'''C-Stacks''' can be used to purchase certain masks, weapon mods, weapon presets, weapon charms, and paint patterns for masks and weapons.
+
+=== Earning C-Stacks ===
+'''C-Stacks''' can either be directly purchased from the Vendors menu or through the [[Challenges (Payday 3)|Challenge System]].
+
+Challenges tied to gaining Infamy Levels will reward '''C-Stacks''', although the amount is low. However, Daily Challenges are the easily the fastest and cheapest method of earning '''C-Stacks'''.
+
+== Pricing Chart ==
+This shows the pricing exchange rate for '''C-Stacks''', once the maximum is reached, '''C-Stacks''' may still be purchased by the rate will not update.
+
+{| style="margin:auto; border-collapse:collapse; width:400px;"
+|-
+! style="width:40px; text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;"  | #
+! style="width:120px; text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 1
+! style="width:120px; text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 5
+! style="width:120px; text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 10
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 1
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]10,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]45,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]90,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 2
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]25,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]112,500
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]225,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 3
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]50,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]225,500
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]450,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 4
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]75,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]337,500
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]675,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 5
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]100,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]450,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]900,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 6
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]150,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]675,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]1,350,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 7
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]200,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]900,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]1,800,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 8
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]300,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]1,350,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]2,700,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 9
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]600,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]2,700,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]5,400,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 10
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]800,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]3,600,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]7,200,000
+|-
+| style="text-align:center; background:hsla(133, 79%, 19%, 0.5); border:1px #FFF solid; padding:.3em;" | 11
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]1,000,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]4,500,000
+| style="text-align:center; border:1px #FFF solid; padding:.3em;" | [[File:PD3 Cash Icon color.png|18px]]9,000,000
+|}
+
+== Trivia ==
+*C-Stacks are referred to as "gold" in the internal files.
+*In [[PAYDAY 3 Original Timeline|''PAYDAY 3''<nowiki/>'s original timeline]], C-Stacks was a highly secure type of currency used by Crime.NET after the Payday gang stole QUANTZ technology during [[99 Boxes]], supplementing their frozen offshore accounts.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

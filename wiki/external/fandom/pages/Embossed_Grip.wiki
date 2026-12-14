@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = Embossed Grip
+|image        = {{{2|S40 Embossed Grip}}}.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Targeting Speed
+|stat_2_value = -5
+|comp         =
+<small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[SP Model 11|{{color|white|SP Model 11}}]]
+|trivia       = *Embossed Grip is based on the {{{3|Cool Hand G10 Checkered SIG P226 Grip}}}.
+|int_name     = Grip_{{{4|S40}}}_Embossed
+|}}

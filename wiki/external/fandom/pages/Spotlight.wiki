@@ -1,0 +1,14 @@
+{{SkillPD3New||Hacker|Flashpoint|1|1|1|Enemies caught by your Flashbang Grenades are marked for the entire crew.|If you kill a marked enemy while they are stunned by your Flashbang Grenade, they will drop an additional ammo box.|image=Spotlight Icon.png}}
+
+== Mechanics ==
+The Basic version grants the ability to a heister's Flashbang Grenades to mark any enemies that are caught by one '''for the whole crew.'''
+
+The Aced version gives the heister in question the ability to produce two ammo box pickups per flash banged enemy killed.
+
+== Strategy ==
+At best, the Basic version of this skill will produce ideal situations for any crew member who utilizes skills around marked enemies. At the least, it provides good recon for any other heister flat out. 
+
+The Aced version, however, is good for sustainability for the whole team. As with other skills like Bounty Hunter however, it's the heister with this skill that needs to make the kill to proc the effect.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

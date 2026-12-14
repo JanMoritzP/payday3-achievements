@@ -1,0 +1,119 @@
+'''Renown''' is an additional leveling system in ''[[PAYDAY 3]]''. 
+
+'''Renown''' is the continuation of leveling past the original 150 [[Infamy Levels]]. However, with each '''Renown Level''' an exclusive reward is granted. The amount of Infamy Points (IP) needed to reach the next '''Renown Level''' is always fixed at 4,000 IP, with the maximum amount of levels being 9,999.
+
+The icons associated with '''Renown''' are the Clubs, Diamonds, Hearts, and Spades. With each of these icons updating every 100 '''Renown Levels''', additionally the color of all four the symbols (Orange, Gray, Yellow, Cyan) will update every 400 '''Renown Levels'''.
+
+Renown can be used as a currency to buy items from the Renown Vendor or to "steal" items from paid [[Crimebonds]].
+<!--Add image with icons, plus each of the colors at some point -Soap-->
+== Rewards ==
+
+<tabber>
+Mask Patterns=
+<gallery columns="6" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="square" bordercolor="transparent" bordersize="none">
+Angel Wings Pattern.png|{{Pd3infotip|Angel Wings|color=#00A9ff||I know what you're thinking: You're not angel material. Guess again. Some of those winged freaks caused all kinds of havoc. And to me, it looks like you fit the bill, at least in that department. Even if your motivations are, let's say, different.}}
+Bloodsplat Pattern.png|{{Pd3infotip|Bloodsplat|color=#00A9ff||You're off to paint the town red. Starting with yourself.}}
+Bobo Pattern.png|{{Pd3infotip|Bobo|color=#00A9ff||You're all about making people laugh until they cry. Though, it can be hard to tell sometimes if they're laughing or shrieking in panic. But when you think about it, it doesn't really in the long run. You're having fun, right?}}
+Bones Of The Red Pattern.png|{{Pd3infotip|Bones Of The Red|color=#00A9ff||I have no problem with you being fascinated by catacombs. But do you really have to bring your hobby to work?}}
+Boop Pattern.png|{{Pd3infotip|Boop|color=#00A9ff||Okay, sure. There's some stuff going on with color around the eyes here. But that dot on the nose inspired the name! BOOP!}}
+Buffoon Pattern.png|{{Pd3infotip|Buffoon|color=#00A9ff||Clowning around in the circus isn't your thing. That being said, you do like to be the center of attention, and you tend to keep your audience captivated.}}
+Dead Is Better Pattern.png|{{Pd3infotip|Dead Is Better|color=#00A9ff||Back in the day, I had this cat-a cuddly one. He disappeared a while. When he came back, he smelled rancid, had a tempter, and looked at me with those damn freaky eyes.}}
+Double X Pattern.png|{{Pd3infotip|Double X|color=#00A9ff||Take it easy! This doesn't mean you're embracing some cartoonish demise. It's more about sending a message that you'll 'X out' anyone who tries to mess with you.}}
+Exsanguinator Pattern.png|{{Pd3infotip|Exsanguinator|color=#00A9ff||Is anyone in the mood for the rave? I'm looking for a wild one where you can listen to a fat bass and get the blood pumping.}}
+Future Shock Pattern.png|{{Pd3infotip|Future Shock|color=#00A9ff||Time to party like it's 2099.}}
+Ghoulish Pattern.png|{{Pd3infotip|Ghoulish|color=#00A9ff||Something tells me this dude does not have our best interests at heart.}}
+GSR Pattern.png|{{Pd3infotip|GSR|color=#00A9ff||Each time you fire a weapon, it leaves a distinct gunshot residue pattern. Mostly invisible to the naked eye, you decided to commemorate your gunfights by turning that blowback into art. Wear that GSR pattern in plain sight, and wear it proudly.}}
+Inkblot Pattern.png|{{Pd3infotip|Inkblot|color=#00A9ff||You're not stuck in here with them. They're stuck in here with you!}}
+Jolly Yorick Pattern.png|{{Pd3infotip|Jolly Yorick|color=#00A9ff||I don't feel the need to jazz this up. IT's a skull. A classic motif. If you're the broody type, it's all about death and decay, but given your profession, I'd go with the pirate angle.}}
+Leopardo Pattern.png|{{Pd3infotip|Leopardo|color=#00A9ff||If you're close enough to count the spots, you're already dead.}}
+Mustachio Pattern.png|{{Pd3infotip|Mustachio|color=#00A9ff||Rule number one: No touching of the hair or face. And that's it! Now, let's do this!}}
+Phantasm Pattern.png|{{Pd3infotip|Phantasm|color=#00A9ff||You're like a ghost on these heists. As soon as the cops catch a glimpse, you disappear.}}
+Road Rash Pattern.png|{{Pd3infotip|Road Rash|color=#00A9ff||We all get dragged down sometimes, and then we have to pick ourselves up. The trick is to wear those and bruises with pride. IT's a hard-learned lesson written all over your face.}}
+Samhain Mayhem Pattern.png|{{Pd3infotip|Samhain Mayhem|color=#00A9ff||A butcher knife. I don't know what it is, but when the season rolls in and the mask slips on, there's this urge to grab a big old knife...}}
+Spatter Pattern Pattern.png|{{Pd3infotip|Spatter Pattern|color=#00A9ff||I got this print from an old friend of mine. What was his name? He was from Florida...I think his last name was Morgan.}}
+The Stash Pattern.png|{{Pd3infotip|The Stash|color=#00A9ff||Say whatever you will about Guy Fawkes, but the man rocked that signature mustache. Why not bring some of that flair and panache to a robbery? I would!}}
+Tiger Pattern.png|{{Pd3infotip|Tiger|color=#00A9ff||A tiger could kick a lion's ass any day of the week. Just saying.}}
+Tough Guy Pattern.png|{{Pd3infotip|Tough Guy|color=#00A9ff||Show 'em who's boss!}}
+Trinity Pattern.png|{{Pd3infotip|Trinity|color=#00A9ff||Omne trium perfectum - isn't that how the old saying goes? Three is the magic number, after all. I don't if you're superstitious, but slapping some lucky symbolism on your face never hurts.}}
+UwU Pattern.png|{{Pd3infotip|UwU|color=#00A9ff||When a super aggressive thief comes sprinting at you, you might totally freak out. But seriously, with a blush like this? Who's gonna be scared? It's just too darn cute!}}
+Yakuza Friend Pattern.png|{{Pd3infotip|Yakuza Friend|color=#00A9ff||We had a Yakuza member in the gang once. Damn, that guy was cool! Wonder what happened to him.}}
+</gallery>
+|-|Colors=
+<gallery columns="6" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="square" bordercolor="transparent" bordersize="none">
+Bad Print Color.png|{{Pd3infotip|Bad Print|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Blood Money Color.png|{{Pd3infotip|Blood Money|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Cash Out Color.png|{{Pd3infotip|Cash Out|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Gold Standard Color.png|{{Pd3infotip|Gold Standard|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Money Launder Color.png|{{Pd3infotip|Money Launder|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Play Money Color.png|{{Pd3infotip|Play Money|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Pocket Cash Color.png|{{Pd3infotip|Pocket Cash|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Rusted Stacks Color.png|{{Pd3infotip|Rusted Stacks|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Silver Cash Color.png|{{Pd3infotip|Silver Cash|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Sun Bleached Color.png|{{Pd3infotip|Sun Bleached|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Bad Wine Color.png|{{Pd3infotip|Bad Wine|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Burning Horizon Color.png|{{Pd3infotip|Burning Horizon|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Desert Echo Color.png|{{Pd3infotip|Desert Echo|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Mustard Gas Color.png|{{Pd3infotip|Mustard Gas|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Poisoned Sky Color.png|{{Pd3infotip|Poisoned Sky|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Pure Lilac Color.png|{{Pd3infotip|Pure Lilac|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Soft Mint Color.png|{{Pd3infotip|Soft Mint|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Steel Sky Color.png|{{Pd3infotip|Steel Sky|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Washed Out Color.png|{{Pd3infotip|Washed Out|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Weird Sky Color.png|{{Pd3infotip|Weird Sky|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Bubblegum Apocalypse Color.png|{{Pd3infotip|Bubblegum Apocalypse|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Candy Funk Color.png|{{Pd3infotip|Candy Funk|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Cracked Veneer Color.png|{{Pd3infotip|Cracked Veneer|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Desert Snake Color.png|{{Pd3infotip|Desert Snake|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Fractured Claret Color.png|{{Pd3infotip|Fractured Claret|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Hail & Sleet Color.png|{{Pd3infotip|Hail & Sleet|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Icy Depth Color.png|{{Pd3infotip|Icy Depth|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Mottled & Sharp Bright Color.png|{{Pd3infotip|Mottled & Sharp Bright|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Mottled & Sharp Dark Color.png|{{Pd3infotip|Mottled & Sharp Dark|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Shifty Industrial Color.png|{{Pd3infotip|Shifty Industrial|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Ancient One Color.png|{{Pd3infotip|Ancient One|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Bamboo Spirit Color.png|{{Pd3infotip|Bamboo Spirit|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Chi Guardian Color.png|{{Pd3infotip|Chi Guardian|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Fire Scaled Color.png|{{Pd3infotip|Fired Scaled|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Forest Serpent Color.png|{{Pd3infotip|Fprest Serpent|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Pond Dweller Color.png|{{Pd3infotip|Pond Dweller|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Progenitor Color.png|{{Pd3infotip|Progenitor|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Sand Wyrm Color.png|{{Pd3infotip|Sand Wyrm|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Sky King Color.png|{{Pd3infotip|Sky King|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Warrior's Zeal Color.png|{{Pd3infotip|Warrior's Zeal|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Dark Phonk Color.png|{{Pd3infotip|Dark Phonk|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Desert Scribe Color.png|{{Pd3infotip|Desert Scribe|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Firehouse Color.png|{{Pd3infotip|Firehouse|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Frozen Art Color.png|{{Pd3infotip|Frozen Art|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Mango Punch Color.png|{{Pd3infotip|Mango Punch|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Strawberry Sweet Color.png|{{Pd3infotip|Strawberry Sweet|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Tropical Candy Color.png|{{Pd3infotip|Tropical Candy|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Underpass Color.png|{{Pd3infotip|Underpass|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Urban Park Color.png|{{Pd3infotip|Urban Color|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Verdant Color.png|{{Pd3infotip|Verdant|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Broken Paint Color.png|{{Pd3infotip|Broken Color|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+City Breeze Color.png|{{Pd3infotip|City Breeze|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Deep Claret Color.png|{{Pd3infotip|Deep Claret|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Desert Scorpion Color.png|{{Pd3infotip|Desert Scorpion|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Icy Sleet Color.png|{{Pd3infotip|Icy Sleet|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Killer Wasp Color.png|{{Pd3infotip|Killer Wasp|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Neon Punk Color.png|{{Pd3infotip|Neon Punk|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Sprawl Shooter Color.png|{{Pd3infotip|Sprawl Shooter|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Spring Flow Color.png|{{Pd3infotip|Spring Flow|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Winter Street Color.png|{{Pd3infotip|Winter Street Color|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+</gallery>
+|-|Stickers=
+<gallery columns="6" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="square" bordercolor="transparent" bordersize="none">
+Sticky BCD Sticker.png|{{Pd3infotip|Sticky BCD|color=#00A9ff||You don't like taking from the man? Hell, you're out here robbing banks, so that's a given. When chains quit the special forces, he swore to never take shit from anyone ever again. Slap this badass sticker on your gear to let everyone know you're cut from the same cloth.}}
+Sticky Breacher Sticker.png|{{Pd3infotip|Sticky Breacher|color=#00A9ff||You don't need to wear Joy's mask to showcase that your tech skills are top-notch. This sticker will do the trick. And if you are Joy, wear the mask and slap this thing on your weapon to double down.}}
+Sticky Edged Grin Sticker.png|{{Pd3infotip|Sticky Edged Grin|color=#00A9ff||While Pearl excels at the con, there's nothing subtle about her skills with a firearm. This sticker says that you're just as at talking your way past guards as you are blasting through them.}}
+Sticky Owl Or Blade Sticker.png|{{Pd3infotip|Sticky Owl Or Blade|color=#00A9ff||You know this stickah belongs to, yeah? 'Course you do, guv. Just slap it on your shooter, and let's get to bloody work. There's dosh to be earned}}
+Sticky Sectioned Sticker.png|{{Pd3infotip|Sticky Sectioned|color=#00A9ff||With this one, it's kind of hard to tell. Are you celebrating an iconic member of the Payday Gang, or is it a reminder to take your meds? Either way, this sticker's got crazy written all over it.}}
+Sticky Star-Spangled Sticker.png|{{Pd3infotip|Sticky Star-Spangled|color=#00A9ff||The man, the myth, the legend. It's only a sticker, but it represents a heister career the like sof which the world had never seen. Even if you don't wear the iconic mask, this will remind everyone how it all started.}}
+</gallery>
+</tabber>
+
+== Trivia ==
+*The use of the Four Suits in a set of 52 cards is a reference the use of cards in the [[Infamy]] system in ''[[Payday 2]]''.
+*The original level cap was said to have been 1,128, before being updated to the current 1,600.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

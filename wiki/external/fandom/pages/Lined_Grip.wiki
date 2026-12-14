@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Lined Grip
+|image        = SAG9 Lined Grip.png
+|source       = Swedish Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Vertical Recoil
+|stat_1_value = 30
+|stat_2       = Vertical Gunkick
+|stat_2_value = 15
+|stat_3       = Horizontal Recoil
+|stat_3_value = -15
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]
+|trivia       = *The Lined Grip is based on the FN USGI M249 Forward Grip.
+|int_name     = Grip_Julius_Saw
+|}}

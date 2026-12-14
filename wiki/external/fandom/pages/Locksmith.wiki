@@ -1,0 +1,9 @@
+{{SkillPD3New|image=Locksmith Icon.png||Ninja|Ghost|3|2|3|It only takes one lockpick jiggle to successfully pick a lock.|Perform a quick melee on a locked door to unlock it instead of breaking it. This only works on doors that can be lockpicked.}}
+
+==Mechanics==
+
+==Strategy==
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

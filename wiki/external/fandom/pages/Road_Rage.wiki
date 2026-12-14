@@ -1,0 +1,239 @@
+{{Infobox Heist PD3
+|image=RR SELECT.png
+|contract=2
+|loud or stealth=1
+|loot=Rare Elements<br>Small Money Pile
+|bag=10
+|llt=8
+
+|mic_nom=175
+|mic_har=240
+|mic_ver=300
+|mic_ovk=490
+|mac_nom=385
+|mac_har=440
+|mac_ver=550
+|mac_ovk=770
+|alb_nom=250
+|alb_har=250
+|alb_ver=300
+|alb_ovk=300
+|llp_nom=13,095-37,680
+|llp_har=15,075-45,225
+|llp_ver=18,840-56,520
+|llp_ovk=21,345-64,065
+
+|sc_nom=N/A
+|sc_har=N/A
+|sc_ver=N/A
+|sc_ovk=N/A
+|smip_nom=N/A
+|smip_har=N/A
+|smip_ver=N/A
+|smip_ovk=N/A
+|smap_nom=N/A
+|smap_har=N/A
+|smap_ver=N/A
+|smap_ovk=N/A
+
+|lc_nom=300
+|lc_har=350
+|lc_ver=450
+|lc_ovk=550
+|lmip_nom=320,000
+|lmip_har=480,000
+|lmip_ver=500,000
+|lmip_ovk=816,000
+|lmap_nom=586,000
+|lmap_har=703,200
+|lmap_ver=879,000
+|lmap_ovk=996,200
+
+|time=5:45 PM
+|place=Queensboro Bridge
+|int=Armored Transport<br>Transport<br>lvl05
+|achievement=[[File:Traffic Control.jpg|Complete Road Rage without the truck having stopped until the end on Overkill.|22px]][[File:Crowd Control PD3.jpg|Complete Road Rage without letting a single civilian flee, die or be traded on Hard or above.|22px]]
+}}{{Quote|So, you need to get back in the game? Earn some money?|Shayu offering the heist.}} {{Voice|Shy1.wav}}
+'''Road Rage''' is the fourth heist within Act 2 of ''[[PAYDAY 3]]'', contracted by [[Shayu]]
+
+Now that [[Houston]] is [[Houston Breakout|back in the gang]], [[Shade]] attempts to track down [[Mason Laurent]]. Houston then shares how he memorized the serial numbers to the transport that moved him, and suspects it will help the gang track down Mason.
+<!--
+==Mission Briefing==
+
+===Description===
+We're going to rob an armored transport carrying valuable rare-earth elements, a key part in the manufacturing of electronic components.
+There's already a decoy in place to reroute the transport to the upper level of Queensboro Bridge - currently undergoing renovation - while also confusing the transport's SWAT escort. It should give us a few minutes to set everything up. Just don't do anything to alert the driver.
+
+===[[Shayu]]'s Contractor Dialogue ===
+''"So, you need to get back in the game? Earn some money? I have not forgotten what you did for me back in San Francisco. It is my '''pleasure''' to work with you again. I have information about an armored transport carrying a payload of rare earth elements - all essential materials in the creation of electronic components. As I'm sure you realize, the cargo is worth a fortune. I want you to steal it. According to the route, the transport will pass Queensboro Bridge, which is currently undergoing renovations. It will give you an '''excellent''' opportunity to strike. I already have a buyer lined up for the rare materials, and I will make '''sure''' you are generously compensated for your efforts."''
+
+
+===Heist Selection Screen===
+''"There's an armored transport carrying precious cargo. We're gonna rob it. This one will be loud."''
+-->
+==Objectives==
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Stealth'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+# Prepare the ambush
+## Place and activate the EMP
+## Time remaining until arrival (1:30 timer)
+## Wait for the armored transport
+# Do not let the civilians escape
+# Override the armored transport
+## Attach the steering device
+## Hack the vehicle controls (0:30 Timer)
+## Start escorting the truck
+# Escort the armored transport
+## Keep the vehicle moving
+# Breach the armored transport
+## Access the electronics hatch
+## Override the rear doors
+# Loot the armored transport
+# Signal the getaway
+# Holdout until the getaway arrives
+# Steal and secure rare elements
+# Escape 
+## OPTIONAL: Secure more loot
+{{#if:{{IsDesktop}}||</div></div>}}
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=Two Zipline Bags will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=RR
+|name=Additional Explosives 
+|desc=Additional hazards will spawn around the heist.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=RR
+|name=Additional Secure Point
+|desc=A chute will be marked where loot can be secured, without waiting for Bile to arrive.
+|price=13
+}}
+{{Pd3favorsrows
+|heist=RR
+|name=Stronger Signal 
+|desc=The radius of the signal transmitter will be increased.
+|price=8
+}}
+{{Pd3favorsrows
+|heist=RR
+|name=Unlocked Lockboxes
+|desc=All the lockboxes will already be unlocked.
+|price=13
+}}
+|}
+{{clr}}
+==Walkthrough==
+<tabber>
+Loud=
+At the beginning of the heist, the crew will be informed that their diversion had worked and Shade will tell them to set up an ambush for the armored truck. The heisters will have around 90 seconds to secure the civilians and set up an EMP to disable the transport; if this is not done, the driver will either divert his course upon being alerted by a civilian, or will simply reverse out of the ambush since the EMP wasn't activated, resulting in the heist ending in failure. 
+
+The other method is when the crew then has to place the remote steering device onto the truck, and will be informed about its location if it wasn't retrieved earlier. After planting it onto the vehicle, activating it, and waiting for around 30 seconds for the hack to bypass the vehicle's security measures, the crew has to escort the transport to a ramp at the end of the construction site to expose the undercarriage. At least one heister has to stay close to the truck in order to maintain the hack's connection and keep it moving. There will be potholes along the truck's path that will have to be covered up with two wheel ramps each; otherwise, the transport can't proceed forward. This can be done early on in the heist before the truck has arrived.
+
+Now that the truck is escorted on top of the ramp, the players have to drill the electronics hatch at the bottom of the vehicle, a process that takes around 30 seconds to do. The crew then has to override the electronics to open the truck's rear doors and access the rare-earth elements, which are behind locked boxes that they have to lockpick to loot. 
+
+After a sufficient amount of rare-earth elements are bagged, the players will have to signal Bile to haul the loot out of the area using a flare, and the crew have to defend themselves from the police for around 90 seconds until he arrives. Shade will inform the crew that Bile will arrive on either the north-side of the bridge, which has the two big buildings in the distance, or the south-side of the bridge, which has the two big chimneys where the snipers spawn at.
+
+After the minimum amount of rare elements are tossed into the helicopter, the police will unleash a Final Charge on the crew and will never let up. Shade will tell the heisters to get out of the area by moving down along the bridge towards a section of scaffolding, where they will have to cut a section barred off with a net and some caution tape in order to proceed. Upon descending a couple flights of stairs, Shade will tell the crew to grab ropes and harnesses to repel down to the ground, leading to them escaping and the heist ending.
+
+|-|All Loot=
+All 10 bags will spawn inside the transport. There 6 bags of the rare elements, and 4 large cash piles. 
+</tabber>
+==Variations==
+*The route the truck takes will alternate between two paths: a gated path, and a path with two potholes that needs to be bridged.
+*The four grates needed to be placed over the potholes on the right-sided path will spawn in random locations and in pairs of two.
+*The electrical box to force open the gate will spawn in different locations.
+*Either the north or south side of the bridge is where Bile will secure the loot. 
+*The location of the crate that contains the remote steering device.
+*Which lockboxes contain loot.
+
+==Difficulty Changes==
+===Hard===
+* [[FBI Van]] may arrive.
+===Very Hard===
+* [[Techie|Techies]] will no longer be automatically marked. 
+===Overkill===
+* Assault stages will update during an assault. 
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|Traffic Control|jpg|Complete Road Rage without the truck having stopped until the end on Overkill.}}
+{{Achievement|Crowd Control|image=Crowd Control PD3.jpg|3=Complete Road Rage without letting a single civilian flee, die or be traded on Hard or above.}}
+
+==[[Challenges_(Payday_3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Normal or higher in Loud.
+|image = RR Additional Secure Point
+|name  = Additional Secure Point
+}}
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Hard or higher in Loud.
+|image = RR Unlocked Lockboxes
+|name  = Unlocked Lockboxes
+}}
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Very Hard or higher in Loud.
+|image = RR Additional Explosives
+|name  = Additional Explosives
+}}
+{{Pd3challenges
+|desc  = Complete [[Road Rage]] on Overkill or higher in Loud.
+|image = RR Stronger Signal 
+|name  = Stronger Signal
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete [[Road Rage]] on Hard or higher difficulty without getting downed once.
+}}
+
+==Gallery==
+<gallery>
+File:Road Rage Armored Truck.png|The armored transport in question
+File:PayDay 3 Launch Screenshot Environment 7 png jpgcopy.jpg|Environment screenshot
+File:Road rage loud 1.jpeg|The armored transport on the ramp
+</gallery>
+
+==Video==
+<gallery widths="200" captionalign="center">
+File:PAYDAY 3- Launch Trailer|thumb|PAYDAY 3 Launch Trailer
+File:PAYDAY 3 -- CONTRA -Road Rage- Music 
+</gallery>
+==Trivia==
+*In a similar vein to No Rest For The Wicked, Shayu's narration during the mission briefing has gained some level of infamy among the ''PAYDAY'' community due to the way she enunciates the word 'money' ("Earn some MAHN-NEE?").
+*Similar to the Transport heists in ''PAYDAY 2'', the Payday gang are involved in hitting a GenSec transport.
+**Unlike those heists, the GenSec armored transport in Road Rage is stated to have a SWAT escort that had to be distracted to isolate the GenSec truck, and that drilling the transport doors would take too long, instead resorting to cutting the car's electronics beneath the engine to access the cargo.
+**The interior of the GenSec truck has also changed; instead of one shelf of lockboxes containing loot, there are two shelves, with the passenger seat removed to make way for more transported goods.
+*Road Rage as a heist is structured similarly to ''PAYDAY 2''<nowiki/>'s iteration of [[Green Bridge (Payday 2)|Green Bridge]], being a linear heist taking place on a bridge and having the ability to secure (optional) loot in a garbage chute.
+*This was the ''PAYDAY 3'' development team's least favorite heist, as they considered it too linear.
+*The setting is based on the Ed Koch Queensboro Bridge. More specially the upper level of the bridge. 
+**Despite what Shade says, the "two big buildings" (the Graduate by Hilton, and the House of Cornell Tech) would actually be south of Queensboro Bridge. Thus also making the steam chimneys wrong, and instead on the north side.
+==Bugs==
+
+==References==
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

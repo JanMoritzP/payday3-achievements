@@ -1,0 +1,229 @@
+{{Stub}}{{Infobox Heist PD3
+|image= F&G_Selection_Icon.png
+|contract=1
+|loud or stealth=3
+|loot=N/A (Loot is based on how much value was exchanged from the stock market)
+|time=12:36 PM
+|place=Financial District, Manhattan
+|mic_nom=$300,000
+|mac_nom=$500,000
+|mic_har=$350,000
+|mac_har=$600,000
+|mic_ver=$450,000
+|mac_ver=$750,000
+|mic_ovk=$525,000
+|mac_ovk=$850,000
+|llp_nom=$100,000
+|alb_nom=N/A
+|alb_har=N/A
+|alb_ver=N/A
+|alb_ovk=N/A
+|smip_nom=N/A
+|smip_har=N/A
+|smip_ver=N/A
+|smip_ovk=N/A
+|smap_nom=N/A
+|smap_har=N/A
+|smap_ver=N/A
+|smap_ovk=N/A
+|lmip_nom=N/A
+|lmip_har=N/A
+|lmip_ver=N/A
+|lmip_ovk=N/A
+|lmap_nom=N/A
+|lmap_har=N/A
+|lmap_ver=N/A
+|lmap_ovk=N/A
+|loudstealthbonus=+600/+600
+|realcontractpayout=$1,300,000 (Overkill)
+|music=Pump and Dump
+|int=Stonk}}{{Description|It's time to completely ruin Scry Digital. They’re down, but we don’t want them to get back up. Who knows what else they’re gonna cook up?}}
+<!-- Good lord, Starbreeze did not need to make the description with Andrew Kang way longer than it originally did with John Concord. Only putting the first line here. -->
+'''Fear & Greed''' is the fifth and final heist within Act 3 of ''[[PAYDAY 3]]'', contracted by [[Shade]].
+
+After the [[Payday Gang]] had successfully destroyed [[SINS]], they target [[Companies#Scry Digital|Scry Digital's]] stocks in order to prevent the company from recreating SINS or any other future project that could jeopardize the gang.
+== Mission Briefing==
+TBA
+
+== Overview ==
+The stock exchange building has two main sections: the two-floor interior and the rooftop.
+
+The rooftop is particularly unnoteworthy aside from containing two boxes with a crane controller (for loud) and power boxes to three potential elevator shafts needed to entire the exchange from the rooftop.
+
+[TBA]
+
+==Mission Objectives==
+
+=== Stealth ===
+#Zipline down to the exchange
+#* Power down the elevator
+#*Grab your zipline from the air vent
+#*Force open the deactivated elevator
+#*Setup the zipline
+#Short Scry Digital's stocks
+#*Locate and enter SwapMeet Trading/Jordan Investments
+#*Hack the marked computer
+#*Search the office for transaction files
+#Download broker credentials
+#*Locate the USB access key
+#*Insert the access key into a trade booth
+#Locate and breach the transfer control room
+#*Connect our access key to the transfer controls
+#Deactivate the circuit breakers (3)
+#*Find the labeled circuit breakers
+#*Override the circuit breakers' locks
+#*Enter the circuit breakers' shutdown codes
+#Shut down the market
+#*Pick up the USB access key
+#*Pick up the EMP
+#*Place and activate the EMP
+#*OPTIONAL: Wait for the stocks to crash
+#Escape in time (1:40)
+
+===Loud===
+TBA
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=F&G
+|name=Relocated Stockbrokers 
+|desc=All stock brokers will be placed into the events room.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=F&G
+|name=Shutters Control (LOUD) 
+|desc=The shutters to the front of the Exchange will be activated.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=F&G
+|name=Sleeping Gas 
+|desc=Sleeping gas can be used to knock out anyone within Transfer Control.
+|price=10
+{{Pd3favorsrows
+|heist=F&G
+|name=Start Inside the Exchange 
+|desc=The player will spawn on the trading floor and maskless.
+|price=15
+}}
+}}
+|}
+{{clr}}
+
+==Walkthrough ==
+Without the '''Start inside the Exchange''' favor, you will ''always'' spawn on the rooftop with masks on.
+
+=== Stealth Approaches ===
+<tabber>
+|-|Stealth (Normal/favorless)=
+If doing this heist without the maskless favor, it is highly recommended you try to avoid the main floor with the trading booths as much as possible, or at least until you begin shorting Scry Digital's stocks in the Transfer Control room.
+
+If one wishes to traverse the trading floor without alerting the civilians or guards, one can use the Gateway Report booths to activate a TV lure. There are also TVs on the trade booths that serve a similar distraction role. Several civilians will leave the trading booths and watch the TVs for several minutes, allowing heisters to roam the floor with less risk. However, these civilians will only be distracted for those few minutes, and will eventually return to their booths one by one. It is recommended that you only use these lures if you have absolutely no other choice to reach a trading booth to hack.
+|-|Stealth (Start inside the Exchange favor)=
+The '''Start inside the Exchange''' favor, which enables maskless stealth, makes the stealth portion laughably easy and trivial with the right skills, particularly skills within the Conman tree.
+
+You cannot activate the EMP in casing mode. Because of this, make sure you have created an escape plan beforehand, as there will be numerous guards and countless civilians around the main floor. Getting caught at this moment will be inconvenient, but you'll still be able to escape on time, as Bile will land nearby instead of landing at the building across the exchange.
+</tabber>
+
+===Loud===
+Getting down to the exchange as quickly as possible from the rooftop is important; the cops swarm you if you don't reach it on time.
+
+Due to the large presence of civilians, it is highly recommended you attempt take hostage as many as possible, especially those on the main floor. However, this will prove difficult to achieve as going loud on the roof gives civilians much time to escape the premises, especially when the main entrance is within close proximity, which may be mitigated with the '''Shutter Control''' favor to prevent them from escaping through the main entrances (although they will still use alternative exits as a means of escape).
+
+If possible, attempt to take the civilian carrying a red keycard hostage as soon as possible. The Transfer Control room can only be accessed with a keycard, with the slower alternative being a traditional drill. If one wishes to complete the heist as soon as possible, then finding the keycard is important.
+
+'''''BE WARY OF YOUR SURROUNDINGS'''''. A significant amount of cops will spawn throughout the loud portion of the heist, overwhelming players doing the objective.
+
+== [[Challenges (Payday 3)|Challenges]] ==
+{{Pd3challenges
+|desc  = Complete Fear & Greed on Normal or higher in Loud.
+|image = F&G Start Inside the Exchange
+|name  = Start Inside the Exchange
+}}
+{{Pd3challenges
+|desc  = Complete Fear & Greed on Hard or higher in Stealth.
+|image = F&G Relocated Stockbrokers
+|name  = Relocated Stockbrokers
+}}
+{{Pd3challenges
+|desc  = Complete Fear & Greed on Very Hard or higher in Loud.
+|image = F&G Shutters Control (LOUD)
+|name  = Security Laser Glitch
+}}
+{{Pd3challenges
+|desc  = Complete Fear & Greed on Overkill or higher in Stealth.
+|image = F&G Sleeping Gas
+|name  = Sleeping Gas
+}}
+
+==Trivia==
+*In the [[PAYDAY 3 Original Timeline|original ''PAYDAY 3'' timeline]], the heist specifically targeted [[John Concord|John Concord's]] [[Companies#Treaty|Treaty]] company in revenge for his attempt to assassinate the surviving Payday gang.
+*The New York Financial Exchange is based on the New York Stock Exchange. 
+**In loud, the neighboring building the player escapes on is based on Federal Hall.
+***The height of both of the buildings is greatly exaggerated.
+*Fear & Greed was originally released as paid DLC in Update 1.4.0 on September 16, 2024, before being delisted on August 23, 2026, in Update 3.8.
+**Owners of the DLC prior to it being listed were compensated with the [[Masks (Payday 3)#Compensation_Items|Stock Jockey Iconic mask]].
+*The terms "fear" and "greed" are very often used to describe the emotional state of investors, influencing their decisions when making investments. Both of these mentalities have the ability to cause major market disruption. 
+**This is further supported by a famous Wall Street saying: "financial markets are driven by two powerful emotions – greed and fear", along with the term being coined by CNN in their "Fear & Greed Index". 
+*Previews of '''Fear & Greed''' were shown at Gamescom 2024<ref>https://www.youtube.com/watch?v=SjBWFCTIXGk</ref>.
+*The teaser trailer was accompanied by the [[PAYDAY 3 Community Events|Stock & Loaded]] event.
+*In the launch trailer of '''Fear & Greed''', which depicts Wolf having a daydream of being a famous Wall Street broker, several easter eggs can be seen: 
+**A small Dallas can be seen following Wolf from behind.
+** A Bulldozer with a drill stuck in his right eye can be seen in the crowd, a reference to Wolf killing a Bulldozer with a drill in the [[Hoxton Breakout]] trailer.
+**The infamous "NEBULA DATA ERROR" screen from ''PAYDAY 3''<nowiki/>'s launch can be seen on a billboard while Wolf is signing an autograph during his daydream.
+**The fantasy itself is likely based on the ''Wolf Of Wall Street''.
+*This is the only heist where the player spawns already masked (a favor can be used to spawn unmasked).
+*It is curious how the Payday Gang was able to get any type of public guided tour, as the New York Stock Exchange has not allowed any public tours since 2001.
+*Civilian cleaner cost is not accounted for in this heist as the money earned is through the amount stolen from the Wall Street stock exchange rather than bagged loot or small lootable items.
+*The internal name is a reference to the "Stonks" meme.
+*The name of "Jordan Investments" is likely a reference to Jordan Belfort, a former stockbroker and criminal most notable for his career's story adaptation and biography, The Wolf of Wall Street and its various adaptations.
+*Inside the SwapMeet trading office, the director's office has the name plaque "M. Nermark" with a lootable hockey statue inside. This is a reference to the late CEO of Starbreeze, Mikael Nermark, who passed away from cancer in 2021 and who was an avid hockey player.
+== Gallery==
+<gallery>
+File:Fear and greed artwork.webp|Heist artwork
+File:Fear and greed preview 1.webp
+File:Fear and greed preview 2.webp
+File:Fear and greed preview 3.webp
+</gallery>
+
+==Videos==
+<gallery>
+File:PAYDAY 3- Chapter 4 - Fear & Greed - Teaser Trailer|Teaser
+File:Stocked & Loaded - PAYDAY 3|Stock & Loaded Event teaser
+</gallery>
+
+==Bugs==
+*'''(Fixed)''' AI Bots are stuck on the blue roof and can't move during loud if the player spawned there.
+*'''(Fixed)''' A small stack of money can be stuck behind a toilet in the restroom, ungrabbable due to a developer oversight that pushed the toilet hiding it too far into the wall.
+*'''(Fixed)''' The area with the trading booths will instantly give all players a temporary but intense blue filter, making marked enemies slightly harder to see. (It is unknown if this is an oversight or an intended feature.)
+
+==References==
+<references />{{Navbox PD3 Heists}}

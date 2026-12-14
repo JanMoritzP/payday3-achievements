@@ -1,0 +1,19 @@
+{{SkillPD3
+|name = Glitch Protocol 
+|tree = Hacker
+|tier = 5
+|exp  = 5000
+|basic=  
+You can hack a guard's radio to cause a disturbance, stopping and distracting them, pausing any action they are doing. You must have a line of sight to the guard to hack them.
+The guard is distracted for {{color|positive|5}} seconds, after which they will go back to their previous action. If the guard was escorting a player, the guard will go back to patrolling. If the guard was about to detain a player, the guard will go into Search mode instead.
+Using this ability has a cooldown of 60 seconds.
+}}
+==Mechanics==
+A guard's radio can be hacked, causing them to become distracted for five seconds. During actions that require their attention, hacking their radio will cause them to stop that action, such as escorting a player out.
+
+== Strategy ==
+Having this ability to distract guards is must have for any stealth builds. For moments needing to move past a persistent guard, hacking their radio gives that small window of time needed to access an area or item. 
+
+Hacking a guard's radio is a great way to avoid getting escorted out. Being able to hack radios also acts as a great way to momentarily distract guards. Additionally, hacking a guard's radio during an attempted detaining will lead to them not detaining the player and instead just activating search.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

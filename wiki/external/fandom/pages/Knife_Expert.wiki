@@ -1,0 +1,12 @@
+{{SkillPD3New||Conman|Cutthroat|1|1|1|If your starting loadout contains Throwing Knives, receive {{color|skillpd3|1}} additional knife for every skill equipped in this branch.|For every skill equipped in this branch, Throwing Knives will penetrate {{color|skillpd3|1}} enemy and hit whatever is behind them.|image=Knife Expert Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill adds an extra Throwing Knife to a heister's inventory for every skill equipped in this branch.
+
+The Aced version allows the thrown knife to travel through 1 more enemy per skill equipped in this branch.
+
+== Strategy ==
+The Basic version of this skill is undoubtably of immense value to any heister looking to take advantage of this tree. To take full effect of the Aced version however, it's likely a heister would have to camp a spawn point for any incoming SWAT to see them lined up so perfectly. Otherwise, it's a bit of a quality-of-life change that borderlines on a gimmick. The Aced version should also be noted to the fact that the Throwing Knife will not be retrievable from the first target hit, as it will also penetrate through and land wherever it does.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Conman Skills]]

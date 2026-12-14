@@ -1,0 +1,6 @@
+{{Game-Tabs|pdth=Update history|pd2=PC update history (Payday 2)|pd3=PC update history (Payday 3)}}
+<tabview>
+PC update history (Payday 3, 2023)|2023
+PC update history (Payday 3, 2024)|2024
+</tabview>
+[[Category:PAYDAY 3]]

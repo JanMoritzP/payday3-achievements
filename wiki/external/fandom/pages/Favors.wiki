@@ -1,0 +1,98 @@
+{{Game-Tabs|pd2=Assets|pd3=Favors}}
+{{For|grouped based reward distribution of heist-specific Favors that have been reworked in [[PAYDAY 3]]|the new method of earning Favors|Challenges (Payday 3)}}
+'''Favors''' is a mechanic in ''[[PAYDAY 3]]'', descending from the original [[Assets]] and partially the [[Pre-Planning]] feature from ''PAYDAY 2'' and a rather noticeable simplification of the previous mechanics.
+
+== Usage ==
+Rather than a player purchasing all the assets available in a heist or having a more player-driven asset placement map like in pre-planning, a heist is limited to four favors, each one being given by choice to a player during the heist preparation phase. Only one favor can be used per person, and no copy of the same favor can be used by another player. There are no limits to how many favors a player can store in their inventory.
+
+There is little to no variations in where favors spawn in a map on any heist startup (aside from heist-specific difficulty changes or variations), and there is (currently) no way to determine which favor can be placed where.
+
+Favors are split into two categories:
+
+# Generic favors
+# Heist-specific favors
+
+When a favor is used, it will be consumed. Restarting a heist will consume the favor.
+
+== Generic Favors ==
+Generic favors can be purchased from [[Gage]] in the Vendors store. These favors are considerably cheap and have no fluctuating prices. There are currently four generic favors in the game:
+
+# Zipline Bag 
+# Medic Bag
+# Armor Bag
+# Ammo Bag
+
+The Zipline Bag is unavailable on the following heists.
+
+*[[Dirty Ice]]
+*[[99 Boxes]]
+*[[Diamond District]]
+*[[First World Bank (Payday 3)|First World Bank]] 
+*[[Bank Withdrawal]] 
+*[[Search And Seizure]]
+
+== Heist-Specific Favors ==
+Unlike generic favors, these ones affects a heist on a more notable level, varying from major changes to minor differences. These favors may open new locations for heisters to secure loot, spawn a convenient item needed to progress a heist (such as keycards, QR codes or thermite), create a new spawn location when starting a heist, increase or decrease civilian presence, increase or decrease timed objectives.
+
+These heist-specific favors can '''not''' be bought from [[Gage]]. They can only be obtained by completing heists in specific groups or gaining a new Renown level. In essence, you can only obtain a favor for Fear & Greed if you complete a heist in the same group, such as Rock The Cradle, Under The Surphaze and Touch The Sky.
+
+As of now, only the '''Favors''' for [[Delivery Charge]] and [[Shopping Spree]] can be purchased in the Vendors menu along with being in rotation. 
+
+===Obtaining Favors===
+====Pricing====
+{| class="fandom-table"
+|'''Favor'''
+|'''Price'''
+|-
+!colspan="2" | Generic  
+|-
+|Ammo Bag || [[File:PD3 Cash Icon color.png|18px]]10,000 
+|-
+|Armor Bag || [[File:PD3 Cash Icon color.png|18px]]10,000
+|-
+|Medic Bag || [[File:PD3 Cash Icon color.png|18px]]10,000
+|-
+|Zipline Bag || [[File:PD3 Cash Icon color.png|18px]]10,000
+|-
+!colspan="2" | Heist Specific 
+|-
+|Boat Arrival || [[File:PD3 Cash Icon color.png|18px]]15,000
+|-
+|Road Rage Redux || [[File:PD3 Cash Icon color.png|18px]]62,000
+|-
+|Refrigerated Tech || [[File:PD3 Cash Icon color.png|18px]]85,000
+|-
+|Max Capacity || [[File:PD3 Cash Icon color.png|18px]]105,000
+|}
+
+====Standard Groups====
+As heist-specific favors are allocated in obtainable groups, they can be obtained in the following groups:
+{| class="fandom-table"
+|-
+| [[Rock The Cradle#Favors|Rock The Cradle]] || [[Under The Surphaze#Favors|Under The Surphaze]] || [[Touch The Sky#Favors|Touch The Sky]] || [[Fear & Greed#Favors|Fear & Greed]]
+|-
+| [[Road Rage#Favors|Road Rage]] || [[99 Boxes#Favors|99 Boxes]] || [[Cook Off (Payday 3)#Favors|Cook Off]] || [[Boys In Blue#Favors|Boys In Blue]] || [[Party Powder#Favors|Party Powder]]
+|-
+| [[No Rest For The Wicked#Favors|No Rest For The Wicked]] || [[Gold & Sharke#Favors|Gold & Sharke]] || [[First World Bank (Payday 3)#Favors|First World Bank]] || [[Syntax Error#Favors|Syntax Error]]
+|-
+| [[Dirty Ice#Favors|Dirty Ice]] || [[Turbid Station#Favors|Turbid Stations]] || [[Diamond District#Favors|Diamond District]] || [[Houston Breakout#Favors|Houston Breakout]] || [[Delivery Charge#Favors|Delivery Charge]]
+|}
+
+====Smash & Grab Groups====
+[[Smash & Grab]] variants of heists will yield four heist specific '''Favors''' from a heists inside various groups. However Smash & Grab heists do not have their own specific '''Favors'''.
+
+{| class="fandom-table"
+|'''Smash & Grab Heist'''
+|colspan="4" style="text-align: center;" | '''Standard Heist'''
+|-
+| [[Bank Withdrawal]] || [[No Rest For The Wicked#Favors|No Rest For The Wicked]] || [[Dirty Ice#Favors|Dirty Ice]] || [[Touch The Sky#Favors|Touch The Sky]] || [[Diamond District#Favors|Diamond District]]
+|-
+| [[Search And Seizure]] || [[Road Rage#Favors|Road Rage]] || [[Cook Off (Payday 3)#Favors|Cook Off]] || [[Boys In Blue#Favors|Boys In Blue]] || [[Party Powder#Favors|Party Powder]]
+|}
+
+== Trivia ==
+*Despite '''Favors''' being the ''PAYDAY 3'' replacement for the Assets and Pre-Planning mechanic from ''PAYDAY 2'', the [[PAYDAY 3 Official Soundtrack|soundtrack]] "You Know The Drill" and unused in-game files indicate that ''PAYDAY 3'' was intended to inherit the Pre-Planning system, before the system was replaced by Favors.
+*Initially restarting a heist would consume any '''Favors''' active an additional time.
+*All heist specific '''Favors''' are planned to be purchasable inside the Vendors. With [[Delivery Charge]] serving as the initial test.  
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

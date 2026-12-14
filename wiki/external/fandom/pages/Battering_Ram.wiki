@@ -1,0 +1,17 @@
+{{SkillPD3
+|name= Battering Ram
+|tree= Escapist 
+|exp= 5000
+|tier=5
+|basic= As long as you have {{color|edge|EDGE}}, {{color|grit|GRIT}}, or {{color|rush|RUSH}}, you can sprint or slide through locked doors to breach them. Only effective on doors with locks that can be picked or shot.
+}}
+
+==Mechanics==
+
+Doors that must be lock picked can be be opened by sprinting or sliding into while either {{color|edge|EDGE}}, {{color|grit|GRIT}}, or {{color|rush|RUSH}} is activate. Once a door has been breached, it cannot be closed again. 
+
+==Strategy== 
+
+With how accessible the buffs {{color|edge|EDGE}}, {{color|grit|GRIT}}, or {{color|rush|RUSH}} are, this skill mitigates needing to lock pick doors. However, once breached, these doors will not be able to be closed again. This is important on stealth, as guards will notice the breached door and call for search. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

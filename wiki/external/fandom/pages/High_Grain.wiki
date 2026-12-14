@@ -1,0 +1,13 @@
+{{SkillPD3
+|name= High Grain
+|tree= Ammo Specialist
+|tier= 5
+|exp= 5000
+|basic= All placed Ammo Bags increase armor penetration by {{color|positive|0.2}} for {{color|value|30}} seconds after interaction, for you and all your crewmates.
+Every additional crew member equipped with this skill increases weapon damage by {{color|positive|5}}% on top of that.}}
+==Mechanics==
+Upon using an [[Ammo Bag (Payday 3)|Ammo Bag]], the amount of total armor penetration increased by {{color|positive|0.2}}, this buff lasting for {{color|value|30}}. With this buff stacking by {{color|positive|5}}% if other crew members have it equipped. 
+==Strategy==
+Depending on the situation, an Ammo Bag may already be placed down in a defensive area. If on higher difficulties, then there is an even higher chance of being swarmed in certain areas, like the vault in [[First World Bank (Payday 3)|First World Bank]]. 
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

@@ -1,0 +1,118 @@
+{{stub}}{{Infobox Heist PD3
+|image=FF Select Icon.png
+|contract=1
+|loud or stealth=1
+|loot=Money
+|mic_nom=$400,000
+|mac_nom=$800,000
+|mic_har=$500,000
+|mac_har=$900,000
+|mic_ver=$600,000
+|mac_ver=$1,000,000
+|mic_ovk=$700,000
+|mac_ovk=$1,300,000
+|bag=12
+|loudstealthbonus=+600 (Loud)<br>+350 (Stealth)
+|bagbonus=+500
+|realcontractpayout=$1,164,500 (Overkill)
+|music=N/A
+<!-- No official name, but some people unofficially call it "Sharknight". Please wait for official confirmation before changing the music parameter input. -->
+|int=SharkeNight}}{{Quote|We're gonna make a little visit to the main branch of Gold & Sharke. And we're getting cozy, going in at night. One of our contacts got wind that they're getting a late-night shipment. My guess? Some private, under-the-table resources. What we know for sure is that it will be lucrative. You're going in hot, so stock up on ammo. Oh yeah, we're blowing that vault wide open. I got the explosives lined up.|Shade debriefing the player.}}
+'''Feeding Frenzy''' is a Side Hustle heist in ''[[PAYDAY 3]]'', added in Update 3.10 on October 26, 2026.
+
+Returning to the Gold & Sharke bank, the Payday Gang stages a daring night heist.
+
+== Objectives ==
+# Enter Gold & Sharke Bank
+## Reach the vault
+# Breach the vault
+## Drill the vault door handle
+## Find the stashed explosives
+## Place and rig explosives
+## Place more explosives (random chance to occur)
+# Loot the vault
+# Make your way to the sewer
+## Open the elevator
+## Find the stashed explosives
+## Throw the explosives down the elevator shaft
+## Find and deploy zipline
+# Secure the loot
+# Escape
+## Secure all loot
+
+== Favors ==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=FF
+|name=Special Loot 
+|desc=The vault will hold a valuable stone.
+|price=10
+}}
+|}
+{{clr}}
+
+== Walkthrough ==
+Starting on the roof and immediately starting loud, the player first must enter Gold & Sharke bank using thermite on either of the two doors. Once the thermite has burned through, the player must reach the vault and place a drill onto the handle. The drill must be protected against SWAT. Once the handle has been removed, explosives must be found in either the Security Room or in crates on the second level within the vault room. The zipline bag is also found within the second floor crates.
+
+Once a single bag of explosives has been found it, it must be placed in-front of the vault door and rigged. Once the vault door has been opened, the player must loot the vault of cash. Following the cash being bagged, the player must find another bag of explosives and the zipline to escape via the elevator into the sewers.
+
+Once down into the sewers, bags can be thrown through an opening in the grates. To reach the speed boat escape, the player must run through the maintenance room to the speed boat. Once the loot is secured, the escape will activate.
+
+=== Alternative Escape ===
+If the first bag of explosives didn't properly unbolt the latches, the second bag of explosives must be used onto the vault door. After looting the vault, the player will instead escape on the roof via helicopter. Shade will callout what part of the roof [[Bile]] will remain at.
+
+=== All Loot ===
+There are a total of {{color|skillpd3|12}} bags, all of which are stored within the vault. There is a chance for the bags to either be primarily stored on the center table and deposit boxes, or for a majority of the bags to be in the counting cages and deposit boxes.
+
+== Variations ==
+* Whether the explosives unbolt the lock on the first try.
+* Whether the explosives are stored within the security room or crates.
+* Which crate the zipline bag is inside.
+* Where the cash is primarily stored - either on the center table or in the counting cages.
+* What part of the roof Bile will stay at.
+
+== Difficulty Changes ==
+===Very Hard===
+{{Achievement|Tactical Flashlights|image=Modifier Tactical Flashlights.png|3=[[Shield (Payday 3)|Shields]] will come equipped with a tactical light that will blind players if looked at for an extended period of time.}}
+===Overkill===
+{{Achievement|Calling Backup|image=Modifier Calling Backup.png|3=The total spawn limit of all special units, besides [[Cloaker (Payday 3)|Cloakers]] and [[Techie|Techies]], will increase by {{color|skillpd3|1}}.}}
+
+== [[Achievements (Payday 3)|Achievements]] ==
+''Feeding Frenzy currently has no achievements.''
+
+== [[Challenges (Payday 3)|Challenges]] ==
+''Feeding Frenzy currently has no challenges.''
+
+== Gallery ==
+TBA
+
+== Video ==
+TBA
+
+== Trivia ==
+* Discounting [[Smash & Grab]] heists, Feeding Frenzy is the first heist in ''PAYDAY 3'' to return to a [[Gold & Sharke|previous heist location]], similar to ''PAYDAY 2''<nowiki/>'s [[Breakin' Feds]] returning to the FBI headquarters after [[Hoxton Breakout]].
+* The track for Feeding Frenzy is the first track to not have a stealth section.
+** It is also the first track since [[Fear & Greed|Fear & Greed's Pump and Dump]] to have two different assault variations.
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]
+[[Category:PAYDAY 3 Side Hustle heists]]

@@ -1,0 +1,18 @@
+{{SkillPD3New||Soldier|Juggernaut|4|3|4|Automatically deflect the Dozer’s melee and Bull Rush attacks.<br>You also face no movement penalty from the Nader’s gas cloud.|Disengage from Zapper and Cloaker stun attacks. This ability has a {{color|skillpd3|60}} second cooldown.|image=Bastion Icon.png}}
+
+== Mechanics ==
+The Basic version will automatically deflect a [[Bulldozer (Payday 3)|Dozer's]] kick attack, as well as when said Dozer charges straight for the heister. The movement penalty removed from being within a [[Nader|Nader's]] poisonous gas cloud is also removed. 
+
+The Aced version allows the heister to disengage or escape a [[Cloaker (Payday 3)|Cloaker]] and [[Zapper|Zapper's]] Stun Attacks. This mechanic can be used one time, every {{color|skillpd3|60}} seconds.
+
+== Strategy ==
+The Basic version will allow the heister to be as close to the Dozer without suffering the destructive stun effects of being kicked. While the shotgun a Dozer carries is still worth serious consideration, alleviating oneself of not being able to retaliate is a noteworthy boon.  It can also help against surprise charges that may catch the heister off-guard. It also helps with escaping the gas clouds from a Nader. 
+
+The Aced version is less pronounced with effective teamwork, communication, and spatial awareness. However, the usefulness still does not go understated if there aren't any other heisters to assist, one is playing in offline mode with slower-to-react bot teammates, or the health of the heister is too low to endure prolonged damage from a stun. 
+
+==Trivia==
+*The icon for '''Bastion''' was changed in Update 3.2, with the icon changing to "better represent the skill". 
+*Unusually, in Update 3.1, the basic and aced version's benefits were swapped together, with the only significant change being that Cloaker and Zapper disengagements were increased from 45 to 60 seconds.
+[[Image:Bastion Icon Old.png|thumb|left|100px|The original icon.]]
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]
+{{Payday 3 skills}}

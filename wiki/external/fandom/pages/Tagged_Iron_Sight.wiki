@@ -1,0 +1,15 @@
+{{Infobox weapon mod pd3
+|name         = Tagged Iron Sight
+|image        = Tagged Iron Sight.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|special      = 1.15
+|comp         = <small>'''Shotguns:'''</small><br>[[Mosconi 12 Classic|{{color|white|Mosconi 12 Classic}}]]{{•}}[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]
+|trivia       = *The Tagged Iron Sight is based on the Williams Ghost Ring Red/Green Universal Gun Sight.
+*The Tagged Iron Sight was used as the default iron sight for the [[FIK-22 TLR]]. 
+|int_name     = Sight_Tagged
+|}}

@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Extra Pockets
+|image = ExtraPockets
+|tree = Scrambler
+|tier = 4
+|exp  = 3000
+|basic=  If you have a tool in your loadout, you start the heist with {{color|positive|50}}% more tools of that type, rounded up (minimum one additional tool).}}
+==Mechanics==
+The total amount of Tools in your loadout is increased by {{color|positive|50}}%.
+
+== Strategy ==
+Since this skill gives {{color|positive|50}}% instead of a set amount of additional tools. Some tools, like the [[Infrasonic Mine]], benefit greatly from more uses, while the [[ECM Jammer (Payday 3)|ECM Jammer]] still gets granted the same buff. This pairs well with the [[Armor_Lining#Specialist_Frame|Specialist Frame]], as the Specialist Frame grants an additional tool, even though it doesn't contribute to the {{color|positive|50}}% increase, its still nice to have an extra tool of any kind.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,13 @@
+{{SkillPD3New|Scavenger|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|3%}} chance to restore {{color|skillpd3|1}} throwable.<br>Throwables can only be restored up to your maximum carrying capacity, which you may increase through other skills.|The chance to restore a throwable from an ammo pickup raises to  {{color|skillpd3|5%}}.|image=Scavenger Icon.png}}
+
+== Mechanics ==
+The Basic version gives a {{color|skillpd3|3%}} chance, when picking up ammo from the ground, to restore {{color|skillpd3|1}} throwable. It will only restore up to as many throwables as a heister can carry, which can be increased through other skills (i.e., [[Stockpile: Frag Grenades]], [[Stockpile: Shock Grenades]], etc.)
+
+The Aced version raises the chance from {{color|skillpd3|3%}} to {{color|skillpd3|5%}}.
+
+== Strategy ==
+While the skill point investment needed to gain scavenger could be inconvenient, as it is part of a subtree that specializes in frag grenades, this skill by itself is a good way to replenish all throwables when scrounging the area for ammo pickups. It also demonstrates excellent synergy with the [[Ammo Funnel]] skill, as ammo pickups will automatically be grabbed and applied to the heister. While an [[Ammo Bag (Payday 3)|Ammo Bag]] is still the superior option for replenishing throwables, this skill provides a middle-ground in self-sustainability. 
+
+This pairs best with any skill that increases the amount of grenades of any types, such as [[Utility Belt]] or any of the Stockpile skills, which can compensate for the low 3% or 5% chance to restore a throwable. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

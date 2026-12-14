@@ -1,0 +1,26 @@
+{{Quote|Blend in by standing out in these First Responder outfits. A skilled criminal knows that every advantage matters. Dress like a paramedic to throw people off their guard, giving you an edge. Until they see your gun, of course.|The Shop Description}}
+{{Pd3dlc
+|name       = First Responder Tailor Pack
+|image      = File:FR Tailor.jpg
+|caption    = First Responder Tailor Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertainment
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X<br>Xbox Series S
+|release    = April 21, 2026
+|price      = '''Free'''
+|type       = 5
+|store      = Steam Store<br>Epic Games Store<br>PlayStation Store<br>Xbox Store
+}}
+The '''First Responder Tailor Pack''' is a free [[Downloadable Content (Payday 3)|DLC]] for ''[[PAYDAY 3]]'', released on April 21st, 2026.
+
+Once purchased, {{color|skillpd3|1}} copy of each [[Outfits|Outfit]] will be automatically added to the player's inventory.
+==Outfits==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Code Blue Icon.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|Code Blue}}]]'''
+Field Surgeon Icon.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|Field Surgeon}}]]'''
+Night Shift Icon.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|Night Shift}}]]'''
+The Paramedic Icon.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|The Paramedic}}]]'''
+Red Death Icon.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|Red Death}}]]'''
+</gallery>
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]]

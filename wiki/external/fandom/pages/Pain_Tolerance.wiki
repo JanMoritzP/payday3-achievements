@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Pill Pusher|3|2|3|Any damage inflicted on your Adrenaline is reduced by {{color|skillpd3|10%}}.|While at full health, you gain 25 Adrenaline when you steal loose cash, perform a takedown, kill an enemy with a Throwing Knife, revive a crewmate, or when a crewmate uses your Medic Bag.|image=Pain Tolerance Icon.png}}
+
+== Mechanics ==
+The Basic version grants the heister 10% damage reduction if they currently have Adrenaline.
+
+The Aced version grants them the ability to gain Adrenaline by performing various "loud" and "stealth" activities.  
+
+== Strategy ==
+The Basic version of this skill provides a lot of quality of life for a heister moving through the Conman tree. A Conman typically trades armor for health, amplified through Adrenaline. Think of the damage reduction for this skill being like armor plates for your Adrenaline. Besides helping the player to stack more Adrenaline by performing actions in "loud" and "stealth", the Aced version takes the damage reduction already present in the Basic version and raises it even higher. All of this is to give a heister's Adrenaline bar a longer shelf life.{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

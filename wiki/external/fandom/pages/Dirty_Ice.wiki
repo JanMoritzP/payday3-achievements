@@ -1,0 +1,251 @@
+{{Infobox Heist PD3
+|image=DI SELECT.png
+|contract=3
+|loud or stealth=3
+|loot=Cheap Jewelry<br>Cleaned Cheap Jewelry<br>Expensive Jewelry<br>Cleaned Expensive Jewelry<br>Rare Stone
+|bag=14
+|llt=TBA
+
+|mic_nom=47
+|mic_har=93
+|mic_ver=160
+|mic_ovk=324
+|mac_nom=230
+|mac_har=307
+|mac_ver=383
+|mac_ovk=537
+|alb_nom=350
+|alb_har=350
+|alb_ver=500
+|alb_ovk=650
+|llp_nom=TBA
+|llp_har=TBA
+|llp_ver=TBA
+|llp_ovk=TBA
+
+|sc_nom=150
+|sc_har=150
+|sc_ver=250
+|sc_ovk=300
+|smip_nom=52,000
+|smip_har=78,000
+|smip_ver=120,000
+|smip_ovk=183,000
+|smap_nom=272,000
+|smap_har=326,000
+|smap_ver=418,000
+|smap_ovk=464,000
+
+|lc_nom=150
+|lc_har=200
+|lc_ver=250
+|lc_ovk=350
+|lmip_nom=48,000
+|lmip_har=72,000
+|lmip_ver=108,000
+|lmip_ovk=163,200
+|lmap_nom=236,000
+|lmap_har=300,000
+|lmap_ver=354,000
+|lmap_ovk=401,200
+
+|time=3:30 PM
+|place=Sutton Place
+|int=JewelryStore<br>Jewelry<br>lvl01
+|achievement=[[File:Cleanin' It Out.jpg|Complete Dirty Ice having secured all cleaned jewelry bags on Overkill.|22px]][[File:Smash and Grab.jpg|Complete Dirty Ice within 120 seconds of spawning.|22px]]
+}}{{Quote|It may not look like much, but don't a humble facade fool you.|The Butcher offering the heist.}} {{Voice|But1.wav}}
+
+'''Dirty Ice''' is a Core Heist in ''[[PAYDAY 3]]'' and second to take place canonically.
+
+In order to obtain information from a source connected to [[The Butcher]] on the whereabouts of [[Houston]], the Payday gang robs the Ashton Fine jewellers of precious diamonds.
+
+== Objectives==
+<tabber>
+Stealth=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Stealth'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+# Case the jewelry store
+# Steal and secure jewelry
+## OPTIONAL: Access the VIP showroom
+## OPTIONAL: Enter the workshop 
+{{#if:{{IsDesktop}}||</div></div>}}
+|-|Loud=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Loud'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+# Case the jewelry store
+# Steal and secure jewelry
+## OPTIONAL: Disable the lockdown
+## OPTIONAL: Enter the workshop 
+# Signal the getaway
+# Holdout until getaway arrives 
+# OPTIONAL: Defend the getawy
+# Holdout until the getaway returns
+# Escape
+## OPTIONAL: Secure all loot
+{{#if:{{IsDesktop}}||</div></div>}}
+</tabber>
+==Favors== 
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=DI
+|name=Distracted Manager 
+|desc=The manager will be in the employee break room and out of the main show floor.
+|price=8
+}}
+{{Pd3favorsrows
+|heist=DI
+|name=Employee Entrance 
+|desc=The back entrance will be open.
+|price=6
+}}
+{{Pd3favorsrows
+|heist=DI
+|name=Escape Van 
+|desc=Twitch will stay until the arrival of First Responders.
+|price=6
+}}
+{{Pd3favorsrows
+|heist=DI
+|name=Rooftop Chopper 
+|desc=Bile will arrive on the roof of the building behind Ashton Fine.
+|price=11
+}}
+|}
+{{clr}}
+=='''Walkthrough'''==
+<tabber>Stealth=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Stealth'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+In stealth, the gang starts unmasked, across the street from the jewelry store. After entering the store, Shade tells them to watch out for the cameras and guard(s) in the front, and mentions that the manager is there in the front as well. The manager does not stay forever and Shade will tell the gang when the manager will leave the area with one minute notice. 
+
+A good strategy is to gain access to the back offices, then either gaining access to the manager's computer or guessing the number pad password (by viewing all 3 possible choices for the password) and then gaining access to the basement and turning off power to the VIP room along with opening the secret safe. 
+
+You can then simply loot the VIP room and finish the mission that way, all without masking up.
+
+Once you have information of the illicit documents and have gone into the VIP room next to the retinal scanner, Shade will say that she will call manager to get her to come into the VIP room. Once she says this, you can go back into the manager's office and interact with the phone to call the manager. Shade will then call the manager to get her to walk into the VIP room, this method will sometimes glitch and the manager will not always walk into the VIP room. If the manager does not walk into the VIP room you can either finish the heist by taking the jewelry in the VIP section and not scanning it for more money or you can take down the front of the store and move her in(which is extremely difficult). 
+
+If the manager does come into the VIP room, take her down without alerting any civilians in the front or anyone else. She can then be forced to open to the door to the scanning room, guards do not patrol the scanning room area but, in some difficulties, can patrol the VIP room area. Once you have access to the scanning room take the jewelry into the scanning machine and to start scanning, once the process is done for a bag, the jewels can be re-bagged and brought into the van. The machine can hold any number of bags for scanning but can only scan one at a time and when one is done it has to be taken out before it starts scanning the next bag.
+
+The vault can be opened at any time with a civilian from the offices and access to the hallway without being seen. To do this, push the employee civilian into the button on the desk for them to hold it down and with the keycard from the basement, you can open the vault, then pick the lock to get the large gem. To clear the level of all loot you would need to take down the front to clear out the front. This is near impossible to do without a coordinated team and still extremely hard to do then. However, it is possibly made easier by lowering the windows blinds in the front while in casing mode.
+{{#if:{{IsDesktop}}||</div></div>}}
+|-|Loud=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Loud'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+At any point when the alarm goes off the civilians will begin to flee from the front of the store and from the back offices. Some doors can be shot open instead of using QR codes however some areas will be automatically shut off. 
+
+The VIP room locks down until you flip the power switch in the safe room. You can then take the jewelry and start bagging it up.
+
+You can then go outside to signal flare in the middle of the street and then wait until the get away helicopter arrives. 
+
+You can also take the manager hostage and throw her in front of the scanning room for more money per bag. You can then use her or another employee civilian to open the vault along with the red keycard from the safe room in the basement. To do this move her or another employee civilian into the manager's office and through them on the red button, then open the door with the keycard.
+
+Guards may try to cut the power to stop you from scanning the jewelry, you can turn it back on by finding a switch which is highlighted. 
+
+Once you have enough loot loaded into the helicopter, you can then leave. The helicopter will leave on its own if it is taking too much fire and not properly defended but will come back to a further location. 
+{{#if:{{IsDesktop}}||</div></div>}}
+|-|All Loot=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Loud'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+[[File:Dirty Ice Main Showroom Loot.png|thumb|right|400px]]
+There are a total of 14 bags, with the Rare Stone required to earn the All Loot Bonus. The 13 bags of standard jewelry are distributed across two main areas: the main showroom and the VIP showroom. Cleaning the jewelry is not required to receive the All Loot Bonus.
+
+The main showroom contains 8 bags, while the VIP showroom contains 5 bags. All 13 bags of jewelry can be cleaned for additional value, with cleaning approximately doubling their worth.
+
+Although the Rare Stone uses a two-player mechanic, it can still be obtained solo. After acquiring the Red Keycard, a civilian can be used as a human shield and used to activate the button inside the manager’s office. Shoving them onto the button will force it to be pressed, allowing the vault door to be opened with the Red Keycard, and allowing for the Rare Stone to be taken.
+
+The main showroom loot is shown here on the right. Red X-marks indicate bagged loot, while open spaces mark the locations of loose loot, such as rings and necklaces. Sections with gray lines contain no loot. All bags of jewelry remain in this state, none of their locations are randomized.
+
+{{#if:{{IsDesktop}}||</div></div>}}
+</tabber>
+==Variations==
+*A QR code may spawn on a guard that patrols the back lot. This only happens on difficulties lower than Very Hard.
+*The blue keycard will always spawn on a random guard, but if the Lead Guard modifier is active, it will most likely spawn on the lead guard himself.
+*The red keycard usually spawns in the locked basement room, but may be carried by an extra guard patrolling the basement on higher difficulties.
+*Phones that contain QR codes will spawn in random locations.
+*Cameras in the main showcase room will alternate positions.
+*Whether the basement code is on the whiteboard in the office, written down in the VIP room, or is the employee of the month ID number.
+
+==Difficulty Changes==
+===Hard===
+*The [[FBI Van]] may spawn.
+*A civilian employee will be inside the VIP showroom.
+
+===Very Hard===
+*An additional guard will spawn near the back smoking area and in the basement.
+*The Red Keycard will be on the basement guard rather than in the room containing the safe and power box.
+
+
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|Cleanin' It Out|jpg|Complete Dirty Ice having secured all cleaned jewelry bags on Overkill.}}
+{{Achievement|Smash and Grab|jpg|Complete Dirty Ice within 120 seconds of spawning.}}
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Dirty Ice on Normal or higher in Stealth.
+|image = DI Distracted Manager
+|name  = Distracted Manager
+}}
+{{Pd3challenges
+|desc  = Complete Dirty Ice on Hard or higher in Loud.
+|image = DI Escape Van
+|name  = Escape Van
+}}
+{{Pd3challenges
+|desc  = Complete Dirty Ice on Very Hard or higher in Loud.
+|image = DI Rooftop Chopper
+|name  = Rooftop Chopper
+}}
+{{Pd3challenges
+|desc  = Complete Dirty Ice on Overkill or higher in Stealth.
+|image = DI Employee Entrance 
+|name  = Employee Entrance
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete [[Dirty Ice]] after cleaning at least {{color|skillpd3|6}} jewelry bags.
+}}
+==Gallery==
+<gallery>
+File:Samat-khovtioonkij-jewelstore-facade.jpg|Concept art
+File:Samat-khovtioonkij-jewelstore-entrancenwindow.jpg|3D concept art
+</gallery>
+
+==Video==
+<gallery widths="200" captionalign="center">
+File:PAYDAY 3- Launch Trailer|thumb|PAYDAY 3 Launch Trailer
+File:PAYDAY 3 -- RUBY RUSE -Dirty Ice- Music
+</gallery>
+==Trivia==
+*Concept art for the heist was done by Samat Khovtioonkij<ref>https://www.artstation.com/artwork/GeGGaV</ref>.
+*The heist takes place at South Sutton Place and East 57th Street.
+**The area is correctly two blocks from the Queensboro Bridge overpass and 59th street.
+
+==Bugs==
+==References==
+<references />
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

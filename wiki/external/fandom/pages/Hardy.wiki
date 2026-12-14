@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Hardy
+|tree = Tank
+|tier = 2
+|exp  = 500
+|basic=  When one of your armor chunks breaks, you gain damage immunity for 2 seconds.}}
+==Mechanics==
+When an armor plate breaks, you will not take any damage from enemies for {{color|positive|2}} seconds.
+
+== Strategy ==
+Like the aced [[Tank]] skill, using armor plates that are likely to break, such as [[Armor Lining#Impact_Plate|Impact Plates]], the damage immunity can be used to both move to cover, and to contribute to the restore time needed to gain the plate back. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Box RDS
+|image        = Box RDS.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Vertical Recoil
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -10
+|special      = 1.15
+|comp         = <small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Signature 403|{{color|white|Signature 403}}]]{{•}}[[SP Model 11|{{color|white|SP Model 11}}]]{{•}}[[Stryk 7|{{color|white|Stryk 7}}]]{{•}}[[Tribune 32|{{color|white|Tribune 32}}]]{{•}}[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]{{•}}[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]<br><small>'''Revolvers:'''</small><br>[[J&M Castigo 44|{{color|white|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|white|Sforza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]<br><small>'''SMGs:'''</small><br>[[SG Compact-7|{{color|white|SG Compact-7}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|trivia       = *The Box RDS is based on the Aimpoint ACRO P-2 Red Dot Reflex Sight.
+*In reality, the magnification of reflex sights does not exceed 1x.
+|int_name     = Sight_Box
+|}}

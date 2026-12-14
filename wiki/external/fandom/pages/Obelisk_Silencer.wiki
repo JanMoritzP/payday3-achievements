@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Obelisk Silencer
+|image        = Obelisk Silencer.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Spread
+|stat_1_value = 5
+|stat_2       = Damage Distance
+|stat_2_value = -5
+|special      = S
+|comp         =
+<small>'''Marksman Rifles:'''</small><br>[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Signature 403|{{color|white|Signature 403}}]]{{•}}[[SP Model 11|{{color|white|SP Model 11}}]]{{•}}[[Stryk 7|{{color|white|Stryk 7}}]]{{•}}[[Tribune 32|{{color|white|Tribune 32}}]]{{•}}[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[SG Compact-7|{{color|white|SG Compact-7}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[Russell JB-9|{{color|dlc|Russell JB-9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Obelisk Silencer is based on the SilencerCo Osprey 45 Suppressor.
+*The name may serve as reference to when birds "obelisk" or reach a "delta wing", given the the suppressor the Obelisk is based is on is the model Osprey.
+*The Obelisk Silencer shares an identical name to the [[12G Obelisk Silencer]], this is due to both having extremely similar designs made by SilencerCo, albeit adjusted to fit their associated caliber.
+|int_name     = BarrelExt_ObeliskSilencer
+|}}

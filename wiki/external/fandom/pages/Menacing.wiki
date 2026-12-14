@@ -1,0 +1,19 @@
+{{SkillPD3
+|name = Menacing
+|tree = Manipulator 
+|tier = 5
+|exp  = 5000
+|basic=  You can shout at guards, SWAT or Heavy SWAT within 5 meters of you to force them to surrender. As long as you're aiming at them, they will go down on their knees and drop their weapon. Any damage dealt to them or taking your aim off of them interrupts this process. <br>
+Once fully surrendered, the SWAT obeys all the rules of a civilian, including any penalties of killing them. You can't have more than one SWAT as a hostage at any time.
+}}
+==Mechanics==
+Any type of non-special enemy, can be intimated and forced to surrender. Once surrendered, they will then act like a civilian, being able to be traded and have penalties if killed. There can only be one SWAT hostage at a time. 
+
+== Strategy ==
+There is an eventual limit to the number of civilian hostages, so this skill allows for the ability to have a theorectically infinite amount of hostages by taking enemies hostage instead. It will work even after an intimated SWAT is freed by the Hostage Rescue Team, since another one can be immediately intimated. 
+
+A more obscure benefit from this skill that makes Menacing one of the best hostage-related skills is its ability to take guards and first responders hostages. Guards and First Responders (the unarmoured police units that arrive during the pre-assault negotiation phase) have no hostage limit, and thus, if a team requires extra hostages just before the start of an assault, taking first responder hostages can be helpful, as they tend to come in large groups before the more heavily armoured SWAT units arrive. However, such strategy are not applicable on heists such as [[Road Rage]] and [[Party Powder]], where First Responders do not arrive at all and are immediately replaced with SWAT units. 
+
+This also can can be applicable with trading for [[Consumables]]. You can trade an intimated enemy during the control phase, and then have a replacement during the assault. As such, this skill has a strong synergy with [[Manipulator|Manipulator aced]], [[Negotiator]] and [[Silver Tongue]], as trading employees, guards or law enforcement count as extra hostages and provides incredible returns on consumables.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

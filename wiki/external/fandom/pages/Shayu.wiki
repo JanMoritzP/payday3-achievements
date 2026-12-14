@@ -1,0 +1,40 @@
+{{Infobox character|Box title=Shayu|affiliations=Golden Triad|name=Shayu|country=China|hair=Black|ethnicity=Chinese|image=File:Shayu pd3.png|caption=Shayu on the mission prompt for [[Road Rage]] and [[Party Powder]] in [[PAYDAY 3]].|class=Golden Triad leader|language=Chinese (Cantonese)<br>English|voiced=[https://www.imdb.com/title/tt3024414/characters/nm2759873?ref_=ttfc_fc_cl_t30&#124; Elizabeth Chan]|series=[[PAYDAY 2]]<br>[[PAYDAY 3]]|portrayed=N/A}} {{Quote|So you need to get back in the game? Earn some money??|Shayu debriefing the player on [[Road Rage]].}}
+'''Shayu''' is a member of the Golden Dagger Triad and a part of the inner circle. She is a contractor in ''[[PAYDAY 2]]'' and ''[[PAYDAY 3]]''.
+
+==Biography==
+{{Quote|number=one
+|1=Shayu is a powerful member of the Golden Dagger Triad, based in San Francisco. born in Macao, China, she got involved with crime at an early age, running fringe jobs for local crime syndicates. Over time gaining a reputation for efficiency and loyalty, she was recruited by the Golden Dagger Triad to oversee smuggling operations running between Hong Kong, Singapore, and San Francisco. She is a shrewd diplomat and perfectly able to handle tough situations with a superb balance between ruthlessness and pragmatism.
+|2=Shayu's Crime.net Contact Database Information
+}}
+
+=== ''PAYDAY 2'' ===
+While her face has been seen in the cover art for [[The Ukrainian Prisoner]] DLC page, she makes her first appearance in-game in the [[Black Cat]] heist in a video call with heads of the Golden Dagger Triad Yufu Wang and Xun Kang. She later contacts the PAYDAY gang and contracts the [[Mountain Master]] heist as she needs their help to assassinate Yufu Wang so she can take control of the triad.
+
+=== ''PAYDAY 3'' ===
+Shayu meets up with [[Joy]] and [[Pearl]] and contracts the PAYDAY gang for a job in raiding a GenSec transport truck.
+
+After the PAYDAY gang's third hit on [[First World Bank (Payday 3)|First World Bank]], the Palatucci Mob lost their main revenue source. In need of cash, the Palatucci Mob use their own corrupt cops to raid a set of packaging plants owned by the Golden Dagger Triad. This sends Shayu in a fury, she then calls upon the gang to liberate her goods.
+
+==Contracts==
+
+=== ''PAYDAY 2'' ===
+*[[Mountain Master]]
+
+=== ''PAYDAY 3'' ===
+*[[Road Rage]]
+*[[Party Powder]]
+
+==Trivia==
+*Her Chinese name (鲨鱼) translates to 'Shark'.
+*With just one heist to her name in ''PAYDAY 2'', Shayu has the least amount of contracts available to the Payday gang in that game, not counting [[Hoxton]].
+
+==Gallery==
+
+{{Navbox PAYDAY 3}}
+
+
+{{Navbox PAYDAY 2}}
+[[Category:Contractors]]
+[[Category:Characters (Payday 2)]]
+[[Category:Characters (Payday 3)]]
+[[Category:Characters]]

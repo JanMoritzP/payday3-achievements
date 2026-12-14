@@ -1,0 +1,17 @@
+{{SkillPD3
+|name= Infiltrator
+|tree= Infiltrator
+|tier= 1
+|basic= Whenever you successfully pick a lock, kill an enemy with a throwing knife, or pick up loose cash, gain or refresh {{color|positive|RUSH}}
+|ace=Whenever a guard begins to detect you, gain {{color|rush|RUSH}}.
+}}
+==Mechanics==
+The basic version of the skill activates {{color|rush|RUSH}} when picking a lock, killing an enemy with a [[Throwing Knife (Payday 3)|Throwing Knife]], or picking up loose cash.<br>
+
+The ACED version activates {{color|rush|RUSH}} whenever a guard begins to detect.
+==Strategy==
+The base version of this skill gives multiple quick and simple ways to gain and refresh {{color|rush|RUSH}}. The ACED version giving a faster out if a guard begins to detect the heister. <br>
+
+For more effectiveness, this skill can be paired with [[Quick Fingers]] and [[Retriever]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

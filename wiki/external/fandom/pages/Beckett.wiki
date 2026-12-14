@@ -1,0 +1,39 @@
+{{Infobox character
+|Box title=Beckett
+|image=File:PD3CON_Beckett.png
+|imagewidth=250
+|caption =Beckett on the mission prompts for [[Under The Surphaze]] and [[Diamond District]] in [[PAYDAY 3]]. 
+|class=Crime.NET Contractor
+|name=Beckett
+|country=[[File:Flag of the United States.svg|22px|USA]] American|voiced=Osy Ikhile
+|portrayed=Unknown
+|hair=Black|ethnicity=African American|eyes=Brown}}{{Quote|If Shade says you can handle it, then I trust Shade. Maybe in time I'll trust you too.|Beckett debriefing the player on [[Under The Surphaze]].}}
+'''Cassius Latham Beckett''' is a contractor who specializes in forgery and often does deals in New York's high society in ''PAYDAY 3'', he is voiced by Osy Ikhile.
+
+== Background ==
+
+=== Before ''PAYDAY 3'' ===
+Beckett spent his upbringing in a rough neighborhood in Harlem with his brother, who he lost due to gang violence, possibly influencing his non-violent criminal career. During high school, he became skilled at forgery, often creating fake IDs for classmates. His activities eventually caught up with him, leading to an arrest—but he managed to walk away with just a few months of community service.
+
+Eventually, Beckett becomes part of a financial crime syndicate, which, through the use of forged banknotes, attempted to steal over 20 million dollars. But he was caught and this time served a harsher sentence. Some time before ''PAYDAY 3'', Shade comes into contact with Beckett for him to assist her with going off the grid.
+
+=== ''PAYDAY 3'' ===
+
+In ''PAYDAY 3'', Beckett first reaches out to the gang, offering a job to steal some priceless paintings from [[Under The Surphaze|SURPHAZE Art Gallery]]. With a wealthy client up, the desired pieces being: "Shooting Gallery Redux," "Fiji Mermaid," and the set of Pedro Picario’s attempted suicide paintings.
+
+Some time later, one of Beckett’s associates gets stiffed during a diamond exchange. With no legal recourse available, Beckett calls on the gang once again to steal the stolen diamonds from several stores in New York City’s famed [[Diamond District]].
+
+== Contracts ==
+*[[Under The Surphaze]]
+*[[Diamond District]]
+
+==Gallery==
+<gallery>
+File:Beckettarrest1.jpg|Beckett's major arrest document.
+</gallery>
+== Trivia ==
+* Beckett is the only contractor to not directly appear in any of the between-heist cutscenes. 
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+{{Navbox PAYDAY 3}}

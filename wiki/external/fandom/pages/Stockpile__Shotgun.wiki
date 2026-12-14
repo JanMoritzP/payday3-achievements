@@ -1,0 +1,12 @@
+{{SkillPD3New
+||image=Stockpile Shotgun Icon.png|Mechanic|Shotgunner|2|1|2|Carry {{color|skillpd3|30}}% more Shotgun reserve ammo.|Raise your Shotgun ammo bonus to {{color|skillpd3|80}}%.
+}}
+==Mechanics==
+The Base version raises the total amount of reserve ammo for all Shotguns by {{color|skillpd3|30}}%.
+
+The Aced version raises the total amount of ammo gained from ammo boxes by {{color|skillpd3|80}}% for all Shotguns.
+==Strategy==
+Shotguns that contain less ammo in exchange for higher damage, such as the [[Justicar]], can have their total amount of ammo greatly increased. Otherwise there is not much inherit strategy.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

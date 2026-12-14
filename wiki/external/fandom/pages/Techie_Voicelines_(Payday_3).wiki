@@ -1,0 +1,143 @@
+[[File:VO_Archives PD3.png|thumb|250px|Page used for storage of audio files.]] The '''Techie''' is voiced by Ashleigh Haddad.
+==Combat==
+{{VL1|t=Deployed|g=
+{{VL2|l=0|m=|s1=Aerial support on site!}}
+{{VL2|l=0|m=|s1=Let's get flying!}}
+{{VL2|l=0|m=|s1=Drones picked out and ready!}}
+{{VL2|l=0|m=|s1=Drone control is ready!}}
+{{VL2|l=0|m=|s1=Ready to play!}}
+{{VL2|l=0|m=|s1=Up, up, and away!!}}
+{{VL2|l=0|m=|s1=Like a leaf on the wind!}}
+{{VL2|l=0|m=|s1=Bringing in the ordinance!}}
+{{VL2|l=0|m=|s1=Just like Beggar's Canyon!}}
+{{VL2|l=0|m=|s1=Drone ready to go!}}
+{{VL2|l=0|m=|s1=Droooone's UP!}}
+{{VL2|l=0|m=|s1=Spinning up!}}
+{{VL2|l=0|m=|s1=I dub thee: Windborne!}}
+{{VL2|l=0|m=|s1=Send in the drones!}}
+{{VL2|l=0|m=|s1=I have vays of blowing things up!}}
+{{VL2|l=0|m=|s1=Ready for some SLICK flying!}}
+}}
+
+{{VL1|t=General|g=
+{{VL2|l=0|m=|s1=You can run, but you can't hide!}}
+{{VL2|l=0|m=|s1=I see them!! Switching to acro mode!}}
+{{VL2|l=0|m=|s1=Holding a 30 feet AGL!}}
+{{VL2|l=0|m=|s1=Autolevelling...drones firing!!}}
+{{VL2|l=0|m=|s1=*BREATHES* '''I have you now!''' *BREATHES*}}
+{{VL2|l=0|m=|s1=Never underestimate a drone!}}
+{{VL2|l=0|m=|s1=STAY on target!}}
+{{VL2|l=0|m=|s1=Concentrate fire!}}
+{{VL2|l=0|m=|s1=Firing phasers!}}
+{{VL2|l=0|m=|s1=PEW, PEW PEW!!!}}
+{{VL2|l=0|m=|s1=Have a taste of THIS!}}
+{{VL2|l=0|m=|s1=Weapon's hot! Firing!}}
+{{VL2|l=0|m=|s1=LLLIGHT 'EM UP!!!}}
+{{VL2|l=0|m=|s1=Starting attack run!}} 
+{{VL2|l=0|m=|s1=Hahah, THIS is what I call target practice!!}}
+{{VL2|l=0|m=|s1=Eat lead, scumbag!}}
+}}
+
+{{VL1|t=Deploying Shield|g=
+{{VL2|l=0|m=|s1=Out of sight, out of mind!}}
+{{VL2|l=0|m=|s1=See no evil!}}
+{{VL2|l=0|m=|s1=Hmhmhm...I'm gone!}}
+{{VL2|l=0|m=|s1='''I'm gone...'''hahahahah!}}
+{{VL2|l=0|m=|s1=Master of illusions!}}
+{{VL2|l=0|m=|s1=Hahah, I'm a chameleon!}}
+{{VL2|l=0|m=|s1=*GASP* Ahahahah, where did I GO?!?!}}
+{{VL2|l=0|m=|s1=Mmhmhmhm! Hide and seeeek!}}
+{{VL2|l=0|m=|s1=Now ya see me...'''now ya don't.'''}}
+{{VL2|l=0|m=|s1=Bending some light! Heheheh!}}
+{{VL2|l=0|m=|s1=Nothing to see here!}}
+}}
+
+==Drone==
+
+{{VL1|t=Combat Drone Taunt|g=
+{{VL2|l=0|m=|s1=Heheh, death by proxy!}}
+{{VL2|l=0|m=|s1=Remote '''Bulletstorm!!!'''}}
+{{VL2|l=0|m=|s1=Float like a butterfly, sting like a bee!}}
+{{VL2|l=0|m=|s1=Sending a volley!}}
+{{VL2|l=0|m=|s1=AHAH! I'm shreddin' 'em!!}}
+{{VL2|l=0|m=|s1=This thing's got autoaim!}}
+{{VL2|l=0|m=|s1=I got a <u>lock</u> on you!}}
+{{VL2|l=0|m=|s1=Target sighted!}}
+{{VL2|l=0|m=|s1='''TAR-GET SIGH-TED!'''}}
+{{VL2|l=0|m=|s1=I'm in the pipe! 5x5!}}
+{{VL2|l=0|m=|s1=Firing on target!}}
+}}
+
+{{VL1|t=Tactical Drone Taunt|g=
+{{VL2|l=0|m=|s1=Aww, ain't the lights pretty?!}}
+{{VL2|l=0|m=|s1=I'm pecking away!}}
+{{VL2|l=0|m=|s1=Take a FACEFUL!!!}}
+{{VL2|l=0|m=|s1=I'm gonna '''wear you down!!'''}}
+{{VL2|l=0|m=|s1=Hahahahah, annoyed yet?!?!}}
+{{VL2|l=0|m=|s1=Saaaay CHEEEEESE!!!}}
+{{VL2|l=0|m=|s1=Ready to give up?!}}
+{{VL2|l=0|m=|s1=This MIGHT sting a little!}}
+{{VL2|l=0|m=|s1=I'll run you '''ragged!'''}}
+{{VL2|l=0|m=|s1=Things gonna get blurry!}}
+}}
+
+{{VL1|t=Hacked|g=
+{{VL2|l=0|m=|s1=They've breached my firewall!!!}}
+{{VL2|l=0|m=|s1=FUCKERS '''HACKED''' MY DRONE!!!}}
+{{VL2|l=0|m=|s1=They're OVERRIDING my controls!!!}}
+{{VL2|l=0|m=|s1=UGH!! Drone's been compromised!!!}}
+{{VL2|l=0|m=|s1=DAMN IT!!! They're running a hack!!!}}
+{{VL2|l=0|m=|s1=SHIT!!! They've taken over my systems!!!}}
+{{VL2|l=0|m=|s1=Watch it!!! They've taken control of the drone!!!}}
+{{VL2|l=0|m=|s1=IMPOSSIBLE!!! THEY TOOK OVER MY UAV!!!}}
+{{VL2|l=0|m=|s1=PIECE OF SHIT DRONE has been hacked!!!}}
+{{VL2|l=0|m=|s1=I've LOST CONTROL of the UAV!!!}}
+}}
+
+==Hurt==
+{{VL1|t=Nervous|g=
+{{VL2|l=0|m=|s1=STAY BACK!!!}}
+{{VL2|l=0|m=|s1=I-I'LL SHOOT!!!}}
+{{VL2|l=0|m=|s1=I'M WARNING YOU!!!}}
+{{VL2|l=0|m=|s1=GET AWAY!!! *nervous breath* '''GET AWAY!!!'''}}
+{{VL2|l=0|m=|s1=Stop...RIGHT THERE!!!}}
+{{VL2|l=0|m=|s1='''THEY'RE HERE!!!'''}}
+{{VL2|l=0|m=|s1=DON'T YOU '''DARE!!!'''}}
+{{VL2|l=0|m=|s1=STAY '''AWAY!!!'''}}
+{{VL2|l=0|m=|s1='''NOT''' ANOTHER STEP!!!}}
+{{VL2|l=0|m=|s1=I '''WILL''' SHOOT!!!}}
+{{VL2|l=0|m=|s1=BACK OFF!!!}}
+{{VL2|l=0|m=|s1=NO!!! GO AWAY!!!}}
+}}
+
+{{VL1|t=Damage|g=
+{{VL2|l=0|m=|s1=AUUGHHH!!! GaAmE OvEr MaAaN!!! GaMe OvER!!!}}
+}}
+
+{{VL1|t=Stunned By Infrasonic Mine|g=
+{{VL2|l=0|m=|s1=Was that a SONIC WEAPON?!?!}}
+{{VL2|l=0|m=|s1=CHRIST!! WHAT THE HELL WAS THAT?!?!}}
+{{VL2|l=0|m=|s1=Wha-at hit me?!?! AUUGHH I feel all diiiizzyy!!!}}
+{{VL2|l=0|m=|s1=FFFUCK!! They got STUN MINES!!!}}
+{{VL2|l=0|m=|s1=WHAT THE SHIT WAS THAT?!?!}}
+{{VL2|l=0|m=|s1=AUGH, something just got me!!! *BREATHES* Head sppiinnningg!!!}}
+}}
+
+==Trivia==
+*The '''Techie''' makes various scf-fi media references.
+**"Just like Beggar's Canyon!", "STAY on target!", "I have you now!", and "Starting attack run!" are all references to ''Star Wars: A New Hope''
+**"I have vays of blowing things up!" is a play on the line "I have ways of making you talk.", commonly said by German villains.
+**"Firing phasers!" is a reference to laser weapons used ''Star Trek''.
+**"I'm in the pipe! five by five!" and "GaAmE OvEr MaAaN!!! GaMe OvER!!!" are references to the movie ''Aliens''.
+**"Like a leaf on the wind!" is a reference to the movie ''Serenity''.
+*"Float like a butterfly, sting like a bee." references a quote from Muhammad Ali.
+===Terminology===
+*The many uses of "UAV" standing for "Unmanned Aerial Vehicle".
+*"Switching to acro mode!" references "Acrobatic Mode", which prevents drone from self-leveling, giving more manual control.
+*"Autolevelling..." references self-leveling, keeping the drone flying flatly.
+*"30 feet AGL" standing for "Above Ground Level", is used to describe the elevation between the ground and flying object.
+*"Spinning up..." specifically references the brush mode of propellers as a drone takes off.
+*"Death by Proxy." references the idea of drone warfare, having the operator remain hidden while the drones engage in combat.
+[[Category:Quotes]]
+[[Category:PAYDAY 3]]
+[[Category:Enemies]]

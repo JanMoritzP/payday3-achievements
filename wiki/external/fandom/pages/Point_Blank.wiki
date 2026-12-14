@@ -1,0 +1,11 @@
+{{SkillPD3New
+||image=Point Blank Icon.png|Mechanic|Shotgunner|2|1|2|Shotguns deal {{color|skillpd3|20%}} additional damage to enemies within {{color|skillpd3|3}} meters.|Raise your Shotgun's close-range damage bonus to 60%}}
+==Mechanics==
+The Base version raises the total damage of a Shotgun's pellets by 20% to any enemies within 3 or less meters.
+
+The Aced version raises the total bonus from 20% to 60%
+==Strategy==
+This skill, while not necessarily the most illustrious, does promote consistency and a bit more forgiveness for any Shotgun work done within 3 meters or less. A well-placed shot is typically enough to do the job, but in the event that not all of the pellets land or a heister is going toe-to-toe with a Dozer, this skill will help make sure that what hits, counts. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

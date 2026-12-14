@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Quick Draw
+|image = Quick Draw pd3
+|tree = Gunsinger
+|tier = 7
+|exp  = 10000
+|basic=  Increase your weapon swap speed.}}
+==Mechanics==
+Overall swapping speed between weapons (along with dropping Overkill weapons) is increased by {{color|positive|30}}%.
+
+== Strategy ==
+There is not much inherent strategy; its a decent quality of life skill to equip if you have spare skill points.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

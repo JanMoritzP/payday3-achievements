@@ -1,0 +1,13 @@
+{{Infobox weapon mod pd3
+|name         = Tactical Fore-End
+|image        = R880 Tactical Fore-End.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Cycle Speed
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]
+|trivia       = *The Tactical Fore-End is based on the Magpul M-LOK Remington 870 Forend.
+|int_name     = Foregrip_R880_Tactical
+|}}

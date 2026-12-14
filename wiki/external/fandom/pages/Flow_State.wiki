@@ -1,0 +1,12 @@
+{{SkillPD3New||Ninja|Ghost|2|1|2|Taking non-environmental damage increases your Dodge chance by {{color|skillpd3|2%}} until you perform a successful Dodge.|Raises your Dodge bonus from damage suffered to {{color|skillpd3|6%}}.|image=Flow State Icon.png}}
+
+== Mechanics ==
+The Basic version grants the heister a stacking Dodge chance of 2% per non-environmental damage hit until they successfully Dodge an incoming hit of damage.
+
+The Aced version raises the Dodge bonus from 2% to 6%.
+
+== Strategy ==
+This is actually a very "bread and butter" perk in this branch. Non-environmental damage (bullets, melee, explosions; anything unlike a fire extinguisher exploding or things of that persuasion) will add a 2% chance to dodge that stacks '''until damage is taken, wherein the Dodge chance is reset to its base value.''' The Aced version takes this further by tripling this bonus and should be considered to make the most out of the Dodge mechanic as often as possible.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

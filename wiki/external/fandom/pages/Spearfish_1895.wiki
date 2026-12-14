@@ -1,0 +1,254 @@
+{{Game-Tabs|pd2=Bernetti Rangehitter|pd3=Spearfish 1895}}{{Infobox weapon pd3
+|name           = Spearfish 1895
+|image          = Spearfish1895_Icon.png
+|caption        = A model that has stood the test of time. It could help you survive out on the ol’ frontier, but slap on some tactical accessories, and you’ve got a modern-day urban marksman rifle in your hands. And damn, is it classy.
+|purchase       = 565,000
+|variant        = 225,000
+|unlock         = 47
+|slot           = 1
+|wtype          = 6
+|type           = 10
+|damage         = 100.0
+|armor_pen      = 2.6
+|ap             = 2.6
+|rpm            = 600
+|mag            = 8
+|max_ammo       = 56
+|ammo_b_min     = 2
+|ammo_b_max     = 3
+|reload_min     = 1.600
+|reload_max     = 2.500
+|equip_time     = 0.417
+|unequip_time   = 0.667
+|falloff_1_dam  = 100
+|falloff_1_dist = 2000
+|falloff_2_dam  = 95
+|falloff_2_dist = 3000
+|falloff_3_dam  = 90
+|falloff_3_dist = 3500
+|crit_mult_1    = 3.00
+|crit_dist_1    = 2000
+|crit_mult_2    = 2.80
+|crit_dist_2    = 2500
+|crit_mult_3    = 2.20
+|crit_dist_3    = 3000
+|recoil         = 44
+|stability      = 47
+|accuracy       = 32
+|handling       = 46
+|int_name    = Spearfish}}
+
+The '''Spearfish 1895''' is a primary lever-action marksman rifle in ''[[PAYDAY 3]]'', added in Update 2.1.4, and returning from ''[[PAYDAY 2]]''. It can be purchased from [[Gage]] in the Vendors menu.
+
+== Overview ==
+The '''Spearfish 1895''' is a modernized version of a classic level action rifle. Like its fellow marksman rifle counterparts, it thrives in being accurate and effective at long ranges. With the weapon loading each round individually, and needing to cycle in between each round.
+
+Like the [[Reinfeld 900S]], the Spearfish 1895 can penetrate through multiple enemies in a single shot. 
+
+The most notable feature of the Spearfish is the difference in the fire rate between aiming down sights and hip firing, this difference playing into the strengths of either of these aiming styles. Hip-firing is an effective crowd control option. When aiming down, the Spearfish is far more accurate, making it useful in taking out [[Sniper (Payday 3)|Sniper]] units. The Spearfish is able to thrive even more in a crowd control as its highly effective at piercing through a [[Shield (Payday 3)|Shield's]] visor, along with taking out the Shield unit, though without certain damage-buffing skills, it will take two shots to eliminate them.
+
+Its greatest drawback is its short ammo capacity and slow reload. As shots must be loaded individually, running out of ammo is inconvenient and reloading on empty requires the lever to be operated to chamber the shot. Additionally, alternating the firing rate between ADS and hip firing comes with their own drawbacks, as hipfiring decreases in accuracy rapidly and ADS lowers the fire rate significantly.
+{{clear}}
+==Summary==
+{{Pros&Cons
+| pros = 
+*Penetrate multiple enemies 
+*High accuracy
+*Fire rate alternates between aiming and hip-firing
+**Faster fire rate when hip-firing
+**More accurate when aiming down
+*High damage
+*High armor penetration
+*Highly effective against Shields 
+*Highly customizable 
+| cons = 
+*Alternating firing rates come with several drawbacks, depending on which state:
+**Fire rate decreases significantly when aiming down sight
+**Accuracy drops immensely when hipfiring (can be slightly alleviated by crouching)
+*Lengthy reload and cycle
+*Low ammo capacity
+}}
+==Modifications==
+<tabber>
+Barrel Extentsion=
+{{UniExtMR}}
+
+|-|Forend=
+{{Infobox weapon mod pd3
+|name         = Slitted Rail Guard
+|image        = S1895 Slitted Rail Guard.png
+|source       = Base Game
+|stat_1       = Overall Recoil
+|stat_1_value = 15
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = -10
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The Slitted Rail Guard is based on the Chisel Aluminum Handguard.
+|int_name     = Forend_Spearfish_Slitted
+|}}
+{{Infobox weapon mod pd3
+|name         = Vented Rail Guard
+|image        = S1895 Vented Rail Guard.png
+|source       = Base Game
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = -15
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The Vented Rail Guard is based on the Midwest Industries M-LOK Handguard.
+|int_name     = Forend_Spearfish_Vented
+|}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Artisan Grip
+|image        = S1895 Artisan Grip.png
+|source       = Base Game
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 20
+|stat_2       = Reload Speed
+|stat_2_value = 20
+|stat_3       = Cycle Speed
+|stat_3_value = -20
+|stat_4       = Targeting Speed
+|stat_4_value = -20
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The Artisan Grip is based on the Leverwrap Leather Lever Wrap.
+|int_name     = Grip_Spearfish_Artisan
+|}}
+{{Infobox weapon mod pd3
+|name         = Knotted Grip
+|image        = S1895 Knotted Grip.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Cycle Speed
+|stat_1_value = 40
+|stat_2       = Overall Swap Speed
+|stat_2_value = 20
+|stat_3       = Targeting Speed
+|stat_3_value = -10
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The Knotted Grip is based on the Leverwrap Paracord Lever Wrap.
+|int_name     = Grip_Spearfish_Knotted
+|}}
+|-|Sight=
+{{UniSigAR}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = CQC Slant Stock
+|image        = S1895 CQC Slant Stock.png
+|source       = Base Game
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 40
+|stat_2       = Targeting Speed
+|stat_2_value = 30
+|stat_3       = Cycle Speed
+|stat_3_value = 20
+|stat_4       = Overall Spread
+|stat_4_value = 30
+|stat_5       = Overall Recoil
+|stat_5_value = -30
+|stat_6       = Overall Gunkick
+|stat_6_value = -40
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The CQC Slant Stock is based on a Sawed-Off Evo Adjustable Buttstock.
+|int_name     = Stock_Spearfish_CQCSlant
+|}}
+{{Infobox weapon mod pd3
+|name         = Padded Stock
+|image        = S1895 Padded Stock.png
+|source       = Base Game
+|stat_1       = Overall Gunkick
+|stat_1_value = 50
+|stat_2       = Overall Recoil
+|stat_2_value = 30
+|stat_3       = Cycle Speed
+|stat_3_value = -20
+|stat_4       = Targeting Speed
+|stat_4_value = -20
+|stat_5       = Sprint to Fire Speed
+|stat_5_value = -25
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The Padded Stock is based on the Evo Adjustable Buttstock.
+|int_name     = Stock_{{{4|R880}}}_Padded
+|}}
+{{Infobox weapon mod pd3
+|name         = Supported Stock
+|image        = S1895 Supported Stock.png
+|source       = Base Game
+|stat_1       = Overall Recoil
+|stat_1_value = 15
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Targeting Speed
+|stat_3_value = 20
+|stat_4       = Sprint To Fire Speed
+|stat_4_value = -20
+|stat_5       = Targeting Speed
+|stat_5_value = -10
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]
+|trivia       = *The Supported Stock is based on the Chisel Skeletonized Aluminum Stock.
+|int_name     = Stock_Spearfish_Support
+|}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerMR}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+S1895 Lawman Icon.png|{{color|white|'''{{Tooltip|Lawman|Haven't you heard? Tactical lever actions have made a comeback. Though built around a classic frame, this rifle comes with all the modern bells and whistles. The rails, the scope, and that built-in suppressor all hint at spec-ops. But that handmade wooden stock and brass details keep it rooted in history.}}'''}}<br>'''[[Crimebonds#Guns_Blazin'|{{color|crimebond|Bounty Hunter Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,260,000<br><br>[[File:Icon Foregrip Mod.png|24px]]Slitted Rail Guard<br>[[File:Icon Grip Mod.png|24px]]Knotted Grip<br>[[File:Icon Barrel Ext Mod.png|24px]]Cylindric Silencer<br>[[File:Icon Vertical Grip Mod.png|24px]]Quick Hold Grip<br>[[File:Icon Sight Mod.png|24px]]Magi Sight<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Lethal Cadence|After a critical hit, your weapon cycle speed is increased by 150%.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Lawman
+|ammo_base=8 / 56
+|accuracy_base=32
+|handling_base=46
+|recoil_base=44
+|stability_base=47
+|ammo_preset=8 / 56
+|accuracy_preset=39
+|handling_preset=35
+|recoil_preset=45
+|stability_preset=46
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|positive|+7}}
+|handling_diff={{color|negative|-11}}
+|recoil_diff={{color|positive|+1}}
+|stability_diff={{color|negative|-1}}
+|positive_stats={{color|positive|+40}} Cycle Speed<br>{{color|positive|+10}} Horizontal Recoil<br>{{color|positive|+10}} Overall Spread<br>{{color|positive|+20}} Overall Swap Speed<br>{{color|positive|+15}} Targeting Spread
+|negative_stats={{color|negative|-5}} Damage Distance<br>{{color|negative|-5}} Initial Recoil<br>{{color|negative|-5}} Overall Gunkick<br>{{color|negative|-10}} Sprint to Fire Speed<br>{{color|negative|-15}} Targeting Speed<br>{{color|negative|-5}} Vertical Recoil
+|notes=
+*Silenced weapon.
+*{{color|skillpd3|2x}} sight magnification.
+*Damage falloff ranges {{color|negative|decreased}} by {{color|skillpd3|0.92m}}.
+}}
+</tabber>
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Spearfish 1895 Preview.jpg|Inventory preview of the Spearfish 1895.
+File:Lawman Preview.jpg|Inventory preview of the Lawman Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:Spearfish 1895 preview.jpeg|Teaser image of the Spearfish 1895.
+File:Spearfish Render.png|Trailer showcase of the Spearfish 1895.
+File:GB CB Lawman.jpg|Render of the Lawman Iconic from the Guns Blazin' Crimebond collection's store page.
+</gallery>
+</tabber>
+
+==Trivia==
+*The Spearfish 1895 is based on [https://www.marlinfirearms.com/s/model_1895sbl/ Marlin Model 1895 SBL].
+*Unlike its ''PAYDAY 2'' incarnation as the Bernetti Rangehitter, the Spearfish 1895 was released as a free weapon.
+**Additionally, the Spearfish 1895 uses its iron sights as its default sightlines rather than a scope, which in ''PAYDAY 2'', was the opposite (and did not become an available modification until one month after the Bernetti Rangehitter's release).
+{{Navbox PD3 Weapons}}

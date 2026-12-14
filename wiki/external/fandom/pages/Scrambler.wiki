@@ -1,0 +1,21 @@
+{{SkillPD3
+|name= Scrambler 
+|image = ScramblerBase
+|basic= You can hack drones by spending one runtime. Stealth drones stop moving and are unable to detect you or your crewmates for 7 seconds, after which the stealth drone will continue working as normal and your runtime will be refunded to you. Combat drones will become indestructible for 6 seconds and fight on your side, after which they will self-destruct and your runtime will be refunded to you.
+You gain one runtime.
+<br/>
+|ace= Whenever you place a tool, gain {{color|rush|RUSH}}.
+}}
+
+==Mechanics==
+Using the base version of this skill allows for the ability to hack all drone types. Another single runtime is given as well.
+<br>
+
+Using the aced version of this skill grants {{color|rush|RUSH}} whenever a Tool is placed.
+
+==Strategy== 
+The basic version of this skill can be used in stealth, specifically on [[Turbid Station]] and [[Syntax Error]]. While drones on Turbid Station are mostly avoidable, on Syntax Error since drones patrol the much tighter server areas, having that drone disabled for seven seconds does give enough time to find and take the servers in the given room. While being able to hack the [[Techie|Techie's]] [[Techie#Gun_Drone|Combat Drones]] during loud can be useful, but will ultimately not have a major advantage. Additionally, the [[Techie#Tactical_Drone|Tactical Drone]] can be hacked, causing them to stun SWAT.
+
+The aced version of this skill is another way of gaining {{color|rush|RUSH}}. While it does have some use for other skills in the Scrambler that rely on tools and {{color|rush|RUSH}}, it's better not to have this equipped, as there are much better and faster ways of gaining {{color|rush|RUSH}}.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

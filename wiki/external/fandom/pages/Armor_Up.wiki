@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Armor Up
+|tree = Tank
+|tier = 4
+|exp  = 3000
+|basic= Interacting with any armor bag will also repair your current armor chunk.}}
+==Mechanics==
+When interacting with an [[Armor Bag (Payday 3)|Armor Bag]], if your current plate is damaged, then that plate plus an additional plate will be fully restored.
+
+==Strategy==
+This is must have for for any builds that rely on [[Armor Lining#Resistant_Plate|Resistant Plates]]. Interacting with an [[Armor Bag (Payday 3)|Armor Bag]] when your current plate is at its lowest is the way to maximize the use of this skill.
+
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

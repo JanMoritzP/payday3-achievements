@@ -1,0 +1,296 @@
+Several fictional '''companies''' appear in the ''PAYDAY'' universe, some appearing only in ''[[PAYDAY: The Heist]]'' and others crossing into ''[[PAYDAY 2]]'' and ''[[PAYDAY 3]]''.
+
+==GenSec==
+{{Main|GenSec}}
+'''GenSec Industries''', or '''GenSec,''' for short, is a private security company that designs security systems including security doors, alarm systems and offers security service including [[Enemies#Security Guards & First Responders|security guards]] and [[Transport|armored convoys]]. GenSec also manufactures various types of body armor, one of them being the [[Armors#Flak Jacket|Flak Jacket]].
+
+According to the “Bad for business” Lost Tape, the Payday Gang’s crime spree throughout D.C. has caused many clients including the Metropolitan Police to terminate their contracts with them, forcing the security giant to pull out of the D.C. market. Despite this, by ''PAYDAY 3,'' GenSec is still the dominant security company, albeit likely reduced in influence as their services are now merely supplying guards.
+
+==The Gateway Report==
+{{Main|The Gateway Report}}
+'''The Gateway Report''' is an American news website dedicated to journalistic integrity and reporting on the latest events occurring throughout the ''PAYDAY'' universe.
+
+==Garnet Group==
+The '''Garnet Group''' deals in jewelry and art. Its CEO and namesake is Mr. Garnet. The crew completes a heist ([[Diamond Heist]]) in its headquarters, which is located in a 23-story urban building and contains a vault full of Mr Garnet’s personal diamonds and jewelry. In [[Jewelry Store]] and [[Ukrainian Job]], you can see boxes in the manager's office with Garnet Group's logo on it. The jewelry store day 2 of the [[Reservoir Dogs Heist]] is owned by them.
+
+According to the Lost Tapes #3 “Keeping up with the Garnets”, the Payday gang’s successful burglary of the headquarters resulted in the company’s stocks dropping sharply and causing the Garnet family to go into bankruptcy.
+
+In ''PAYDAY 3'', during the pre-cinematic to the '99 Boxes' heist, Shade mentions that Nathan Garnet (former CEO of Group) ended his life after the bankruptcy.
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+DiamondHeist vault door.jpg
+DiamondHeist picture diamond.jpg
+GarnetGroup logo.jpg
+GarnetGroup screen.jpg
+Garnet Group Boxes.png
+</gallery>
+
+==Frank Yaeger==
+Also known as '''Franz Jaeger''' and '''Franz-Jäger''', this company provides cheap but popular security measures for many of Washington D.C.'s establishments. Their most prominent product is their line of [[Safe (Payday 2)|safes]] that ranges from small 50x50cm security boxes to large, reinforced ones like the one seen (and eventually blown up) in [[Counterfeit]]. The company likely manufactured the common black security cameras as well, seeing how easily they can be destroyed like the safes.
+
+Their products, while widely used, are not known for their durability (save for the Counterfeit safe) and pales vastly in quality when compared to their competitor Titan (see below), whose products are more sturdy and aesthetically pleasing but likely cost more as well, thus limiting their use. True to this fact, Frank Yaeger products are almost completely replaced/superseded by their Titan counterparts on Mayhem+ difficulty.
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+2015-02-09_00001.jpg|The safe in [[Counterfeit]], one of the more sturdy products of the company.
+246210_screenshots_2013-08-04_00014.jpg|A 100x100cm Frank Yaeger safe in [[Jewelry Store]].
+Big Safe.jpg|A 50x 200cm Frank Yaeger safe in [[Four Stores]].
+</gallery>
+
+==Murkywater==
+{{Main|Murkywater}}
+[[File:Murkywater Logo.png|thumb|200px]]
+'''Murkywater''' is a private military contractor first appearing in ''[[PAYDAY: The Heist]]'', and again in ''[[PAYDAY 2]]'' in numerous heists, some with indirect involvement. It was led by its CEO, [[John Concord]].
+
+They are an overall shady company, moving all sorts of contraband, frequently stolen by the Payday Gang.
+
+At the end of [[The White House]], Murkywater has declared bankruptcy.
+
+== Treaty ==
+Headed by [[John Concord]], the ex-CEO of Murkywater and the Payday gang's current nemesis, Treaty is a new private military contractor mentioned throughout ''PAYDAY 3''. While starting far smaller than Murkywater and publicly appearing as a somewhat innocuous company specializing in "crisis aid and security consultant", Treaty has already proved itself to be equally as brutal - if not even more so - as its predecessor, dealing in drugs, blood diamonds, and other corporate misdeeds.
+
+Although Concord had obtained funding for Treaty through various investments in the stock market, the Payday gang's action at Wall Street and subsequent crashing of the entire market to attack Concord's funds mean that Treaty has likely severely damaged the company, as both [[Joy]] and [[Shade]] predicted.
+
+They later are briefly mentioned in a phone call from [[Minor characters (Payday 3)#Pietro_Palatucci|Pietro Palatucci]], doing business with the [[Gangs & Mafias#Palatucci_Family|Palatucci Family]], where their downsizing is mentioned. 
+
+== Scry Digital ==
+'''Scry Digital''' is an American tech company, headed by a CEO named Andrew Kang with various interests in digital technology, primarily AI setups, servers, and cryptocurrencies. It had an A.I. security system named the Security Integrated Network System, or SINS. [https://x.com/ScryDigital Andrew Kang has his own Twitter/X account, which users can follow].
+
+Scry Digital was targeted by the Payday gang during the [[Syntax Error]] heist, having its servers raided to steal drone data originally from Murkywater. The Payday gang may have also stolen the A.I. core to SINS as well, which itself is an unmarked optional objective in the heist itself.
+
+== Secure Capital Bank ==
+'''Secure Capital Bank''' (SCB) is an American banking firm located in New York. Its primary customer base consists of low-to-medium income earners.
+
+[[No Rest For The Wicked|A branch of SCB was attacked by the Payday gang after re-emerging from retirement]], signaling the return of the crew.
+
+==Bellmead International==
+'''Bellmead International''' is a private military contractor. They were first seen with the appearance of the [[U.S. Marshal Sharpshooter]]'s variant. Their presence is fully acknowledged in-game in the [[Crude Awakening]] heist, where their personnel is seen guarding the oil rig.
+
+Judging from the FBI Files entries of both the Bellmead Sharpshooters and Shields, they may be just as shady and unscrupulous as Murkywater, as noted by Garrett when discharged Marshals are recruited as mercenaries or stealing [[U.S. Marshal Shield|U.S. Marshal]] tech for themselves.
+
+==Pear Store==
+The '''Pear Store''' is an electronics store specializing in consumer household electronics such as laptops, digital devices and headsets. Their stores are found in [[Four Stores]] and the [[Mallcrasher]] mall.
+
+==Twenty-Four Seven==
+Twenty-Four Seven is a convenience store. It can be found in [[Four Stores]] and, the [[Street Escape]], as well as the [[Get the Coke]] tutorial heist.
+
+==White Mesa==
+'''White Mesa''' is a company that specializes in security systems as seen in [[Counterfeit]] and apparently also for the police. The company's technology was also mentioned in the description for the [[Armor#Improved Combined Tactical Vest|Improved Combined Tactical Vest]]. It is apparently also associated with GenSec.
+
+<gallery captionalign="left" bordercolor="transparent" hideaddbutton="true">
+White Mesa panel open.jpg
+White Mesa box.jpg
+</gallery>
+
+==Time Out!==
+'''''Time Out!''''' is a provider of coffee and other confectioneries in the DC Metro area, perhaps even further. It advertises in numerous places throughout DC, and has numerous Cafe areas in DC, with a wide appeal to the "Hipster" community of DC, as referenced by Bain.
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+Time Out Cafe.png|''Time Out!'' Cafe, as seen in the [[Diamond Store]] heist.
+2014-03-16_00001.jpg|''Time Out!'' Cafe, as seen in the Four Stores heist.
+2014-03-16_00002.jpg|Another angle of the [[Four Stores]]' ''Time Out!'' Cafe.
+2014-03-16_00003.jpg|''Time Out!'' Cafe, as seen in [[Cafe Escape]].
+Time Out Cafe Transport.png|''Time Out!'' Cafe, as seen in [[Transport|Transport: Crossroads]].
+Time Out Mall Cafe.png|''Time Out!'' Cafe, as seen in the [[Mallcrasher]] heist.
+Time Out Cafe Jewelery.png|''Time Out!'' Cafe, as seen in the [[Jewelry Store]] heist.
+</gallery>
+
+==DC==
+'''DC''' is one of the major clothes companies in the DC metro area, with stores in and around the DC area, including in many of DC's Malls (the Location of the heist [[Mallcrasher]]), with many fashionable suits and evening attire available in the street shops.
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+DC Clothes store.png|DC Store, as seen in [[Cafe Escape]].
+DC Clothes Store Mall.png|DC store, as seen in [[Mallcrasher]] heist.
+</gallery>
+
+==Shield==
+A company who owns the [[Mallcrasher]] heist's shopping mall. They are apparently somewhat high in standing, as many large companies place their shops in Shield premises.
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+2014-03-16 00004.jpg|The Shield logo in the front of the mall.
+</gallery>
+
+==Harvest & Trustee==
+'''Harvest & Trustee''' is a bank company who is presumably the primary bank in DC. Since it owns the bank seen in [[Bank Heist]], day 3 of [[Firestarter]], and also all of the ATMs seen throughout the game, Harvest & Trustee appears to be the most prominent banking group from ''[[PAYDAY 2]],'' with it's only competitor being Capitol Savings Bank. Various signs located around the bank display the company slogan: "With you all the way". The police notes that the group is insured by the federal government and thus have lax security procedures, much to Commissioner Garrett's disgust.
+
+They do have branches outside of Washington D.C. like in [[Brooklyn Bank|New York]].
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+2014-03-16_00005.jpg|A Harvest & Trustee ATM.
+Harvest & Trustee Branch 1.png|''Harvest & Trustee'' bank, as seen in [[Bank Heist]] and [[Firestarter]] heist.
+Harvest & Trustee Branch 2.png|Another view of the Harvest & Trustee Branch.
+</gallery>
+
+== Capitol Savings Bank ==
+Capitol Savings Bank is the only other banking group in PAYDAY 2. They can be found in [[Election Day]] Plan C, where they are robbed, and in [[Mallcrasher]]. Their company slogan is "Keeping your money within our borders", and they have their own ATM design.<gallery bordercolor="transparent" hideaddbutton="true">
+File:Captiol Savings Bank1.png|Capitol Savings Bank in Election Day Plan C
+File:Captiol Savings Bank ATM.png|A Capitol Savings Bank ATM
+</gallery>
+
+==Falcogini==
+'''Falcogini''' a premium provider of luxury sports cars and other top of the line cars, with car dealerships around DC. Their car dealerships can be seen in [[Mallcrasher]], [[Hoxton Breakout]], [[Transport|Transport: Downtown]], [[Diamond Store]], and the [[Car Shop]], where it becomes the target of the Payday gang. Their advertisements can be seen in various places throughout the DC Metro Area.
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+2014-03-16_00007.jpg|Falcogini's sign.
+2014-03-16_00008.jpg|Falcogini's presence in the Shield mall.
+Target.jpg|Falcogini cars in the [[Car Shop]] heist
+Falcogini Ad.jpg|Falcogini advertisement on Hoxton Breakout Day 1.
+</gallery>
+
+==Titan==
+{{Quote|Suck It!|Company motto.}}
+'''Titan''' is a security company which provides surveillance and passive security measures for GenSec, they offer top-of-the-line security measures in comparison to their cheaper and more popular competitor Frank Yaeger. Using state of the art materials, their devices are protected against explosive devices and most aggressive methods of sabotage, rendering them nigh-indestructible. The company's motto is apparently ''Suck It'' (likely directed towards criminals).
+
+They appear to have expanded their business internationally as their cameras can been seen in Mexico ([[Border Crossing]] and [[San Martín Bank]]).
+
+Popular Titan products include the highly-secure '''Titan Safes''' and the indestructible '''Titan "SecuriCams"''', both of which are highly prevalent on Mayhem+ difficulty as part of the Premium Security plan, however the [[The Big Bank|Benevolent Bank]] curiously lacks such security measures. This is no longer the case as [[PC update history (Payday 2, 2020)#Update #199|Update 199]] has "bug-fixed" it.
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+Titan cam.png|A Titan "SecuriCam"
+2014-11-04_00001.jpg
+2015-06-07_00002.jpg|Titan Safe
+</gallery>
+
+==Omni Exports==
+'''Omni Exports''' is a shipping company. It is one of the four possible companies responsible for transporting the voting machines for the DC mayoral election in the [[Election Day]] Heist. It is also one of the possible shipping companies in [[Lost In Transit|Lost in Transit]].
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+ElectionDayOmni.jpg
+</gallery>
+
+==Kranich Global Import & Export==
+'''Kranich Global Import & Export''' is a shipping company. It is one of the four possible companies responsible for transporting the voting machines for the DC mayoral election in the [[Election Day]] Heist.
+
+Posters of the company can be seen on the walls of the Capitol Savings Bank in Plan C of the Election Day heist. A Kranich office can be seen in [[Diamond Store]].
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+ElectionDayKranich.jpg
+ElectionDayPlanCKranich.jpg
+</gallery>
+
+==Avalon Logistics==
+'''Avalon Logistics''', or simply ''Avalon'', is a shipping company. It is one of the four possible companies responsible for transporting the voting machines for the DC mayoral election in the [[Election Day]] heist. It is also one of the possible shipping companies in [[Lost In Transit|Lost in Transit]].
+
+Offices owned by Avalon Logistics can be seen in [[Diamond Store]], [[Hoxton Breakout]] Day 1, and [[Car Shop]].
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+ElectionDayAvalon.jpg
+HoxtonBreakoutAvalon.jpg
+2015-06-07_00003.jpg
+</gallery>
+
+==Hefty Shipping & Transport Ltd.==
+'''Hefty Shipping & Transport Ltd.''' is a shipping company. It is one of the four possible companies responsible for transporting the voting machines for the DC mayoral election in the [[Election Day]] heist. It is also one of the possible shipping companies in [[Lost In Transit|Lost in Transit]].
+
+<gallery bordercolor="transparent" hideaddbutton="true">
+ElectionDayHefty.jpg
+</gallery>
+
+==D.E.C.A Technologies==
+Not much is known about this company, aside from the fact that they apparently produce [[DECA Technologies Compound Bow|compound bows]] and are in some way associated with Murkywater, as crates with D.E.C.A logo can be seen in [[Henry's Rock]] heist.
+
+[[File:Deca crate.jpg|thumb|305x305px|none]]
+
+==Schäfer & Gewehr GmbH==
+'''Schäfer & Gewehr GmbH''' is a German weapon manufacturing company. It is the fictional counterpart of "{{W|Heckler & Koch|Heckler &amp; Koch GmbH}}". Weapons developed by Schäfer & Gewehr are the [[Bootleg]], [[Compact 40mm]], [[Compact-5 (Payday 2)|Compact-5]], [[Contractor]], [[Gewehr 3]], [[Jackal]], [[Little Friend 7.62]], [[M13 9mm]], [[SG Versteckt 51D|Versteckt 51D]], [[SG Compact-7]], and the [[ATK-7]]. They typically have non-copyrighted names in-universe, as can often be seen printed on their sides. These however, like their parent company, are liable to be renamed again themselves when acquired for use by the Payday Gang.
+
+Since it's based on H&K, the [[Arbiter]], [[Brenner 21 (Payday 2)|Brenner 21]], [[Interceptor .45]], [[JP36]], [[SpecOps]] and the [[Adelig RG5]] are most likely developed by SG as well, though these weapons do not show any "SG" markings.
+
+Schäfer & Gewehr Defence Inc. is located in Sterling, Virginia. It is likely SG's U.S. subsidiary. The [[Bootleg]] and [[Little Friend 7.62]] have SG Defense markings.
+
+The [[JP36]] has the "PJ" logo where the HK logo should be. [[Brenner 21 (Payday 2)|Brenner 21]] has the markings "Brenner und Waffen". The [[Compact-5 (Payday 2)|Compact-5]] has the marking "W-Germany Weapons inc." in addition to the SG marking. The relationship between these companies and SG is unclear.
+
+==Káng Arms/Northwest==
+'''Káng Arms''' is a Chinese arms company based off {{W|Norinco}}. Their only firearms include the [[Káng Arms Model 54|model 54]] and the [[Káng Arms X1|X1]]. These weapons do not show visual markings but their name in game give out that they are made by the same company.
+
+In ''PAYDAY 3'', the Norinco spoof is now called Northwest. Northwest still has Chinese origins, their only product is the [[Northwest B-9]]. The name change was likely done to not associate an arms company with Andrew Kang, CEO of ScryDigital. It also could have been done to more closely resemble the name Norinco 
+
+==Chimano Inc/Stryk==
+'''Chimano Inc''' is a Austrian weapon company which is a fictional rendition of "{{W|Glock Ges.m.b.H.}}". Their main firearms include the [[Chimano 88|Model 88]], the [[Chimano Custom|Custom]], the [[Chimano Compact|Compact]], and the [[STRYK 18c]], all based off Glocks. All weapons show manufacturer markings and have the company name in the weapon name.
+
+In ''PAYDAY 3'', the Glock spoof is now called Stryk. The only gun Stryk has is the [[Stryk 7]], Stryk have also created the "Thicc Boys" and "Stryk Force" gloves.
+
+==Crosskill Tactical/Corvo==
+In ''PAYDAY 2'', '''Crosskill Tactical''' is an American weapon manufacturer based off {{W|Colt's Manufacturing Company}}. Weapons made include the [[AMCAR (Payday 2)|AMCAR platform]]: variants include the [[Para]], [[CAR-4]], and the [[AMR-16]]; as well as [[Crosskill|several pistols with]] [[Crosskill Guard|the]] [[Crosskill .45|same]] [[Crosskill Chunky Compact|name]]. All weapons show manufacturer markings. 
+
+Additionally, the [[Little Friend 7.62]]'s 40mm grenade launcher is also a Crosskill product.
+
+Regarding the company's location, the [[Crosskill Chunky Compact]] marking indicates Walla Walla, Washington. The [[Crosskill]] marking indicates New York. The [[Little Friend 7.62]]'s 40mm grenade launcher marking indicates Hartford, Connecticut.
+
+The [[Crosskill Chunky Compact]] is marked "CROSSKILL'S PT. FA. MFG. CO." This suggests the company's former name was "Crosskill's Patent Fire Arms Manufacturing Company."
+
+In ''PAYDAY 3'', the Colt based company is now called Corvo. The only player accessible firearm created by Corvo is the [[CAR-4 (Payday 3)|CAR-4]]. 
+
+Primarily Corvo later appears in [[Shopping Spree]], as one of the targeted stores. Inside the store, there are additional pistols based on the Colt M1911A1 that appear as loose loot.  
+
+==Signature Inc/FIK==
+'''Signature Inc''' is a German arms company based off {{W|SIG Sauer}}. Their weapons include the [[Signature|sub-machine gun]] [[Signature .40|and pistol]] of the same name. All weapons show manufacturer markings and have the company name in the weapon name.
+
+While not having any weapon markings, the [[Commando 553]] could also be potentially made by Signature due to the parent weapon being made by SIG.
+
+In ''PAYDAY 3'', the SIG-Sauer spoof is now called FIK. FIK owns a number of arms, including the [[FIK-22 TLR]], [[FIK PC9]], [[Signature 40]] and the [[Signature 403]]. Along with this, they also have a pair of gloves called the "FIK Premium".
+
+== Minor companies mentioned throughout PAYDAY 3 ==
+There are multiple companies present in ''PAYDAY 3'', some of which were introduced in the [[PAYDAY 3 Community Events|Stock & Loaded community event]]. Aside from companies introduced in the previous ''PAYDAY'' games and the ones already listed, the following companies are as follow:
+
+* Almendia
+* Binecom
+* Tech-Sife
+* Quantz
+* Wixia
+* International Diamond Enterprises (IDE)
+* Buffler
+* Lynxguard
+* Vialock
+* Morsley
+* CenNive
+* HAAB
+* Flatkeep
+* Rydfly
+* Gixell
+
+==Trivia==
+*"Frank Yaeger" is a reference to "Franz Jaeger" of the ''[[wikipedia:Olsen Gang|Olsen Banden]]'' (''The Olsen gang''), a fictional Danish criminal gang in the eponymous film series and the Swedish adaptation "''Jönsonligan''", where it is a notoriously hard-to-crack safe.
+** It is possibly also an allusion to the character Gray Fox from the ''Metal Gear'' series, whose real name is Frank Jaeger. Given Payday's allusions to other pop culture icons and games, it isn't much of a stretch.
+*The name and logo of the White Mesa company are a reference to the ''[[wikipedia:Half-Life (video game)|Half-Life]]'' game series (developed by Valve Software), and its scientific institute and company "Black Mesa". This is corroborated by the ''Left 4 Dead'' crossover [[No Mercy]].<ref>http://forums.steampowered.com/forums/showpost.php?p=32223827&postcount=1</ref>
+*The Harvest & Trustee might be a obscure reference to the real Manufacturers and Traders Trust Company (M&T Bank) based on the names being somewhat synonymous, a green color scheme, presence in the real DC Area and use of an ampersand.<ref>https://www.mtb.com/personal/Pages/Index.aspx</ref>
+*The logo and name of Falcogini are a parody of the Automobili Lamborghini company (sans the "h"), a brand of Italian luxury cars,<ref>http://www.lamborghini.com</ref> along with Ferrari S.p.A, another Italian luxury sports car manufacturer.
+*The Garnet Group logo is quite similar to the real-life Gucci logo.
+**Both companies deal in luxury items, the only exception is that Garnet Group deals with jewelry and art, while Gucci is known for its luxury fashion items such as handbags.
+
+==References==
+<references />
+
+{{Navbox PAYDAY 1}}
+{{Navbox PAYDAY 2}}
+
+{{Navbox PAYDAY 3}}
+<!---Bunch of stuff copied from the Big Bank marquee that also appears elsewhere in the game, but is not listed on this page yet.
+Kung Bo China (Mallcrasher and Four Stores)
+Capitol Savings Bank (Election Day Plan C)
+Benevolent Conglomerate (Big Bank, but I remember a different name that appears in the vault area of the bank)
+Roberts Bank of Savings & Trust (GO Bank)
+Gioielli Di Famiglia (Diamond Store)
+Precious Things (Mallcrasher and Jewelry Store)
+Sweat Like A Maniac Gym (Mallcrasher)
+iPear (all over the place)
+Common Carriers (all over the place)
+Shield Malls (the "real" name for Shield?)
+Rated T (Mallcrasher)
+Sparkles & Spirits (Mallcrasher)
+Tasteful Club (Nightclub)
+Perfect Fits (Mallcrasher)
+Shear Harmony (Mallcrasher)
+Miss We Bags & Accessories (Mallcrasher)
+OVE Power Tools (OVE9000)
+Berger Combat Gear (Berger Combat Knife)
+Bronco Firearms (Bronco .44)
+Frans Yaeger Safes (the "real" name for Frans, Frank, Franz, - and no - , Yager, Yaeger, Jager, Jaeger, Jäger company?)
+--->
+<!---Multiple PAYDAY 3 companies mentioned on the Gateway Report are not listed on this page either.
+IDE (some diamond company involved in shady dealings. Present in the Dirty Ice and Diamond District heists)
+Ashton Fine (possibly a branch of IDE)
+Patricia J. Sharke's banks (Gold & Sharke)
+--->
+[[Category:PAYDAY 1]]
+[[Category:PAYDAY 2]]
+[[Category:PAYDAY 3]]

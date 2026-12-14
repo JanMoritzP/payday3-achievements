@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = Combat Stock
+|image        = PD5 Combat Stock.png
+|source       = Houston Breakout Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 10
+|stat_3       = Hipfire Spread
+|stat_3_value = -10
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Picchio Duro 5|{{color|DLC|Picchio Duro 5}}]]
+|trivia       = *The Combat Stock is based on the Beretta 93R Folding Buttstock.
+|int_name     = Stock_PD5_Default
+|}}

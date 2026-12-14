@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Blast Shield
+|tree = Demolitionist 
+|tier = 5
+|exp  = 5000
+|basic=  Available {{color|grit|GRIT}} is consumed to negate any damage you would normally receive for explosions caused by you.}}
+==Mechanics==
+While {{color|grit|GRIT}} is active, any damage that would be caused from explosions will then consume that {{color|grit|GRIT}} and negate any damage.
+
+== Strategy ==
+If {{color|grit|GRIT}} is not already active from other various skills, then pairing this with [[Cooker]] is a great way to quickly activate {{color|grit|GRIT}} and to make use of the skill. 
+
+Additionally, when paired with [[Overcooked]], this allows for grenades to act as a quick out when overwhelmed with crowds on heists like [[Diamond District]] and [[First World Bank (Payday 3)|First World Bank]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

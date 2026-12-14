@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Signal Catch
+|tree = Hacker
+|tier = 7
+|exp  = 10000
+|basic=  You can answer radios remotely if you have a line of sight to the guard's body.}}
+==Mechanics==
+Guard's radio can be answered if there is a clear line of sight to their body.
+
+== Strategy ==
+There may be some cases in which a guard's body is too far from their radio to reach in time, so having the ability to answer their radio at a distance can be somewhat useful.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

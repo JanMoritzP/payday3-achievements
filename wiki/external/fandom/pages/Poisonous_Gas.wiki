@@ -1,0 +1,13 @@
+{{SkillPD3New||Ninja|Fog Machine|3|1|1|Enemies suffer {{color|skillpd3|15}} points of health damage per second while standing in your Smoke Grenade cloud. This does not affect Dozers and Naders.|The damage from your smoke clouds increases to {{color|skillpd3|40}} health points per second.|image=Poisonous Gas Icon.png}}
+
+== Mechanics ==
+The Basic version grants combat utility to Smoke Grenades, allowing them to do 15 health points of damage per second to any human enemy type '''excluding Naders and Dozers.'''
+
+The Aced version raises the damage from 15 to 40 health points per second.
+
+== Strategy ==
+At face value, this doesn't seem to be much to consider. While an enthralling combat utility to an otherwise passive debuff throwable, 15 health points of damage equates to most enemies needing to spend about 8 or so seconds in the smoke cloud.
+
+However, when Aced, the damage is boosted to the point that most enemies can't survive a total '''3 seconds''' before perishing. Spamming smoke grenades to cover a huge area or having a boosted [[Heavy Smoker]] (basic or aced) effectively turns many environments into glorified death chambers. Special units are particularly vulnerable victims to Poisonous Gas, and can even make fighting [[Bulldozer (Payday 3)|Bulldozers]] far easier. Be warned that this can also affect enemies intimidated by [[Scare Tactics]], even if they are already taken hostage, so [[Human Resources]] may be needed to counteract Poisonous Gas to prevent unintended civilian deaths.{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

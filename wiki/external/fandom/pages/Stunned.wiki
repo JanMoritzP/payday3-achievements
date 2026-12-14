@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Electrician|2|1|1|The stun duration from Shock Grenades increases by {{color|skillpd3|25%}}.|Raise the duration of Shock Grenade stuns to {{color|skillpd3|60%}}.|image=Stunned Icon.png}}
+
+== Mechanics ==
+The Base version raises the total stun duration by 25%.
+
+The Aced version raises the total stun duration bonus from 25% up to 60%.
+
+== Strategy ==
+As mentioned before, care should be taken in the practical application of the skill as it could be a double-edged sword. While currently unconfirmed, there is a potential that both enemies '''and the heister utilizing this skill''' may be stunned for longer. What can be confirmed is that a longer stun duration of enemies means there is more time for a heister or team to make and act on decisions. A longer window to retreat, run, regroup, move bags, or just take out the afflicted enemies are all worth consideration, especially at such a low point-cost investment.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

@@ -1,0 +1,27 @@
+{{Retcon|Reason=Originally set up as one of the major antagonists in PAYDAY 2's The Lost Tapes, but has since been delegated to minor mentions}}{{Infobox character|image=File: Patricia Sharke New.png|caption=Patricia J. Sharke in [[PAYDAY 3]]|class=CEO of Gold & Sharke<br>Shareholder in GenSec|affiliations=[[Companies|Gold & Sharke<br>GenSec<br>Treaty<br>Garnet Group]]|name=Patricia J. Sharke|language=English|hair=Blonde|portrayed=(Unknown)|voiced=[https://www.imdb.com/title/tt28418375/characters/nm9839006?ref_=ttfc_fc_cl_t32&#124; Katherine Fenton]}}{{Quote|This isn't some ambiguous crime wave, this is the fault of one group. One! That FUCKING Payday Gang! We've been fighting a PR nightmare ever since they've [[The Alesso Heist|hit GenSec Arena!]]|Patricia J. Sharke in Lost Tape #1}}
+'''Patricia J. Sharke''' was the CEO of Gold & Sharke bank, a major shareholder in [[GenSec]], and a minor character in''[[PAYDAY 3]]''. She was first introduced in ''[[PAYDAY 2]]'s'' first Lost Tape, but made her first official appearance in the original storyline of ''PAYDAY 3'' before it was replaced.
+
+==Background==
+
+===''PAYDAY 2:'' [[The Lost Tapes]]===
+Sharke was a major shareholder in the security company [[GenSec]], and due to the constant successes of the Payday gang's operations, GenSec's domination in the security market collapsed due to failure in stopping the crime spree. Consequently, theypulled out of Washington DC, as many of their clients had terminated their contracts with them. This news is broken to Sharke over a phone call, with her hanging up in fury.
+
+=== ''PAYDAY 3'' ===
+[[Gold & Sharke|After the Payday Gang targets her bank]], Sharke states in a newspaper she is seeking a private military contractor to go after the Payday Gang.
+
+According to Shade during [[Feeding Frenzy]] (where the Payday gang targets her bank yet again), Sharke became the CEO of her bank after her father was arrested for money laundering, with Shade believing Sharke was responsible for arranging the arrest.
+
+==Trivia==
+
+*In [[PAYDAY 3 Original Timeline|PAYDAY 3's original timeline]], Sharke was one of the three major co-conspirators in tracking down and ending the Payday Gang, alongside [[Ralph Garnet]] and [[John Concord]]. Sharke's downfall started with her dismissing the Payday gang's heist on her biggest bank, who proceeded to steal a server containing Sharke's unethical business practices that ruined her reputation. She was later assassinated by Concord's agents.
+**As the Lost Tapes also account for Sharke's motivations to target the Payday Gang in the original timeline and it no longer being canonical, it is curious why Sharke did not target the Payday gang until they robbed her bank.
+**Sharke has a different physical appearance between the original release of ''PAYDAY 3'' and the DLCs that succeeded it. She was depicted as having slightly longer hair sporting a different style, appeared to have more makeup on, and lacked the earings that Sharke wore in the cutscenes she appeared in. Her suit is also different, wearing an undershirt that is slightly unbuttoned.
+
+==Gallery==
+<gallery>
+File:Patricia J Sharke.png|Patricia J. Sharke's initial depiction prior to the retcon
+File:Patricia J Sharke syntax error.png|Sharke's later depiction prior to the retcon
+</gallery>{{Navbox PAYDAY 3}}
+[[Category:Characters]]
+[[Category:Characters (Payday 3)]]
+[[Category:Antagonists]]

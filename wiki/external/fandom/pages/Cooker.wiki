@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Cooker
+|tree = Demolitionist
+|tier = 2
+|exp  = 500
+|basic=  Whenever you hold a throwable for at least 1 second before throwing it, gain {{color|grit|GRIT}}.}}
+==Mechanics==
+Holding a throwable one second before throwing it will result in gaining {{color|grit|GRIT}}. 
+
+== Strategy ==
+Holding down a grenade allows another quick way to activate {{color|grit|GRIT}}. However, when paired with [[Blast Shield]] and [[Overcooked]], this makes for an instant crowd control method that won't damage you.
+
+Its effectiveness has been reduced as of the addition of the [[Marcom Mamba MGL|Marcom Mamba MGL's OVERSKILL line]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

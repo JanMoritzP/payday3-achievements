@@ -23,7 +23,7 @@
 `/Script/Starbreeze.SBZVehicleSplineFollowingComponent:Multicast_OnPathEndReached`
 
 - Calls: 26 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Road Rage (11), Turbid Station (11), Rock the Cradle (4)
+- Where: Turbid Station (11), Road Rage (11), Rock the Cradle (4)
 - Samples:
   - `[Road Rage t=29s] self=SBZVehicleSplineFollowingComponent SBZVehicleSplineFollowingComponent`
   - `[Road Rage t=70s] self=SBZVehicleSplineFollowingComponent SBZVehicleSplineFollowingComponent`
@@ -96,7 +96,7 @@
 `/Script/Starbreeze.SBZVehicleSplineFollowingComponent:Multicast_OnStopped`
 
 - Calls: 26 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Road Rage (11), Turbid Station (11), Rock the Cradle (4)
+- Where: Turbid Station (11), Road Rage (11), Rock the Cradle (4)
 - Samples:
   - `[Road Rage t=29s] self=SBZVehicleSplineFollowingComponent SBZVehicleSplineFollowingComponent  Distance=1718.158  Spline=SBZTrafficSpline SBZTrafficSpline_Forklift`
   - `[Road Rage t=29s] self=SBZVehicleSplineFollowingComponent SBZVehicleSplineFollowingComponent  Distance=1718.158  Spline=SBZTrafficSpline SBZTrafficSpline_Forklift`

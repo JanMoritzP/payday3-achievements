@@ -1,0 +1,14 @@
+{{SkillPD3New||Mechanic|Engineer|2|1|2|Heisters receive {{color|skillpd3|10%}} of an ammo pickup for every second they stand within {{color|skillpd3|2}} meters of your Sentry Turret.|Sentry Turrets can now rotate a full {{color|skillpd3|360}} degrees.|image=Artificial Ally Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill allows ammo regeneration (equal to 10% of an ammo pickup) every second a heister is standing within 2 meters of a Sentry Turret.
+
+The Aced version allows the Sentry Turret an upgraded 360-degree rotation radius as opposed to the default 140 degrees.
+
+== Strategy ==
+The ammo regeneration effect on the Basic version of this skill is more of a convenience than a game-changing tactic. However, this skill does reinforce combining firepower with a nearby Sentry Turret, as any ammo is still better than none at all. 
+
+The Aced version incites more freedom in placement of Sentry Turrets. With the native 140-degree turn radius, the Sentry Turret will struggle to shoot anything on the past the sides or behind without this version of the skill.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

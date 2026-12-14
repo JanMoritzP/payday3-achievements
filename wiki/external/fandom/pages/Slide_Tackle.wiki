@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Slide Tackle
+|tree = Escapist 
+|tier = 4
+|exp  = 3000
+|basic=  If you have {{color|grit|GRIT}} and slide into one or more non-Special enemies, you consume {{color|grit|GRIT}} and stagger those enemies.}}
+==Mechanics==
+If {{color|grit|GRIT}} is active while sliding into one or more non-special enemies, they will become staggered.
+
+==Strategy==
+While this skill does allow you to stun a group of enemies, it is ill advised to have to get close to a group of enemies and slide into there, along with losing {{color|grit|GRIT}}. Along with there being more methods of staggering or stunning enemies, either through skills such as [[Shock & Awe]] or through other equipment like [[Flashbang Grenade]]. 
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

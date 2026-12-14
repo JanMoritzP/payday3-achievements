@@ -1,0 +1,29 @@
+{{SkillPD3
+|name = Detonation
+|tree = Engineer
+|tier = 4
+|exp  = 3000
+|basic= Whenever your turret overheats, it will cause an explosion that damages NPCs in an area.}}
+==Mechanics==
+Upon overheating, sentries cause a large explosion that damage everything in its radius. This extends beyond NPCs, as the player will be damaged as well. The explosion has a radius of {{color|value|800}} meters, with an armor penetration value of {{color|positive|3}}. Damage is as follows:
+{| class="wikitable"
+! Damage !! Distance
+|-
+|125
+|2.5m
+|-
+|100
+|4m
+|-
+|80
+|8m
+|}
+== Strategy ==
+The explosion from this skill functions like a slightly weaker [[Frag Grenade (Payday 3)|Frag Grenade]], except with {{color|positive|100}}% armor penetration. This is not effected by [[AP Turret]], and the damage of the explosion can not be increased by any means.
+This explosion does not have much utility, as the majority of enemies have a preferred range that is outside the {{color|value|8}} meters of the sentry's explosion. Enemies will also prioritize shooting any visible players over the sentry. It also does not deal enough damage to kill any enemies outside of [[Enemies (Payday 3)|First Responders]] and [[Enemies (Payday 3)|Security Guards]].
+As the explosion from the sentry is caused by a ''player-owned'' sentry, many skills from the Demolitionist tree will work.
+*[[Demolitionist]] aced will provide {{color|rush|RUSH}} from exploding sentries
+*[[Blast Shield]] will negate any damage the player takes from exploding sentries
+*[[Blowback]] will activate if the player has {{color|rush|RUSH}}
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,11 @@
+{{SkillPD3New||Soldier|Grenadier|2|1|2|Enemies injured by your Frag Grenades suffer an additional {{color|skillpd3|15%}} more damage from all sources.|Raise your Frag Grenade damage bonus by {{color|skillpd3|30%}}.|image=Burn Damage Icon.png}}
+
+== Mechanics ==
+The Basic version modifies Frag Grenades to inflict an effect on enemies that makes them take 15% more damage from any other source.
+
+The Aced version raises the damage vulnerability from {{color|skillpd3|15%}} to {{color|skillpd3|30%}}.
+
+== Strategy ==
+Generally speaking, a heister would want to put down any incoming threats as quickly as possible. Since investment in this skill tree raises the lethality of Frag Grenades, the likelihood that an enemy is still left standing after a resulting explosion (or even several depending on skill investment or number of Frag Grenades thrown in a given moment) is presumably low. The effectiveness of the skill and the desired outcome of throwing lethal equipment combine that it may be more beneficial to take this specific skill if one '''does not''' invest heavily into the Grenadier tree overall. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

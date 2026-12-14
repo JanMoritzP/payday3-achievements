@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Cutthroat|4|2|2|If you have at least {{color|skillpd3|1}} Throwing Knife, performing a quick melee on any enemy will spend the knife to instantly kill your target. This does not apply to Dozers. Throwing Knives used this way cannot be retrieved.|If you are out of Throwing Knives, you may still quick-kill enemies after a 30 second cooldown.|image=Hidden Blade Icon.png}}
+
+== Mechanics ==
+The Basic version allows the heister to spend 1 Throwing Knife to instantly kill any enemy that is not a [[Bulldozer (Payday 3)|Dozer]]. Throwing Knives used this way can not be retrieved after use.
+
+The Aced version has the added bonus that if a heister does not have any Throwing Knives in their inventory, they can still perform this action once every 30 seconds.
+
+== Strategy ==
+Considering the lethality of this move, a heister invested this far into Cutthroat may become overly generous in dispensing instant fatalities. It should be cautioned that this is an excellent way to be caught off-guard with no knives, essentially rendering this entire skill branch moot until more are obtained. This technique should be reserved for practical use over stylistic. Situationally, it is always safer to the heister to maintain a distance and throw the knife, however, there are likely to be moments where this skill can make for use. Frugality and forethought are advised to maximize this skill's effect. {{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

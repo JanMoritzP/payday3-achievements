@@ -1,0 +1,15 @@
+{{Infobox weapon mod pd3
+|name         = Perforated Grip
+|image        = {{{3|Perforated Grip.png}}}
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint to Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[KU-59|{{color|white|KU-59}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|white|Blyspruta MX63}}]]{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|white|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = The Perforated Grip is based on the {{{3|Tyrant Designs Skeletonized MOD V2 Pistol Grip}}}.
+|int_name     = Grip_{{{4|}}}Perforated
+|}}

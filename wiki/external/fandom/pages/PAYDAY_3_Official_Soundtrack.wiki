@@ -1,0 +1,106 @@
+{{Infobox album
+|title    = PAYDAY 3 Original Soundtrack Vol. I
+|image    = PAYDAY 3 Original Sountrack vol. 1.jpg
+|type     = {{w|Soundtrack album}}
+|artist   = [https://x.com/abrasounds Gustavo Coutinho]
+|released = July 12, 2024
+|genre    = Big beat{{•}} Drum'n'bass{{•}} House{{•}} Instrumental{{•}} Techno
+|label    = Starbreeze Entertainment
+|composer = Gustavo Coutinho
+|producer = Gustavo Coutinho
+|prev     = [[PAYDAY 2: The Official Soundtrack]]
+|next     = PAYDAY 3: Original Soundtrack Vol. II
+|store    = [https://open.spotify.com/album/3W4k3LJMbgEuyv3nyofNNp Spotify]<br>[https://music.apple.com/us/album/payday-3-vol-1-original-soundtrack/1758032212 Apple Music]
+}}The ''[[PAYDAY 3]]'' official soundtrack are a series of volumes released throughout 2024. They are soundtracks composed by Gustavo Coutinho and are currently available on streaming platforms, such as Spotify and Apple Music. [https://www.youtube.com/channel/UCrGC85FmbJU071dNkAN0Tkg YouTube Playlists are also available on the Starbreeze Entertainment channel].
+
+== Overview ==
+The ''PAYDAY 3'' original soundtrack were initially not available to listeners at all; all in-game tracks were only available via datamining. Between the official release and in-game audio, the soundtrack usually has minor differences in mixing.
+
+Under Starbreeze's own label, the first volume was released on July 12th 2024, available for streaming on Spotify, Apple Music and YouTube and featuring the 19 tracks from ''PAYDAY 3''<nowiki/>'s launch, though it also included unused music intended for pre-planning and loadout selection.
+
+The second volume was released on October 4th 2024, available via streaming on the same platforms, featuring 9 tracks from ''PAYDAY 3''<nowiki/>'s first year of DLCs and free legacy heists. During release, an error with YouTube's automated system caused all of the second volume's material be considered grounds for copyright, leading to users who uploaded ''PAYDAY 3''<nowiki/>'s music from the game files or used its content for remixing getting advertisements. These charges were later dropped and the copyright lifted.
+
+On December 12th 2024, the track for the [[First World Bank (Payday 3)|First World Bank]] heist, titled Pressure Point, was made available as a single after the release of the heist. On May 25th 2025, the track for [[Party Powder]], titled Gatecrasher, was also made available as a single.
+
+==Releases==
+{| cellpadding="2" style="width: 100%; text-align: left; background-color:hsla(0, 0%, 50%, .15); font-size:smaller; padding:.25em; line-height: 1.5em"
+! style="text-align: left; color:white; background-color:hsla(0, 100%, 50%, .3); padding-left: 3px" |Release
+! style="text-align: left; color:white; background-color:hsla(0, 100%, 50%, .3); padding-left: 3px" |Format
+! style="text-align: left; color:white; background-color:hsla(0, 100%, 50%, .3); padding-left: 3px" |Tracks
+! style="text-align: left; color:white; background-color:hsla(0, 100%, 50%, .3); padding-left: 3px" |Date
+! style="text-align: left; color:white; background-color:hsla(0, 100%, 50%, .3); padding-left: 3px" |Country
+! style="text-align: left; color:white; background-color:hsla(0, 100%, 50%, .3); padding-left: 3px" |Label
+|-
+! colspan="6" style="line-height: .75em; background-color:hsla(0, 100%, 50%, .15); padding-left: 3px" |Official
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|PAYDAY 3 Original Soundtrack Vol. I
+|Digital Media
+|15
+|2024, July 12
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .15)"
+|PAYDAY 3 Original Soundtrack Vol. II
+|Digital Media
+|9
+|2024, October 4
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|Pressure Point
+|Digital Media
+|1
+|2024, December 12
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|Jacket Original Soundtrack
+|Digital Media
+|2
+|2025, March 28
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|Don't Be A Hero
+|Digital Media
+|1
+|2025, March 28
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|Gatecrasher
+|Digital Media
+|1
+|2025, May 25
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|Grit and Steel
+|Digital Media
+|1
+|2025, August 26
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|Price Cut
+|Digital Media
+|1
+|2026, January 13
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|- style="background-color:hsla(0, 0%, 50%, .075)"
+|Collateral Damage
+|Digital Media
+|1
+|2026, June 25
+|[[File:Flag of the United Nations.svg|24px]] World Wide
+|Starbreeze Entertainment
+|-
+! colspan="6" style="line-height: .75em; background-color:hsla(0, 100%, 50%, .15); padding-left: 3px" |Credits
+|-
+| colspan="6" style="line-height: 1em; background-color:hsla(0, 0%, 50%, .075)" |Mastering: Gustavo Coutinho, Luke Rough (Don't Be A Hero)
+|-
+| colspan="6" style="line-height: 1em; background-color:hsla(0, 0%, 50%, .15)" |Mixer: Gustavo Coutinho, Luke Rough (Don't Be A Hero)
+|}
+[[Category:PAYDAY 3]]
+[[Category:Soundtracks]]

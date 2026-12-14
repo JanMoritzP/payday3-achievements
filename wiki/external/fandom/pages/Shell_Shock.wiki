@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Shell Shock
+|tree = Demolitionist
+|tier = 3
+|exp  = 1000
+|basic=  Any enemies damaged by your explosions get a permanent penalty of {{color|positive|20}}% to their accuracy. This effect does not stack.}}
+==Mechanics==
+Any explosions that damage an enemy will give them a permanent accuracy loss of {{color|postivie|20}}%. 
+
+== Strategy ==
+For units that may survive a single grenade blast, this can be a somewhat useful debuff against enemies, especially on higher difficulties. 
+
+Note that the definition of explosion is from [[Frag Grenade (Payday 3)|Frag Grenade]] and [[Marcom Mamba MGL]] rather than the other types of throwables, such as [[Flashbang Grenade]] and [[Smoke Grenade]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

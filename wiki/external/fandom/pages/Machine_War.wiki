@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Engineer|4|3|4|When a Sentry Turret kills an enemy, its damage increases by {{color|skillpd3|2.5%}}. This bonus ends if your turret overheats or is removed from the field.|The Sentry Turret's damage bonus increases to {{color|skillpd3|5%}} and applies to all other turrets in your network. This group bonus no longer ends if you pick up a turret, and any case of overheating only reduces the bonus by {{color|skillpd3|20%}}.|image=Machine War Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill allows '''a specific turret''' to accrue 2.5% more damage per kill. This bonus ends if the turret completely overheats or if it is picked up.
+
+The Aced version raises the damage buff from 2.5% to 5% per kill. This 5% damage buff will apply and accrue '''to and from every active turret.''' If one turret gets a kill, the other ones receive the same buff and so on. Picking up a turret will still allow other turrets to retain their current damage buff, but it is currently unknown if the turret that was picked up will lose it. Additionally, overheating will only result in a 20% penalty instead of a full, 100% removal of the buff.
+
+== Strategy ==
+The Basic version of this skill is good for getting a bit of extra mileage out of a specific turret. However, the Aced version is where the true power of this skill shines. As explained above, the biggest note to mention is that a heister employing this skill would get the most impact out of it by keeping a constant maintenance from turret to turret. Using skills like Repair Job would assist greatly in this endeavor.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

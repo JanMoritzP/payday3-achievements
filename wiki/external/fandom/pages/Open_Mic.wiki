@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Open Mic
+|tree = Grifter
+|tier = 4
+|exp  = 3000
+|basic=  You answer radios {{color|positive|50}}% faster.}}
+==Mechanics==
+The time to answer guard's radio is {{color|positive|50}}% faster.
+
+== Strategy ==
+There is not much inherent skill; this can be a time-saving and quality-of-life skill for answering radios.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

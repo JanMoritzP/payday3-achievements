@@ -1,0 +1,17 @@
+{{Game-Tabs|pdth=Challenges|pd2=Side Jobs|pd3=Contracts}}
+{{For|set of challenges and rewards in [[PAYDAY 3]]|For similarly named pages|Contractor (disambiguation)}}
+'''Contracts''' are a form of progression-based challenges that offer unique cosmetic rewards in ''[[PAYDAY 3]]'', added in Update 3.3.
+[[File:Contracts Preview.png|right|thumb|475px|Preview of four contracts.]]
+==Overview==
+Contracts are broken into four separate assignments, with each being unlocked in sequential order, with the contract's reward being granted upon completing all four assignments. 
+
+A single Contract assignment can be completed, with the progress of each assignment able to be tracked in the in-heist menu. Once an assignment is completed, the next sequential assignment can be completed as well in a single run of a heist. Besides heist-completion-based assignments, completing a heist is not required for an assignment to be completed.
+==Available Contracts==
+{{/List}}
+==Trivia==
+*Contracts were originally called "Questlines".
+**They are still called this internally.
+*The Contracts system is extremely similar to ''PAYDAY 2''<nowiki>'</nowiki>s [[Side Jobs]] system.
+*When first released, assignments from different Contracts could be completed all at once.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

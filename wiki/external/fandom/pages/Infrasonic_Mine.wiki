@@ -1,0 +1,38 @@
+The '''Infrasonic Mine''' is a tool in ''[[PAYDAY 3]]''.
+{{Pd3tool
+|slot = tool
+|image = Infrasonic Mine Icon.png
+|image hud = Infrasonic Mine HUD.png
+|unlock = Level 10
+|caption = A sonic stun device, audible only to your victims. Be ready to shut them up when it wears off.
+|capacity = 5
+|charge = 1
+|time = N/A
+|int = Stun_Mine
+}}
+
+== Overview ==
+The Infrasonic Mine can be placed on any hard surface, such as the wall, floor, or even on civilians and enemies. Once placed, the Infrasonic Mine can be activated through the use of the phone. Once activated, the mine emits an infrasonic sound that, once heard by the target, will cause them to remain stunned in place.
+
+In stealth, anyone within the range will remain stunned in place. Once the effect wears off, they will call for Search to be activated. In loud, the same applies to all enemies except the [[Bulldozer (Payday 3)|Bulldozer]].
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Placeable on most surfaces
+* Can be activated at any time
+* Remotely accessible
+* Stun multiple enemies
+|cons=
+* Single use
+* Ineffective against Bulldozers
+}}
+
+== Strategy ==
+In loud, the Infrasonic Mine can be placed at specific choke points that may become densely populated. Additionally, during timed objectives, such as hacking or drilling, mines can be placed near the in-progress objective and used to stop enemies from interfering with the objective.
+
+Using the [[Armor Lining#Specialist_Frame|Specialist Frame]] allows for the ability to carry a total of {{color|skillpd3|7}} Infrasonic Mines.
+
+[[Bounty Hunter]] allows for the ability to replenish tools. With its Basic version restoring {{color|skillpd3|1}} Infrasonic Mine and its Aced version restoring {{color|skillpd3|2}} Infrasonic Mines.
+[[Category:Tools]]
+{{Navbox PD3 Weapons}}

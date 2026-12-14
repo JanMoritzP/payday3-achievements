@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = {{{7|Tac Barrel}}}
+|image        = {{{3|JMC44 Tac Barrel}}}.png
+|source       = {{{5|Base Game}}}
+|sourced      = {{{6|}}}
+|cost         = {{{1|100,000}}}
+|stat_1       = Damage Distance
+|stat_1_value = 5
+|stat_2       = Overall Gunkick
+|stat_2_value = -5
+|comp         = <small>'''Revovlers:'''</small><br>[[J&M Castigo 44|{{color|white|J&M Castigo 44}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]
+|trivia       = *The Tac Barrel is based on the {{{4|Smith & Wesson Performance Center Weighted Barrel}}}.
+|int_name     = Barrel_{{{5|Castigo44_Tac}}}
+|}}

@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Last Man Standing
+|tree = Tank
+|tier = 5
+|exp  = 5000
+|basic= If damage would normally down you, you can instead consume available If you have {{color|grit|GRIT}} to stay on your feet and become immune to damage for {{color|positive|4}} seconds, plus an additional {{color|positive|2}} seconds for each crewmate that's downed or in custody.
+After this effect has been applied, you can't gain {{color|grit|GRIT}} until you heal using a Medic Bag or First Aid Kit, or until you're downed.}}
+==Mechanics==
+If your health has reached zero and you have {{color|grit|GRIT}} active, then your {{color|grit|GRIT}} will be consumed and you will not take any damage for {{color|positive|4}}, this status increases for an additional {{color|positive|2}} per teammate either downed or in custody. After the status is over, the only way to be able to gain {{color|grit|GRIT}} again is by healing using either a [[Medic Bag]] or [[Consumables|First Aid Kit]].
+
+==Strategy==
+As the name implies, this skill is particularly (and only) useful at moments when you're the last one still standing. While the damage immunity can be useful, in cases when you're overwhelmed, 4 seconds may not be enough time to be able to fully gather yourself. While needing to heal with either a Medic Bag or First Aid Kit itself isn't challenging, not being able to gain {{color|grit|GRIT}} for that time can cause major problems. Especially for skills in the Enforcer tree.
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

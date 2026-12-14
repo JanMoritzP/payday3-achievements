@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Electrician|1|1|1|For every skill equipped in this branch, the blast radius of Shock Grenades increase by {{color|skillpd3|4%}}.|For every skill equipped in this branch, the electricity of Shock Grenades bounces {{color|skillpd3|1}} additional time.|image=Shock Factor Icon.png}}
+
+== Mechanics ==
+The Base version increases the area of effect of Shock Grenades by 4% per skill equipped in the Electrician branch,
+
+The Aced version increases the number of times a Shock Grenade's electricity will move from enemy to enemy (or "bounce") by 1 additional time perk skill equipped in the Electrician branch.
+
+== Strategy ==
+As with many skills affecting Throwable duration, damage, and/or range of effect, extra precaution should be taken to note how far away the heister utilizing the Throwable is away from potentially devastating effects to themselves. The Basic version makes the initial explosion larger, affecting more enemies (and the heister) in its rawest form. The Aced version allows the electricity of a Shock Grenade to move to additional targets, meaning more enemies at further distances may be caught and stunned.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

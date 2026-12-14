@@ -1,0 +1,14 @@
+{{SkillPD3New
+||image=Sentry Operator Icon.png|Mechanic|Engineer|1|1|1|The Sentry Turret's heat limit increases by {{color|skillpd3|10%}} for every skill equipped in this branch. Turrets build up heat during combat, and will shut down if overheated. Pick up your turret to cool it off. |The Sentry Turret's Armor Penetration raises by {{color|skillpd3|0.1}} for every skill equipped in this branch. 
+}}
+==Mechanics==
+The Basic version of this skill increases the total heat limit by 10% for every skill equipped in the Engineer skill tree.
+
+The Aced version increases the Armor Penetration value from the turret's projectiles by 0.1 for every skill equipped in the Engineer skill tree
+==Strategy==
+The Basic version of this skill is fundamental to getting more mileage out of a Sentry Turret. Overheating is caused by the Sentry Turret shooting its weapon and any damage done to the Sentry Turret by gunfire or the Techie's drones. The higher the heat limit, the more punishment the Sentry Turret can dish out '''and''' take.
+
+The Aced version of this skill is exactly what it says on the tin. Higher Armor Penetration means better chances of bypassing the enemy's several levels of armor and dealing damage directly to their health pool, effectively removing a threat faster.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

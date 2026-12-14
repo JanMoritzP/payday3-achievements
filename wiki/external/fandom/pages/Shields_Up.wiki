@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Engineer|3|2|3|Sentry Turrets suffer {{color|skillpd3|20%}} less heat buildup from enemy attacks and interference.|The reduction to your Sentry Turret's heat buildup increases to {{color|skillpd3|50%}}.|image=Shields Up Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill reduces the heat buildup from enemy damage and drone interference by 20%.
+
+The Aced version bolsters the Sentry Turret's defenses further, from 20% to 50%
+
+== Strategy ==
+The Basic and Aced versions of this skill should be of interest to any heister intending to invest seriously into Sentry Turrets. While not a direct increase to the amount of heat that can build up, it is a direct increase to how fast heat will accumulate while taking damage. It should also be noted that this does not reduce the heat buildup from the Sentry Turret firing, only in taking damage.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

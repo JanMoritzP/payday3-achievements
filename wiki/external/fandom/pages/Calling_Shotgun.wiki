@@ -1,0 +1,17 @@
+{{SkillPD3New||Mechanic|Shotgunner|1|1|1|For every skill equipped in this branch, Shotgun pellets receive a {{color|skillpd3|2.5%}} reduction to damage falloff.|For every skill equipped in this branch, the spread of Shotgun pellets reduces by {{color|skillpd3|3%}} while in ADS.|image=Calling Shotgun Icon.png}}
+
+== Mechanics ==
+The Basic version decreases the penalty in which damage begins to "fall off" (or become less) by 2.5% per skill equipped in the Shotgunner branch.
+
+The Aced version tightens the grouping in which Shotgun's pellets will hit by 3% perk skill equipped '''while aiming down sights.'''
+
+== Strategy ==
+These are quintessential skills for any heister aspiring for "click-clack" action. The Basic version comes out simply to say that at the ranges a Shotgun's damage will fall off, the damage reduction penalty is reduced. In other words, a Shotgun will still experience damage falloff at the 15m, 25m, 35m, 50m, and 100m ranges, but the amount of actual damage lost is reduced at these intervals. 
+
+The Aced version will make the pellets land closer to one another at longer ranges, but this is only when the Shotgun is being aimed down its sights. Hip-firing does not benefit from the Aced version of this skill. 
+
+== Trivia ==
+"Calling shotgun" is a phrase that was used during the "Wild West" times of United States history. The driver of a stagecoach would often have another person sitting next to them, typically carrying a firearm, oftentimes a shotgun.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

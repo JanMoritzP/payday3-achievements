@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = Unfluted Cylinder
+|image        = B500 Unfluted Cylinder.png
+|source       = Boys In Blue Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Reload Speed
+|stat_2_value = -5
+|comp         = <small>'''Revolvers:'''</small><br>[[Bullkick 500|{{color|dlc|Bullkick 500}}]]
+|trivia       = *The Unfluted Cylinder is based on the Smith & Wesson Performance Center 5 Round Unfluted Cylinder.
+|int_name     = Mag_Bullkick500_Unfluted
+|}}

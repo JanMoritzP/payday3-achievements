@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Pain Asymbolia
+|image = Supraphysiological
+|tree = Fortitude 
+|tier = 6
+|exp  = 10000
+|basic= As long as you have Adrenaline and either {{color|edge|EDGE}}, {{color|grit|GRIT}}, {{color|rushRUSH}}, the effects of these buffs are doubled, and you take {{color|positive|10}}% less damage to your Adrenaline.}}
+==Mechanics==
+The effects of the {{color|edge|EDGE}}, {{color|grit|GRIT}}, {{color|rushRUSH}} buffs are doubled ({{color|positive|20}}%). Along with enemy damage to Adrenaline being decreased by {{color|positive|10}}%
+
+== Strategy ==
+While Adrenaline playstyle itself is already powerful, this solidifies it. Having each of these buffs having their effects doubled can be put to great use in combat. The additionally {{color|positive|10}}% less damage taken to Adrenaline is also a great bonus perk to have.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

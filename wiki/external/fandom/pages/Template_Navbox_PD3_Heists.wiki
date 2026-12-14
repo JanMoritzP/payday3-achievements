@@ -1,0 +1,35 @@
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC;"
+|-
+!style="text-align:center;background-color: #0a561a; padding:2px;"|<div class="navbox-header-pd3">
+<div style="float: left">{{Navbar|Navbox PD3 Heists}}</div>
+{{color|white|''PAYDAY 3'' Heists}}{{#if:{{IsDesktop}}||<br/>[[Template:Navbox PAYDAY 3|{{color|white|Gameplay}}]]{{•}} [[:Template:Navbox PD3 Heists|{{color|white|Heists}}]]{{•}} [[Template:Navbox PD3 Skills|{{color|white|Skills}}]]{{•}} [[Template:Navbox PD3 Weapons|{{color|white|Weapons & Equipment}}]]{{•}} [[Template:Navbox PD3 DLC|DLC]]}}</div>
+|}
+<div class="mobile-hidden">
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC"|}
+|-
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle" colspan="5"|[[:Template:Navbox PAYDAY 3|Gameplay]]{{•}} [[:Template:Navbox PD3 Heists|Heists]]{{•}} [[:Template:Payday 3 skills|Skills]]{{•}} [[:Template:Navbox PD3 Weapons|Weapons & Equipment]]{{•}}[[:Template:Payday 3 DLC|DLC]]{{•}} [[:Template:Navbox PD3 Skills|Legacy Skills]]
+|-
+|}</div>
+<tabber>Heists=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; margin:-1px 0px; border: 2.5px solid #CCCCCC; background-color:hsla(0, 0%, 8%, 0.2)"
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Family Ties'''
+| colspan=2 align="left" | [[No Rest For The Wicked|{{color|white|No Rest For The Wicked}}]]{{•}}[[Dirty Ice|{{Color|White|Dirty Ice}}]]{{•}}[[Delivery Charge|{{Color|White|Delivery Charge}}]]{{•}}[[Cook Off (Payday 3)|{{color|White|Cook Off}}]]{{•}}[[Diamond District|{{color|White|Diamond District}}]]{{•}}[[Party Powder|{{color|White|Party Powder}}]]{{•}}[[Shopping Spree|{{Color|White|Shopping Spree}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Reckoning'''
+| colspan=2 align="left"| [[Rock The Cradle|{{color|white|Rock The Cradle}}]]{{•}}[[Boys In Blue|{{color|white|Boys In Blue}}]]{{•}}[[Houston Breakout|{{color|white|Houston Breakout}}]]{{•}}[[Road Rage|{{color|white|Road Rage}}]]{{•}}[[First World Bank (Payday 3)|{{color|white|First World Bank}}]]{{•}}[[Touch The Sky|{{color|white|Touch The Sky}}]]{{•}}[[Under The Surphaze|{{color|white|Under The Surphaze}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''SINS of the Future'''
+| colspan=2 align="left" |  [[99 Boxes|{{color|white|99 Boxes}}]]{{•}}[[Gold & Sharke|{{color|white|Gold & Sharke}}]]{{•}}[[Turbid Station|{{color|white|Turbid Station}}]]{{•}}[[Syntax Error|{{color|white|Syntax Error}}]]{{•}}[[Fear & Greed|{{color|white|Fear & Greed}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| Side Hustles
+| colspan=2 align="left" | [[Feeding Frenzy|{{color|white|Feeding Frenzy}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''[[Smash & Grab]]'''
+| colspan=2 align="left" | [[Bank Withdrawal|{{color|white|Bank Withdrawal}}]]{{•}}[[Search And Seizure|{{color|white|Search And Seizure}}]]
+|-
+| style="background-color:hsla(133, 40%, 50%, 0.35)"| '''Other'''
+| colspan=2 align="left" | [[Shooting Range|{{color|white|Shooting Range}}]]{{•}}[[Tutorial|{{Color|White|Tutorial}}]]
+|}
+</tabber>
+<noinclude>[[Category:Navigational templates]]</noinclude>

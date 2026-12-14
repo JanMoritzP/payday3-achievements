@@ -1,0 +1,18 @@
+{{SkillPD3
+|name = Transporter
+|image= transporter pd3
+|tree = Transporter
+|link = Transporter (Payday 3)
+|tier = 1
+|basic= Whenever you pick up a bag or body, gain or refresh {{color|rush|RUSH}}.<br/>Whenever you throw a bag or body, you lose {{color|rush|RUSH}}.
+|ace  = Whenever you pick up a bag or body, gain or refresh {{color|grit|GRIT}}.<br/>Whenever you throw a bag or body, you lose {{color|grit|GRIT}}.}}
+
+== Mechanics ==
+Whenever a heister picks up a bag or a dead body, either {{color|rush|RUSH}} or {{color|grit|GRIT}} will be gained or refreshed. Dropping either of them will lose you the current buff.
+
+== Strategy ==
+Although the skill's ability to gain or refresh {{color|rush|RUSH}} and {{color|grit|GRIT}} when transporting bodies or bags individually is useful, depending on whether it was aced or not, the fact that either buff is loss once a bag has been dropped is incredibly inconvenient in both loud and stealth scenarios.
+
+It is highly recommended players do not go for the Aced variation that affects {{color|grit|GRIT}}, as it is generally a waste of skill points. Many crucial survival skills is heavily reliant on {{color|grit|GRIT}}, while {{color|rush|RUSH}} is more concerned with skills pertaining to how fast players can perform certain actions or move from one place to another, which can be easily restored with skills such as [[Assassin]] or [[Grifter]].
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

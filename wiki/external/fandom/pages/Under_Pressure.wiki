@@ -1,0 +1,11 @@
+{{SkillPD3New||Ninja|Ghost|3|2|3|Successfully dodging any damage restores {{color|skillpd3|2}} points of health.|When health is at maximum, these points are converted to Adrenaline.|image=Under Pressure Icon.png}}
+
+== Mechanics ==
+The Basic version restores 2 health points to a heister who successfully dodges a hit of incoming damage.
+
+The Aced version allows these 2 points of health to become Adrenaline if already at max health.
+
+== Strategy ==
+The idea of this skill's Basic and Aced version is survivability. It is currently unknown the base pool of health a heister has to give an objective statistic on the benefits of this skill. However, bluntly put, it does help to keep a heister utilizing this skill up and running at least a bit longer at a minimum. {{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

@@ -1,0 +1,310 @@
+{{Stub}}{{Game-Tabs|pd2=Cook Off|pd3=Cook Off (Payday 3)}}
+{{Infobox Heist PD3
+|name= Cook Off
+|image=CO SELECT.png
+|contract=1
+|loud or stealth=1
+|epr=120,000-2,200,000
+|loot=Standard Meth<br>Pure Meth<br>Burnt Meth
+|bag=Unlimited
+|llt=0
+
+|mic_nom=90
+|mic_har=120
+|mic_ver=180
+|mic_ovk=240
+|mac_nom=1,440
+|mac_har=1,920
+|mac_ver=2,880
+|mac_ovk=3,840
+|alb_nom=700
+|alb_har=850
+|alb_ver=1,050
+|alb_ovk=1,200
+|llp_nom=N/A
+|llp_har=N/A
+|llp_ver=N/A
+|llp_ovk=N/A
+
+|sc_nom=N/A
+|sc_har=N/A
+|sc_ver=N/A
+|sc_ovk=N/A
+|smip_nom=N/A
+|smip_har=N/A
+|smip_ver=N/A
+|smip_ovk=N/A
+|smap_nom=N/A
+|smap_har=N/A
+|smap_ver=N/A
+|smap_ovk=N/A
+
+|lc_nom=150
+|lc_har=200
+|lc_ver=300
+|lc_ovk=400
+|lmip_nom=123,750
+|lmip_har=148,500
+|lmip_ver=185,625
+|lmip_ovk=210,375
+|lmap_nom=1,306,250
+|lmap_har=1,567,500
+|lmap_ver=1,959,375
+|lmap_ovk=2,220,625
+
+|time=9:00 PM
+|place=Chemung County
+|achievement=N/A
+|int=Villa<br>CookOff<br>rmk02
+}}
+'''Cook Off''' is the fourth heist within Act 1 of ''[[PAYDAY 3]]'', contracted by [[Shade]]
+
+To get back at the [[Gangs & Mafias#Palatucci Family|Palatucci Family]], the Payday gang attack its meth distribution lab, only to find out it has already been raided by the cops. Ironically, [[Rats|this is the very same lab used by]] [[Hector|Hector Morales]] during the Payday Gang's DC spree.
+
+==Mission Briefing==
+
+=====Description=====
+This job might give some of you déjà vu. An old brand of meth, known for it's purity, has returned to the market. Locke tracked the supply chain to a lab upstate, and he wants us to raid the house so we can sell the drugs ourself. 
+
+Its Grimier than our recent work, but if things go south, we know you can handle it. Be ready for a fight, though. The lab will be under heavy guard, and based on your past experiences, these little raids never go as planned.
+
+=====Locke's Contractor Dialogue=====
+''"Friends, I found a new job I think you'll be interested in. Remember that meth you stole for Hector Morales back in the day? Well, that recipe's been off the market for years, but, just recently, it's made a resurgence on the East Coast, even purer than before! I tracked the supply chain to a lab in upstate New York. Ah, you chops are old hats at raiding these little shitholes! You just go in, bag up some drugs, and...we'll sell them for a nice profit! Easy money! Eh, some...gangster-types have the house under heavy guard; I don't think stealth is an option here. Be ready to take the goods by force!"''
+
+[[File:Loc rmk02 brf 01.wav]]
+
+=====Hovering over the Heist===== 
+
+*Locke's found another job for us, might give some of you déjà vu...
+* If things go south when we hit this meth lab, at least we know you can handle it.
+*This Heist might be a bit grimier than our recent jobs, but drug money is still money.
+
+== Overview==
+Cook Off is the second ‘loud only’ heist in ''PAYDAY 3'', following the footsteps of its predecessor.
+
+The house has received some levels of renovation, though it appears it was later abandoned as gangsters and chemist cooks have settled the house again and was, at one point, occupied by the Palatuccis. Instead of rival gangs killing the cooks, however, the cops staked the place before the Payday gang could arrive, killed the cooks, and arrested the gangsters on site.
+
+==Objectives==
+
+#Locate the meth lab
+#Defend and cook meth 
+#*Gather ingredients
+#Secure the meth (0/3)
+#Cook more meth or escape
+#* Hold out until getaway returns
+#Escape
+#*Secure all loot
+
+==Favors== 
+{{Pd3favorsstart|heist=Cook Off}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=CO
+|name=Faster Supply Drop 
+|desc=Bile will drop off supplies faster.
+|price=10
+}}
+{{Pd3favorsrows
+|heist=CO
+|name=Longer Purity Window 
+|desc=The meth will both become pure soon, and stay pure longer before burning.
+|price=7
+}}
+{{Pd3favorsrows
+|heist=CO
+|name=More Hostages 
+|desc=More gangsters will be tied up near the lab.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=CO
+|name=Permanent Escape Van 
+|desc=Upon arrival, Twitch will not leave.
+|price=13
+}}
+|}
+{{clr}}
+==Walkthrough==
+
+===Lab Locations===
+<tabber>
+|-|Basement Lab=
+If you find enough planks, you can barricade all of the windows to the basement, making it harder for cops to get easy shots on you. Sentry guns are a good call for the basement location, as with boarded windows, the doors are the only way in. Be warned that the Basement is vulnerable to Nader gas, and can flush everyone away from the lab, so keep at least one hostage inside so the [[Nader|Naders]] are forced to use flashbangs instead. '''The Basement is generally the best location for the meth lab to spawn in as it is the easiest to defend.'''
+|-|First Floor Lab=
+Barricading locations for the first floor lab should be determined by the location of the labs power.  You can store your bags in the bathtub as they are in close proximity to the lab, and in turn, in close proximity to you/whoever is near the lab, letting you stop the pesky cops from taking your hard cooked goods. Because it's above ground, snipers have sightlines on the lab at '''all''' times because of the side door, so make sure you kill them. '''The First Floor is difficult to defend due to the many open windows allowing enemies to easily climb in and swarm,''' with [[Sniper (Payday 3)|Snipers]] being the biggest threat as the locations they're perched on gives them a view inside.
+|-|Second Floor Lab=
+Barricade any windows besides the windows to the side roof because you will be able to toss bags down to your friendly heisters running the goods to the van. The second story is the perfect location for the zipline bag. Because it is the second floor, snipers have major sightlines on you and the lab, and cops that land on the roof will gain immediate access to you. The Second Floor will give you trouble when trying to maintain an eye on the Power Switch, especially if it is located in the Basement. Cloakers can also spawn up here just to the left of the lab, so be careful when cooking. Although the open windows create a similar problem to the first floor, '''the second floor can be defended more easily as cops will funnel through the stairs and the scaffolding more often than they do climbing the window.'''
+</tabber>
+
+=== General Advice===
+The van will not leave until you secure at least 3 bags. After you secure your 3 bags, you have 30 seconds to a minute before he speeds off. Because of this, you can cook all of your bags but never secure any of them until they are all done. A '''Zipline Bag''' is recommended to perform this strategy, as moving 19 bags in the open will leave you vulnerable to being sniped or disabled.
+
+[[Beast Of Burden]] is a very good choice due to the bag heavy nature of the heist. Majority of the Puppet Master skill tree, primarily [[Trade Broker]], [[Magnetic Charm]] and [[Scare Tactics]] aced will provide heisters with incredibly generous amounts of extra medkits and armor repair kits from hostage trades during negotiation phases. It may also be advisable to keep a hostage or 2 near the lab to prevent it from being gassed by a [[Nader]].
+
+It may also be advisable to not pick up any ingredients until '''all 3''' in your inventory have been used up. This can allow you to quickly add the last ingredient without having to wait for Shade, or allow you to use the process of elimination for the Second ingredient. For example, if you have Muriatic Acid and Caustic Soda, if Shade calls for Muriatic Acid but doesn't confirm it (I.E "Hold up!" or "Fuck me, that wasn't right."), it's '''most likely''' Caustic Soda, although sometimes Shade may not speak correctly (See [[Cook Off (Payday 3)#Bugs|bugs]]). This strategy is best when there is another or multiple other player(s) in the lobby, as this requires you to run around a bunch which may mean you will result in burnt meth.
+
+===Power Switch ===
+
+The Power Switch has 5 possible spawn locations. 
+
+*The right side of the Shed in-front of the house.
+*To the right of the house, under the stairs that connect to the scaffolding.
+*Right of the door on the Shed out-back of the house.
+*On the front of the house, on the side of the entrance poking out.
+* In the Garage, to the left of the Supply lockers.
+
+When a cop attempts to cut the power, they will be highlighted and an icon will appear letting you and other heisters know. It takes cops about 1-2 seconds to cut the power once they begin interacting with the switch. A majority of these switches are in blind spots of certain labs, and as there isn't much time to react to this icon/highlight, especially when playing solo, methods to detect or delay the police from cutting the power can be useful when trying to cook faster. This means Microcams/Motion sensors to detect, and Infrasonic Mines to delay. The '''HET-5 Red Fox''' may prove useful to wallbang any cops attempting to flip the power, as well. 
+
+===Techie Locations===
+
+The Techie is capable of hunkering down in 3 locations. 
+
+* In the Garage, just to the '''left of the Supply Lockers'''.
+*On the Right Side of the street, '''behind a destroyed car'''.
+*On the Left Side of the Street, '''behind some pallets'''.
+
+The Techie, in all 4 spots, is greatly vulnerable to being wallbanged by the '''HET-5 Red Fox Overkill Weapon'''. Drones deployed by the Techie can come from a Vent/Duct on the Second Floor, or from behind the fence in the back of the house. The cramped space makes the Techie an important target to kill ASAP, as her drones can pile up and cause a severe annoyance. Boarding up windows can also prove useful to funnel her drones into areas you can control them better.
+
+===FBI Van===
+*The FBI Van spawns outside of the walkable area. Its locations can be potentially found in the following randomized places:
+*#Behind the fence at the back of the house.
+*#Behind the fence to the right of the house.
+*#Near the road where the escape van spawns.
+
+==Variations==
+*The meth lab will spawn in either the first, second, or basement level.
+*The spawn locations of the ingredients are always random.
+* The flare needed to signal a resupply drop are always randomised.
+== Differences from ''PAYDAY 2''==
+
+=== General===
+*The heist will now start out in stealth; the police have taken the gangsters into custody and are questioning them, allowing the crew more access to the house for a wider stakeout of ingredients. Confronting the police in the room of the lab will end stealth, prompt backup to arrive, and let the crew start cooking. 
+** Every single cop in the house can be dominated, and the alarm will not set off immediately. It will only go off once the lab has been entered or after a short period of time.
+
+*A final charge will trigger after enough bags have been secured, compared to ''PAYDAY 2''<nowiki/>'s assault waves always having a rest/control phase after a certain point.
+*As of Update 3.8, the lab takes place at dusk rather than during the night<nowiki/>.
+
+===The House Itself===
+
+*The top floor and basement saw significant changes, being slightly larger.
+* A garage has been added to the driveway area. It contains more ingredients and cabinets with ammo and/or armor plates. The pickup truck with ingredients that was previously in the driveway was has been moved inside.
+*The basement has been made slightly smaller to accommodate for the garage, and there are stairs connecting the two areas. 
+**The meth lab may spawn here, in addition to the original spawns on the first and second floor.
+**Windows have been added to the basement on the stair side of the basement.
+**The basement windows can now be boarded up. 
+
+*Scaffolding has been added to some of the outer areas of the building, allowing for more verticality and another method of accessing the top floor.
+*The crew can now spawn in both escape van spots, rather than just one.
+*The van will not leave until the minimum '''''3''''' bags are secured, after which it will continue driving in and out as usual.
+
+===Cooking Meth=== 
+*The meth now has '''''three stages of value''''' once it finishes cooking and has to be timed:
+**'''Meth:''' The meth will start out white with average value. [About 55,000 on Normal]
+**'''Pure Meth:''' After being left for around 20 seconds, it will turn blue, yielding maximum value. [About 69,000 on Normal]
+**'''Burnt Meth:''' If the meth is left too long after turning pure (12 seconds), it will burn, becoming significantly less valuable. [About 41,000 on Normal]
+**The police cutting the power will now '''stop''' the cooking process. These timers are paused when the power is turned off, but unpaused when it's turned back on.
+*The meth cooking process is significantly faster.
+*Shade will instantly correct herself on a wrong ingredient, as opposed to Bain taking a few seconds to confirm or correct it.
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Cook Off on Normal or higher in Loud.
+|image = CO Faster Supply Drop
+|name  = Faster Supply Drop
+}}
+{{Pd3challenges
+|desc  = Complete Cook Off on Hard or higher in Loud.
+|image = CO More Hostages
+|name  = More Hostages
+}}
+{{Pd3challenges
+|desc  = Complete Cook Off on Very Hard or higher in Loud.
+|image = CO Permanent Escape Van
+|name  = Permanent Escape Van
+}}
+{{Pd3challenges
+|desc  = Complete Cook Off on Overkill or higher in Loud.
+|image = CO Longer Purity Window 
+|name  = Longer Purity Window
+}}
+{{Pd3challenges
+|desc  = Complete Cook Off after cooking and securing {{color|skillpd3|19}} pure batches on Overkill or higher.
+|image = It Is Not Meth Icon
+|name  = It Is Not Meth
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete Cook Off after securing {{color|skillpd3|10}} bags.
+}}
+
+== Gallery==
+<gallery>
+File:PD3 cook off new garage.jpeg|The new garage
+File:PD3 cook off new second floor.jpeg|The second floor going under renovations
+File:PD3 cook off house main floor.jpeg|The first floor
+File:PD3 cook off street.jpeg|The street across from the house
+</gallery>
+
+==Video ==
+<gallery>
+File:PAYDAY 3- Legacy Heists Release Trailer|Legacy Heists trailer
+</gallery>
+
+==Trivia==
+*According to the loading screen, Cook Off takes place in Chemung County, a small county in upstate New York
+**The location of the heist could not be accurately placed on the Crime.Net selection screen as Chemung County is much farther north. The location Cook Off is placed at is near the Hackensack River in Secaucus, New Jersey.
+*Prior to the rewrite and addition of the [[Campaign]], Cook Off was originally contracted by [[Vernon Locke]], with the heist not being directly tied to the story to the [[PAYDAY 3 Original Timeline]].
+*Similar to Bain and Locke (during the [[Border Crystals]] heist), Shade struggles to estimate whether the ingredients needed to be used are correct or not. This is because she is relying on an old guide Bain had written prior to the Payday gang's retirement.
+**Despite struggling, Shade is notably much faster at correcting her mistakes compared to her predecessors, and are more confident in her answers.
+**As Shade's dialogue implies based on her reading Bain's guide, it seems one of the reasons why Bain struggled to give accurate cooking instructions to the Payday gang on cooking meth was because of his inexperience and misinterpretation of instructions taken from allegedly unreliable websites, with his own guide being incompetently written to the point of frustration.
+***
+***Such m<nowiki/>istakes include:
+****Calling Hydrogen Chloride "Hydroxide Chloride"
+****Simply calling Caustic Soda "lye" without any clarification
+****Giving phrases to important cooking steps, such as "gas it up" when needing to use hydrogen chloride
+**** Generally having terrible writing and poorly organized notes, as Shade will sometimes complain about Bain's notes being written by a mad scientist
+***Shade will, in a bout of frustration, ask whether Bain himself was "high on meth" when writing the instructions.
+
+*There are multiple references to Breaking Bad in the heist:
+**The challenge "I am the one who knocks" is a reference to Breaking Bad.
+**There is a Pizza on the roof, a reference to an iconic scene in Breaking Bad.
+**The Blue-ish tinted meth is most likely a reference to Breaking Bad, as Blue Meth gained popularity after the show.
+*''PAYDAY 2'' and ''PAYDAY 3'' places the lab in inconsistent locations.
+**Hector's briefing for [[Rats]] states the lab is located in upstate Richmond Virginia, while dialogue from Shade places the location of the lab in Washington D.C.
+**An image from the [[Dragan Files]] places the heist in the Quiet Hill neighborhood in D.C, a fictional neighborhood in the ''PAYDAY'' series. 
+==Bugs== 
+*If a player goes into custody while holding an Overkill weapon, the game will crash for the entire crew.
+* AI teammates rarely ever pathfind into the bathroom, meaning if you get disabled by a Cloaker inside of it, it will most likely down you.
+** If you go down/get cuffed in the bathroom they will still come and rescue you.
+*'''(Fixed)''' Overkill weapons will get stuck outside the map boundaries and, very frequently, get stuck in the sky.
+*If you stand in the corner between the bathtub and the wall facing the entrance to the house, Cloakers can disable you. 
+**When disabled by a Cloaker through this wall, only the first kick will do damage to you. The rest of the attacks will not hurt you.
+*Shade can rarely call out incorrect ingredients and not correct herself until the next line, or call out a correct ingredient as being incorrect.
+*The Escape Van can rarely bug out and not return after leaving, requiring a restart.
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]
+[[Category:PAYDAY 3 legacy heists]]

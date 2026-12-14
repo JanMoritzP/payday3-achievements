@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Coup de Grâce
+|image = Coup De Grace
+|tree = Tactician
+|tier = 3
+|exp  = 1000
+|basic=  If you have {{color|edge|EDGE}}, you will deal {{color|positive|10}}% more damage when you shoot a staggered or stunned enemy.}}
+==Mechanics==
+While {{color|edge|EDGE}} is active, all staggered or stunned enemies will take an additional {{color|positive|10}}% of damage.
+
+== Strategy ==
+Because of the base skill (and just general accessibility), it is very likely that {{color|edge|EDGE}} is already active. And with how many options there are to stun and stagger enemies, like via a [[Flashbang Grenade]]. Flashbang Grenades can be especially useful because of the large area of effect with Flashbang Grenades. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

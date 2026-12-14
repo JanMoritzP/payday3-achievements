@@ -1,0 +1,74 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em"
+! class="noticebg" colspan=3 style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; font-size:120%; padding-top: 0.4em; padding-bottom: 0.4em; line-height:1.6em" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="3" style="padding:0em;" | [[File:{{{image|Placeholder.jpg}}}|256px|center]]<div style="line-height:1.4em; ; text-align:center"><small>{{{caption|}}}</small></div>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | Gameplay
+|-
+| style="width:35%" | '''Unlock Level'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#if:{{{unlock<includeonly>|</includeonly>}}}|{{{unlock}}}|''N/A'' <small>(always available)</small>}}
+|-
+| '''[[:Category:Weapons (Payday 3)|Weapon Type]]'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | [[:Category:Overkill weapons|Overkill]]
+|-
+| '''Firing Mode(s)'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#switch:{{lc:{{{type}}}}}
+|fully automatic
+|automatic
+|1=Fully Automatic [[File:AutoIcon.png|13px]]
+|semi automatic
+|2=Semi-Automatic [[File:SemiIcon.png|13px]]
+|single shot
+|3=Single Shot [[File:SemiIcon.png|13px]]
+|{{ucfirst:{{lc:{{{type}}}}}}}
+}}
+|-
+| {{Tooltip|'''Cost'''|Additional Variants cost ${{{variant}}}}}
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" |{{#if:{{{purchase<includeonly>|</includeonly>}}}|[[File:PD3 Cash Icon color.png|18px]]{{formatnum:{{formatnum:{{#replace:{{{purchase<includeonly>|</includeonly>}}}|[[File:PD3 Cash Icon color.png|18px]]|}}|R}}}}|'''Free'''}}
+|-
+! colspan={{#if:{{IsDesktop}}|3|2}} style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | [[Weapons (Payday 3)/WPMechanics|Statistics]]
+|-
+| '''Damage'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{damage<includeonly>|</includeonly>}}}</code>
+|-
+| '''Armor Penetration'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{ap<includeonly>|</includeonly>}}}</code>
+|-
+| '''Rate Of Fire'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{rpm<includeonly>|</includeonly>}}}</code>
+|-
+| '''Magazine'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{mag<includeonly>|</includeonly>}}}</code>
+|-
+| '''Total Ammo'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{max_ammo<includeonly>|</includeonly>}}}</code>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | Other
+|-
+| '''Internal Name'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{int_name<includeonly>|</includeonly>}}}</code>
+|-
+! colspan="3" style="border-bottom-left-radius: .25em; border-bottom-right-radius: .25em; line-height:1.5em; background-color:hsla(137, 54%, 30%, 0.3)" | <small><div style="float: right">{{Navbar|Infobox weapon pd3}}</div>[[{{{pagename|}}}#Available modifications|Mod stats]]</small>
+|}
+<!--Categories-->
+[[Category:Overkill weapons]]
+<noinclude>
+==Usage==
+<pre>
+{{Infobox weapon overkill pd3
+|name           = 
+|image          = 
+|caption        = 
+|unlock         = 
+|type           = 
+|price          = 
+|damage         = 
+|armor_pen      = 
+|rpm            = 
+|mag            = 
+|max_ammo       = 
+|int_name       = }}
+</pre>
+{{clr}}
+{{documentation}}
+[[Category:Infobox templates]]</noinclude>

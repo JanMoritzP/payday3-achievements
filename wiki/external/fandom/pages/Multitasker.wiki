@@ -1,0 +1,13 @@
+{{SkillPD3New||Ninja|Special Ops|2|1|2|When you break an enemy's armor layer with an SMG, that enemy becomes heavily staggered.|Perform a quick melee on an enemy while wielding an SMG to reload it instantly.|image=Multitasker Icon.png}}
+
+== Mechanics ==
+The Basic version causes enemies that lose a layer of armor due to submachine gun damage to become heavily staggered.
+
+The Aced version grants the heister the ability to instantly reload their SMG when performing a quick melee on an enemy.
+
+== Strategy ==
+The Basic version of this skill is adept for helping to focus fire on a target. When the enemy loses an armor layer to SMG damage, they are staggered, making them an easy target for you and your teammates to dispatch. [[Bulldozer (Payday 3)|Bulldozers]] are especially susceptible to this skill; with their massive amount but fragile armor layers going into just above 100, if you are able to consistently target a Bulldozer, they will be effectively stunlocked and unable to fight back. 
+
+The Aced version basically creates a shortcut for reloading SMGs by meleeing an enemy. If the SMG is completely empty upon performing this action, the heister will still charge the slide to allow a new bullet to enter the chamber of the weapon. {{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

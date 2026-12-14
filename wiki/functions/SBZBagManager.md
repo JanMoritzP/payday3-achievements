@@ -23,7 +23,7 @@
 `/Script/Starbreeze.SBZBagManager:Multicast_CreateBag`
 
 - Calls: 18 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Rock the Cradle (8), Turbid Station (6), Party Powder (2), Road Rage (2)
+- Where: Rock the Cradle (8), Turbid Station (6), Road Rage (2), Party Powder (2)
 - Samples:
   - `[Road Rage t=221s] self=SBZBagManager BagManager  BagId=16  BagType=SBZBagType DA_OverkillWeaponBagType`
   - `[Road Rage t=248s] self=SBZBagManager BagManager  BagId=17  BagType=SBZBagType DA_OverkillWeaponBagType`
@@ -53,7 +53,7 @@
 `/Script/Starbreeze.SBZBagManager:Multicast_RemoveClaim`
 
 - Calls: 23 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Rock the Cradle (7), Party Powder (6), Turbid Station (6), Road Rage (4)
+- Where: Rock the Cradle (7), Turbid Station (6), Party Powder (6), Road Rage (4)
 - Samples:
   - `[Road Rage t=30s] self=SBZBagManager BagManager  BagId=3`
   - `[Road Rage t=75s] self=SBZBagManager BagManager  BagId=0`

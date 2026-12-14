@@ -1,0 +1,22 @@
+{{SkillPD3
+|name=Combat Marking
+|tree= Strategist
+|tier= 4
+|exp= 500
+|basic=As long as you have {{color|edge|EDGE}}, you deal an extra {{color|positive|10}}% damage against any marked target.}}
+==Mechanics==
+All methods of marking are considered valid for Combat Marking, including:
+*The shout button
+*[[Motion Sensor]]
+*Cameras affected by [[Routed Ping]]
+*[[Marked for Death]]
+
+==Strategy==
+As regular enemies can not be manually marked, Combat Marking is most typically used for dealing extra damage to special enemies, specifically [[Shield (Payday 3)|Shields]] and [[Bulldozer (Payday 3)|Bulldozers]]. This reduces the number of shots needed to kill these enemies by roughly {{color|positive|1}} bullet, {{color|postive|2}} in extreme cases.
+
+If the player desires to use Combat Marking on regular enemies, they must bring a motion sensor to do so. This method is rather inefficient, as each motion sensor can only mark {{color|positive|15}} enemies before expiring. The better solution is to simply use the [[Cutting Shot]] skill instead, as the extra {{color|positive|10}}% armor penetration often results in more damage in the vast majority of cases. Exceptions include:
+*The [[Ziv Commando]], [[Reinfeld 880 (Payday 3)|Reinfeld 880]], and all pistols except for the [[SP Model 11]], as they have no penetration to begin with.
+*Shields and Bulldozers that have tougher armor.
+For example, a headshot from the [[J&M Castigo 44]] with Combat Marking on a [[Enemies (Payday 3)|Heavy SWAT]] leaves him at {{color|positive|2}} health and {{color|positive|71}} armor. Meanwhile the Castigo with Cutting Shot will deal more ''direct'' health damage, instantly killing a Heavy SWAT with a single headshot. However, a [[Stryk 7]] will take the same number of headshots to kill a Heavy SWAT with either skill as Cutting Shot has no effect.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

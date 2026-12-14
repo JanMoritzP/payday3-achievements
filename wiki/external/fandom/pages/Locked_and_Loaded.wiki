@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Locked and Loaded
+|image = LockedandLoaded
+|tree = Gunslinger
+|tier = 5
+|exp  = 5000
+|basic=  As long as you have {{color|edge|EDGE}}, ammo pick-ups for your unequipped weapons are added directly to those weapons' magazines. If your magazine is full, it's added to your reserves instead.}}
+
+==Mechanics==
+While {{color|edge|EDGE}} is active, all ammo pick-ups that would go towards your unequipped weapon are instead added to their magazines, with them being added to your reserve ammo pool if their magazines are full.
+
+== Strategy ==
+This skill acts as the poor man's [[Ammo Funnel]], it is recommended to just use [[Ammo Funnel]] instead.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

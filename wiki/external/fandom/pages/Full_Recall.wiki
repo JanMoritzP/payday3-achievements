@@ -1,0 +1,16 @@
+{{SkillPD3
+|name = Full Recall
+|image = FullRecall
+|tree = Scrambler
+|tier = 7
+|exp  = 10000
+|basic=  You can interact with placed gadgets you own to put them back in your inventory. Consumable gadgets can only be picked back up if they haven't been used.}}
+==Mechanics==
+Tools that have been placed and not activated or used yet can be picked up and placed again.
+
+== Strategy ==
+The main drawback of this skill is the fact that the tool must not be used, so, for example, the [[Infrasonic Mine]] must have been activated in order to be picked up again. While it can be used for said Infrasonic Mine, this skill mainly serves for ECMs using [[Cam Distortion]] and [[Trip Laser]].
+
+Since the Trip Laser has an infinite use, it has defined used and unused stages, meaning that once placed and after marking any number of enemies, it can be moved to another area.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

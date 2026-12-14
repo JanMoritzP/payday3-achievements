@@ -1,0 +1,182 @@
+{{Infobox Heist PD3
+|image=SS SELECT.png
+|contract=3
+|loud or stealth=3
+|loot=Pure Meth<br>Rifles<br>Cocaine<br>Pietro Palatucci
+|bag=24 (Standard)<br>37 (2 Favors Active)
+|int=DEMA}}
+{{Quote|Now we're a joke, and it's all thanks to those stupid clown, cocksuckers. I hope the clowns come for us again. Pietro Palatucci ain't scared of shit! Bring it on [[Payday Gang]]! Bring it the fuck on!|Pietro Palatucci taunting the Payday Gang in the release trailer.}}
+'''Shopping Spree ''' is seventh and final heist within Act 1 of ''[[PAYDAY 3]]'', contracted by [[The Butcher]].
+
+In an attack directly against the [[Gangs & Mafias#Palatucci_Family|Palatucci Family]] and targeting [[Minor characters (Payday 3)#Pietro_Palatucci|Pietro Palatucci]], the [[Payday Gang]] infiltrate the Nobleman Galleria mall to force the family into yielding and revealing the fate of [[Houston]]. 
+== Objectives ==
+TBA
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=SS
+|name=Fire Sale 
+|desc=Loot to fill the quota can be secured from any of the stores.
+|price=4
+}}
+{{Pd3favorsrows
+|heist=SS
+|name=Grand Opening 
+|desc=All stores can be accessed.
+|price=7
+}}
+{{Pd3favorsrows
+|heist=SS
+|name=Limited Edition 
+|desc=A golden Teddy Moo plush can be secured.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=SS
+|name=Stealing Pietro 
+|desc=Pietro will appear in the heist and can be secured as loot.
+|price=4
+}}
+|}
+{{clr}}
+== Walkthrough ==
+<tabber>
+Stealth=
+Pietro's office must be accessed in order to find where the targeted loot is stored. 
+
+The Corvo Gunshop can be entered through either disabling the metal detectors or through the ventilation system. Various panels will need to be hacked to disable the metal detector. In order to enter the vents, the player must move into the hallway that runs behind the gunshop to find the server room. Once inside, the vents can be accessed. In order to reach the opening inside the gunshop, various fans will need to be disabled and removed. Once inside, an employee will need their phone to be hacked to gain a QR code to access the office. Once inside, the code can be found to gain access to the armory.
+
+The Moo & You toy store can be entered either by hacking a colored switch panel or through the vents. Once inside, either an SSD, finger print, or a code will be needed to get back the lock to the toy store's back, needing to hack the employee's phone. Once in the back, each one of these can be found, with the finger print being found on one of the mugs. Once in the bag, the Teddy Moo dolls can be searched for meth.
+
+The Nobleman Lounge must be entered through the door to the dry freezer. There are two ways of entering. The first being through a digital pad near the door must be hacked, when started the hack will start, it can be sped up by accessing various signal points. The second is through forcing the manager to scan her iris. 
+
+|-|Loud=
+There are three possible routes that focus on taking loot from a specific location, either being the Corvo Gunshop, Moo & You, or the Nobleman Lounge. As well, the escape depends on which part of the store is open to the player.
+
+If the Corvo Gunshop is chosen, two methods of breaching can be used. If using the thermal lance, then the vault door must have the lance parts taken and set up on the store's vault door. Once breached, the rifles must be taken, the rifles must be taken to the car near the entrance. In order for the car to be prepped, jerry cans full of gasoline must be found and used to fuel the car. Once done, the escape becomes active.
+
+If the Moo & You store is chosen, the front of the store will be locked from the front and side. To enter, electrical boxes will be marked, with each box needing to be hacked. Once done, the section of the store holding the Teddy Moo plushies containing the meth is locked behind either a fingerprint, an SSD, or a keypad code. The door behind the counter must be drilled open in order to find any one of these, once inside, various mugs can be found with one containing the fingerprint, or in the case of the SSD, be found within the room. If the code is selected, then the computer at the desk will need to be hacked. Once inside the Teddy Moo variants must be torn open and searched. Which Teddy Moo variants that contain the meth can be found when hacking the checkout computer, three Teddy Moo variants will be displayed. Once the meth is found, [[Bile]] will drop off a loot cage where loot can be secured.
+
+The Nobleman Lounge has its drugs stored within dry freezing, the door to the dry freezing storage being locked, needing to either be drilled or have thermite used. Once inside, there are shelves containing food containers, with the cocaine being found inside them. Which food boxes that contain cocaine can be found through hacking a computer in the adjacent office, three different food storage areas will be displayed. If the cocaine is stored within the freezer, then either a colored panel will need to be flipped in the correct order, a button within the office needs to be pressed, or thermite will be used. Once found, it can be taken to the loot secure point. 
+
+|-|All Loot=
+If the Grand Opening Favor isn't active, then a total of {{color|skillpd3|24}} must be looted. {{color|skillpd3|12}} will be found within the given store spawn, while the other {{color|skillpd3|12}} will be found in the other available store.
+
+If Grand Opening is active, then a total of {{color|skillpd3|36}} bags must be gathered from Corvo, Moo & You, and Nobleman Lounge. 
+
+Other Favors such as Limited Edition and Stealing Pietro, raise the total amount of required bags by {{color|skillpd3|1}} per Favor.
+
+|-|Favor-Specific=
+=== Limited Edition ===
+The golden Teddy Moo is locked behind a blue RFID tag. The tag itself can be found within the store route chosen, or one of them if both stores are accessible by Grand Opening. 
+
+=== Stealing Pietro ===
+Pietro is found in the Nobleman Lounge kitchen. He has the exact same behavior of a normal [[Civilians (Payday 3)|Civilian employee]], he cannot be shot and while in loud, he can be freed by the Hostage Rescue Team and traded as well.
+
+In loud, Pietro will leave the kitchen and enter one of the freezers and adjust its temperature to a comfortable room temperature. Once the walk-in has been breached, the temperature will need to be lowered back to freezing to draw him out. Various valves can be found within the walk-in, the adjacent office, and the kitchen. Throughout the process, the temperature may start to rise again, requiring another valve to be opened. Once out, Pietro must be transported to one of the escape zones, where he will be extracted by Bile.
+
+</tabber>
+== Variations ==
+* If the Corvo Gunshop, Moo & You, or Nobleman Lounge store is targeted.
+* If the plasma cutter or thermal lance is used.
+* If the door to the dry freezer is drilled or breached with thermite.
+* Where the multi-bag breaching equipment is stored.
+* Which Teddy Moos contains the meth.
+* How the back of the Moo & You store is accessed.
+* Which food containers contain cocaine.
+* If the cocaine is stored within food containers or a freezer.
+* Which room contains the Golden Moo plush.
+
+== Difficulty Changes ==
+*How many security items must be hacked or breached (such as the colored switches)
+
+== [[Challenges (Payday 3)|Challenges]] ==
+{{Pd3challenges
+|desc  = Complete Shopping Spree on Normal or higher in Loud.
+|image = SS Grand Opening
+|name  = Grand Opening
+}}
+{{Pd3challenges
+|desc  = Complete Shopping Spree on Hard or higher in Stealth.
+|image = SS Fire Sale
+|name  = Fire Sale
+}}
+{{Pd3challenges
+|desc  = Complete Shopping Spree on Very Hard or higher in Stealth.
+|image = SS Stealing Pietro
+|name  = Stealing Pietro
+}}
+{{Pd3challenges
+|desc  = Complete Shopping Spree on Overkill or higher in Loud.
+|image = SS Limited Edition
+|name  = Limited Edition
+}}
+== Gallery ==
+<gallery>
+P3y3-sspree-gnhiw.png|Heist keyart
+P3y3-sspree-nologo-aaxp.png|Keyart with no logo
+</gallery>
+
+== Videos ==
+<gallery>
+File:Corvo's Holiday Greeting
+File:Nobleman Galleria Jingle
+File:Make A Moo Teaser Trailer
+File:PAYDAY 3- Shopping Spree Cinematic Trailer
+File:PAYDAY 3- Shopping Spree Heist Gameplay Trailer
+</gallery>
+== Trivia ==
+* The Nobleman Galleria is based on the Bergen Town Center in North Bergen, New Jersey.
+** This marks the first heist to take place entirely within New Jersey and typically outside NYPD jurisdiction, as opposed to [[99 Boxes|Port Jersey]], operating under the Port Authority and both New York and New Jersey's police.
+*Shopping Spree was originally released as paid DLC in Update 3.1.0 on January 13, 2026, before being delisted on August 23, 2026, in Update 3.8.
+**Owners of the DLC prior to it being listed were compensated with the [[Masks (Payday 3)#Compensation_Items|Clearance Sale Iconic mask]].
+**Shopping Spree was the only DLC to have differing release dates based on the system, with PC and Xbox receiving the DLC on the 13th, while PlayStation received the DLC two days later on the 15th.
+* '''Shopping Spree''' was heavily teased during the [[PAYDAY 3 Community Events#PAYDAY:_Advent_Calendar_2025|PAYDAY 2025 Advent Calendar]] event.
+* All promotional material depicts [[Wolf]] in the [[Outfits#Fear & Greed Tailor Pack|Mag Dog outfit]] rather than his default outfit.
+* '''Shopping Spree''' features unique [[OVERKILL Weapons]] that can be picked up within the Corvo gunshop.
+** The armory features the [[HET-5 Red Fox]] and [[M135 Arges]], both with a third of the base ammo and lacking any perks.
+** Inside the Corvo Gunshop is the [[Bessy]], a unique OVERKILL Weapon that can only be found within '''Shopping Spree'''.
+* In-heist dialogue from Pietro references a set of criminals nicknamed the "Malmö Twins", likely named after Malmö, Sweden.
+** The line "Make sure you got those fermented herrings on deck. It'll make the lounge smell like shit, but...usually mellows the freaks out." is likely a reference to Surströmming, a herring and Swedish delicacy infamous for its pungent smell.
+* While gun stores are legal to operate under New Jersey law, the following violations are made.
+** Under Hudson County municipal laws, a gun store cannot be opened within 1,000 feet of what is considered "sensitive locations", such as alcohol establishments like bars. 
+** The sale of .50 BMG is completely banned within the state since 2023.
+** The Benelli M1014s present are illegal because they have a pistol grip and a collapsible stock.
+** The store lacks various warning signs when it comes to the purchase of firearms and ammunition.
+** Firearms themselves cannot be seen from outside the store through windows.
+** While not illegal, due to strict New Jersey laws, gun stores often need more than a single employee, especially if firearms are within reach.
+** Weapons seen in either glass displays or within reach are not properly tethered or cabled. 
+** The Bessy is both loaded, cocked and has a bayonet attached all within reach of any customer.
+** Inside the armory are [[CAR-4 (Payday 3)|CAR-4's]] that both violate machine gun and short-barreled rifle (SBR) laws.
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]
+[[Category:PAYDAY 3 Side Hustle heists]]
+[[Category:Palatucci Campaign]]
+[[Category:Paid DLC (Payday 3)]]

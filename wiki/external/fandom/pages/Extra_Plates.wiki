@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Extra Plates
+|tree = Tank
+|tier = 3
+|exp  = 1000
+|basic= 
+Your armor bag has {{color|positive|2}} additional charges.}}
+==Mechanics==
+The total amount of charges on [[Armor Bag (Payday 3)|Armor Bags]] is increased by {{color|positive|2}}.
+
+==Strategy==
+There is not much inherit strategy with this skill, an additional {{color|positive|2}} charges can be particularly useful [[Armor Lining|armor frames]] using [[Armor Lining#Resistant_Plate|Resistant Plates]].
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

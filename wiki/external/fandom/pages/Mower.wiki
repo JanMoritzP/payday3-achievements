@@ -1,0 +1,14 @@
+{{SkillPD3
+|name= Mower
+|basic= Every {{color|positive|35}} bullets you shoot, gain {{color|edge|EDGE}}.
+|ace= Whenever you reload a weapon with an empty magazine, refresh {{color|edge|EDGE}}.}}
+==Mechanics==
+Using the base version of this skills gives {{color|edge|EDGE}} after {{color|positive|35}} rounds are fired.<br>
+
+Using the ACED version of this skill allows for {{color|edge|EDGE}} to be refreshed when reloading a weapon with an empty magazine.
+==Strategy==
+The best and fastest way to activate this skill is through the use of automatic weapons, specifically weapons like the [[Ziv Commando]] and [[M135 Arges]] because of their very fast firerates. <br>
+
+The ACED version of the skill, while useful, its better to maintain both {{color|edge|EDGE}} and {{color|grit|GRIT}} through the use of [[Combat Reload]] instead. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

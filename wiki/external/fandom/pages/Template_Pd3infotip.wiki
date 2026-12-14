@@ -1,0 +1,12 @@
+{{Image tooltip
+|1=<strong id="{{#replace:{{{1}}}| |_}}">{{#if:{{{color|}}}|{{Color|{{{color}}}|{{{1}}}}}|{{{1}}}}}</strong>
+|2={{#if: {{{2}}} | [[File:{{{2}}}|{{#if:{{{size|}}}|{{{size}}}px|256px|}}|center]] | <div style='text-align: center; margin-top: 0.1em'><strong id="{{#replace:{{{1}}}| |_}}">{{#if:{{{color|}}}|{{Color|{{{color}}}|{{{1}}}}}|{{{1}}}}}</strong></div> }}<div style='text-align: center; margin-top: 0.1em; font-size: 89%; line-height: 170%'>
+<div><p>{{{3}}}</p></div>{{#if:{{{4|}}}|
+<div><p>{{{4}}}</p></div>}}{{#if:{{{5|}}}|
+<div><p>{{{5}}}</p></div>}}{{#if:{{{6|}}}|
+<p>{{{6}}}</p>}}{{#if:{{{7|}}}|
+<p>{{{7}}}</p>}}{{#if:{{{8|}}}|
+<p>{{{8}}}</p>}}{{#if:{{{9|}}}|
+<p>{{{9}}}</p>}}</div>
+|style=width: 256px; background-color: #000000; position: fixed; top: 22%; left: 70%; margin-top: 0.4em
+}}

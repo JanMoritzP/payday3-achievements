@@ -34,7 +34,7 @@
 `/Script/Starbreeze.SBZPlaceableCharges:Multicast_SetCharges`
 
 - Calls: 23 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Road Rage (7), Turbid Station (7), Rock the Cradle (6), Party Powder (3)
+- Where: Turbid Station (7), Road Rage (7), Rock the Cradle (6), Party Powder (3)
 - Samples:
   - `[Road Rage t=190s] self=BP_Placeable_DoctorBag_C BP_Placeable_DoctorBag_C_2147468534  NewCharges=5`
   - `[Road Rage t=211s] self=BP_Placeable_ArmorBag_C BP_Placeable_ArmorBag_C_2147467185  NewCharges=1`

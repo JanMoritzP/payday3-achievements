@@ -1,0 +1,107 @@
+{{Infobox weapon pd3
+|name           = FSA-12G
+|image          = FSA-12G Icon.png
+|caption        = '''{{color|dlc|THIS IS A SYNTAX ERROR WEAPON PACK ITEM!}}'''
+|variant        = 225,000
+|slot           = 1
+|wtype          = 2
+|type           = 2
+|damage         = 44.0
+|pellets        = 8
+|armor_pen      = 0
+|rpm            = 300
+|mag            = 10
+|max_ammo       = 100
+|ammo_b_min     = 2
+|ammo_b_max     = 4
+|reload_min     = 2.000
+|reload_max     = 2.333
+|equip_time     = 0.467
+|unequip_time   = 0.667
+|falloff_1_dam  = 44
+|falloff_1_dist = 1500
+|falloff_2_dam  = 21
+|falloff_2_dist = 2000
+|falloff_3_dam  = 15
+|falloff_3_dist = 3000
+|crit_mult_1    = 1.75
+|crit_dist_1    = 1500
+|crit_mult_2    = 1.23
+|crit_dist_2    = 2000
+|crit_mult_3    = 0.88
+|crit_dist_3    = 3000
+|recoil         = 40
+|stability      = 59
+|accuracy       = 22
+|handling       = 40
+|int_name    = FSA12}}{{Description|This weapon slings lead as fast as you can pull the trigger. It's the true showstopper and room sweeper among shotguns.}}
+The '''FSA-12G''' is a primary shotgun available in ''[[PAYDAY 3]]'', added as part of the [[Syntax Error Weapon Pack]] DLC.
+
+== Overview ==
+The FSA-12G is the first semi-automatic shotgun in the game. It boasts a decent 10-round magazine, a decent firerate of 300, good damage and an ammo pool of 40 (though it can increase to 60).
+
+The FSA-12G is incredibly powerful across various builds. With the right [[Skills (Payday 3)|skills]] under the Shotgunner subtree for Mechanic, you'll have a fast-reloading and incredibly fast semi-automatic shotgun that absolutely annihilates swathes of enemies from short to a surprising mid-range distance, completely trashing [[Bulldozer (Payday 3)|Bulldozers]] in quick succession. The default magazine capacity can either be increased to 15 or decreased to 5, depending on whether you're prioritising reloading speed or damage output. Its fast reload also benefits the FSA-12G's speed, even with the extended magazine attachment. Even without shotgun-related builds, the FSA-12G is a staple should one focus on skills that are not focused on any particular weapon subtree.
+
+Although ridiculously powerful, given that it is a shotgun, its high spread and recoil should be taken into consideration as it cannot engage long-ranged enemies. Its low magazine capacity may even prove to be problematic as users who are not careful enough might find themselves reloading more often than shooting. In fact, the one enemy the FSA-12G struggles against the most is, ironically, the [[Shield (Payday 3)|Shield]] unit, as they can easily tank the damage dealt by the FSA-12G (unless staggered or has its shield window broken). 
+
+Its most crippling flaw (which although does applies to most other shotguns) is its lack of armor penetration. With the introduction of enemy armor layers, it may take longer on harder difficulties for the FSA-12G to hordes without the right skills equipped.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* Strong regardless of skill build
+* Penetrate multiple enemies 
+* Serviceable ammo pool
+* Fast reloading speed
+* Ridiculously high damage output
+|cons= 
+* Lacks range, as it is a shotgun
+* No armor penetration
+* Low magazine capacity
+* Considerably weak against the Shield unit}}
+== Tips ==
+* The FSA-12G serves a particularly strong function in any (loud-oriented) build. Due to its semi-automatic and magazine-fed nature, skills that benefit shotguns are merely additional bonuses that makes the FSA-12G more powerful than it needs to be, so shotgun skills can be foregone should one desire to invest the skill points to other fields.
+
+== Available Modifications ==
+<tabber>
+Barrel=
+{{UniBarWpn|FSA12G|FSA12|7 inch barrel for the GEN-12|18 inch barrel for the GEN-12|Syntax Error Weapon Pack|Y|Reload Speed|5|Recoil Recovery Speed|10|Overall Spread|-5|Overall Recoil|-5|||||Damage Distance|5|Overall Spread|5|Overall Gunkick|-10||}}
+
+|-|Magazine=
+{{UniMagWpn|FSA12G|FSA12|the 5-round magazine for the GEN-12|the 7-round magazine for the GEN-12|a custom ranger plate for magazines chambered in 12 gauge attached onto the default FSA-12G magazine|10|100|5|100|15|90|Syntax Error Weapon Pack|Y|Quick-Pull Mag|15|This attachment does not affect the ammo pick-up rate|remains unchanged}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Sight=
+{{UniSigSG}}
+
+|-|Barrel Extension=
+{{UniExtSG}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+== Trivia ==
+* The FSA-12G is based on the GEN-12 made by the American company Genesis Arms.
+* Only the Compact Mag holds a realistic amount of rounds. In real life, the Default Magazine would only hold 7 rounds, while the Extended Mag would only hold 10 rounds.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:FSA-12G Preview.jpg|Inventory preview of the FSA-12G.
+</gallery>
+|-|Render=
+<gallery>
+File:SE WP FSA-12G.jpg|Render of the FSA-12G from the Syntax Error Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

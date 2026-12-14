@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Silver Tongue
+|image = Silver Tongue (skill)
+|tree = Manipulator 
+|tier = 3
+|exp  = 1000
+|basic=  Trading Employees, Guards or Law Enforcement counts as trading an additional hostage.}}
+==Mechanics==
+All hostages will count as an additional hostage in both trading for additional time during Negotiations, and also when trading for [[Consumables]] between the assault phase.
+
+== Strategy ==
+When combined with [[Manipulator]] ACED, this allows a single hostage to yield the same benefits as three hostages for both the amount of additional time and Consumables gained. Specifically with [[Negotiator]], this allows for the ability to gain 5 Consumables between assaults.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

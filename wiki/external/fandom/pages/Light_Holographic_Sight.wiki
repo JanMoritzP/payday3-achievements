@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Light Holographic Sight
+|image        = Light Holographic Sight.png
+|source       = Syntax Error Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Initial Recoil
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = 10
+|stat_3       = Sprint to Fire Speed
+|stat_3_value = -15
+|special      = 1.2
+|comp         = <small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]
+|trivia       = *The Light Holographic Sight is based on the Vortex AMG UH-1 GEN II Holographic Sight.
+|int_name     = Sight_LightHolo
+|}}

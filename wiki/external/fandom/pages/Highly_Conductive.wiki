@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Electrician|4|2|2|Each time a Shock Grenade pulse hits an enemy, they lose {{color|skillpd3|1}} layer of armor for as long as they are stunned. The enemy regains these layers once the stun wears off.|Enemies killed while affected by your Shock Grenades will emit an electric pulse. This new pulse benefits from all other Electrician skills, but only enemies impacted from an actual Shock Grenade will emit additional pulses.|image=Highly Conductive Icon.png}}
+
+== Mechanics ==
+The Basic version adds the effect that when a Shock Grenade pulse hits an enemy, that specific enemy will lose 1 of their layers of armor until they regain them all after becoming un-stunned. 
+
+The Aced version adds the additional effect that any enemy killed '''while stunned by the initial Shock Grenade pulse''' will emit additional pulses. These new pulses benefit from all other skills in the Electrician branch, but they cannot create more pulses like this skill initially does. 
+
+== Strategy ==
+This skill requires a bit of "mental gymnastics", and the effects are debatably devastating. The Basic version of this skill is undoubtedly worth the low point-cost. Removing armor from an enemy may result in them having nothing to protect their health pool, so they're very easy prey while they are stunned. The Aced version is more situational, as it really only would affect any enemies moving into the range of being able to be stunned '''from the initial Shock Grenade blast.''' Likely, any enemies close enough to be affected by this would presumably already be stunned, which creates the debate of the Aced version's effectiveness.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

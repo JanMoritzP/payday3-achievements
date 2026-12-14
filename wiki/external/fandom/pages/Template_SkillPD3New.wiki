@@ -1,0 +1,16 @@
+{| cellpadding=2  style="float: left; background-color:hsla(0,0%,50%,.15); width: 100%"
+|- 
+! width="20%" rowspan="3"  style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" | [[File:{{#if:{{{image|}}}|{{{image}}}|{{#if:{{{1}}}|{{{1}}}|{{PAGENAME}}}}.png}}|64px|center]]<br>'''{{#if:{{{1}}}|{{{1}}}|{{PAGENAME}}}}'''
+! width="40%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | '''{{{2}}}''': ''{{{3}}}''
+! width="40%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | Tier {{{4|0}}}
+|- style="background-color:hsla(133, 75%, 50%, 0.2)"
+! width="80%" colspan="2" style="font-weight: normal" | '''Basic ({{#switch:{{{5}}}|1=1|2=2|3=3|error}}&nbsp;Pt):''' {{{7}}}
+|- style="background-color:hsla(133, 75%, 50%, 0.2)"
+! width="80%" colspan="2" style="font-weight: normal" | '''Ace ({{#switch:{{{6}}}|1=1|2=2|3=3|4=4|error}}&nbsp;Pt):''' {{{8}}}
+|-
+{{#if:{{{note<includeonly>|</includeonly>}}} |
+{{!}} colspan="3" style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:100%" {{!}} '''Note(s):''' {{{note}}}
+{{!}}-
+}}
+|}
+{{Clr}}

@@ -1,0 +1,54 @@
+{{Infobox character
+|Box title=Mason Laurent
+|image=File:Mason Laurent.png
+|imagewidth=250
+|caption=Mason Laurent in [[PAYDAY 3]]
+|class=Board Member of TREATY
+|affiliations=TREATY<br/>US Military (formerly)<br/>CIA (formerly)<br/>Murkywater (formerly)
+|age=Unknown
+|country=[[File:Flag of the United States.svg|22px|USA]] American
+|voiced=[https://www.imdb.com/name/nm6514395/?ref_=ttfc_fcr_3_38 Jason Forbes]
+|portrayed=N/A
+|hair=Black
+|ethnicity=African American
+|eyes=Brown
+}}
+{{Quote|Thank you for making it easy. You've torn through the city like rabid dogs, and that should fast-track Scry Digital's security contract.|Mason gloating to the [[Payday Gang]] after the events of [[Boys In Blue]].}}
+'''Mason Laurent''' is the primary antagonist of the first two Acts of ''[[PAYDAY 3]].'' Laurent makes small audio appearances throughout the story and directly appears in [[Touch The Sky]]. He is voiced by Jason Forbes.
+
+== Background ==
+Mason's background consists heavily of a military background, having served within the armed forces before transferring to work for the CIA, ultimately ending at [[Murkywater]]. After Murkywater goes bankrupt following the events of [[The White House]], Mason begins plotting his revenge. 
+
+== ''PAYDAY 3'' ==
+Acting as a fixer with his hand in various [[Rock The Cradle|commercial]] [[SINS|ventures]], Mason begins using his power and influence within New York to target the gang, specifically [[Houston]]. As some point during this time, he becomes a high-ranking board member of [[Companies#Treaty|TREATY]].
+
+=== Family Ties ===
+Mason hires [[Minor characters (Payday 3)#Luca_Romano|Luca Romano]], a low-ranking member of the [[Gangs & Mafias#Palatucci_Family|Palatucci Family]], to kidnap Houston and use the family's resources to have him moved and used as future leverage. However, while being held at a Palatucci waystation, Houston is arrested by the [[NYPD]]. Mason then pivots his plan from having Houston in his possession to having his own men ready to kill Houston while in prison.
+
+=== Reckoning ===
+Mason then makes contact with the Payday Gang after they rob the [[Rock The Cradle|Neon Cradle nightclub]], a business Mason owned. He begins to coax them into believing that [[Minor characters (Payday 3)#Captain_Blythe|Captain Blythe]] is leading the disappearance of Houston. Once the gang has [[Boys In Blue|exposed Blythe]], Mason reveals that he had exploited the Payday gang's trust and crime spree to profit off his lucrative investments into SINS AI and [[Syntax Error|Scry Digital]]'s security contracts, as Blythe had opposed the AI surveillance. Believing he now had the upper hand, Mason attempted to use Houston's incarceration as leverage against the Payday gang by expediting his trial to Rikers Island, threatening to kill Houston if the gang doesn't listen to his demands.
+
+Once they [[Houston Breakout|break Houston out]], they start [[Road Rage|putting the]] [[First World Bank|pieces together]] on SINS, and set out to find Mason. Once they do, they [[Touch The Sky|raid his penthouse]], steal his personal SSD, and destroy the empire he had built. Dialogue during the respective heist implies Mason was either unaware or willfully ignorant of the Payday gang imminent attack, or was too preoccupied with a preemptive celebration of SINS AI's deployment alongside his fellow investors.
+
+Mason's canonical fate is ambiguous, although it is implied in the newspaper following the events of Touch The Sky that he is dead.
+
+=== SINS of the Future ===
+Although not making any direct appearances, various elements of Mason's safeguards appear. Because of the encryption put onto his personal SSD, the gang [[99 Boxes|infiltrate Port Jersey to get quantum components]] in order to fast-track the decryption. Following this, they find intelligence that Mason kept on SINS is being held within the bank vault of a [[Gold & Sharke|Gold & Sharke bank]], leading to them robbing the bank.
+
+Ultimately, Mason toying with the Payday gang led to the destruction of not only Scry Digital, but SINS is implied to have been corrupted by a type of malware courtesy of the Payday gang.
+
+== Trivia ==
+
+* In [[PAYDAY 3 Original Timeline|''PAYDAY 3''<nowiki/>'s original timeline]], Mason Laurent was an ex-Murkywater veteran whose skills were employed by [[John Concord]] to hunt down the Payday Gang, rather than having his own criminal empire.
+** Unlike the current timeline, Mason served a comparatively minor role, having no connection to any post-launch heists.
+*Mason's role is very similar to [[Hector]] - both double cross the Payday gang, stay inside a panic room while their location is being robbed, are only seen in-game when they are a target and both act as a mini-boss with a large amount of armour and health. 
+**Coincidentally, both characters are also responsible for having the only two heisters to carry the name of "Hoxton" arrested.
+
+== Gallery ==
+<gallery>
+File:Mason laurent boss fight.png|Mason's set of Dozer armor in Touch The Sky.
+</gallery>
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Antagonists]]
+{{Navbox PAYDAY 3}}

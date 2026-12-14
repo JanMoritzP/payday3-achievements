@@ -1,0 +1,15 @@
+{{SkillPD3
+|name= Mag Throw
+|tree= Ammo Specialist
+|tier= 6
+|exp= 10000
+|basic= As long as you have {{color|rush|RUSH}}, any ammo drops you pick up are also given to crew members within {{color|positive|10}}m.<br/>This won’t trigger the Mag Throw skill of other players.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active, ammo picked up will also be given to crew members within {{color|positive|10}} meters.
+
+==Strategy== 
+This skill can only be used when playing with other players.
+
+However, since [[Replenish]] can activate this skill. This does not necessarily mean both players must be directly near enemies. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

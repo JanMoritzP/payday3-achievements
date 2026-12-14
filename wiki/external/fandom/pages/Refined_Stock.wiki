@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Refined Stock
+|image        = CS3 Refined Stock.png
+|source       = Houston Breakout Weapon Pack
+|sourcedfrom  = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 10
+|stat_3       = Hipfire Spread
+|stat_3_value = -10
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Chanit S3|{{color|dlc|Chanit S3}}]]
+|trivia       = *The Refined Stock is a custom mini cheek pad.
+|int_name     = Stock_CHS3_Mid
+|}}

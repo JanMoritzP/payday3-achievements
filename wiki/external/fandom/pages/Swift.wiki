@@ -1,0 +1,12 @@
+{{SkillPD3
+|name = Swift
+|tree = Escapist
+|tier = 6
+|exp  = 10000
+|basic= Your base sprinting speed is increased when masked on is increased by {{color|positive|10}}%.}}
+==Mechanics==
+While masked up, the sprinting speed of the player is increased by {{color|positive|10}}%.
+==Strategy==
+This can be used to (partly) combat certain movement penalties that come from [[Armor Lining|Armor Linings]] with more plates. But overall, there is not much inherit strategy with this skill.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

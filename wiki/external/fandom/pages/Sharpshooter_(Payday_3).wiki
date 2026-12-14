@@ -1,0 +1,17 @@
+{{SkillPD3
+|name= Sharpshooter
+|image= Sharpshooter (skill)
+|basic= Stand still for 1.5 seconds while aiming down sights or scopes and gain {{color|edge|EDGE}}.
+<br/>
+|ace= Performing a headshot while aiming down sight will refresh your {{color|edge|EDGE}}.
+}}
+==Mechanics==
+The base version of this skill grants {{color|edge|EDGE}} when aiming down sights for 1.5 seconds.
+<br>
+
+Using the aced version of this skill, is able to refresh {{color|edge|EDGE}} when headshotting an enemy while aiming down sight.
+
+==Strategy== 
+The base version of this skill is yet another way of gaining {{color|edge|EDGE}}, this being one of the easiest. The aced version of this skill then allows for {{color|edge|EDGE}}to be easily replenished. Overall, this is one of (if not the) most effective ways to gain and maintain {{color|edge|EDGE}}.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

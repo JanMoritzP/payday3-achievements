@@ -1,0 +1,113 @@
+{{Infobox Heist PD3|name=Search And Seizure|contractpayout=$25,000 - $80,000 <b>(Normal)</b><br>$45,000 - $100,000  <b>(Hard)</b><br>$130,000 - $240,000  <b>(Very Hard)</b><br>$350,000 - $500,000  <b>(Overkill)</b>|image=S&GSAS Select.png|contract=1|loud or stealth=3|loot=Cocaine|baglimit=16|loudstealthbonus=TBA|int_name=SnGFO|bagbonus=TBA|realcontractpayout=TBA}}
+{{Description|The police impounded some vehicles suspected of carrying contraband. Drugs, cash, things like that. We should search the cars before the cops get around to it. No sense letting all that loot go to waste.}}
+
+'''Search And Seizure''' is a [[Smash & Grab]] heist in ''[[PAYDAY 3]]'', added in Update 2.1.4.
+
+The 51st Precinct impounded a set of cars on the pretense that the cars were being used as part of a smuggling operation. With officers getting ready to search the vehicles for said contraband. 
+
+The overall setting is based on [[Boys In Blue]].
+=== Objectives ===
+<tabber>
+Stealth =
+<ol>
+<li> Difficulty-Based Objective:
+<ol>
+<li>Enter the garage</li>
+</ol>
+<ol>
+<li>Find the smugglers' cars</li>
+</ol>
+<li>Search the cars</li>
+<li>Steal and secure cocaine</li>
+<li>Escape</li>
+<ul>
+<li>OPTIONAL: Secure all loot</li>
+</ul>
+</ol>
+|-|Loud =
+<ol>
+<li>  Difficulty Based Objective:
+<ol>
+<li>Enter the garage</li>
+</ol>
+<ol>
+<li>Find the smugglers' cars</li>
+</ol>
+<li>Search the cars</li>
+<li>Hold out until getaway returns</li>
+<li>Steal and secure cocaine</li>
+<li>Escape</li>
+<ul>
+<li>OPTIONAL: Secure all loot</li>
+</ul>
+</ol>
+</tabber>
+
+== Favors ==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+|}
+{{clr}}
+
+=== Walkthrough ===
+
+<tabber>
+
+Stealth =
+It's not recommended to go maskless, as the entire area is a Secure Area. Additionally, there are [[Enemies (Payday 3)#Patrol_Officers|Patrol Officers]] present. So getting caught will not only lead to Search being activated, but also the alarm being raised.
+
+On Normal and Hard all loot will spawn in the back of the garage, where there are less patrolling officers. To search the cars, both below and, sees the first the part must be pried open, and then the additional internal part being pried open as well. All searchable vehicles will have an outline.
+
+On Very Had and Overkill, both the amount of searchable vehicles increased along the area at which the cars can appear in the parking lot is increased. Additionally, there will be a guard present in the back garage. Overall objectives won't change, but the spread of the loot will.
+|-|Loud =
+On Normal and Hard all loot will spawn in the back of the garage. To search the cars, both below and, sees the first the part must be pried open, and then the additional internal part being pried open as well. All searchable vehicles will have an outline.
+
+On Very Had and Overkill, both the amount of searchable vehicles increased along the area at which the cars can appear in the parking lot is increased. Overall objectives won't change, but the spread of the loot will.
+|-|All Loot =
+There are a total of 16 bags of cocaine, all of which can be found in either the cars or garage. On Normal and Hard, all loot will be present inside the cars inside the garage. On Very Hard and Overkill, the cars in outdoor lot will contain loot. 
+
+A single bag of cocaine may spawn outside a car and near a lift. 
+</tabber>
+
+=== Difficulty Changes ===
+<tabber>
+Hard =
+*Amount needed to reach loot quota is increased (By {{color|positive|2}})
+|-|Very Hard =
+*Amount needed to reach loot quota is increased (By {{color|positive|2}})
+*Loot spawns in cars inside the outside lot
+|-|Overkill =
+*Amount needed to reach loot quota is increased (By {{color|positive|2}})
+</tabber>
+
+=== Variations ===
+*Which cars contain the cocaine
+*Where in the car the cocaine is located
+*Whether a car in the garage is already raised or lowered
+*Van escape location (Stealth and Loud)
+*A bag of cocaine spawns outside the cars
+*Cars containing loot may be dirtier
+==Trivia==
+*Despite the 51st Precinct being on the brink of being decommissioned during the events of the Boys In Blue heist, the precinct remains operational.
+*Search And Seizure was used during the Unreal Engine 5 Performance Beta as a way to quickly gain money and reach the maximum Infamy Level.
+
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

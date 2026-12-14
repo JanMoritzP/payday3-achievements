@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Supraphysiological
+|tree = Fortitude 
+|tier = 4
+|exp  = 3000
+|basic = Whenever you gain Adrenaline, you gain {{color|positive|10}}% additional Adrenaline for each "down" you currently have.}}
+==Mechanics==
+The amount you gain for healing only Adrenaline health is increased by {{color|positive|10}}% for each down that currently have.
+
+== Strategy ==
+Like in the previous [[Unyielding]] skill, it is ill advised to use heavy armor frames such as the [[Armor Lining#Mercenary_Frame|Mercenary Frame]] because of how much it decreases the total amount of downs you and needing to equip additional plates. The way to maximize this skill is to use the[[Armor Lining#Medtech_Frame|MedTech Frame]] because of it has the most amount of additional downs, along with its passive bonus of healing for additional 40 health when using a First Aid Kit being particularly useful. Along with this, equipping a [[Armor Lining#Resistant_plate|Resistant Plate]] is advised because it does not affect the total amount of downs you have.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

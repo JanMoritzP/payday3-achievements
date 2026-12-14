@@ -8,7 +8,7 @@
 `/Script/Starbreeze.SBZAIBaseCharacter:Multicast_Evade`
 
 - Calls: 410 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Road Rage (140), Party Powder (103), Turbid Station (103), Rock the Cradle (64)
+- Where: Road Rage (140), Turbid Station (103), Party Powder (103), Rock the Cradle (64)
 - Samples:
   - `[Road Rage t=126s] self=CH_SWAT_SMG_HEAVY_C CH_SWAT_SMG_HEAVY_C_2147466762  EvadeType=0  Montage=AnimMontage AM_SWT_Cbt_RiPG_Std_Evade_R_Slow_TP_03`
   - `[Road Rage t=128s] self=CH_SWAT_AR_C CH_SWAT_AR_C_2147466776  EvadeType=1  Montage=AnimMontage AM_SWT_Cbt_RiPG_Std_Evade_R_Fast_TP_01`

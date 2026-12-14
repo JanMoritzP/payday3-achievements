@@ -16,7 +16,7 @@ Every player weapon class (2026-12-14 class list) and its weapon. **seen** = use
 |---|---|---|---|---|
 | `AssaultRifle_CAR4` | CAR-4 (`car4`) | ar |  | **seen** |
 | `AssaultRifle_CHS3` | Chanit S3 (`chanit_s3`) | ar |  | mapped |
-| `AssaultRifle_Julius` | Skogskrigare AG-9 (`skogskrigare_ag9`) | ar |  | *guess* |
+| `AssaultRifle_Julius` | Skogskrigare AG-9 (`skogskrigare_ag9`) | ar |  | mapped |
 | `AssaultRifle_KU59` | KU-59 (`ku59`) | ar |  | **seen** |
 | `AssaultRifle_NWB9` | Northwest B-9 (`northwest_b9`) | ar |  | **seen** |
 | `AssaultRifle_Pilum` | Pilum MPAR (`pilum_mpar`) | ar |  | mapped |
@@ -28,15 +28,15 @@ Every player weapon class (2026-12-14 class list) and its weapon. **seen** = use
 | `LMG_PFLK` | Zokas-17 (`zokas17`) | lmg |  | mapped |
 | `Marksman_A114` | SA A144 (`sa_a144`) | marksman |  | mapped |
 | `Marksman_FIK22` | FIK-22 TLR (`fik22_tlr`) | marksman |  | mapped |
-| `Marksman_Osiris` | Gila LRR (`gila_lrr`) | marksman |  | *guess* |
+| `Marksman_Osiris` | Gila LRR (`gila_lrr`) | marksman |  | mapped |
 | `Marksman_R900S` | Reinfeld 900S (`reinfeld900s`) | marksman |  | mapped |
 | `Marksman_Spearfish` | Spearfish 1895 (`spearfish1895`) | marksman |  | mapped |
 | `OVK_ARGES` | M135 Arges (`m135_arges`) | overkill | yes | **seen** |
 | `OVK_HET5` | HET-5 Red Fox (`het5_red_fox`) | overkill | yes | **seen** |
 | `OVK_M606` | Karl Alfred M606 (`karl_alfred_m606`) | overkill | yes | mapped |
 | `OVK_Mamba` | Marcom Mamba MGL (`marcom_mamba`) | overkill | yes | mapped |
-| `OVK_Saw` | OVE9050 (`ove9050`) | overkill | yes | *guess* |
-| `OVK_ThePunch` | The Punch (`the_punch`) | overkill | yes | mapped |
+| `OVK_Saw` | OVE9050 (`ove9050`) | overkill | yes | mapped |
+| `OVK_ThePunch` | Sociopath (`sociopath`) | overkill | yes | mapped |
 | `Pistol_GarstiniViper` | Garstini Viper .50AE (`garstini_viper`) | pistol |  | mapped |
 | `Pistol_PD5` | Picchio Duro 5 (`picchio_duro5`) | pistol |  | mapped |
 | `Pistol_S40` | Signature 40 (`signature40`) | pistol |  | **seen** |
@@ -45,7 +45,7 @@ Every player weapon class (2026-12-14 class list) and its weapon. **seen** = use
 | `Pistol_SPM11` | SP Model 11 (`sp_model11`) | pistol |  | mapped |
 | `Pistol_Stryk7` | Stryk 7 (`stryk7`) | pistol |  | **seen** |
 | `Pistol_T32` | Tribune 32 (`tribune32`) | pistol |  | mapped |
-| `Pistol_Yates` | Yates (`yates`) | pistol |  | mapped |
+| `Pistol_Yates` | Russell JB-9 (`russell_jb9`) | smg |  | mapped |
 | `Revolver_Bison` | Sforza Bison (`sforza_bison`) | revolver |  | mapped |
 | `Revolver_Bullkick500` | Bullkick 500 (`bullkick500`) | revolver |  | mapped |
 | `Revolver_Castigo44` | J&M Castigo 44 (`castigo44`) | revolver |  | mapped |
@@ -58,12 +58,10 @@ Every player weapon class (2026-12-14 class list) and its weapon. **seen** = use
 | `Shotgun_FSA12` | FSA-12G (`fsa12g`) | shotgun |  | mapped |
 | `Shotgun_M7P` | M7 Pursuivant (`m7_pursuivant`) | shotgun |  | **seen** |
 | `Shotgun_Mosconi12C` | Mosconi 12 Classic (`mosconi12`) | shotgun |  | mapped |
-| `Shotgun_Pocket` | Locomotive 12G (`locomotive12g`) | shotgun |  | *guess* |
+| `Shotgun_Pocket` | Locomotive 12G (`locomotive12g`) | shotgun |  | mapped |
 | `Shotgun_R880` | Reinfeld 880 (`reinfeld880`) | shotgun |  | mapped |
 | `Shotgun_TAS12` | TAS-12 (`tas12`) | shotgun |  | mapped |
-| `Special_Bessy` | Bessy (`bessy`) | special |  | mapped |
-
-No game class known yet: Russell JB-9, Interceptor, Sociopath.
+| `Special_Bessy` | Bessy (`bessy`) | overkill | yes | mapped |
 
 ## Throwables
 

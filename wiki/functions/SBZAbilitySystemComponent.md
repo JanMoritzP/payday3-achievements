@@ -51,7 +51,7 @@
 `/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireGrenadeProjectile`
 
 - Calls: 72 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (48), Rock the Cradle (12), Road Rage (12)
+- Where: Turbid Station (48), Road Rage (12), Rock the Cradle (12)
 - Samples:
   - `[Road Rage t=270s] self=SBZPlayerAbilitySystemComponent SBZPlayerAbilitySystemComponent`
   - `[Road Rage t=271s] self=SBZPlayerAbilitySystemComponent SBZPlayerAbilitySystemComponent`

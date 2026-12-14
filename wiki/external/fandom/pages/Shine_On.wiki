@@ -1,0 +1,12 @@
+{{SkillPD3New||Hacker|Flashpoint|1|1|1|For every skill equipped in this branch, the stun duration of Flashbang Grenades increases by {{color|skillpd3|7.5%}}.|The range of Flashbang Grenades increases by {{color|skillpd3|4%}} for every skill equipped in this branch.|image=Shine On Icon.png}}
+
+== Mechanics ==
+The Basic version increases the stun duration of Flashbang Grenades by 7.5% for every skill equipped in the Flashpoint branch.
+
+The Aced version increases the effective range of Flashbang Grenades by 4% for every skill equipped in the Flashpoint branch.
+
+== Strategy ==
+Simple skills, but ones that should not go undervalued. Being able to stun more enemies for longer is the cornerstone of synergy for all later perks in this branch.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

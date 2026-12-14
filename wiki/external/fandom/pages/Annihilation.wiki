@@ -1,0 +1,12 @@
+{{SkillPD3New
+||image=Annihilation Icon.png|Mechanic|Shotgunner|3|2|3|Shotguns deal {{color|skillpd3|4%}} more damage for each pellet that hits the same target. |Increase your Shotgun's damage bonus from repeated hits to {{color|skillpd3|10%}}. 
+}}
+==Mechanics==
+The Base version increases the end-total damage of a Shotgun up by 4% per pellet that hits an individual enemy.
+
+The Aced version increases the damage bonus from 4% to 10% per pellet per enemy.
+==Strategy==
+This skill, much like Calling Shotgun, is more about consistency and even a little bit of overkill. Most targets go down in one, well-placed shell as is, so stacking damage from this skill and Calling Shotgun will result in potential overkill damage on some targets. It may be worth noting that a shotgun with wider spread could take more deliberate advantage of this skill that one with tighter spread, as since the damage bonus applies to only the pellets that hit the same enemy, having a spread that can hit two or three targets at a time means they all take individual increases in damage based on how many pellets they're hit by. This would likely be most prominent in Shotguns utilizing the Muzzle attachment that causes spread to be more horizontal than vertical.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

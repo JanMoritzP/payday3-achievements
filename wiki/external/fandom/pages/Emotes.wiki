@@ -1,0 +1,83 @@
+[[File:Callout Wheel In-Game Preview.png|right|thumb|400px|Preview of the default emotes in the Emote Wheel in-game.]]
+'''Emotes''' are a form of player customization in ''[[PAYDAY 3]]'', accessed through the Emote Wheel in-game.
+
+Emotes allow players to either play voicelines or do hand gestures visible to other players as quick forms of communication or ways to express emotions during a heist. 
+
+A total of nine emotes are present, with the ability to customize six different emotes while the other three remain locked.
+
+== Base Game ==
+<tabber>Emotes=
+''These emotes are the stock set of emotes that already come equipped.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Hi Icon.png|{{Pd3infotip|Hi|color=#ffffff||}}
+Follow Me Icon.png|{{Pd3infotip|Follow Me|color=#ffffff||}}
+Wait Here Icon.png|{{Pd3infotip|Wait Here|color=#ffffff||}}
+Thank You Icon.png|{{Pd3infotip|Thank You|color=#ffffff||}}
+Shit! Icon.png|{{Pd3infotip|Shit!|color=#ffffff||}}
+Piece of Shit Drill! Icon.png|{{Pd3infotip|Piece of Shit Drill!|color=#ffffff||}}
+Request Armor Icon.png|{{Pd3infotip|Request Armor|color=#ffffff||}}
+</gallery>
+</tabber>
+
+=== Locked ===
+<tabber>Emotes=
+''These emotes cannot be customized and will always remain in a player's Callout Wheel.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Inspect Weapon Icon.png|{{Pd3infotip|Inspect Weapon|color=#ffffff||}}
+Request Ammo Icon.png|{{Pd3infotip|Request Ammo|color=#ffffff||}}
+Request Health Icon.png|{{Pd3infotip|Request Ammo|color=#ffffff||}}
+</gallery>
+</tabber>
+
+== Contracts ==
+<tabber>Emotes=
+''These emotes are earned by completing their associated [[Contracts|Contract]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Coin Roller Icon.png|{{Pd3infotip|Coin Roller|color=#3e684e||<br><br>'''{{color|contract|COMPLETE SPARKLE & CUTTHROAT!}}'''}}
+Here Icon.png|{{Pd3infotip|Here|color=#3e684e||<br><br>'''{{color|contract|COMPLETE MAKE THEM BEG!}}'''}}
+Slow Clap Icon.png|{{Pd3infotip|Slow Clap|color=#3e684e||<br><br>'''{{color|contract|COMPLETE GUNS BLAZING!}}'''}}
+Thumbs Down Icon.png|{{Pd3infotip|Thumbs Down|color=#3e684e||<br><br>'''{{color|contract|COMPLETE BOOT CAMP!}}'''}}
+</gallery>
+</tabber>
+
+== Crimebonds ==
+=== Brute Force ===
+<tabber>Emotes=
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each emote can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Cut Throat Icon.png|{{Pd3infotip|Cut Throat|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A BRUTE FORCE CRIMEBOND ITEM!}}'''}}
+Hush Icon.png|{{Pd3infotip|Hush|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A BRUTE FORCE CRIMEBOND ITEM!}}'''}}
+Rock On Icon.png|{{Pd3infotip|Rock On|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A BRUTE FORCE CRIMEBOND ITEM!}}'''}}
+</gallery>
+</tabber>
+
+=== Guns Blazin' ===
+<tabber>Emotes=
+''Requires the [[Guns Blazin' Crimebond]] DLC. Once purchased, each emote can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Pour One Out Icon.png|{{Pd3infotip|Pour One Out|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A GUNS BLAZIN' CRIMEBOND ITEM!}}'''}}
+Quick Draw Emote Icon.png|{{Pd3infotip|Quick Draw|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A GUNS BLAZIN' CRIMEBOND ITEM!}}'''}}
+</gallery>
+</tabber>
+
+=== Tom Clancy's Ghost Recon ===
+<tabber>Emotes=
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each emote can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Countdown Icon.png|{{Pd3infotip|Countdown|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A TOM CLANCY'S GHOST RECON CRIMEBOND ITEM!}}'''}}
+Eyes Up Icon.png|{{Pd3infotip|Eyes Up|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A TOM CLANCY'S GHOST RECON CRIMEBOND ITEM!}}'''}}
+Move Up Icon.png|{{Pd3infotip|Move Up|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A TOM CLANCY'S GHOST RECON CRIMEBOND ITEM!}}'''}}
+Rally Icon.png|{{Pd3infotip|Rally|color=#fd6800||<br><br>'''{{color|dlc|THIS IS A TOM CLANCY'S GHOST RECON CRIMEBOND ITEM!}}'''}}
+</gallery>
+</tabber>
+
+== Trivia ==
+* The first iteration of emotes (originally called Callouts) was added in Update 1.3.0.
+* The Request Armor emote had been a long-requested feature by the community, as the voicelines assigned to it had been present in the game's files.
+* When emotes were first announced, a leak during a developer Behind-the-Scenes video displayed several emotes with one referencing the L Dance from ''Fortnite''. Community backlash regarding ''PAYDAY 3''<nowiki/>'s darker tone led to a response from the ''PAYDAY'' ''3'' development team reassuring that any emotes too silly in tone, including the L Dance, would not be added<ref>https://www.youtube.com/watch?v=rZ8wHcA3E8g</ref>.
+
+== References ==
+
+* 
+<references />
+{{Navbox PD3 Weapons}}

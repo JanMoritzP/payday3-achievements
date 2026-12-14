@@ -1,0 +1,27 @@
+<includeonly>{{#if:{{{loudeffect3|}}}{{{stealtheffect3|}}}
+|{{!}}-
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); width:190px; text-align:center; vertical-align:middle; padding:6px 8px;" {{!}} '''{{{risk|Risk}}} 1'''
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); vertical-align:top; padding:4px 8px;" {{!}} '''{{color|negative|Loud Effect}}:''' {{{loudeffect1|Tier 1 loud effect}}}<br><br>'''{{color|value|Stealth Effect}}:''' {{{stealtheffect1|Tier 1 stealth effect}}}
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); width:70px; text-align:center; vertical-align:middle; padding:4px 6px;" {{!}} '''{{color|skillpd3|+{{{value1|1}}}}}'''
+{{!}}-
+{{!}} style="background-color:hsla(0,0%,50%,.15); width:190px; text-align:center; vertical-align:middle; padding:6px 8px;" {{!}} '''{{{risk|Risk}}} 2'''
+{{!}} style="background-color:hsla(0,0%,50%,.15); vertical-align:top; padding:4px 8px;" {{!}} '''{{color|negative|Loud Effect}}:''' {{{loudeffect2|Tier 2 loud effect}}}<br><br>'''{{color|value|Stealth Effect}}:''' {{{stealtheffect2|Tier 2 stealth effect}}}
+{{!}} style="background-color:hsla(0,0%,50%,.15); width:70px; text-align:center; vertical-align:middle; padding:4px 6px;" {{!}} '''{{color|skillpd3|+{{{value2|1}}}}}'''
+{{!}}-
+{{!}} style="background-color:hsla(0,0%,50%,.15); width:190px; text-align:center; vertical-align:middle; padding:6px 8px;" {{!}} '''{{{risk|Risk}}} 3'''
+{{!}} style="background-color:hsla(0,0%,50%,.15); vertical-align:top; padding:4px 8px;" {{!}} '''{{color|negative|Loud Effect}}:''' {{{loudeffect3|Tier 3 loud effect}}}<br><br>'''{{color|value|Stealth Effect}}:''' {{{stealtheffect3|Tier 3 stealth effect}}}
+{{!}} style="background-color:hsla(0,0%,50%,.15); width:70px; text-align:center; vertical-align:middle; padding:4px 6px;" {{!}} '''{{color|skillpd3|+{{{value3|1}}}}}'''
+|{{#if:{{{loudeffect2|}}}{{{stealtheffect2|}}}
+|{{!}}-
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); width:190px; text-align:center; vertical-align:middle; padding:6px 8px;" {{!}} '''{{{risk|Risk}}} 1'''
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); vertical-align:top; padding:4px 8px;" {{!}} '''{{color|negative|Loud Effect}}:''' {{{loudeffect1|Tier 1 loud effect}}}<br><br>'''{{color|value|Stealth Effect}}:''' {{{stealtheffect1|Tier 1 stealth effect}}}
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); width:70px; text-align:center; vertical-align:middle; padding:4px 6px;" {{!}} '''{{color|skillpd3|+{{{value1|1}}}}}'''
+{{!}}-
+{{!}} style="background-color:hsla(0,0%,50%,.15); width:190px; text-align:center; vertical-align:middle; padding:6px 8px;" {{!}} '''{{{risk|Risk}}} 2'''
+{{!}} style="background-color:hsla(0,0%,50%,.15); vertical-align:top; padding:4px 8px;" {{!}} '''{{color|negative|Loud Effect}}:''' {{{loudeffect2|Tier 2 loud effect}}}<br><br>'''{{color|value|Stealth Effect}}:''' {{{stealtheffect2|Tier 2 stealth effect}}}
+{{!}} style="background-color:hsla(0,0%,50%,.15); width:70px; text-align:center; vertical-align:middle; padding:4px 6px;" {{!}} '''{{color|skillpd3|+{{{value2|1}}}}}'''
+|{{!}}-
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); width:190px; text-align:center; vertical-align:middle; padding:6px 8px;" {{!}} '''{{{risk|Risk}}}'''
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); vertical-align:top; padding:4px 8px;" {{!}} '''{{color|negative|Loud Effect}}:''' {{{loudeffect1|Loud effect}}}<br><br>'''{{color|value|Stealth Effect}}:''' {{{stealtheffect1|Stealth effect}}}
+{{!}} style="background-color:hsla(133, 75%, 50%, 0.2); width:70px; text-align:center; vertical-align:middle; padding:4px 6px;" {{!}} '''{{color|skillpd3|+{{{value1|1}}}}}'''
+}}}}</includeonly><noinclude>

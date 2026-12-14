@@ -1,0 +1,145 @@
+{{Stub}}{{Infobox Heist PD3|image=Diamond District.jpg|contract=5|loud or stealth=3|loot=Jewelry<br>Clean Jewelry<br>Rare stone|baglimit=20|contractpayout=$50,000-$300,000 <b>(Normal)</b><br>$75,000-$375,000 <b>(Hard)</b><br>$150,000-$475,000 <b>(Very Hard)</b><br>$250,000-$500,000 <b>(Overkill)</b>|loudstealthbonus=TBA/+350|int_name=DIDI|int=Didi}}
+{{Quote|An associate of mine was stiffed by his competitors on a wholesale diamond deal. Due to the nature of his business practices, he doesn't have any legal recourse. He's looking to settle the score and get back what is his.|Beckett debriefing the player.}}
+'''Diamond District''' is a free DLC heist added to ''[[PAYDAY 3]]''. The heist involves the [[Payday Gang]] hitting the titular street's set of jewelry stores as payback for their client.
+==Objectives==
+
+=== Stealth ===
+#Steal and secure jewelry (0%-100%)
+#Escape 
+#*Optional: Secure all loot
+
+=== Loud ===
+# Steal and secure jewelry (0%-100%)
+# Set up the loot cage (RNG based)
+# Escape
+#*Optional: Secure all loot
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=DD
+|name=Additional Secure Zone 
+|desc=Loot can be secured in a marked dumpster.
+|price=12
+}}
+{{Pd3favorsrows
+|heist=DD
+|name=Faster Jewelry Scanner 
+|desc=The multi-tag scanner will filter jewelry quicker.
+|price=12
+}}
+{{Pd3favorsrows
+|heist=DD
+|name=Inside Man 
+|desc=The vault door for either Glimmer or With this Ring will be opened already.
+|price=12
+}}
+{{Pd3favorsrows
+|heist=DD
+|name=Police Van 
+|desc=The armored DOC van will not leave upon the alarm going off.
+|price=12
+}}
+|}
+{{clr}}
+==Walkthrough==
+<tabber>
+Stealth=
+Utilizing stealth skills is of great importance to this heist, especially as Diamond District is one of the easiest stealth heists to complete without ever putting on your masks.
+
+TBA
+|-|Loud =
+TBA
+
+|-|Rare Stone=
+Like in [[Dirty Ice]], an extremely valuable but optional loot is the rare stone. It spawns in a vault that is potentially located either within the Ashton Fine store (pink store) or the large green store's second floor. Only one of the vault will contain the rare stone, while the other vault will instead contain loose jewelry that can be freely picked up. Both vaults must be unlocked in two different ways (and one alternative way should stealth be broken):
+
+#In the Ashton Fine store, the vault is located in the private area backroom (which also contains an electrical box that can be turned off to prevent triggering the store's jewelry case alarms). The manager of this branch will always roam this area and the garage, never leaving the store even during loud (unless the QR code lock is opened). To unlock this vault, the manager must be taken as a human shield and forced on the biometric lock, opening the vault and allowing access to the vault. The rare stone is encased in a glass box, which can either be smashed open or cut open. 
+#*Keep in mind that this vault can still be opened during loud as long as the manager is still alive.
+#In the large green store, the vault is located in the second floor secure area which is often patrolled by a single guard. To access it, a red keycard must be obtained, either from accessing a QR-locked room containing a civilian (who happens to operate the cameras that oversees both vault rooms) or within a room in the secure area that usually spawns a multi-tag scanner. Unlike the Ashton Fine store, this vault is not encased within a glass box and can be freely taken (as long as you don't get caught on camera or if the lone guard catches you).
+#* This vault can never be opened once loud commences, as the red keycard reader is automatically disabled, forcing you to breach the vault via thermite instead.
+If stealth is broken, then both vaults can be opened with a thermite bag that spawns in a random location in the map. The thermite takes one minute to break through both vault's locks.
+
+</tabber>
+==Variations==
+*How much loot spawns.
+*The code in the office with two vaults are randomized.
+*The vault containing the rare stone will change between two specific vault locations.
+*The thermite needed to unlock the vaults during loud changes spawn locations, either hidden near a dumpster or inside the garage of the red store.
+
+==Difficulty Changes==
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Diamond District on Normal or higher in Stealth.
+|image = DD Faster Jewelry Scanner
+|name  = Faster Jewelry Scanner
+}}
+{{Pd3challenges
+|desc  = Complete Diamond District on Hard or higher in Loud.
+|image = DD Inside Man
+|name  = Inside Man
+}}
+{{Pd3challenges
+|desc  = Complete Diamond District on Very Hard or higher in Stealth.
+|image = DD Police Van
+|name  = Police Van
+}}
+{{Pd3challenges
+|desc  = Complete Diamond District on Overkill or higher in Loud.
+|image = DD Additional Secure Zone
+|name  = Additional Secure Zone
+}}
+==Gallery==
+<gallery>
+File:Diamond district artwork.webp|Heist artwork
+</gallery>
+
+==Video==
+<gallery>
+File:PAYDAY 3- Free Heist - Diamond District - Teaser Trailer
+</gallery>
+==Trivia==
+*Diamond District is based on the real Diamond District on West 47th Street, between 5th and 6th Avenue, in New York.
+**Some creative liberties have been taken in the layout of the jewelry stores and buildings. 
+***The With This Ring store is based on the Ross Metals wholesale jewelry store. 
+*According to the developers, Diamond District was inspired by ''PAYDAY 2'' heists such as [[Mallcrasher]] and [[Diamond Store]].
+** In another interview, the developers have stated that Diamond District is one of the most popular heists in ''PAYDAY 3'' currently.
+*This is one of the few heists in ''PAYDAY 3'' to incorporate unique camera mechanics (outside of the AI Surveillance or Threat Detector modifiers). 
+**This is currently the only heist in ''PAYDAY 3'' where one of the camera rooms is occupied by a civilian instead of a guard, similar to how in ''PAYDAY 2''<nowiki/>'s [[Election Day]] heist having a civilian watch over the cameras.
+**This is the third heist in ''PAYDAY 3'' where certain areas of the map have cameras that are controlled by different people, the first being [[Syntax Error]] and the second being [[Houston Breakout]].
+*Interestingly, all the cameras (aside from the two vault rooms) all share a single guard, indicating that all four businesses are - in fact - subsidiaries of a larger diamond-based [[Companies|company]] named International Diamond Enterprises (IDE), as hinted in the diamond mining operation map in [[Dirty Ice]]. The same map can be seen in the IDE location.
+*The addition of Diamond District led to the renaming of the Legacy Heists heist category to Side Hustles
+
+==Bugs ==  
+
+*'''(Fixed)''' Originally, Diamond District's payout was extremely low even with all bags scanned and on Overkill difficulty due to a bug that didn't count majority of the grabbable small jewelry items from all the stores.
+*'''(Fixed)''' After the [[Fear & Greed]] update, a door in the Ashton Fine branch cannot be opened properly. NPCs were able to phase through this door (albeit with some difficulty).
+*Shade will often speak of bribing an employee to leave one of the two vaults open, even without the Inside Man favor.
+*'''(Possibly fixed)''' Traded hostages will stand in place instead of leaving the premises.
+*'''(Possibly fixed)''' An audio lure in one of the stores do not work as intended and guards will patrol as normal as if nothing is out of the ordinary.
+==References==
+{{Navbox PD3 Heists}}
+
+[[Category:PAYDAY 3 heists]]
+[[Category:PAYDAY 3 Side Hustle heists]]

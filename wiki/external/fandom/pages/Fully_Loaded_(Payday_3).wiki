@@ -1,0 +1,16 @@
+{{Game-Tabs|pd2=Fully Loaded|pd3=Fully Loaded (Payday 3)}}
+{{SkillPD3
+|name= Fully Loaded
+|image= Fully Loaded pd3
+|link= Fully Loaded (Payday 3)
+|tree= Ammo Specialist
+|tier= 3
+|exp= 1500
+|basic= Ammo Bags you deploy have {{color|positive|2}} additional charges.}}
+== Mechanics ==
+Ammo bags contain {{color|value|2}} charges by default. This skill further increases the maximum number of charges by {{color|positive|2}}, totaling to {{color|value|6}} charges as the required skill [[Ammo Specialist]] adds an additional {{color|positive|2}} charges.
+
+== Strategy ==
+Similar to its [[Ammo bag (Payday 2)|counterpart in ''PAYDAY 2'']], this increases the amount of ammo your [[Ammo Bag (Payday 3)|Ammo Bags]] carry, granting more ammo to yourself and the crew when interacted with before it vanishes. If players are equipping only a single Ammo Bag instead of multiple with [[Deep Pockets]], this can help sustain the crew for longer during a heist.
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

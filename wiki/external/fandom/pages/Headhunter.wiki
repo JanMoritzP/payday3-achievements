@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Headhunter
+|tree = Sharpshooter
+|tier = 6
+|exp  = 10000
+|basic=  As long as you have {{color|edge|EDGE}} and are aiming down sights, headshot kills with primary or secondary weapons will restore 1 ammo to your weapon's magazine. This ability has a cooldown of 1.5 seconds.}}
+==Mechanics==
+Killing an enemy with a headshot will refund that round used, with a cooldown of 1.5 seconds. 
+
+== Strategy ==
+While sharing some similarities to the [[Ammo Funnel]] and [[Replenish]] combination, this skill does have its limitations. Refunding a single bullet and being activated upon getting a headshot, all with EDGE active. It is recommended that slower-firing Marksman Rifles, such as the [[Reinfeld 900S]] and [[Spearfish 1895]] (when aiming down sights), be used with this skill because of the slow chambering of the next round.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

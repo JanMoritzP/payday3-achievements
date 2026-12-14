@@ -1,0 +1,128 @@
+== Parameters ==
+If unsure of the value of a parameter, refer to [[Template:Infobox_equipment3/doc#Value Locations|Value Locations]] for its location.
+:<b>image</b> - Name of weapon.
+::* Will default to the pagename if blank.
+:<b>image</b> - Name of inventory image Page. Example: 57AP_icon.png
+::* Will default to Placeholder.jpg if blank.
+:<b>caption</b> - Used for various descriptions.
+::<b>Uses</b>
+::*Plain text for inventory descriptions.
+::*<nowiki>{{color|dlc|THIS IS A (dlc name) ITEM!}}</nowiki>
+::*<nowiki>{{color|community|THIS IS A COMMUNITY ITEM!}}</nowiki>
+::*<nowiki>{{Color|event|THIS IS A (event name) ITEM!}}</nowiki>
+::*<nowiki>[[Weapons (Payday 2)/WPMechanics#Armor Piercing Capability|{{color|positive|Armor Piercing Capability}}]]</nowiki>
+::*<nowiki>{{color|negative|Regular ammo pickups are disabled for this weapon.}}</nowiki>
+:<b>unlock</b> - Infamy level which the item unlocks at.
+::* Leave blank if unlocked by default.
+:<b>slot</b> - Whether it is a primary, secondary, or overkill weapon.
+::<b>Accepted Inputs</b>
+::*{{color|yellow|1}} for primary weapons
+::*{{color|yellow|2}} for secondary weapons
+::*{{color|yellow|3}} for overkill weapons
+:<b>wtype</b> - Determines type of weapon.
+::<b>Accepted Inputs</b>
+::*{{color|yellow|1}} for Assault Rifles
+::*{{color|yellow|2}} for Shotguns
+::*{{color|yellow|3}} for Pistols
+::*{{color|yellow|4}} for SMGs
+::*{{color|yellow|5}} for LMGs
+::*{{color|yellow|6}} for Marksman Rifles
+::*{{color|yellow|7}} for Revolvers
+::*{{color|yellow|8}} for Overkill Weapons
+:<b>type</b> - Fire mode type.
+::<b>Accepted Inputs</b>
+::*{{color|yellow|1}} for Fully Automatic
+::*{{color|yellow|2}} for Semi Automatic
+::*{{color|yellow|3}} for Selective Firing
+::*{{color|yellow|4}} for Bolt Action
+::*{{color|yellow|5}} for Double Action
+::*{{color|yellow|6}} for Single Action
+::*{{color|yellow|7}} for Single Shot
+::*{{color|yellow|8}} for Pump Action
+::*{{color|yellow|9}} for Selective Firing 2
+::*{{color|yellow|10}} for Lever Action
+::*{{color|yellow|11}} for Break Action
+::*{{color|yellow|12}} for Burst Fire
+:<b>price</b> - Price of item in $'s.
+
+:<b>damage</b> - Base damage dealt by the weapon.
+:<b>recoil</b> - Base recoil of the weapon.
+:<b>stability</b> - Base stability of the weapon.
+:<b>accuracy</b> - Base accuracy of the weapon.
+:<b>handling</b> - Base handling of the weapon.
+:<b>rpm</b> - Rate of fire of the weapon in the internal game value. Refer to [[Template:Infobox_weapon_pd3/doc#Value Locations|Value Locations]] for actual values.
+:<b>mag</b> - Base magazine size.
+:<b>max_ammo</b> - Base maximum amount of ammo.
+
+:<b>reload_min</b> - Tatical reload time.
+:<b>reload_max</b> - Full reload time.
+:<b>shotgun_enter</b> - Time it takes to start reloading weapon.
+:<b>shotgun_shell</b> - Reload time of each shell/bullet.
+:<b>shotgun_offset</b> - Used to calculate first shell/bullet reload time.
+
+:<b>ammo_b_min</b> - Minimum ammo pickup value.
+:<b>ammo_b_max</b> - Maximum ammo pickup value.
+:<b>armor_pen</b> - Armor penetration value.
+:<b>equip_time</b> - Swap to speed of the weapon.
+:<b>unequip_time</b> - Holster time of the weapon.
+
+:<b>falloff_1_dam</b> - Damage at first falloff point.
+:<b>falloff_1_dist</b> - Distance of first falloff point.
+::This can go up to a maximum of 4 falloff values.
+
+:<b>crit_mult_1</b> - Crit multiplier at first crit point.
+:<b>crit_dist_1</b> - Distance of first crit point.
+::This can go up to a maximum of 4 crit points.
+
+:<b>int_name</b> - Internal weapon name.
+
+== Value Locations ==
+WIP list, most values are still unknown.
+
+Some values are easier to find internally within the game. Here are their locations:
+:<b>damage</b> - ''DA_FireData_[weapontype]_[weaponname].json''
+::'''DamageDistanceArray''', first '''Damage''' value.
+:<b>recoil</b> - Unknown
+:<b>stability</b> - Unknown
+:<b>accuracy</b> - Unknown
+:<b>handling</b> - Unknown
+:<b>rpm</b> - ''DA_FireData_[weapontype]_[weaponname].json''
+::'''RoundsPerMinute'''
+
+:<b>reload_min</b> - ''DA_WeaponData_[weapontype]_[weaponname].json''
+::'''ReloadNotifyTime'''
+:<b>reload_max</b> - ''DA_WeaponData_[weapontype]_[weaponname].json''
+::'''ReloadEmptyNotifyTime'''
+:<b>shotgun_enter</b> - Unknown
+:<b>shotgun_shell</b> - Unknown
+:<b>shotgun_offset</b> - Unknown
+
+Unlike most stats, ammo values are derived from the dafault magazine mod for each weapon.
+:<b>mag</b> - ''WMD_[weaponname]_Mag_Default.json''
+::'''AmmoLoaded'''
+:<b>max_ammo</b> - ''WMD_[weaponname]_Mag_Default.json''
+::'''AmmoInventoryMax''' = maximum ammo
+::'''AmmoInventory''' = starting ammo
+:<b>ammo_b_min</b> - ''WMD_[weaponname]_Mag_Default.json''
+::'''AmmoPickup''':'''Min'''
+:<b>ammo_b_max</b> - ''WMD_[weaponname]_Mag_Default.json''
+::'''AmmoPickup''':'''Max'''
+
+:<b>armor_pen</b> - ''DA_FireData_[weapontype]_[weaponname].json''
+::'''ArmorPenetration'''
+:<b>equip_time</b> - ''DA_WeaponData_[weapontype]_[weaponname].json''
+::'''EquipNotifyTime'''
+:<b>unequip_time</b> - ''DA_WeaponData_[weapontype]_[weaponname].json''
+::'''UnequipNotifyTime'''
+
+:<b>falloff_X_dam</b> - ''DA_FireData_[weapontype]_[weaponname].json''
+::'''DamageDistanceArray''':'''Damage'''
+:<b>falloff_X_dist</b> - ''DA_FireData_[weapontype]_[weaponname].json''
+::'''DamageDistanceArray''':'''Distance'''
+
+:<b>crit_mult_X</b> - ''DA_FireData_[weapontype]_[weaponname].json''
+::'''CriticalDamageMultiplierDistanceArray''':'''Multiplier'''
+:<b>crit_dist_X</b> - ''DA_FireData_[weapontype]_[weaponname].json''
+::'''CriticalDamageMultiplierDistanceArray''':'''Distance'''
+
+:<b>int_name</b> - Whatever you find the weapon listed under.

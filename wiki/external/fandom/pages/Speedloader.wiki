@@ -1,0 +1,16 @@
+{{SkillPD3New||Mechanic|Shotgunner|2|2|3|For each Shotgun pellet that hits an enemy, your next Shotgun reload is {{color|skillpd3|1%}} faster, up to a maximum of {{color|skillpd3|70%}}.|Increase your reload bonus from Shotgun hits to {{color|skillpd3|2.5%}}|image=Speedloader Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill increases the speed of the entire next reload (whether loading several shells or a single magazine) up to 70% by 1% for each pellet that hits an enemy before reloading.
+
+The Aced version raises the 1% per pellet bonus to 2.5% per pellet.
+
+== Strategy ==
+This is a '''massive''' quality of life increase to any heister utilizing Shotguns. With the basic version and perfect pellet landing, a heister can accrue 8% bonus towards a reload per shot (8 pellets per shell, which may fluctuate depending on the Shotgun used.) With the Aced version, that 8% goes up to 20% per perfect shot. Considering however that the Aced version costs an additional three skills points, some forethought should go into whether or not one needs or prefers just the Basic version. 
+
+== Trivia ==
+
+* Speedloaders, starting as a design for revolvers, are an actual tool used for reloading shotguns. They consist of a long metal tube, preloaded with shotguns shells, where the operator places the end of the speedloading tube into the shotgun's magazine tube, and pushes on a handle of sorts to shove all of the shells out of one tube and into the other. This is not shown in the game and the skill simply speeds up the animation.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

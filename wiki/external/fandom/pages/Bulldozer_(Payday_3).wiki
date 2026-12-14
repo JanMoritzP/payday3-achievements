@@ -1,0 +1,100 @@
+{{Game-Tabs|pdth=Bulldozer (PAYDAY: The Heist)|pd2=Bulldozer (Payday 2)|pd3=Bulldozer (Payday 3)}}
+{{Pd3enemy2
+|name=Bulldozer
+|type=Heavy Extraction Unit
+|image=PD3 Bulldozer New.png
+|hb_nom=2000
+|hb_har=2200
+|hb_ver=2500
+|hb_ovk=2800
+|ma_nom=6000
+|ma_har=6000
+|ma_ver=6000
+|ma_ovk=9600
+|ap_nom=120
+|ap_har=120
+|ap_ver=120
+|ap_ovk=120
+|vma_nom=1500
+|vma_har=1650
+|vma_ver=1875
+|vma_ovk=3360
+|vap_nom=30
+|vap_har=33
+|vap_ver=37.5
+|vap_ovk=42
+|int_name=dozer
+|va=[https://www.imdb.com/title/tt28418375/characters/nm1004336?ref_=ttfc_fc_cl_t12&#124; Stefan Ashton Frank]
+}}
+{{Quote|You're up against the wall, and I'M THE FUCKING WALL!!!|The Bulldozer taunting a heister}} {{Voice|Bdz Combat Bar Ass 31.wav}}
+
+The '''Bulldozer''' is a special enemy in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''. He is voiced by Stefan Ashton Frank.
+
+== Behavior==
+
+Deceptively heavy, the Bulldozers will initially appear as large, lumbering and slow giants who will immediately sprint towards the nearest heister while firing their shotgun at incredible speed. They wield a drum-fed shotgun that they will continuously shoot while within range of a player at a high firerate, dealing rapid damage to heisters.
+
+Similarly to Shields, they also have a stunning melee attack. The Bulldozer's melee attack is amplified by being a rushing charge attack (similar to a headbutt) that has them sprint at a player who is too far away to hit normally. Ordinarily, if they miss a target or charge towards a certain distance, they will stop. However, if they hit an obstacle during a charge, they will stagger briefly, and if damaged enough in their charging phase, the Bulldozer will trip over for a few seconds.
+
+Occasionally, the Bulldozer will stop attacking to taunt players, either pounding or puffing out their chests, emoting like a bull, or with other physical movements. This has no direct effect on the player other than to elicit a reaction.
+
+==Strategies==
+
+With how fast Bulldozers are, running away is no longer an ideal option as they will quickly catch up. As such, dealing with is optimal rather than leaving it for later.
+
+A Bulldozer's weak point is their faceplate. Shooting it will cause it to degrade and eventually break, exposing them to the possibility of bonus headshot damage. This is oftentimes the only way to defeat them due to their extremely large health pool. Strangely, armor-piercing weapons such as the [[HET-5 Red Fox]] deal more damage with body shots instead.
+
+All types of throwables deal little to no damage to the Bulldozer (in fact, he'll taunt you over it). Save your grenades for weaker enemies; Bulldozers are utterly ignorant of any grenades' effects, including shock grenades and flashbangs.
+
+Avoid being too close to a Bulldozer. Their melee attack (a powerful kick) can easily destroy armor chunks and drains health quickly, and - despite the animation suggesting otherwise - has a deceptively long range, meaning that any heister who gets too close to a Bulldozer will likely get hurt by their melee attack even if they try to move out the way. If one is able to bait their melee attack (though highly advised against doing so), then a brief window of opportunity allows players to deal damage before the Bulldozer's melee kick animation is finished.
+
+When dealing with a charging Bulldozer, avoid being near it or else it will stagger you for an extended period of time. If possible, try to bait one into charging towards a wall. Once it hits a wall, it will stagger briefly, allowing players to deal as much damage to the Bulldozer as they could before he recovers. Better yet, if a charging Bulldozer is dealt enough damage to its armor (damaging its faceplate is somewhat difficult), it will stagger and fall instead, allowing players plenty of time to eliminate the Bulldozer.
+
+Taking a [[Civilians (Payday 3)|hostage as a human shield]] active will cause the Bulldozer to approach you more cautiously. This can give players enough time to strip the Bulldozer of their armor while mitigating damage. They will still try to close the distance, however; if you have a human shield, they will attempt to charge towards you, and if close enough, will simply kick you and the human shield down.
+
+When a Bulldozer pauses to taunt, which itself is already a rare occurrence, it creates an opening for players to attack the Bulldozer freely without risking damage (granted that no other cops are nearby), though these taunts are short, so the window of opportunity must be taken to deal as much damage to the Bulldozer before he resumes attacking.
+
+==Quotes==
+{{Main|Bulldozer/Voicelines (Payday 3)}}
+
+==Trivia==
+*According to [[SINS]] in [[Syntax Error]], the in-universe classification of Bulldozers is '''H'''eavy '''E'''xtraction '''U'''nit (H.E.U.).
+*Prior to Update 3.6, the Bulldozer originally had black armored gear.
+**It was changed to green for easier enemy identification.
+*Contrary to popular belief, this iteration of the Bulldozer was not voiced by the same actor from ''PAYDAY 2'' (P.J. Stoppleworth) despite the similarities, instead being voiced by Stefan Ashton Frank<ref>https://www.imdb.com/title/tt28418375/characters/nm1004336?ref_=ttfc_fc_cl_t12</ref>.
+*This version of the Bulldozer does not have an EOD-like suit, unlike than his predecessors, and appears to have his uniform more centered around Riot Control.
+**The Bulldozer has an AM-95 Helmet, a German helmet used by the German Special Forces.
+*The glass visor protecting the Bulldozer's head was changed between the first gameplay trailer for ''PAYDAY 3'' and the release of the game, going from a white color to a black color.
+* The Bulldozer's taunting motion has several different animations that could play<ref>https://www.youtube.com/watch?v=nTYGodVu-iU (note: the footage involves a slightly modded version of PAYDAY 3.)</ref>.
+*This iteration of the Bulldozer uses a semi-automatic magazine-fed shotgun rather than a pump-action one unlike its previous incarnations.
+* The shotgun that the Bulldozer uses is based on the Fostech Origin 12, a shotgun based on the Saiga-12 and is equipped with a 20 or 30-round drum magazine.
+**Strangely, the specific shotgun model the Bulldozer uses has a red-dot sight attachment and a canted iron sight. The Bulldozer never uses the alternative iron sights.
+** Additionally, the Fostech Origin 12 is semi-automatic in real life. The Bulldozer's shotgun appears to fire in a fast-firing automatic mode. This could either be a design choice to make the Bulldozer a threat or an oversight.
+***It is possible to fire the Fostech Origin 12 in fast bursts, as seen in this [https://www.youtube.com/watch?v=6X8z7gDqVls video]<ref>https://www.youtube.com/watch?v=6X8z7gDqVls</ref>.
+**The shotgun was modelled by Dimitriy Bely<ref>https://www.artstation.com/artwork/OGzG5J</ref>.
+*An unused appearance of the Bulldozer visually similar to the Skulldozer has been showcased in concept art and the official Steam trading cards.
+*There are various patches and personal details on the Bulldozer Steam Trading Cart Art.
+**The "#iamthegunlobby" patch is a sentiment often used by pro-gun movements to show the power of a single person holds.
+**The "Major League Door Kicker" patch is a term often used by breachers in the military.
+**The "Filthy Casual" patch is a term used for someone who posses more knowledge or overall skill.
+**The phrase "Over 9000" on the armor plate is both a reference to the ''Dragon Ball Z'' series and a nod to the Bulldozer's heavy armor; while the armor plate is NIJ 3, the 3 has been crossed out and replaced with a supposed rating of Over 9000.
+*The Bulldozer was modeled by Blue Papillions, a company that helps create models for video games<ref>https://www.artstation.com/artwork/6N5DgN</ref>.
+**This version of the Bulldozer is African-American.
+*Many of the Bulldozer's voicelines in-game references his [[Bulldozer (Payday 2)#Quotes|previous incarnation's infamous spoken voicelines]].
+
+==Gallery==
+<gallery>
+File:Pd3 bulldozer trading card.jpg|Steam Trading Card art of an unused design resembling the Skulldozer
+File:New PD3 bulldozer.png|Full body image of the Bulldozer
+File:Bulldozer PD3.jpg|The Bulldozer during the PAYDAY 3 Beta test
+File:PD3 bulldozer new.png|The Bulldozer's original look prior to Update 3.6
+File:PD3 Bulldozer redesign prerelease.png|Early preview of the Bulldozer's greener retexture during a developer video before Update 3.6's release
+File:Pd3 dozer shotgun.jpeg|The Bulldozer's shotgun
+File:Blue-papillions-dozer-01.jpg|The Bulldozer's model showcase
+</gallery>
+
+==References==
+<references />
+{{Navbox PAYDAY 3}}
+[[Category:Enemies (Payday 3)]]
+[[Category:Special enemies (Payday 3)]]

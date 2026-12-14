@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = The Silent Killer
+|image        = J The Silent Killer.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Damage Distance
+|stat_2_value = -5
+|special      = S
+|comp         = <small>'''Shotguns:'''</small><br>[[Justicar|{{color|white|Justicar}}]]{{•}}[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Locomotive 12G (Payday 3)|{{color|freepd3|Locomotive 12G}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The Silent Killer is based on the custom shotgun suppressor used by Anton Chigurh in the movie ''No Country For Old Men''.
+|int_name     = BarrelExt_SilentKiller
+|}} <!--Call it-->

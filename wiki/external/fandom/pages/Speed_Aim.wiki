@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Speed Aim
+|tree = Sharpshooter
+|tier = 7
+|exp  = 10000
+|basic=  Increase your ADS and scope speed.}}
+==Mechanics==
+Decreases the total amount of time it takes to use a scope by {{color|positive|20}}%.
+
+== Strategy ==
+This skill mainly finds use in high magnification scopes that require more time to fully scope. Overall this skill is a small quality of life and should be taken only if there are spare skill points.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

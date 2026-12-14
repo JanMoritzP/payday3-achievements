@@ -1,0 +1,13 @@
+{{SkillPD3New
+||image=Armored Up II Icon.png|Soldier|Juggernaut|3|2|3|Armor Bags gain {{color|skillpd3|2}} additional charges.|Deploying an Armor Bag fully restores armor for any heister within {{color|skillpd3|5}} meters.
+}}
+==Mechanics==
+The Basic version raises the total amount of charges in an [[Armor Bag (Payday 3)|Armor Bag]] by {{color|skillpd3|2}}.
+
+The Aced version allows for the ability for an Armor Bag to fully refill the armor of any player {{color|skillpd3|5}} meters within range of the placed Armor Bag.
+==Strategy==
+The Base version allows for the ability to carry an Armor Bag with {{color|skillpd3|7}} total charges. This allows for armor bags to last longer in sustained firefights or long heists and is useful to anyone using armor with more than one plate.
+
+The Aced version, although the skill investment generally can be questionable, can be coordinated with other players to fully maximize an Armor Bag. The main issue is actually coordinating with teammates to be near you during a firefight and some of them may not fully benefit from the skill, due to either distance or already having replenished armor. Despite this, it is still a relatively useful skill to have that aids the survivability of the team through instant deployment rather than having your teammates individually pick up the charges.
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]
+{{Payday 3 skills}}

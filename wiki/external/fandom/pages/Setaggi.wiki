@@ -1,0 +1,30 @@
+{{Infobox character
+|Box title=Setaggi
+|image=File:Setaggi Portrait.png
+|imagewidth=250
+|caption=Setaggi in the Vendors and Contracts menu.
+|class=Crime.NET Vendor and Contractor
+|name=Setaggi
+|age=Unknown
+|country=[[File:Flag of South Korea.svg|22px|South Korea]] South Korean|voiced=N/A
+|portrayed=Unknown
+|hair=Purple, Black|ethnicity=Asain|eyes=Brown}}{{Quote|Certain items and services can't be bought with money but have to be exchanged for the currency of the underworld. Setaggi makes sure it happens smoothly, without a trace. A true money broker for a career criminal.|Crime.NET Vendor description of Setaggi.}}
+'''Setaggi''' is a Blackmarket Vendor and Contract assigner in ''[[PAYDAY 3]]'', specializing as the currency broker for the [[Payday Gang]].
+
+==Background==
+As a vendor, Setaggi offers [[C-Stacks]] in exchange for in-game money.
+
+The contracts she assigns often pertain to her broker profession. Currently, Setaggi offers a total of {{color|skillpd3|4}} contracts.
+
+==Trivia==
+*Setaggi was planned to be voiced by Rosa Escoda.
+*Setaggi<nowiki>'</nowiki>s alias comes from the Korean word 세탁기 (Setakgi), translating to "washing machine". A reference to her role as the gang's broker and presumably money launderer.
+
+== Gallery ==
+<gallery>
+File:Setaggi Portrait old.webp|Setaggi's old contract portrait
+</gallery>
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+{{Navbox PAYDAY 3}}

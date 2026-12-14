@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Skimming the Ground
+|image = SkimmingTheGround
+|tree = Assassin
+|tier = 2
+|exp  = 500
+|basic=  As long as you are wielding a suppressed weapon, your crouching movement speed is increased by {{color|positive|20}}%.
+This can't let you move faster than your current armor speed penalty allows.}}
+==Mechanics==
+Having a suppressed weapon in your hand will increase the speed in which you move at while crouched by {{color|positive|20}}%, with this boost maxing out at the speed penalty from equipped [[Armor Lining]].  
+
+== Strategy ==
+This skill is mostly applicable only for stealth builds. An increased speed while crouching can be useful if needing to move out of a guard's or camera's view. However, the {{color|positive|20}}% difference isn't noticeable overall.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

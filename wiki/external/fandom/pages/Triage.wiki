@@ -1,0 +1,19 @@
+{{SkillPD3
+|name = Triage
+|tree = Medic
+|tier = 6
+|exp  = 10000
+|basic= If you have {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}}, you will heal an additional 15 health for each buff that is active when you interact with a medic bag.<br>You interact 50% faster with Medic Bags and First Aid Kits.|image=Triage}}
+==Mechanics==
+Having either one the {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}} buffs active heals you for an additional 15 health in total, this also has the ability to stack if multiple buffs are active. It also decreases the interaction time for Medic Bags and First Aid Kits.
+
+==Strategy==
+Builds that rely on Fortitude skills increase the amount of base and adrenaline health. Since Medic Bags will always heal 50% of the player's health, this skill can used more to decrease the amount of times needed to interact with a medic bag to fully fill base and adrenaline health. 
+
+The additional skill of decreasing the interaction time of medic bags and first aid kits is mainly a bonus with no inherent strategy. 
+==Trivia==
+* The original skill's ability was:
+**"If you have {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}}, you will heal an additional {{color|positive|15}}% health for each buff that is active when you interact with a medic bag or first aid kit.<br>You interact 50% faster with Medic Bags and First Aid Kits."
+
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

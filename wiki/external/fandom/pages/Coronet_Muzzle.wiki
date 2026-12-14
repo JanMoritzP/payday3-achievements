@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Coronet Muzzle
+|image        = Coronet Muzzle.png
+|source       = Fear & Greed Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Horizontal Recoil
+|stat_1_value = 15
+|stat_2       = Vertical Recoil
+|stat_2_value = -5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The Coronet Muzzle is based on the SGM Saiga Saber Boss 12G Muzzle Brake;
+|int_name     = BarrelExt_Coronet
+|}}

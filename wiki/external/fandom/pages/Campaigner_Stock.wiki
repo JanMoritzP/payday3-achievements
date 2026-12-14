@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = Campaigner Stock
+|image        = SAG9 Campaigner Stock.png
+|source       = Swedish Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 30
+|stat_2       = Targeting Speed
+|stat_2_value = 30
+|stat_3       = Hipfire Spread
+|stat_3_value = -30
+|stat_4       = Overall Recoil
+|stat_4_value = -15
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]
+|trivia       = *The Campaigner Stock is based on the Ak 5A Factory Buttstock.
+|int_name     = Stock_Julius_Albert
+|}}

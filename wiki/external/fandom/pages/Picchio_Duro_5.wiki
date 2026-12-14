@@ -1,0 +1,71 @@
+{{Weapon-Tabs|pd2=Bernetti Auto|akimbo=Akimbo Bernetti Auto|pd3=Picchio Duro 5}}
+{{Infobox weapon pd3
+|name=Picchio Duro 5
+|image=Picchio Duro 5 Icon.png
+|caption='''{{color|dlc|THIS IS A HOUSTON BREAKOUT WEAPON PACK ITEM!}}'''<br>The name of this pistol roughly translates to "hard woodpecker." That works on a couple levels. It conveys the unrelenting power of the gun's burst fire spray, and it's an innuendo for... Well, use your imagination.
+|price         = 200
+|slot        = 2
+|wtype       = 3
+|type        = 12
+|damage        = 76.6
+|armor_pen     = 1.3
+|rpm           = 800
+|mag         = 15
+|max_ammo    = 150
+|ammo_b_min    = 4
+|ammo_b_max    = 6
+|reload_min  = 1.500
+|reload_max  = 1.833
+|equip_time    = 0.167
+|unequip_time  = 0.333
+|falloff_1_dam       = 76.6
+|falloff_1_dist      = 1000
+|falloff_2_dam     = 39
+|falloff_2_dist    = 1500
+|falloff_3_dam   = 28
+|falloff_3_dist  = 2000
+|crit_mult_1         = 3.00
+|crit_dist_1         = 1000
+|crit_mult_2       = 2.10
+|crit_dist_2       = 1500
+|crit_mult_3     = 1.50
+|crit_dist_3     = 2000
+|recoil        =72 
+|stability     =34 
+|accuracy      =81 
+|handling      =71 
+|int_name    = }}
+
+The '''Picchio Duro 5''' is a secondary pistol in ''[[PAYDAY 3]]'', added as part of the Houston Breakout Weapon Pack DLC.
+
+== Available Modifications ==
+<tabber>
+Stock=
+{{:Combat Stock|11|100,000}}
+
+|-|Magazine=
+{{:Quick-Pull Mag|5|100,000|PD5QuickMag.png|The '''Quick-Pull Mag''' is based on the Magpul Speedplate for magazines in 9x19.|Mag_PD5_Quick}}
+{{:Extended Mag (Payday 3)|9|100,000|PD5ExtMag.png|The '''Extended Mag''' is based on the 30 round magazine for the Beretta 93R.|Mag_PD5_Extended}}
+
+|-|Barrel Extension=
+{{:Obelisk Silencer|1|10,000}}
+{{:Parted Compensator|4|10,000}}
+{{:Skeletonized Compensator|6|100,000}}
+{{:Vent Catch IDM2|7|100,000}}
+{{:Snub Silencer|10|50}}
+{{:Compact Compensator|13|50}}
+
+|-|Sight=
+{{:Slate RDS|2|10,000}}
+{{:LED RDS|8|100,000}}
+{{:Box RDS|12|50}}
+
+|-|Grip=
+{{:Tac Grip|3|100,000|PD5TacticalGrip.png|The '''Tactical Grip''' is based on the LOK Grips Beretta 92X Performance Veloce Wraparound Grip.|Grip_PD5_Tacical|Tactical Grip}}
+{{:Premier Grip|14|100,000}}
+</tabber>
+
+== Trivia ==
+* The Picchio Duro 5 is based on the Beretta 93R.
+* All promotional material showed that the '''Combat Stock''' and '''Extended Mag''' mods came already attached to the weapon, however in game these are optional mods.
+{{Navbox PD3 Weapons}}

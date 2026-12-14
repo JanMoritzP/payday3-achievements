@@ -1,0 +1,30 @@
+'''Weapon Schemes''' are a form of customization in ''[[PAYDAY 3]]'' for weapons. They can be acquired through the Vendors or from [[Crimebonds]].
+
+
+==Blackmarket==
+===Paint Vendor===
+''These patterns are bought from [[Pedro Vicario]] for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Weapon Pattern 1.png|{{Pd3infotip|Weapon Paint Scheme 1|color=#ffffff||Lower Receiver}}
+Weapon Pattern 2.png|{{Pd3infotip|Weapon Paint Scheme 2|color=#ffffff||Upper Receiver}}
+Weapon Pattern 3.png|{{Pd3infotip|Weapon Paint Scheme 3|color=#ffffff||Barrel, Front Rail, Grip}}
+Weapon Pattern 4.png|{{Pd3infotip|Weapon Paint Scheme 4|color=#ffffff||Stock, Stock Adapter}}
+Weapon Pattern 5.png|{{Pd3infotip|Weapon Paint Scheme 5|color=#ffffff||Magazine}}
+Weapon Pattern 6.png|{{Pd3infotip|Weapon Paint Scheme 6|color=#ffffff||Front Rail, Grip, Stock}}
+Weapon Pattern 7.png|{{Pd3infotip|Weapon Paint Scheme 7|color=#ffffff||Grip, Lower Receiver, Stock, Stock Adapter}}
+Weapon Pattern 8.png|{{Pd3infotip|Weapon Paint Scheme 8|color=#ffffff||Barrel, Charging Handle, Front Rail, Sights, Upper Receiver}}
+Weapon Pattern 9.png|{{Pd3infotip|Weapon Paint Scheme 9|color=#ffffff||Grip, Lower Receiver, Sight, Sight Mount, Stock, Stock Adapter}}
+Weapon Pattern 10.png|{{Pd3infotip|Weapon Paint Scheme 10|color=#ffffff||Lower Receiver, Upper Receiver<br>}}
+Weapon Pattern 11.png|{{Pd3infotip|Weapon Paint Scheme 11|color=#ffffff||Barrel, Charging Handle, Front Rail, Grip, Lower Receiver, Magazine, Sight, Sight Mount, Stock, Stock Adapter, Upper Receiver}}
+Weapon Pattern 12.png|{{Pd3infotip|Weapon Paint Scheme 12|color=#ffffff||Barrel, Charging Handle, Front Rail, Grip, Lower Receiver, Sight, Sight Mount, Stock, Stock Adapter, Upper Receiver}}
+Weapon Pattern 13.png|{{Pd3infotip|Weapon Paint Scheme 13|color=#ffffff||Barrel, Charging Handle, Lower Receiver, Magazine, Muzzle Break, Sight, Sight Mount, Stock Adapter}}
+</gallery>
+
+==Crimebonds==
+===Tom Clancy's Ghost Recon===
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each weapon scheme can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Weapon Pattern 14 Icon.png|{{Pd3infotip|Weapon Paint Scheme 14|color=#fd6800||Barrel, Charging Handle, Grip, Front Rail, Magazine, Muzzle Brake, Lower Receiver, Sight, Sight Mount, Stock, Stock Mount, Upper Receiver.<br><br>'''{{color|crimebond|THIS IS A WALKER CRIMEBOND ITEM!}}'''}}
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

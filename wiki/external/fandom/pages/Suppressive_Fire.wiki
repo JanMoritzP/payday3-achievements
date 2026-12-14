@@ -1,0 +1,12 @@
+{{SkillPD3
+|name = Suppressive Fire
+|tree = Mower
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have {{color|edge|EDGE}}, every shot from your weapon has a chance to inflict a heavy stagger.}}
+==Mechanics==
+When {{color|edge|EDGE}} is active, every melee attack and shot fired has a chance to heavily stagger an enemy.
+== Strategy ==
+With how extremely accessible  {{color|edge|EDGE}} is, this skill is great for automatic weapons, specifically high firerate and low damage. Weapons like the [[Ziv Commando]] and [[Tribune 32]], since each individual has a chance to inflict the stagger. Lower damage weapons have a great chance due to more shots needed to take out enemies. Additionally, while melee attacks will stagger an enemy, this skill will then make that stagger last longer.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

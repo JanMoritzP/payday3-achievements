@@ -1,0 +1,12 @@
+{{SkillPD3
+|name = Brutal Carry
+|tree = Transporter
+|tier = 3
+|exp  = 2000
+|basic= As long as you have {{color|grit|GRIT}}, any civilian or employee who sees you carrying a body will immediately become intimidated.}}
+==Mechanics==
+While {{color|grit|GRIT}} spotted by a civilian or employee while carrying a body, they will cower and become intimidated.
+==Strategy==
+This skill sees some use in stealth as a method of quickly intimidating civilians. However, simply shouting at civilians is often quicker and more reliable. Additionally, the requirement of {{color|grit|GRIT}} does make this skill less useful, even with [[Transporter (Payday 3)|Transport ACED]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

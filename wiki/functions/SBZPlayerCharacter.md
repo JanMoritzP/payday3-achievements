@@ -45,7 +45,7 @@
 `/Script/Starbreeze.SBZPlayerCharacter:Multicast_AbortPhoneInteraction`
 
 - Calls: 15 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (6), Rock the Cradle (5), Party Powder (2), Road Rage (2)
+- Where: Turbid Station (6), Rock the Cradle (5), Road Rage (2), Party Powder (2)
 - Samples:
   - `[Road Rage t=222s] self=CH_Dallas_C CH_Dallas_C_2147470601  bWasCompleted=true`
   - `[Road Rage t=249s] self=CH_Fool_C CH_Fool_C_2147470749  bWasCompleted=true`

@@ -165,7 +165,7 @@ H.HEISTERS = HEISTERS
 -- CH_SWAT_SHIELD, CH_Sniper, CH_Taser, CH_Cloaker, CH_Dozer, CH_Grenadier, CH_Tower.
 local SPECIAL = { { "sniper", "sniper" }, { "shield", "shield" }, { "taser", "taser" }, { "tazer", "taser" },
                   { "cloaker", "cloaker" }, { "dozer", "dozer" }, { "grenadier", "grenadier" }, { "tower", "tower" },
-                  { "techie", "techie" } }
+                  { "techie", "tower" }, { "zapper", "taser" }, { "nader", "grenadier" } }
 
 -- Class name like "CH_SecurityGuard_C" -> kind ("civilian" | "enemy" | "player") and enemyType.
 local function classify(cn)
@@ -193,7 +193,7 @@ local WEAPON_BY_CLASS = {
     AssaultRifle_CAR4 = "car4", AssaultRifle_NWB9 = "northwest_b9", AssaultRifle_VF7S = "vf7s",   -- CAR4, NWB9: seen
     AssaultRifle_KU59 = "ku59", AssaultRifle_Pilum = "pilum_mpar", AssaultRifle_RG5 = "adelig_rg5",   -- KU59: seen
     AssaultRifle_CHS3 = "chanit_s3",
-    AssaultRifle_Julius = "skogskrigare_ag9",   -- by elimination (DLC "Primary002")
+    AssaultRifle_Julius = "skogskrigare_ag9",
     -- dual
     Dual_Grimshot = "dual_grimshot", Dual_Outlaw = "dual_outlaw",
     -- LMGs
@@ -201,32 +201,32 @@ local WEAPON_BY_CLASS = {
     -- marksman
     Marksman_R900S = "reinfeld900s", Marksman_Spearfish = "spearfish1895", Marksman_FIK22 = "fik22_tlr",
     Marksman_A114 = "sa_a144",
-    Marksman_Osiris = "gila_lrr",   -- by elimination
+    Marksman_Osiris = "gila_lrr",
     -- shotguns
     Shotgun_R880 = "reinfeld880", Shotgun_Mosconi12C = "mosconi12", Shotgun_FSA12 = "fsa12g",
     Shotgun_M7P = "m7_pursuivant", Shotgun_TAS12 = "tas12",   -- M7P: seen
-    Shotgun_Pocket = "locomotive12g",   -- by elimination (secondary shotgun)
+    Shotgun_Pocket = "locomotive12g",
     -- SMGs
     SMG_PC9 = "fik_pc9", SMG_Commando = "ziv_commando", SMG_Compact7 = "sg_compact7", SMG_ATK7 = "atk7", SMG_WAR45 = "war45",
     -- pistols
     Pistol_S40 = "signature40", Pistol_T32 = "tribune32", Pistol_S403 = "signature403", Pistol_SPM11 = "sp_model11",   -- S40, S403: seen
     Pistol_Stryk7 = "stryk7", Pistol_GarstiniViper = "garstini_viper", Pistol_SE5 = "jackknife_se5",   -- Stryk7, Viper: seen
     Pistol_PD5 = "picchio_duro5",
-    Pistol_Yates = "yates",   -- not on the wiki list used for weapons.lua: own entry, in-game name unknown
+    Pistol_Yates = "russell_jb9",   -- secondary SMG on a pistol base
     -- revolvers (the Justicar is a revolver class but fires shells: weapons.lua keeps it a shotgun)
     Revolver_Bison = "sforza_bison", Revolver_Bullkick500 = "bullkick500", Revolver_Castigo44 = "castigo44",
     Revolver_Justicar = "justicar",   -- seen
     -- special
-    Special_Bessy = "bessy",   -- not on the wiki list: own entry, in-game name unknown
+    Special_Bessy = "bessy",   -- Overkill weapon, Shopping Spree only
     -- Overkill weapons (class tail starts with OVK_)
     OVK_Mamba = "marcom_mamba", OVK_M606 = "karl_alfred_m606", OVK_HET5 = "het5_red_fox", OVK_ARGES = "m135_arges",   -- HET5, ARGES: seen
-    OVK_Saw = "ove9050",   -- by elimination (the saw)
-    OVK_ThePunch = "the_punch",   -- melee Overkill weapon (BP_MeleeWeapon_OVK_ThePunch)
+    OVK_Saw = "ove9050", OVK_ThePunch = "sociopath",   -- melee Overkill weapons (BP_MeleeWeapon_OVK_ThePunch)
+    -- The Interceptor (internal "Operator") is a stealth ability, not a weapon: it can't kill.
 }
 H.WEAPON_BY_CLASS = WEAPON_BY_CLASS
 -- mappings that are probable but not confirmed (DEBUG tab: GUESS until a kill with them is recorded)
-H.WEAPON_GUESS = { AssaultRifle_Julius = true, Marksman_Osiris = true, Shotgun_Pocket = true, OVK_Saw = true,
-                   Throwable_SpringGrenade = true }
+-- (the weapon internal names are on the fandom wiki: wiki/external/pd3_reference.json, tools/scrape_fandom.py)
+H.WEAPON_GUESS = { Throwable_SpringGrenade = true }
 -- Throwables and Overkill projectiles: DamageCauser class (BP_ and _C stripped) -> id (achievements/throwables.lua,
 -- weapons.lua). FragGrenade, ThrowableKnife: seen killing. The cops throw gas / flashbangs too: those never count
 -- (only damage the local player instigated is attributed).
@@ -240,7 +240,7 @@ local THROWABLE_BY_CLASS = {
 H.THROWABLE_BY_CLASS = THROWABLE_BY_CLASS
 -- Damage type name fragment -> Overkill weapon (explosions of Overkill weapons: HET5 area damage, M606 backblast)
 local OVK_BY_DAMAGETYPE = { { "het5", "het5_red_fox" }, { "m606", "karl_alfred_m606" }, { "arges", "m135_arges" },
-                            { "mamba", "marcom_mamba" }, { "thepunch", "the_punch" } }
+                            { "mamba", "marcom_mamba" }, { "thepunch", "sociopath" } }
 -- AI weapons (enemies, bots): never the local player's
 local function isAiWeapon(tail) local l = tail:lower(); return l:find("_ai", 1, true) ~= nil or l == "smg_tower" end
 -- Weapon type: from the weapon list (achievements/weapons.lua cat), else guessed from the class name (UNVERIFIED

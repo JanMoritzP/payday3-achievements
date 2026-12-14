@@ -1,0 +1,112 @@
+{{Infobox character
+|image =File:The Butcher pd3.png 
+|imagewidth = 300
+|class = Crime.NET Contractor<br>Bosnian Conflict Veteran<br>Smuggler<br>Black Market Weapon Launderer
+|name = Denisa Horvat
+|age = Unknown
+|country = [[File:Flag of Croatia.svg|22px|Croatia]] Croatian
+|voiced = [[wikipedia:Mira Furlan|Mira Furlan]] †<br>[[wikipedia:Jelena Gavrilović|Jelena Gavrilović]] (Payday 3)
+|portrayed = [[wikipedia:Mira Furlan|Mira Furlan]] †|caption=The Butcher on the mission prompt for [[Dirty Ice|her]] [[Syntax Error|various]] [[Shopping Spree|heists]] in [[PAYDAY 3]].}}{{Quote|I would formally introduce myself, but names are not important; do we not all make use of an alias? You may call me "The Butcher". My business is weapons, their procurement, sale and distribution. With [[Gage]] on an "extended vacation", I am looking forward to a long and fruitful business relationship with you. Good day.|The Butcher introducing herself}}
+'''Denisa Horvat''', also known by her professional alias '''The Butcher''', is a veteran of the Bosnian Conflict, contraband smuggler, gun runner and a [[Contractor (gameplay)|contractor]], who made her first appearance in ''[[PAYDAY 2]]'' and returned in ''[[PAYDAY 3]]''. She, along with her [[The Bomb Heists (DLC)#Heists|first contracts]], was developed by [[Lion Game Lion]] studio instead of [[Overkill Software]].
+
+The Butcher and her first two heists are bundled within [[The Bomb Heists (DLC)|The Bomb Heists DLC]], which was released on January 22, 2015.
+
+The Butcher returns as a contractor in ''PAYDAY 3'', with her first commissioned heist being [[Dirty Ice]]. 
+
+==Background==
+===Description===
+Known only under the alias “The Butcher”, she is a legend in the smuggling of cocaine, heroin, precursor chemicals and amphetamine-type stimulants throughout the rest of Europe.
+
+The alias has been active since the Cold War. The Butcher has been affiliated with the [[wikipedia:Irish Republican Army|IRA]], The [[wikipedia:Red Army Faction|Baader-Meinhof Group]], and the Albanian Mafia. Her smuggling organization spans over several countries, with contacts ranging from lowly thugs to high standing government officials. She had earned a reputation for being highly capable at firearms trafficking.
+
+===The FBI Files===
+The family of Denisa “The Butcher” Horvat have been in involved in weapon smuggling behind the guise of animal butchering for over 70 years. It appears her grandfather - the village butcher - discovered a huge cache of arms after a Wehrmacht convoy was intercepted. This cache provided the means for the Horvat family to get into the gun-running business.
+
+Fifty years later, as civil war tore her homeland apart, the Horvat family was all but wiped out for refusing to take sides. Only Denisa, the youngest daughter, survived the massacre. She swore vengeance on the militia soldiers that killed her family, and rebuilt the business.
+
+Since the Payday gang has recently acquired a Croatian member, it is suspected that ties are growing between Crime.NET and this international weapon-smuggler.
+
+=== PAYDAY 3 ===
+Upon hearing of the Payday gang's return, the Butcher contracts them to steal diamonds from an Ashton-Fine jewelry branch. Later on, she contracts the Syntax Error heist, where the Payday gang break into tech corporation Scry Digital to steal data on military drone technology.
+
+==Contracts==
+
+=== PAYDAY 2 ===
+The Butcher's contracts all pertain to her gun running business in some way.
+*[[The Bomb: Dockyard]]
+*[[The Bomb: Forest]]
+*[[Scarface Mansion]]
+The Butcher is also involved in [[Alaskan Deal]], in which her henchmen require rescue and protection.
+
+=== PAYDAY 3 ===
+
+* [[Dirty Ice]]
+* [[Syntax Error]]
+* [[Shopping Spree]]
+
+==[[Achievements (Payday 2)|Achievements]]==
+{{Achievement|Lambchop|jpg|Complete all of The Butcher's contracts on the Normal difficulty or above.}}
+{{Achievement|Meat Tenderizer|jpg|Complete all of The Butcher's contracts on the Hard difficulty or above.}}
+{{Achievement|Excuse me, There's a Bullet in My Pork...|jpg|Complete all of The Butcher's contracts on the Very Hard difficulty or above.}}
+{{Achievement|Well Done|jpg|Complete all of The Butcher's contracts on the OVERKILL difficulty or above.}}
+{{Achievement|Prime Cuts|jpg|Complete all of The Butcher's contracts on the Mayhem difficulty or above.}}
+{{Achievement|As Fit as a Butcher's Dog|jpg|Complete all of The Butchers contracts on the Death Wish difficulty or above.}}
+{{Achievement|Explosive Personality|jpg|Complete all of The Butchers contracts on the Death Sentence difficulty.}}
+{{Achievement|Everybody Owes, Everybody Pays|jpg|Complete all of The Butcher's contracts on the Death Sentence difficulty with the One Down mechanic activated.}}
+==DLCs== 
+*[[The Bomb Heists (DLC)|The Bomb Heists]]
+*[[The Butcher's AK/CAR Mod Pack]]
+*[[The Butcher Mod Pack 2]]
+*[[The Butcher's BBQ Pack]]
+*[[The Butcher's Western Pack]]
+*[[Scarface Heist (DLC)|Scarface Heist]]
+
+==Trivia==
+
+=== PAYDAY 2 ===
+*The Butcher's possible real name is mentioned near the beginning of The Bomb's teaser, where she is referred to by the last name "Horvat", though like Hoxton's and Dallas's chosen "names", "Horvat" too is likely an alias.
+**This theory is further supported by her contact database quote: ''"I would formally introduce myself, but names are not important. Do we not all make use of an alias?"''
+**Horvat is also remarkably similar to the Croatian words "Hrvat" and "Hrvatska", the endonyms for Croats and Croatia.
+*The Butcher's background, occupation and modus operandi is similar to some of the other contractors in the series.
+** The Butcher resembles [[Gage]] in certain ways: both were purportedly war veterans, both had a reputation of working for and with dangerous figures in the criminal underworld, politicians and criminals alike, and both are well known black-market weapon suppliers.
+***Unlike Gage, the Butcher also offers the player crew new heists in addition to her weapons and modifications, the former being directly.
+** The Butcher is Slavic, like [[Vlad]].
+**As with [[Bain]], the Butcher also employs criminals to do her bidding, with [[Dragan]] being a prime example.
+**She was also a notorious smuggler of cocaine, heroin and other illegal substances, similar to [[Hector]].
+**Like [[The Dentist]], The Butcher herself poses as the proprietor of a seemingly innocuous slaughterhouse, where she hides her stockpiles of weapons. As shown in the teaser, once her cover is blown, the honest and innocent façade quickly drops and she swiftly murders the inspector in cold blood.
+***Also like the Dentist, The Butcher is a DLC-introduced contractor, and up until the release of [[John Wick Heists Pack|John Wick Heists]] and their contractor [[Charon|The Continental]], the only Crime.NET contact to exclusively give out DLC-only heists.
+*The Butcher's true nationality was never revealed. She was reportedly a veteran of the Bosnian War, though which faction she belongs to or which country she is from was never explicitly stated, though her possible origins can be narrowed down to Bosnia, Croatia and Serbia.
+**Her slaughterhouse is based in the outskirts of Zagreb, Croatia, as evident by the appearance of the Glavni Koldovor Zagreb (Zagreb Main Railway Station) in The Bomb's trailer. This could hint that her nationality is Croatian.
+**Her presumed name "Horvat", which originated from the Croatian form "Hrvat", means "Croat" in many Slavic languages (Chorwat in Polish for example). This further narrows it down to Croatia.
+*The Butcher's reputation dates back to the time of the Cold War, meaning that the contractor is likely in her late-50's to early-60's, though according the the FBI profile of her, the Horvat family's been running weapons for over 70 years, any prior record of the Butcher may have been that of one of her relatives instead.
+**Her age is suggested to be the latter, as when the EFSA inspector asked her "How long?" in the Bomb's teaser, which could possibly mean how long has she been running the slaughterhouse business, she replied "49 years".
+**This, coincidentally, corresponds quite closely to the real age of her actress Mira Furlan, as the actress, too was active during the same periods of time mentioned in the Butcher's bio.
+* The Butcher is currently the only contractor that offered their contracts while residing outside of the United States.
+* The Butcher along with her first revealed heist are the first contractor and heist to not be developed by [[Overkill Software]], being a collaborative project of Lion Game Lion studio instead.
+* The Butcher is the first female contractor in the PAYDAY series.
+** She has yet to release a non-DLC heist (although it was planned to have her as the contractor for [[Meltdown]]). 
+* The Butcher appears again in the secret ending of [[The White House]] where she clocks [[Vernon Locke]] in the face with a suitcase of (presumably) gold for [[Alaskan Deal|his shenanigans in Alaska]]. As such, she apparently still has not gotten over it completely as she pressures [[Dallas]] to give her another suitcase of valuables and literally says "Go fuck yourself gentlemen" to him and the others in Croatian before departing (while amusingly enough, neither Dallas nor [[Hoxton]] understood what she said). 
+
+=== PAYDAY 3 ===
+
+* Due to the death of The Butcher's original actor, Mira Furlan, Jelena Gavrilović replaced her as the voice of the Butcher.
+** The Butcher's ''PAYDAY 3'' appearance is still based on Mira Furlan's original looks from ''PAYDAY 2''.
+
+==Images ==
+<gallery position="center" widths="300">
+File:Butcher FBI Files.png|The Butcher's appearance in the FBI Files.
+</gallery>
+
+==Video==
+<gallery position="center" widths="300">
+PAYDAY 2 The Bomb Heists Trailer|The Bomb Heists Trailer - Introduction of The Butcher.
+</gallery>
+
+{{Navbox PAYDAY 3}}
+
+
+{{Navbox PAYDAY 2}}
+[[Category:Characters (Payday 2)]]
+[[Category:Contractors]]
+[[Category:Characters (Payday 3)]]
+[[Category:Characters]]

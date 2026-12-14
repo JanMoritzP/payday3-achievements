@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Crated Muzzle
+|image        = Crated Muzzle.png
+|source       = Fear & Greed Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Horizontal Recoil
+|stat_1_value = 15
+|stat_2       = Vertical Recoil
+|stat_2_value = -5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]
+|trivia       = *The Crated Muzzle is based on the Rex Silentium Glompensator G-Type GEN 3 Pistol Muzzle Brake.
+|int_name     = BarrelExt_Crated
+|}}

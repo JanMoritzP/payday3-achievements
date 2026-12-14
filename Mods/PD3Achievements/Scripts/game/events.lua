@@ -26,7 +26,7 @@ E.list = {
           { "overkill",    "bool",   "Overkill weapon (class tail OVK_..., verified: OVK_ARGES, OVK_HET5)." },
           { "weaponCat",   "id",     "Weapon type: ar, smg, shotgun, lmg, marksman, pistol, revolver, dual, special, overkill, throwable, explosive, unknown." },
           { "throwable",   "bool",   "Killed with a throwable (grenade, knife, ...)." },
-          { "melee",       "bool",   "Melee kill (damage type name contains 'Melee').", verified = false },
+          { "melee",       "bool",   "Melee damage (damage type name contains 'Melee'): the Bessy's bayonet, melee Overkill weapons. No achievement uses it (the shove does not kill).", verified = false },
           { "loud",        "bool",   "The heist was already loud (false = stealth kill, before the alarm)." },
           { "heist",       "id",     "Heist it happened in." },
           { "time",        "number", "Game time in seconds (GameState:GetServerWorldTimeSeconds, falls back to os.clock).", verified = false },

@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Hardwood Grip
+|image        = {{{2|S40 Hardwood Grip}}}.png
+|source       = {{{5|Base Game}}}
+|sourced      = {{{6|}}}
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Targeting Speed
+|stat_2_value = 5
+|stat_3       = Vertical Recoil
+|stat_3_value = -5
+|comp         =
+<small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]<br><small>'''Revolvers:'''</small><br>[[J&M Castigo 44|{{color|white|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|white|Sfroza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]
+|trivia       = *The Hardwood Grip is based on the {{{3|KSD SIG P226 SL Sport Compatible Walnut Grip}}}.
+|int_name     = Grip_{{{4|S40}}}_Hardwood
+|}}

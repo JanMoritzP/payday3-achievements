@@ -1,0 +1,164 @@
+{{Infobox Heist PD3|image=UTS SELECT.png|contract=5|loud or stealth=3|contractpayout=$400,000-$800,000 <b>(Normal)</b><br>$500,000-$950,000 <b>(Hard)</b><br>$600,000-$1,200,000 <b>(Very Hard)</b><br>$700,000-$1,300,000 <b>(Overkill)</b>|baglimit=21|loot=Painting<br>Artwork|loudstealthbonus=+250 (Loud, '''Normal''')<br>+300 (Loud, '''Hard''')<br>+450 (Loud, '''Very Hard''')<br>+550 (Loud, '''Overkill''')<br>TBA (Stealth)|int_name=ArtGallery|bagbonus=+550|realcontractpayout=$648,000 '''(Normal)'''<br>$777,600 '''(Hard)'''<br>$972,000 '''(Very Hard)'''}}{{Description|SURPHAZE Art Gallery is a nesting ground for the young, modern, and resentfully rich. This week, they're hosting an exhibition with some very expensive paintings on display.
+
+Our contact is willing to pay serious money to get his hands on some of them. All we have to do is go in and steal them. The paintings are on loan from some of New York's wealthiest collectors. As a consequence, security is tight, and you'll need to override a number of safety measures.}}
+
+'''Under The Surphaze''' is the final heist within Act 2 of ''[[PAYDAY 3]]'', contracted by [[Beckett]].
+
+Now that [[Mason Laurent]] has been taken care of, the [[Payday Gang]] focus on taking down [[SINS]], as it poses a massive risk to their criminal operations. They break into SURPHAZE art gallery, where SINS is being rolled out.
+
+==Mission Briefing==
+
+=== Beckett's Contractor Dialogue ===
+''"SURPHAZE Art Gallery is a nesting ground for the cultural, young, modern "in" crowd. Right now, they're hosting an exclusive exhibition showcasing a number of precious artworks on loan from some of New York's wealthiest connoisseurs. My client would loooove to get his hands on some of those paintings before they disappear back into private collection. He's willing to pay handsomely for the favor...and it all goes to you if you can pull this off. Minus a...'''small''' facilitation fee for myself, of course! Specifically, he wants Shooting Gallery Redux by Greg Jud, the original copy of the Fiji Mermaid by Uma Ladette, and the set of Pedro Picario's attempted suicide paintings. Remember to be careful. Some of these pieces are very fragile...'''especially''' the Fiji Mermaid! And security is tighter than a fat guy's belt at a short rib buffet! Shade says you can handle it...then I trust Shade! Maybe in time I'll trust you too!"''
+
+[[File:Bec lvl04 brf 01.wav]]
+
+=== Heist Selection Screen ===
+
+==Overview==
+The gang finds a contact going by Beckett who has the gang steal from a wealthy art gallery for a large payload. Specifically, he wants 4 paintings within the gallery.
+
+The art gallery is small; the first floor contains three galleries, all locked with QR codes. It also contains the Shanda Latrell painting needed for the secret True Connoisseur achievement, which cannot be looted without completing a series of hidden tasks. Beyond that, the ground floor also contains a locker room, bathroom, and a cafe, all of which may spawn a QR code.
+
+The second floor has four more gallery rooms and three important rooms: the manager's office, security room, and the server room. There is also an employee break room that is of no importance, though like with the first floor, all four non-gallery rooms may spawn a QR code needed to open the locked rooms.
+
+A staircase connecting the first and second floor also leads to the rooftop, with two fire escapes on the sides of the buildings leading topside as well. The rooftop has a massive skylight in the middle, and smaller ones that can be breached open to access the second floor galleries without needing a QR code.
+==Objectives==
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=UTS
+|name=Additional QR Key 
+|desc=Another phone with a QR code will be placed and marked.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=UTS
+|name=Dumpster Secure Point
+|desc=A dumpster will be marked and can have loot secured.
+|price=11
+}}
+{{Pd3favorsrows
+|heist=UTS
+|name=Faster Chopper 
+|desc=Bile will arrive sooner.
+|price=8
+}}
+{{Pd3favorsrows
+|heist=UTS
+|name=Open Main Entrance 
+|desc=The front entrance to the art gallery will be opened.
+|price=5
+}}
+|}
+{{clr}}
+
+==Walkthrough==
+The way to beat this heist between stealth and loud are nearly identical save for the escape. Due to this, most of the advice shared here will detail ways to break into each of the gallery room.
+
+Each side of the Surphaze has a different accessibility mode.
+
+* The left side of the main (E4/E7) has a climbable crates and ventilation ducts up to a stairway from the first floor to the roof. Access the first floor through windows that you can cut open.
+* The right side of the main (E5/E6) is on the main street and has external access to the first floor , and the main internal stairwell leading from the ground floor to the roof
+* The back side of the main (E4/E5) backs the subway and has a pile of junk and another ventilation duct you can climb up, to a locked door for floor access, and also another stairway to the roof. There's often a camera placement along this side.
+
+=== Favors ===
+It is highly recommended players choose the Additional QR Key favor as it spawns a QR code near the lobby. Although enough QR codes spawn throughout the heist to unlock all rooms, this particular favor shortens the need to search every area for a QR code. However, if a particularly saavy player is able to breach every second floor gallery room through the vents or the skylights, then this favor is not needed, as managing to unlock the second floor locked rooms without triggering the lasers will render the need to find all 7 QR codes unnecessary and the task of finding them much easier.
+
+=== Breaking into the galleries - first floor ===
+The only way to access the bottom floor rooms is with a QR code. Check the first floor bathroom and cafe, security room, manager's office, employee break room and the server room for QR codes.
+
+* The only room without an alarm system is E1.
+* E2 has a motion detector, the switch is on the side wall of the whole building.
+* E3 contains only floor sensors. The switch is on the back wall.
+
+=== Breaking into the galleries - second floor ===
+There is roof access to each of the four rooms which is disabled once the alarm sounds, as well as a security countermeasures in each room - suited with a combination of cameras, lasers, and motion scanners.
+
+* E4 has sunlights to cut through and drop down onto a decorative wall. There are alternating lasers and a motion detector in this room. The switch is in the corner of the room, between two laser points.
+* E5 also has sunlights you can cut open to drop onto a sculpture. This room includes bot a motion detector and floor sensors. The switch is on the wall beside one of the paintings
+* E6 contains alternating lasers and floor sensors
+* To enter E7 you open vent access from the roof, then unscrew the other side of the vent to drop down into the room. This gallery is set up extremely easily with a laser field, not alternating. The switch is again on the exterior wall.
+
+==Variations==
+
+* The security room, manager's office, server room, and break room on the second floor will randomise.
+* The location of the Vicario paintings will change (it spawns very commonly in E6, and one of either E3 or E5 as well).
+* The real and fake Uma LaDette paintings will spawn in E4 and E7.
+* The QR codes needed for the QR-locked doors randomize locations. 
+* Bile's helicopter will either land near the left or right side of the rooftop, the rooftop above either E4 or E7 on the left side of the building, opposite the street.
+
+==Difficulty Changes==
+
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|Art Critic|jpg|Complete Under The Surphaze having stolen all art from the 7 exhibitions on Very Hard or above.}}
+{{Achievement|True Connoisseur|jpg|Steal the painting by Shanda Latrell in Under the Surphaze on Very Hard or above.}}
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Under The Surphaze on Normal or higher in Loud.
+|image = UTS Dumpster Secure Point
+|name  = Dumpster Secure Point
+}}
+{{Pd3challenges
+|desc  = Complete Under The Surphaze on Hard or higher in Stealth.
+|image = UTS Additional QR Key
+|name  = Additional QR Key
+}}
+{{Pd3challenges
+|desc  = Complete Under The Surphaze on Very Hard or higher in Loud.
+|image = UTS Open Main Entrance
+|name  = Open Main Entrance
+}}
+{{Pd3challenges
+|desc  = Complete Under The Surphaze on Overkill or higher in Stealth.
+|image = UTS Faster Chopper
+|name  = Faster Chopper
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete Under The Surphaze on Very Hard or higher.
+}}
+==Gallery==
+==Video==
+==Trivia==
+
+* It has been confirmed that the paintings in this heist were generated by AI algorithms.
+** This contrasts with how the paintings in ''[[PAYDAY 2]]''<nowiki/>'s [[Art Gallery]]/[[Framing Frame]] heist were from real artists.
+* The Subway Station outside the gallery is labeled<nowiki/> "New Dock St. Station" and claims to be serviced by the A, C, 2 & 3 trains. While New Dock St. is a real street where St. Ann's Warehouse (the inspiration for the gallery and overall setting) is located, there is no train station that leads directly to it. The closest subway station to the Brooklyn Bridge is High St, which is about a 10 minute walk from the warehouse and is only serviced by the A & C trains (C not on late nights), not the 2 or 3.
+* The building and overall setting of the heist takes heavy inspiration from the St. Ann's Warehouse.
+** Shade makes reference to how SURPHAZE Art Gallery<nowiki/> used to be an old tobacco warehouse. A reference to the real origins of St. Ann's Warehouse.
+
+==Bugs==
+
+* '''(Unconfirmed)''' With two players, if one with the [[Menacing]] skill intimidates the guard, and another player takes the guard as a human shield just as he has finished placing his weapon down, then promptly throws the guard onto the floor for the player with the Menacing skill to intimidate the guard again, that guard's radio will not trigger.
+
+==References==
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

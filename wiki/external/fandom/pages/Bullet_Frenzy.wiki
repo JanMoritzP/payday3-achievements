@@ -1,0 +1,13 @@
+{{SkillPD3New
+||image=Bullet Frenzy Icon.png|Professional|Ammo Specialist|3|1|1|Once a heister interacts with your Ammo Bag, they deal {{color|skillpd3|20}}% more damage with primary and secondary weapons, as well as throwables, for {{color|skillpd3|12}} seconds.|Raise the damage bonus from your Ammo Bags to {{color|skillpd3|50}}%.
+}}
+==Mechanics==
+The Base version grants a {{color|skillpd3|20}}% damage buff when using an [[Ammo Bag (Payday 3)|Ammo Bag]] to all primary weapons, secondary weapons, and throwables for a total of {{color|skillpd3|12}} seconds.
+
+The Aced version raises the damage buff to {{color|skillpd3|50}}%.
+==Strategy==
+The buff can only be activated by an Ammo Bag placed by the player with the skill equipped. Additionally, while the extra damage bonus can be effective, its far too short along with having a limited amount of uses because of the limited amount of charges of Ammo Bags.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

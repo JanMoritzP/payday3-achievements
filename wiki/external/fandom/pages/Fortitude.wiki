@@ -1,0 +1,11 @@
+{{SkillPD3|name=Fortitude|tree=Fortitude|tier=1|basic=Increase your base maximum health by 50.<br>If you have no Adrenaline and you heal to or above maximum health, you gain or refresh {{color|grit|GRIT}}.|ace=The maximum number of "downs" you can have is increased by 1, and your bleedout time is extended by 50%.|image=FortitudeBase}}
+
+== Mechanics ==
+The base skill increases the total amount of health, along with gaining or refreshing {{color|grit|GRIT}}. The ace skill grants and additional down and extends bleedout by 15 seconds.
+
+== Strategy ==
+While the base skill itself is what's needed to utilize the Fortitude skill line. An additional 50 health contributes greatly. The ability to gain or refresh {{color|grit|GRIT}} for when you initially go above maximum health does mainly act as a bonus.
+
+The aced skill increases the maximum amount of downs. Adrenaline builds rely on an increased amount of downs, as more downs can increase the total amount of health and amount of health gained from medic bags. The extended bleedout is a bonus with no inherit strategy. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

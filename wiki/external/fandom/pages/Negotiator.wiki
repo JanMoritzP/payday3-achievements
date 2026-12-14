@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Negotiator
+|tree = Manipulator
+|tier = 4
+|exp  = 3000
+|basic=  Trading hostages for resources now yields 2 additional resources of the type you're due to receive.}}
+==Mechanics==
+Between assaults, a single hostage will now give either an additional {{color|positive|2}} first aid kit or armor repair kit.
+
+== Strategy ==
+When equipped with other skills that increase the value of hostages, such as [[Manipulator]] ACED and [[Silver Tongue]], these combined allow for traded hostages to yield {{color|positive|5}} [[Consumables]]. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

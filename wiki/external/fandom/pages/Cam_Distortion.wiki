@@ -1,0 +1,16 @@
+{{SkillPD3
+|name = Cam Distortion
+|image = CamDistortion
+|tree = Scrambler
+|tier = 6
+|exp  = 10000
+|basic=  Cameras within 0.5 meters of [[ECM Jammer (Payday 3)|ECM Jammers]] you own are disabled. This effect starts when the ECM Jammer is placed and lasts until the ECM Jammer is removed or used up. Disabled cameras can't be hacked and all active runtimes on them are refunded.}}
+==Mechanics==
+Placing and not activating an ECM Jammer within 0.5 meters of a camera will disable the camera.
+
+== Strategy ==
+This serves as the only way to fully disable certain cameras on heists that have the Cerberus Core modifier activated. Even looking past that usefulness, this grants the ability to disable at most 3 additional cameras if paired with the [[Armor Lining#Specialist_Frame|Specialist Frame]] and [[Extra Pockets]]. 
+
+To add onto its usefulness, when paired with [[Full Recall]], since the ECM is not activated, it can be moved after its been placed. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

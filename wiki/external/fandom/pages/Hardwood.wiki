@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Hardwood
+|image        = R900S Hardwood.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 15
+|stat_2       = Overall Spread
+|stat_2_value = 10
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Sprint To Fire Speed
+|stat_4_value = -10
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]
+|trivia       = *The Hardwood is based on the Stocky's Accublock EuroMatch Remington 700 BDL Block.
+|int_name     = Stock_900S_Hardwood
+|}}

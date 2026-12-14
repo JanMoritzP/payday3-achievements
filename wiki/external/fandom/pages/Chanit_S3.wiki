@@ -1,0 +1,136 @@
+{{Game-Tabs|pd2=Clarion|pd3=Chanit S3}}
+{{Infobox weapon pd3
+|name          = Chanit S3
+|image         = Chanit S3 Icon.png
+|caption       = '''{{color|dlc|THIS IS A HOUSTON BREAKOUT WEAPON PACK ITEM!}}'''
+|price         = 400
+|slot        = 1
+|wtype       = 1
+|type        = 12
+|damage        = 85.0
+|armor_pen     = 2.8
+|rpm           = 1000
+|mag         = 30
+|max_ammo    = 300
+|ammo_b_min    = 5
+|ammo_b_max    = 7
+|reload_min  = 2.667
+|reload_max  = 2.833
+|equip_time    = 0.567
+|unequip_time  = 0.667
+|falloff_1_dam       = 85
+|falloff_1_dist      = 1500
+|falloff_2_dam     = 80
+|falloff_2_dist    = 2500
+|falloff_3_dam   = 70
+|falloff_3_dist  = 3500
+|crit_mult_1         = 4.30
+|crit_dist_1         = 1500
+|crit_mult_2       = 3.66
+|crit_dist_2       = 2500
+|crit_mult_3     = 3
+|crit_dist_3     = 3500
+|recoil        =69 
+|stability     =51 
+|accuracy      =75 
+|handling      =37
+|int_name    = CS3}}{{Description|You want to talk about rate of fire? Let's talk about the Chanit. Pull the trigger once on this burst fire beast, and it will look like you impaled your target with a giant spear. That's a lot of bullets hitting the same spot at the same time.}}
+
+The '''Chanit S3''' is a primary assault rifle in ''[[PAYDAY 3]]'', added as part of the [[Houston Breakout Weapon Pack]] DLC.
+
+==Overview==
+The unique feature of the Chanit S3 is its 3-round burst firing mode, which sets it apart from other available assault rifles. Aside from that and its insane fire rate, it is statistically similar to the [[CAR-4 (Payday 3)|CAR-4]], sharing many of its strengths and weaknesses. This includes having the highest armor penetration of all assault rifles, solid damage and decent overall stats.
+
+The Chanit S3's main weakness is its lower ammo pickup rate compared to the [[CAR-4 (Payday 3)|CAR-4]]. While not lower than the high damage rifles, like the [[Adelig RG5]], it is still important to go for headshot kills to stay ammo positive with this weapon.
+
+==Summary==
+{{Pros&Cons
+|pros=
+*High crit multiplier
+*Highest base armor penetration of all ARs
+*Balanced stats
+*Very fast fire rate
+|cons=
+*Steep crit multiplier falloff
+*Lower than average ammo pickup
+*Burst fire is the only available firing mode
+}}
+
+==Available Modifications==
+<tabber>
+Sight=
+{{UniSigAR}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Barrel=
+{{UniBarWpn|CS3|CS3|a custom 17 inch barrel for the FAMAS F1|a custom 21 inch barrel for the FAMAS F1|Houston Breakout Weapon Pack|Y|}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{UniMagWpn|CS3|CS3|the 25 round magazine for the FAMAS F1|a custom 42 round FAMAS F1|the Magpul 5.56x45mm Ranger Plate attached onto the default Chanit S3 magazine|30|300|25|500|42|252|Houston Breakout Weapon Pack|Y|Quick-Pull Mag|15|This attachment does not affect the ammo pick-up rate}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Fortified Stock
+|image        = CS3 Fortified Stock.png
+|source       = Houston Breakout Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Recoil Recovery Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|stat_4       = Sprint To Fire Speed
+|stat_4_value = -5
+|comp         =
+<small>'''Assault Rifles:'''</small><br>[[Chanit S3|{{color|dlc|Chanit S3}}]]<br><small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Mosconi 12 Classic|{{color|crimebond|Mosconi 12 Classic}}]]
+|trivia       = *The Fortified Stock is a custom cheek pad.
+|int_name     = Stock_CS3_Fortified
+|}}
+{{Infobox weapon mod pd3
+|name         = Refined Stock
+|image        = CS3 Refined Stock.png
+|source       = Houston Breakout Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 10
+|stat_3       = Hipfire Spread
+|stat_3_value = -10
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|trivia       = *The Refined Stock is a custom mini cheek pad.
+|int_name     = Stock_CHS3_Mid
+|}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerAR}}
+</tabber>
+
+==Trivia==
+*The '''Chanit S3''' is based on the '''FAMAS Valorisé''', unlike its iteration as the Clarion in ''PAYDAY 2'', which was closer to the standard FAMAS F1 (with attachments transforming it into the F2 variant instead).
+**Aspects of the '''FAMAS FÉLIN''' variant can be seen in the lowered carry handle, Picatinny rails and bent bipod legs.
+**The FAMAS in reality is capable of three select-fire modes, from semi-auto, burst, and fully automatic. The Chanit S3 is locked to burst. 
+*The standard magazine in game is incorrectly shown to hold 30 rounds instead of 25. The compact magazine attachment shows the correct magazine capacity.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Chanit S3 Preview.jpg|Inventory preview of the Chanit S3.
+</gallery>
+|-|Render=
+<gallery>
+File:HB WP Chanit S3.jpg|Render of the Chanit S3 from the Houston Breakout Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

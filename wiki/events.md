@@ -39,7 +39,7 @@ Game functions: [`SBZCharacter:Multicast_OnKill`](functions/SBZCharacter.md)
 | `overkill` | bool | Overkill weapon (class tail OVK_..., verified: OVK_ARGES, OVK_HET5). | false |
 | `weaponCat` | id | Weapon type: ar, smg, shotgun, lmg, marksman, pistol, revolver, dual, special, overkill, throwable, explosive, unknown. | revolver, explosive, shotgun, pistol, ar, unknown |
 | `throwable` | bool | Killed with a throwable (grenade, knife, ...). | - |
-| `melee` ? | bool | Melee kill (damage type name contains 'Melee'). | - |
+| `melee` ? | bool | Melee damage (damage type name contains 'Melee'): the Bessy's bayonet, melee Overkill weapons. No achievement uses it (the shove does not kill). | - |
 | `loud` | bool | The heist was already loud (false = stealth kill, before the alarm). | true, false |
 | `heist` | id | Heist it happened in. | road_rage, rock_the_cradle, party_powder |
 | `time` ? | number | Game time in seconds (GameState:GetServerWorldTimeSeconds, falls back to os.clock). | 272.44925400987, 291.59764835611, 291.78134899586, 292.67228192464, 301.33260430023, 303.25462900847, 2000.1364437006, 2000.6998830214, 2005.2552030347, 2015.7010714151 |
@@ -154,7 +154,7 @@ Fires: Once per mission.
 
 Game functions: [`PD3HUDRoomStatusWidget:HandleHeistGoneLoud`](functions/PD3HUDRoomStatusWidget.md), [`PD3HeistGameState:Multicast_SetHeistState`](functions/PD3HeistGameState.md)
 
-Observed: 3 times. Where: Road Rage (1), Rock the Cradle (1), Turbid Station (1)
+Observed: 3 times. Where: Rock the Cradle (1), Road Rage (1), Turbid Station (1)
 
 ### heist.completed
 
@@ -188,7 +188,7 @@ Game functions: [`SBZMissionState:Multicast_MissionResult`](functions/SBZMission
 | `loot` | number | Value of the loot the HUD showed as secured this mission ($). | - |
 | `partial` | bool | true = the mod started mid-mission (UE4SS restart): 'without X' achievements ignore the run. | - |
 
-Observed: 6 times. Where: Turbid Station (2), Party Powder (2), Rock the Cradle (1), Road Rage (1)
+Observed: 6 times. Where: Turbid Station (2), Party Powder (2), Road Rage (1), Rock the Cradle (1)
 
 ### loot.secured
 

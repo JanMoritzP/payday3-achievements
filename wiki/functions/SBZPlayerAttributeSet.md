@@ -54,7 +54,7 @@
 
 - Calls: 12 (catalog, hook) · first seen 2026-12-14, last 2026-12-14
 - Mod event: [`player.downed`](../events.md#playerdowned)
-- Where: Party Powder (4), Rock the Cradle (4), Turbid Station (4)
+- Where: Turbid Station (4), Rock the Cradle (4), Party Powder (4)
 - Samples:
   - `[Rock the Cradle t=230s] self=SBZPlayerAttributeSet SBZPlayerAttributeSet  NewCurrentValue=1`
   - `[Rock the Cradle t=230s] self=SBZPlayerAttributeSet SBZPlayerAttributeSet  NewCurrentValue=1`

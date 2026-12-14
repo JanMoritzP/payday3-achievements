@@ -1,0 +1,14 @@
+{{SkillPD3New||Professional|Return Policy|3|2|3|When you land a headshot with a Sniper or Marksman rifle, {{color|skillpd3|1}} bullet will return to your magazine. This ability has a {{color|skillpd3|6}} second cooldown.|The cooldown for regaining a bullet reduces to {{color|skillpd3|3}} seconds.|image=Return Policy Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill rewards a headshot on an enemy with one bullet immediately returned directly into the current magazine, which is possible once every 6 seconds.
+
+The Aced version lowers the cooldown from 6 seconds to 3.
+
+== Strategy ==
+The Basic and Aced versions of this skill don't differ from one another hardly at all, but the premise is rewarding the heister with a keen eye for accuracy. Since the bullet is refunded directly into the magazine, waiting to shoot every 3 or 6 seconds (depending on heister aim and enemy count) quite literally means the magazine of the gun is infinite. While this isn't always practical, it does help to reduce ammunition usage while increasing killing potential. 
+
+Note: the HET-5 Red Fox '''does not benefit''' from this skill.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

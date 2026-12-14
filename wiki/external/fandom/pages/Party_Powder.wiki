@@ -1,0 +1,168 @@
+{{Infobox Heist PD3|image=PPSelectIcon.png|contract=2|loot=Cocaine<br>Money<br>Meth (Standard, Pure, Burnt)|baglimit=19|loud or stealth=3|int_name=bust|bagbonus=+750|loudstealthbonus=+250 (Loud, Overkill)|loosepayout=~$33,000 (presumably)|realcontractpayout=$1,381,250 (Overkill)}}
+'''Party Powder''' is sixth and penultimate heist within Act 1 of ''[[PAYDAY 3]]'', contracted by [[Shayu]].
+
+After the [[Payday Gang]] had disrupted two of the [[Gangs & Mafias#Palatucci_Family|Palatucci Family's]] sources of money, the family scrambles together and uses their corrupt cops to raid a distribution plant used by the [[Gangs & Mafias#Golden_Dagger_Triad|Golden Dagger Triad]] to take the Triad's drug supply for themselves.
+
+== Objectives ==
+# Get inside a warehouse
+# Secure the goods 
+#*OPTIONAL: Find a way into the other Warehouse (s)
+#*OPTIONAL: Find and add Ingredients to the Meth Lab in the correct order.
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=PP
+|name=Marked Crates 
+|desc=Crates containing coke will be marked with an x.
+|price=10
+}}
+{{Pd3favorsrows
+|heist=PP
+|name=Rooftop Helo Escape 
+|desc=Bile will land on the roof of the left warehouse and become the primary escape.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=PP
+|name=Sewer Access 
+|desc=The sewers can be used to secure loot.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=PP
+|name=Train Roof Helo Escape 
+|desc=Bile will land on the roof of the train near the rear warehouse and become the primary escape.
+|price=6
+}}
+|}
+{{clr}}
+== Walkthrough ==
+[[File:Example of ingredients.png|thumb|351x351px|A potential ingredients list needed to produce meth.]]
+As stated before, there is no linear progression completion of objectives. Both loud and stealth have the exact same objectives, with the only difference being the already established differences between stealth and loud gameplay. 
+
+Once loud has started, negotiation phase will be skipped entirely (similar to [[Road Rage]]). No civilians are present in the heist either, necessitating the need for skills such as [[Scare Tactics]] to take police and SWAT hostage in order to trade for [[consumables]]. 
+
+There is optional objective for cooking meth in both loud and stealth. Instead of following instructions from Shade, a whiteboard with the order of the ingredients can spawn in either the top floor office in the right warehouse, or the office inside the left warehouse. The whiteboard will display the order in which the ingredients must be placed, going from left to right. Ingredients can only be found inside each of the three warehouses, spawning on both levels of each warehouse. A maximum of four sets of ingredients (twelve in total) can be found. 
+
+<tabber>
+Stealth=
+
+=== Access Items ===
+There are various doors or entrances locked behind either a red and blue keycard or QR code. There are multiple red keycard that can spawn, a red keycard can be found on either a patrolling officer or within the lockers in either the left or right warehouse. Only a single blue keycard can spawn, located on a patrolling officer, typically found near the front street. QR codes are densely placed around the heist, being found in and outside the warehouses and on multiple patrolling officers. Due note that a few of the QR codes that spawn outside are within the eyeline of non-patrolling guards, so it recommended to use the donut distraction found in the shipping container with the camera operator.
+
+=== Containers ===
+There are multiple shipping containers outside the set of warehouses, 4 of them are red. 2 of the red containers will be locked with a QR code and will contain a crate with a guaranteed cocaine spawn inside, the other 2 will be inaccessible. There are also 2 white containers and 2 white trucks, one of those 4 will contain the CCTV, the other 3 are empty.
+
+=== Left Warehouse ===
+There are two entrances locked behind a QR code into the left warehouse, with one being in the front and the other in the back, however one of these entrances may be barricaded and inaccessible. Once in, there are multiple crates with the chance of containing loot, along with meth ingredients. In the warehouse there is an office locked behind a keycard, that may contain the whiteboard with the meth recipe, along with loot and meth ingredients.
+
+=== Right Warehouse ===
+There are two entrances locked behind a QR code into the right warehouse, with one being left and the other in the right, however one of these entrances may barricaded and inaccessible. Once in, there are multiple crates with the chance of containing loot, along with meth ingredients. Additionally, there is a loot cage with a large pile (worth three bags) of cocaine and meth ingredients. The cage is locked behind a keypad, with the code needed being on a computer in the warehouse's office. 
+
+On the upper level, there is an office locked behind a red keycard. The office houses the computer with the code required for the keypad. The office may contain the whiteboard with the meth recipe, along with loot and meth ingredients.
+
+=== Rear Warehouse ===
+There are two entrances locked behind a red keycard into the rear warehouse, with one being on the left near the stairs and the other on the right on the ground level, however one of these entrances may barricaded and inaccessible. The rear warehouse only serves the purpose of housing the meth lab, along with containing a few meth ingredients. There are no officers patrolling this area. 
+
+=== Guard Distribution ===
+There are 2 stationary guards near the truck on the front road and one patrolling guard on the right-side very end of the road, there is a chance for a patrolling guard to spawn on the left side of the road. There are 2 stationary guards near the police van close to the front road in the outdoor space separating the warehouses, as well as 2 patrolling guards, one in the very center of the area, the other one towards the back road side. There are 2 stationary guards near the police van on the right-side outdoor space. There are 2 guards in the left warehouse, each of them patrolling it entirely. There are also 2 guards patrolling the right warehouse, one upstairs, one downstairs. There is a chance for a guard to spawn on the right side of the back road, there will always be a guard on the left side of the road unless the van spawns there, there is a stationary guard near the white truck next to the rear warehouse. The final guard is inside the CCTV. There are no guards inside the rear warehouse.
+
+|-|Loud=
+Once the heist goes loud, all entrances into the set of warehouses will require brute force to be opened. The left and right warehouses needing to be drilling open, with the the rear warehouse needing to be opened with thermite. Note that signaling the helicopter escape from either the Rooftop and Train Car Helo Escape assets will not prevent the thermite from being dropped.
+
+Each of the warehouses contain crates, each crate with the chance of having cocaine inside, and are the greatest contributions to meeting the loot quota. Additionally, there are various cocaine packets that will also contribute to the quota. In the left and right warehouses, there are office requiring a red keycard. If a red keycard has not already been picked from a dead officer, there is a chance of red keycard being found in the various lockers in the left and right warehouse. In the right warehouse, there is a loot cage with a large pile (worth three bags) of cocaine and meth ingredients. The cage is locked behind a keypad, with the code needed being on a computer in the warehouse's office.
+
+Like on the legacy version of[[Cook Off (Payday 3)| Cook Off]], the lab is powered by an external generator and can be disabled by the Sabotage Squad.
+
+The Final Charge will frequently activate after at least one assault wave has ended.
+</tabber>
+
+== Variations ==
+
+* Which crates contain loot.
+* Which shipping containers contain loot.
+* Which container the camera operator spawns in.
+* Location the whiteboard with instructions for meth cooking.
+* Location of ingredients for cooking meth.
+* Location the computer containing the correct code for the keypad locked cage.
+* Location of van escapes.
+* Which entrances are barricaded on the warehouses.
+
+== Difficulty Changes ==
+
+== [[Challenges (Payday 3)|Challenges]] ==
+{{Pd3challenges
+|desc  = Complete Party Powder on Normal or higher in Loud.
+|image = PP Train Roof Helo Escape
+|name  = Train Roof Helo Escape
+}}
+{{Pd3challenges
+|desc  = Complete Party Powder on Hard or higher in Stealth.
+|image = PP Rooftop Helo Escape
+|name  = Rooftop Helo Escape
+}}
+{{Pd3challenges
+|desc  = Complete Party Powder on Very Hard or higher in Stealth.
+|image = PP Sewer Access
+|name  = Sewer Access
+}}
+{{Pd3challenges
+|desc  = Complete Party Powder on Overkill or higher in Loud.
+|image = PP Marked Crates
+|name  = Marked Crates
+}}
+
+== Gallery ==
+<gallery>
+File:pp-preview.jpg|Teaser image of the heist
+</gallery>
+
+== Video ==
+<gallery>
+File:PAYDAY 3- Party Powder Heist - Teaser Trailer 
+File:PAYDAY 3- Party Powder Heist - Gameplay Trailer 
+</gallery>
+== Trivia ==
+* The Roadframe warehouses are based on a set of storage units at 3500 Review Avenue, in Queens.
+*Party Powder was originally released as paid DLC in Update 2.1.0 on May 26, 2025, before being delisted on August 23, 2026, in Update 3.8.
+**Owners of the DLC prior to it being listed were compensated with the [[Masks (Payday 3)#Compensation_Items|Snow Angel Iconic mask]].
+* Party Powder was unveiled on April 30th 2025 on the official ''PAYDAY 3'' blog<ref>https://www.paydaythegame.com/news/payday3/2025/04/may-content-preview/</ref> amidst growing community outcry over the lack of content and relevant news since the release of ''PAYDAY 3''<nowiki/>'s [[Jacket Character Pack (Payday 3)|Jacket Character Pack DLC]].
+* According to Almir Listo in a stream, Party Powder was being developed alongside another heist, [[Delivery Charge]]. With '''Party Powder''' having reached final stages of development prior to its announcement while Delivery Charge is still in development.
+
+== Bugs ==
+<!--I personally can't find-->
+
+== References ==
+<references />
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]
+[[Category:PAYDAY 3 Side Hustle heists]]
+[[Category:Palatucci Campaign]]
+[[Category:Paid DLC (Payday 3)]]

@@ -1,0 +1,38 @@
+{{Infobox character|Box title=Mac|image=File:PD3CON_Mac.png|imagewidth=250||caption =Mac on the mission prompt for [[99 Boxes]] in [[PAYDAY 3]].|class=Crime.NET Contractor|age=Unknown|country=[[File:Flag of the United States.svg|22px|USA]] American|voiced=[[wikipedia:Ice-T|Ice-T (Tracy Lauren Marrow)]]|portrayed=[[wikipedia:Ice-T|Ice-T (Tracy Lauren Marrow)]]|hair=Black|ethnicity=African American|eyes=Blue}}{{Quote|It's payday motherfuckers.|Mac upon dropping the title of the series.}}
+'''Mac''' is a supporting contractor with important information on various corporate dealings who appeared in ''[[PAYDAY 3]]'', played by American rapper Ice-T.
+
+== Background ==
+Mac introduced himself to the Payday Gang as the contractor for [[99 Boxes]], having obtained in-depth information on [[Ralph Garnet|Ralph Garnet's]] deal with [[Companies|Wixia]] to obtain quantum computing parts.
+
+While not much else is known about Mac, the contract he put out would lead to Ralph Garnet losing out on a large corporate deal, a lawsuit that would cost Ralph billions, and ultimately his untimely death at the hands of [[John Concord|John Concord's]] conspirators.
+
+== Contracts ==
+*[[99 Boxes]]
+
+== Gallery ==
+<gallery>
+File:Mac FTM.png|Mac as seen in live action.
+File:Hossein-diba-mac artstation 1.jpg|Mac's character model.
+File:Hossein-diba-mac artstation 3.jpg|The unused and cooler Mac character model.
+</gallery>
+
+== Videos ==
+<gallery widths="200" captionalign="center">
+PAYDAY 3- Gamescom Trailer|PAYDAY 3 Gamescom Trailer
+PAYDAY 3- Follow The Money|PAYDAY 3 Live-Action Trailer
+</gallery>
+
+== Trivia ==
+* Mac was played by the famous American rapper Ice-T, who was a previous fan of the ''PAYDAY'' series. 
+* Mac appeared in various promotional materials for ''PAYDAY 3''.
+** During Gamescom 2023, Ice-T himself announced his appearance in the game, before the showing of the 99 Boxes trailer.
+** Mac himself appears at the end of the Follow The Money trailer.
+* Non-controversial statements made by Almir Listo indicate that Mac may not return to ''PAYDAY 3'' for a future heist. If so, 99 Boxes will be the only heist contracted by Mac.
+* Mac has an unused 3D model that is not present in the game, though it was likely used as Mac's in-game portrait when contracting 99 Boxes.
+** Mac's 3D model was created by Hossein Diba, a character artist who worked on ''PAYDAY 3''.
+** Mac's 3D model shows he may have been originally planned to wear sunglasses. 
+*** This lines up with general promotional material and Ice-T's extremely frequent appearances wearing sunglasses.
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+{{Navbox PAYDAY 3}}

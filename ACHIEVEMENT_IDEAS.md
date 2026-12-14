@@ -108,11 +108,13 @@ Each modifier has 4 achievements: 1 heist, 10 heists, on Overkill, and on every 
 | Slide 100 m / 1 km / 10 km / a marathon | 🆕 | stat `slide-distance` (centimetres) |
 | Get tased 1/25/100 | 🆕 | `SBZPlayerState:Multicast_SetTaserTase(true)` on your player state |
 | Grab human shields 1/10/50 | 🆕 | `SBZCharacter:Multicast_HumanShieldInstigatorSlotReached` on your character |
-| Melee kills 10/100/500 | 🆕⚠ | damage type name contains "Melee" (class `DA_Melee_Butt_DamageType` exists; not seen in a kill yet) |
+| ~~Melee kills~~ | ❌ | removed: the melee shove does not kill in PAYDAY 3. The melee Overkill weapons (OVE9050, Sociopath) count as Overkill / weapon kills |
 | Throwable kills 10/100/1000 | 🆕 | `DamageCauser` = grenade / knife class |
-| Kill Grenadiers / Towers 10/50/150/500 | 🆕 | `CH_Grenadier`, `CH_Tower` (seen) |
+| Kill Naders / Techies 10/50/150/500 | 🆕 | `CH_Grenadier`, `CH_Tower` (seen; the wiki gives "grenadier" / "tower" as the internal names of the Nader and the Techie) |
+| Kill 50/250/1000/2500 special enemies | 🆕 | official challenge "Realistic Experience" (250 specials) |
+| Kill 10/50/200 snipers with a marksman rifle | 🆕 | daily challenge "Kill 10 Snipers with a marksman rifle" |
 | Crew: drones, shields broken, taser batteries, grenadier belts, surrenders | 🆕 | `SBZAIDrone:Multicast_OnKill`, `SBZAIShield:Multicast_ShieldBreak`, `SBZAIWeakPoint:Multicast_OnWeakPointDestroyed` (`AITaserBattery`, `SBZAIGrenadeBelt`), `SBZAICharacter:Multicast_Surrender`. No reliable "who": counted for the whole crew and worded "you or your crew" |
-| New weapons: Yates (pistol), Bessy (special), The Punch (Overkill melee) | 🆕 | classes `Pistol_Yates`, `Special_Bessy`, `OVK_ThePunch` from the class list; names are the game's internal names (rename in the text editor) |
+| Weapon classes `Pistol_Yates`, `Special_Bessy`, `OVK_ThePunch` | ✅ | the wiki's internal names: Yates = Russell JB-9 (secondary SMG), Bessy = Overkill weapon of Shopping Spree, The_Punch = Sociopath. The Interceptor (internal "Operator") is a stealth ability, not a weapon: its kill achievement is gone |
 | Turbid Station bags | 🆕 | map folder `Murk` added; Space Program now only counts satellite prototypes, new Spare Parts (25 satellite parts) |
 | More candidates seen, not used yet | 🔍 | `PD3HeistGameState:Multicast_SetCurrentECMJammerCount`, `SBZLaserGrid:*` (Turbid Station), `SBZCarriedHackableKey:Multicast_OnHackComplete`, `SBZSentryGun:Multicast_SetCurrentTarget`, `SBZPlayerAbilitySystemComponent:Multicast_ThePunchActivated`, `SBZMiniGameActor:Multicast_OnComplete`, `SBZDisplayCase:Multicast_SetState`, `SBZCookingStation:OnRep_CurrentState`, `SBZPlayerState:Client_ChallengeCompleted` / `Client_QuestChallengeCompleted` (the game's own challenges) |
 
@@ -136,11 +138,10 @@ Each modifier has 4 achievements: 1 heist, 10 heists, on Overkill, and on every 
 
 Most 🔍 items only need **doing that thing once** (recording is automatic; send the `data/` folder afterwards); the catalogue then shows the rare function that
 fired, and DEBUG → Fields shows which of the new fields arrive. Most useful, in order:
-1. Kills with the guessed weapons (DEBUG → Weapons shows GUESS): AG9 Skogskrigare (`AssaultRifle_Julius`), Gila LRR
-   (`Marksman_Osiris`), Locomotive 12G (`Shotgun_Pocket`), OVE9050 (`OVK_Saw`), plus Yates / Bessy / The Punch for their real names.
-   Russell JB-9, Interceptor and Sociopath have no class in the class list yet.
-2. A melee kill (melee damage type), a stealth heist start to finish without Ctrl+R (verifies the heist-state values),
-   trade a hostage (No Trading), throw bags (Hot Potato).
+1. All weapon classes are now confirmed by the wiki's internal names (wiki/reference.md); only the Studsgranat S18
+   (`Throwable_SpringGrenade`) is still a guess. Class names of the GS-50 Mine, Tomahawk and Snitch are unknown: throw them once.
+2. A stealth heist start to finish without Ctrl+R (verifies the heist-state values), trade a hostage (No Trading),
+   throw bags (Hot Potato).
 3. Touch the Sky: Mason's class name. Full runs of First World Bank / Road Rage with every bag (totals).
 4. Place each deployable; let a sentry kill; shoot windows; reload; a teammate in custody.
 5. Main menu: open the skill screen (skill point source) and level a weapon.

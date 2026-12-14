@@ -1,0 +1,219 @@
+{{Weapon-Tabs|pdth=Locomotive 12G|pd2=Locomotive 12G (Payday 2)|pd3=Locomotive 12G (Payday 3)}}{{Infobox weapon pd3
+|name           = Locomotive 12G
+|image          = Locomotive_12G_Icon.png
+|caption        = '''{{color|dlc|THIS IS A BRUTE FORCE CRIMEBOND ITEM!}}'''
+|slot           = 2
+|wtype          = 2
+|type           = 8
+|mag            = 2
+|max_ammo       = 31
+|pellets        = 10
+|ammo_b_min     = 1
+|ammo_b_max     = 2
+|purchase       = 1,200,000
+|damage         = 55
+|rpm            = 100
+|armor_pen      = 0
+|ap             = 0
+|reload_min     = 1.5666667
+|reload_max     = 1.7333333
+|equip_time     = 0.167
+|unequip_time   = 0.300
+|falloff_1_dam  = 55.0
+|falloff_1_dist = 1000
+|falloff_2_dam  = 45.0
+|falloff_2_dist = 1500
+|falloff_3_dam  = 16.0
+|falloff_3_dist = 10000
+|crit_mult_1    = 3.00
+|crit_dist_1    = 1000
+|crit_mult_2    = 2.00
+|crit_dist_2    = 1500
+|crit_mult_3    = 1.75
+|crit_dist_3    = 2000
+|crit_mult_4    = 1.10
+|crit_dist_4    = 10000
+|recoil         = 45
+|stability      = 59
+|accuracy       = 100
+<!-- I don't believe the accuracy stat for even a second, probably lower than the game's UI says(?) -->
+|handling       = 85
+|int_name       = Pocket}}{{Description|If you want a secondary that can really put in the work, this is your pick. This high-powered and nimble shotty will shred just about anyone dumb enough to get in your way. It's reliable, effective in {{abbr|CQC|Close-quarters combat}}, and the sound of that pump action can make a grown man piss his pants. It truly is The Little Engine That Could.}}
+The '''Locomotive 12G''' is a secondary shotgun for ''[[PAYDAY 3]]'', available for purchase with the Brute Force Crimebond DLC.
+
+== Overview ==
+A powerful secondary shotgun, the Locomotive 12G trades magazine capacity with powerful shotgun blasts.
+
+While its magazine is obviously pathetic and its biggest drawback, the Locomotive 12G should not be underestimated as it is strong enough to destroy a Bulldozer's face plate with the correct skills applied. Much of its drawbacks can be compensated through the allocation of shotgun-buffing skills, allowing the Locomotive 12G to serve as a strong secondary.
+
+It should be noted that, beyond the ordinary drawbacks that comes with shotguns, the Locomotive 12G does not pair well with ''PAYDAY 3''<nowiki/>'s [[Civilians (Payday 3)#Human Shield|human shield system]]. As operating the Locomotive 12G obviously requires pumping the forend, the rate of fire when holding a human shield drops significantly as the heister must put down the shotgun to pump it before being able to fire again. Consequently, it is advisable that hostages be ordered to follow you rather than grabbing a human shield.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* Good damage
+* Fast reload
+|cons= 
+* Very low magazine capacity
+* Incredibly inconvenient to use when holding a human shield}}
+
+== Available Modifications ==
+<tabber>Grip=
+{{Infobox weapon mod pd3
+|name         = Light Grip
+|image        = L12G Light Grip.png
+|source       = Brute Force Crimebond
+|dlcsource    = Y
+|stat_1       = Sprint to Fire Speed
+|stat_1_value = 15
+|stat_2       = Overall Swap Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -10
+|stat_4       = Overall Gunkick
+|stat_4_value = -10
+|comp         = <small>'''Shotguns:'''</small><br>[[Locomotive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]
+|int_name     = Grip_Pocket_Light
+|}}
+{{Infobox weapon mod pd3
+|name         = Molded Grip
+|image        = L12G Molded Grip.png
+|source       = Brute Force Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Recoil Recovery Speed
+|stat_4_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Locomotive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]
+|int_name     = Grip_Pocket_Molded
+|}}
+{{Infobox weapon mod pd3
+|name         = Raised Grip
+|image        = L12G Raised Grip.png
+|source       = Brute Force Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Recoil Recovery Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|stat_4       = Sprint to Fire Speed
+|stat_4_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Locomotive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]
+|int_name     = Grip_Pocket_Raised
+|}}
+
+|-|Barrel Extension=
+{{UniExtSG}}
+
+|-|Vertical Grip=
+{{Infobox weapon mod pd3
+|name         = Biofit Vertical Grip
+|image        = L12G Biofit Vertical Grip.png
+|source       = Base Game
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 5
+|stat_2       = Cycle Speed
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Locomotive 12G|{{color|dlc|Locomotive 12G}}]]
+|int_name     = VerticalGrip_Pocket_Biofit
+|}}
+{{Infobox weapon mod pd3
+|name         = Skeletal Vertical Grip
+|image        = L12G Skeletal Vertical Grip.png
+|source       = Brute Force Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Swap Speed
+|stat_1_value = 15
+|stat_2       = Targeting Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -10
+|stat_4       = Spread Increase
+|stat_4_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Locomotive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]
+|int_name     = VerticalGrip_Pocket_Skeletal
+|}}
+{{Infobox weapon mod pd3
+|name         = Slim Vertical Grip
+|image        = L12G Slim Vertical Grip.png
+|source       = Brute Force Crimebond
+|dlcsource    = Y
+|stat_1       = Cycle Speed
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Locomotive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]
+|int_name     = VerticalGrip_Pocket_Slim
+|}}
+
+|-|Sight=
+{{:Classic RDS}}
+{{:Compact RDS}}
+{{:Sheath RDS}}
+{{:Projection RDS}}
+{{:Light Holographic Sight}}
+{{Infobox weapon mod pd3
+|name         = Square Claim
+|image        = Square Claim.png
+|source       = Houston Breakout Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Initial Recoil
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = 10
+|stat_3       = Sprint to Fire Speed
+|stat_3_value = -15
+|special      = 1.2
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|freepd3|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|white|Blyspruta MX63|}}]]{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Mosconi 12 Classic|{{color|freepd3|Mosconi 12 Classic}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[Locomtoive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Square Claim is based on the EOTech EXPS3 Holographic Sight.
+|int_name     = Sight_SquareClaim
+|}}
+{{Infobox weapon mod pd3
+|name         = SM-2 Sight
+|image        = SM-2 Sight.png
+|source       = Base Game
+|cost         = 300,000
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = -10
+|special      = 1.15
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|freepd3|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|white|Blyspruta MX63|}}]]{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Mosconi 12 Classic|{{color|freepd3|Mosconi 12 Classic}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[Locomtoive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = The SM-2 Sight is based on the SOTAC C-MORE 2MOA Red Dot.
+|int_name     = Sight_SM-2
+|}}
+
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+
+== Trivia ==
+[[File:Locomotive 12G Icon Alt.png|256px|right|thumb|The other icon for the Locomotive 12G.]]
+* The Locomotive 12G is based on the [[wikipedia:Serbu Super-Shorty|Serbu Super-Shorty]]. Unlike its [[Locomotive 12G|infamous prior incarnations]], it lacks the folding stock and much more faithfully adapts the two-shell magazine tube.
+** The in-game animation will always show heisters racking the weapon when loading an empty round, effectively putting one more shell in the magazine by chambering it.
+* Curiously, two versions of the Locomotive 12G's icon are present and used within the game. The alternate version can only be seen during the Results when completing a heist.
+
+== Gallery ==
+<tabber>
+In-Game=
+<gallery>
+File:Locomotive 12G Preview.jpg|Inventory preview of the Locomotive 12G.
+</gallery>
+|-|Render=
+<gallery>
+File:BF CB Locomotive 12G.jpg|Render of the Locomotive 12G from the Brute Force Crimebond collection's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Shotguns (Payday 3)]]
+[[Category:Weapons (Payday 3)]]

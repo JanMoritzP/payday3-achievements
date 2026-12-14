@@ -1,0 +1,12 @@
+{{SkillPD3New||Professional|Ricochet|4|3|4|When you land a headshot with a Sniper or Marksman rifle, all enemies within {{color|skillpd3|2}} meters of the target take {{color|skillpd3|25%}} of the original shot's damage. This effect will not penetrate armor.|Enemies within range of the ricochet now take {{color|skillpd3|80%}} of the original shot's damage.|image=Ricochet Icon.png}}
+
+== Mechanics ==
+The Basic version modifies headshots to deal 20% of the shot's damage in a 2-meter circle around the initial hit. This effect's damage does not penetrate armor, however. 
+
+The Aced version raises the damage from 20% to 80%.
+
+== Strategy ==
+This skill is likely the most attractive (and for good reason) gem in a heister building around the Longshot branch. It's very apparent what it does, so special note will be mentioned here to cover how it doesn't ''quite'' deliver '''unless the ideal circumstances are met.''' The biggest note to point is that Ricochet's area of effect '''does not''' penetrate armor. This means that in order to outright eliminate several targets utilizing this skill, all other afflicted targets besides the one that was actually shot must receive enough damage to destroy their armor '''and''' their health pool. Some rifles will achieve these results more easily than others. The main and most reliable way to accomplish this feat is to pile a massive stack of damage from the Aced version of the Head Games tier-one Longshot skill. How many stacks you need is dependent on the base damage of the Sniper or Marksman Rifle a heister is using, but from there, it's all just numbers.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

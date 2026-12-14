@@ -1,0 +1,72 @@
+{{Game-Tabs|pd2=X1-ZAPper|pd3=Shock Grenade}}
+The '''Shock Grenade''' is a stun and lethal throwable in ''[[PAYDAY 3]]''.
+{{Pd3throwable
+|name = Shock Grenade
+|image = Shock Grenade Icon.png
+|image hud = Shock Grenade HUD.png
+|caption = If you want your bacon extra crispy, this is just the thing for you. Throw into a pack of cops, and watch them fry!
+|slot = Throwable
+|damage = 0<br>Insta-kills against Shields, Zappers, and Techies
+|arm pen = 0
+|capacity = 3
+|radius = 7 Enemies
+|time = 3s<br>1.5s (Secondary explosions)
+|int = ShockGrenade
+}}
+== Overview ==
+The '''Shock Grenade''' is an explosive device that begins a {{color|skillpd3|3}}-second fuse as soon as it is held. Upon detonation, a total of {{color|skillpd3|2}} detonations will occur after the initial explosion. Once thrown, the Shock Grenade can bounce off surfaces. By default, players can carry up to {{color|skillpd3|3}}.
+
+During each detonation, an arc of electricity is created and will affect the closest {{color|skillpd3|7}} NPCs, [[Civilians (Payday 3)|civilians]] or [[Enemies (Payday 3)|SWAT]]. The arc travels and reaches NPCs either through being within range of the grenade itself or the electricity jumping from one NPC to another. During each detonation, each arc will keep NPCs stunned in place for {{color|skillpd3d|2}} seconds. Additionally, the Shock Grenade will instantly kill [[Shield (Payday 3)|Shields]], [[Zapper|Zappers]], and [[Techie|Techies]].
+
+The [[Skills (Payday 3)|Electrician Subtree in the Mechanic Tree]] offers upgrades to the Shock Grenade.
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Lethal against Shields, Zappers, and Techies
+* Additional explosions
+* Large area of affect
+* Effective crowd control
+* Skills largely unneeded
+|cons=
+* High chance self-inflicted stun
+* Limited supply ''(without skills)''
+* Ineffective against Bulldozers
+* Not suited for stealth
+* Detonation time starts while held
+}}
+
+== Strategies ==
+Where the Shock Grenade also shines is how its lethal against [[Shield (Payday 3)|Shields]], [[Zapper|Zappers]], and [[Techie|Techies]], the most notable being Shields. '''Shock Grenades''' allow for a quick method of taking out Shields instantly, while also disrupting the group of enemies behind them.
+
+== Skill Upgrades ==
+{{SkillPD3New
+|Shock Factor|image=Shock Factor Icon.png|Mechanic|Electrician|1|1|1|For each point in this skill line, the blast radius of Shock Grenades increases by {{color|skillpd3|4%}}.|For each point in this skill line, the electricity from Shock Grenades bounces {{color|skillpd3|1}} additional time.
+}}
+{{SkillPD3New
+|Stunned|image=Stunned Icon.png|Mechanic|Electrician|2|1|1|The stun duration from Shock Grenades increases by {{color|skillpd3|25%}}.|Raise the duration of Shock Grenade stuns to {{color|skillpd3|60%}}.
+}}
+{{SkillPD3New
+|Stockpile: Shock Grenades|image=Stockpile Shock Grenades Icon.png|Mechanic|Electrician|2|1|1|If your loadout contains Shock Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Shock Grenade.|Raise the duration of Shock Grenade stuns to {{color|skillpd3|60%}}.
+}}
+{{SkillPD3New
+|Electric Tenderizer|image=Electric Tenderizer Icon.png|Mechanic|Electrician|3|1|1|For each time a Shock Grenade pulse hits the same enemy, that enemy will take {{color|skillpd3|10}}% additional damage from all sources.|The damage bonus Shock Grenades inflict on enemies increases to {{color|skillpd3|25%}}.
+}}
+{{SkillPD3New
+|Renewable Energy|image=Renewable Energy Icon.png|Mechanic|Electrician|3|1|1|Shock Grenades now pulse {{color|skillpd3|2}} additional times before expiring.|Destroying a Zapper's battery or landmine restores {{color|skillpd3|1}} Shock Grenade.
+}}
+{{SkillPD3New
+|Highly Conductive|image=Highly Conductive Icon.png|Mechanic|Electrician|3|1|1|Each time a Shock Grenade pulse hits an enemy, they lose {{color|skillpd3|1}} layer of armor for as long as they are stunned. The enemy regains these layers once the stun wears off.|Enemies killed while affected by your Shock Grenade will emit an electric pulse. This new pulse benefits from all other Electrician skills, but only enemies impacted from an actual Shock Grenade will emit additional pulses.
+}}
+{{SkillPD3New
+|Scavenger|image=Scavenger Icon.png|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.|The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+}}
+
+== Trivia ==
+*The Shock Grenade is an original design introduced in ''PAYDAY 3.''
+**Its designation is the "M187 Pig Tickler."
+***This implies the Shock Grenade is widely manufactured in-universe.
+*At first, the Shock Grenade did not stun players, but it was updated to stun players before getting reverted again.
+*Despite Shock Grenades having no effect against Bulldozers, their damage lines will play when affected.
+{{Navbox PD3 Weapons}}
+[[Category:Throwable weapons]]

@@ -1,0 +1,11 @@
+{{SkillPD3New
+||image=Extra Protection Icon.png|Soldier|Juggernaut|1|1|1|For every skill equipped in this branch, gain {{color|skillpd3|1%}} damage reduction to armor plates. Total damage reduction cannot exceed {{color|skillpd3|80%}}.|For every point of Trauma on your current armor plate, gain {{color|skillpd3|0.1%}} for every skill equipped in this branch.
+}}
+==Mechanics==
+The Basic version raises damage reduction to armor plates by {{color|skillpd3|1%}} for every skill equipped in the Juggernaut tree, up to a maximum of {{color|skillpd3|80%}}.
+
+The Aced version raises the damage reduction of an armor plate by {{color|skillpd3|0.1%}} for every skill equipped in the Juggernaut tree for every {{color|skillpd3|1}} point of Trauma damage.
+==Strategy==
+Since [[Armor Lining#Armor_Plate_Types|Armor Plates]] come with certain percentages of damage reduction native to them (i.e., Impact Plates give {{color|skillpd3|0%}} damage reduction), then it could debatably prove more beneficial using these skills with Impact and Adaptive Armor versus Resistant Plates. Resistant Plates will cap out at {{color|skillpd3|80%}} with enough investment, so if armor is the path chosen for defense, the other plates will maximize the damage reduction potential. However, neither will compare to the total reduction with skill investment from Resistant Plates.
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]
+{{Payday 3 skills}}

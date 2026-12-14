@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Routed Ping
+|tree = Hacker
+|tier = 4
+|exp  = 3000
+|basic=  You can spend a Runtime to make the hacked camera automatically mark any guards or law enforcement within its range.
+Targets stay marked for {{color|positive|5}} seconds after leaving the camera's view and do not count towards your maximum number of marked targets}}
+==Mechanics==
+Using a runtime, the camera that has an active runtime will automatically mark all guards that come into view. These enemies staying marked for an additional five seconds after leaving the view of the camera, along with not contributing towards the maximum number of marked enemies. 
+
+== Strategy ==
+Making use of runtimes, having a runtime activate, and marking all guards that come into view of the camera can be useful for watching patrols near escapes or exits or just overall densely populated areas.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

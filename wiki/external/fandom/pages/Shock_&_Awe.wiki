@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Shock & Awe
+|tree = Enforcer
+|tier = 7
+|exp  = 10000
+|basic=  Killing an enemy within 8 meters of you has a chance to stagger all non-Special enemies within 5 meters of you.}}
+==Mechanics==
+Killing an enemy within a range of eight meters will have a chance at stagger every single non-Special enemy within a five meter range.
+
+== Strategy ==
+Already this is super effective for crowd control on heists densely populated, like [[Touch The Sky]] and [[First World Bank (Payday 3)|First World Bank]]. Additionally, this aids weapons with slower fire rates. Since it only takes killing a single enemy to activate, having something like the [[TAS-12]], this is able to give a window to take out staggered enemies.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

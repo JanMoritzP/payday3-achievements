@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Friction Wrapped
+|image        = TAS12 Friction Wrapped.png
+|level        = {{{1|1}}}
+|cost         = {{{2|}}}
+|source       = Fear & Greed Weapon Back
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[TAS-12|{{color|DLC|TAS-12}}]]
+|trivia       = The '''Friction Wrapped''' is based on the Hogue HandALL Universal Sleeve.
+|int_name     = Grip_TAS12_Grip1
+|}}

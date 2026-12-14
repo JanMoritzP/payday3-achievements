@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Cylinder Grip
+|image        = Cylinder Grip.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Hipfire Spread
+|stat_1_value = 10
+|stat_2       = Vertical Recoil
+|stat_2_value = 10
+|stat_3       = Overall Swap Speed
+|stat_3_value = -10
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[KU-59|{{color|white|KU-59}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|white|Blyspruta MX63}}]]{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|white|SA A144}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[Mosconi 12 Classic|{{color|white|Mosconi 12 Classic}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Cylinder Grip is based on the TangoDown Vertical QD Fore Grip.
+|int_name     = VerticalGrip_Cylinder
+|}}

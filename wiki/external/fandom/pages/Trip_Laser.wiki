@@ -1,0 +1,36 @@
+The '''Trip Laser''' is a tool in ''[[PAYDAY 3]]'', added in Update 1.3.0.
+{{Pd3tool
+|slot = tool
+|unlock = N/A
+|image = Trip Laser Icon.png
+|image hud = Trip Laser HUD.png
+|caption = Place it on a wall, and the laser shoots out. It'll mark anyone who passes through for ten seconds. It's a nifty little thing
+|capacity = 1
+|charge = Unlimited
+|time = N/A (Always Active)
+|int = TripperLaser
+}}
+
+== Overview ==
+The Trip Laser can be placed on any hard surface, such as the wall, floor, or even on NPCs. Once placed, the Trip Laser will remain active and mark any NPCs that walk through the laser, with each mark lasting {{color|skillpd3|10}} seconds once they leave the laser.
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Placeable on most surfaces
+* Accessible at any time
+* No limit on how many enemies can be marked
+* Effective with marking-based skills
+|cons=
+* Limited capacity
+* Short activation range
+}}
+
+== Strategy ==
+While in stealth, the Trip Laser can be placed in areas that NPCs frequent. This allows for the ability to see when guards or civilians may enter and leave a given area. Additionally, the Trip Laser can be placed on the Lead Guard in order to keep them marked throughout the entire heist, especially since the Trip Laser has no limit on the number of enemies that can be marked.
+
+Using the [[Armor Lining#Specialist_Frame|Specialist Frame]] allows for the ability to carry a total of {{color|skillpd3|2}} Trip Lasers.
+
+[[Bounty Hunter]] allows for the ability to replenish tools. With its Basic version restoring {{color|skillpd3|1}} Trip Laser and its Aced version restoring {{color|skillpd3|2}} Trip Lasers.
+[[Category:Tools]]
+{{Navbox PD3 Weapons}}

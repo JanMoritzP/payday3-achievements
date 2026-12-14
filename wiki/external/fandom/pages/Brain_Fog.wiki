@@ -1,0 +1,15 @@
+{{SkillPD3New||Ninja|Fog Machine|2|1|1|Enemies affected by your Smoke Grenade deal {{color|skillpd3|20%}} less damage while caught in its cloud. This effect will continue for 5 seconds after they escape the smoke.|The damage penalty increases to {{color|skillpd3|30%}}.<br>Smoke Grenades now mark affected enemies, as well as civilians.|image=Brain Fog Icon.png}}
+
+== Mechanics ==
+The Basic version grants Smoke Grenades a new debuff that lowers the damage enemies caught in the smoke do by 20%. This effect persists for 5 seconds after they leave the Smoke Grenade's covered area.
+
+The Aced version increases the damage debuff to 30%, and marks both civilians and enemies.
+
+== Strategy ==
+This skill alone is quite beneficial. To be able to reduce damage output from an enemy slightly less than an Adaptive Plate at Basic, and 10% more than a Resistant Plate at Aced, is worthy of consideration.
+
+The Aced version can be used to mark enemies and civilians within the clouds as well, benefitting from the increased damage penalty while avoiding unnecessary casualties.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

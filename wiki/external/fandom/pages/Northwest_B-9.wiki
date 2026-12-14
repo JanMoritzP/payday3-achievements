@@ -1,0 +1,124 @@
+{{Infobox weapon pd3
+|name           = Northwest B-9
+|image          = Northwest B-9 Icon.png
+|purchase       = 565,000
+|variant        = 225,000
+|unlock         = 21
+|slot           = 1
+|wtype          = 1
+|type           = 1
+|damage         = 70.0
+|armor_pen      = 2.2
+|rpm            = 750
+|mag            = 30
+|max_ammo       = 300
+|ammo_b_min     = 8
+|ammo_b_max     = 10
+|reload_min     = 1.833
+|reload_max     = 2.167
+|equip_time     = 0.267
+|unequip_time   = 0.433
+|falloff_1_dam  = 70
+|falloff_1_dist = 500
+|falloff_2_dam  = 68
+|falloff_2_dist = 2000
+|falloff_3_dam  = 65
+|falloff_3_dist = 3000
+|falloff_4_dam  = 62
+|falloff_4_dist = 4000
+|crit_mult_1    = 5.00
+|crit_dist_1    = 2000
+|crit_mult_2    = 3.50
+|crit_dist_2    = 3000
+|crit_mult_3    = 3.00
+|crit_dist_3    = 4000
+|recoil         = 76
+|stability      = 49
+|accuracy       = 71
+|handling       = 53
+|int_name    = NWB9}}{{Description|A light-weight model built with burst-fire tactics in mind. Made in China, like all good shit.}}
+The '''Northwest B-9''' is a primary assault rifle in ''[[PAYDAY 3]]'', that can be purchased from [[Gage]] in the Vendors menu.
+
+== Overview ==
+The Northwest B-9 is a low damage assault rifle that makes up for its biggest downside by having a very high crit multiplier. This allows it to match weapons like the [[CAR-4 (Payday 3)|CAR-4]] in terms of headshot TTK against [[Enemies (Payday 3)|Basic and Heavy SWAT]], even surpassing said CAR-4 on higher difficulties against Specials like [[Zapper|Zappers]] and [[Nader|Naders]] at close ranges. However thats only if you go for headshots, as the Northwest B-9's TTK to the body is far worse than most other ARs.
+
+Besides that, the Northwest B-9 has a fast reload speed, same as the [[FIK PC9]], as well as comparable ammo pickup to said SMG. This means that it is very hard to actually run out of ammo with this weapon when going for headshot kills.
+
+== Summary ==
+{{Pros&Cons
+|pros= 
+*Highest base crit multiplier of all ARs
+*Good ammo pickup
+*Fast reload speed
+|cons= 
+*Low damage
+*Extreme crit multiplier falloff
+}}
+
+==Available Modifications==
+<tabber>
+Sight=
+{{UniSigAR}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{UniMagWpn|NWB9|NWB9|a custom 20-round magazine for the Norinco QBZ-191|a custom 45-round magazine for the Norinco QBZ-191|a custom Magpul Mag Assist attached onto the default Northwest B-9 magazine}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerAR}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+Wraith Icon.png|{{color|white|'''{{Tooltip|Wraith|Do you want to eliminate targets with but a whisper? Or maybe you need to run mid-range precision overwatch? The Wraith’s got your back. Silenced, versatile optics and fitted with a tactical grip, this weapon will make it easy to stay silent and in control.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]50<br><br>[[File:Icon Sight Mod.png|24px]]Viewpoint Sight<br>[[File:Icon Barrel Ext Mod.png|24px]]Cylindric Silencer<br>[[File:Icon Grip Mod.png|24px]]Tac Grip<br>[[File:Icon Stock Mod.png|24px]]Light Frame<br>[[File:Icon Vertical Grip Mod.png|24px]]Angled Ghost Grip<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Vampire|When you deal damage with this weapon you recover 0.5% of your health. This also gives you Adrenaline.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Wraith
+|ammo_base=30 / 300
+|accuracy_base=71
+|handling_base=53
+|recoil_base=76
+|stability_base=49
+|ammo_preset=30 / 300
+|accuracy_preset=70
+|handling_preset=51
+|recoil_preset=76
+|stability_preset=51
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|negative|-1}}
+|handling_diff={{color|negative|-2}}
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|positive|+2}}
+|positive_stats={{color|positive|+5}} Horizontal Recoil<br>{{color|positive|+10}} Overall Gunkick<br>{{color|positive|+10}} Overall Spread<br>{{color|positive|+5}} Screen Shake Amplitude<br>{{color|positive|+10}} Sprint to Fire Speed<br>{{color|positive|+5}} Targeting Speed
+|negative_stats={{color|negative|-5}} Damage Distance<br>{{color|negative|-15}} Hipfire Spread<br>{{color|negative|-5}} Vertical Recoil
+|notes={{color|skillpd3|Silenced}}<br>{{color|skillpd3|1.3x}} Zoom Level
+|int_name       = preset_p4
+}}
+</tabber>
+
+==Trivia==
+* The Northwest B-9 is based on the [https://en.wikipedia.org/wiki/QBZ-191 Norinco QBZ-191 Assault Rifle] with an altered rear sight.
+** It is curious how Gage is able to acquire this weapon, as currently QBZ-191 is only used by PLA and People's Armed Police in limited numbers.
+* The Northwest B-9 is the only assault rifle to have no barrel modifications available.
+
+==Gallery==
+<gallery>
+File:Northwest B-9 Preview.jpg|Inventory preview of the Northwest B-9.
+File:NB9 Wraith Preview.jpg|Inventory preview of the Wraith Iconic.
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

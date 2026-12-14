@@ -1,0 +1,127 @@
+{{Weapon-Tabs|pd2=Signature .40|akimbo=Akimbo Signature .40|pd3=Signature 40}}
+{{Infobox weapon pd3
+|name           = Signature 40
+|image          = Signature 40 Icon.png
+|caption        = Make your first shot count with this accurate, highly controlled sidearm. One and done, baby!
+|variant        = 75,000
+|unlock         = 0
+|slot           = 2
+|wtype          = 3
+|type           = 2
+|damage         = 90.1
+|armor_pen      = 1.6
+|rpm            = 450
+|mag            = 12
+|max_ammo       = 120
+|ammo_b_min     = 5
+|ammo_b_max     = 7
+|reload_min     = 1.333
+|reload_max     = 1.833
+|equip_time     = 0.267
+|unequip_time   = 0.400
+|falloff_1_dam  = 90.1
+|falloff_1_dist = 1500
+|falloff_2_dam  = 56
+|falloff_2_dist = 2000
+|falloff_3_dam  = 42
+|falloff_3_dist = 2500
+|crit_mult_1    = 3.00
+|crit_dist_1    = 1500
+|crit_mult_2    = 2.40
+|crit_dist_2    = 2500
+|crit_mult_3    = 1.80
+|crit_dist_3    = 3500
+|recoil         = 54
+|stability      = 32
+|accuracy       = 73
+|handling       = 64
+|int_name    = S40}}
+
+The '''Signature 40''' is a pistol in ''[[PAYDAY 3]]'' and is one of the two starting weapons, the other being the [[CAR-4 (Payday 3)|CAR-4]].
+
+==Overview==
+The Signature 40 is an incredibly reliable starter weapon. When first loading into the game, the Signature 40 will already come equipped with the [[Obelisk Silencer]]. Additionally, the Signature 40 shares very similar stats to the [[Signature 403]].
+
+Out of the base roster of free weapons, the Signature 40 has the same damage as free pistols and the fourth-highest damage of all pistols, only being beaten by the [[SP Model 11]], [[Jackknife SE5]], and [[Garstini Viper .50AE]], the latter two weapons being paid DLC. Its ammo pickup and fire rate are also considerably high, being beaten only by the [[Stryk 7]].
+
+Like other pistols, the Signature 40 does fall short at longer ranges, both due to increased inaccuracy and damage falloff.
+
+==Available Modifications==
+<tabber>
+Barrel Extensions=
+{{:Obelisk Silencer|0}}
+{{:Compact Compensator|10,000}}
+{{:Skeletonized Compensator}}
+{{:Snub Silencer}}
+{{:Parted Compensator|50}}
+|-|Grip=
+{{:Hardwood Grip|10,000}}
+{{:Embossed Grip}}
+{{:Tac Grip|50|S40 Tac Grip|Hogue OverMolded Rubber Grip for the P226 Leigon|S40}}
+|-|Magazine=
+{{:Quick-Pull Mag|100,000|S40 Quick-Pull Mag|Magpul 9mm Speedplate|SIG-Sauer P226 Legion magazine|S40}}
+{{:Extended Mag (Payday 3)|50|S40 Extended Mag|SIG-Sauer 21 round magazine for the SIG-Sauer P320|S40|12/120|20/120|Base Game||maintains}}
+|-|Sight=
+{{:LED RDS}}
+{{:Slate RDS}}
+{{:Box RDS|50}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+S40 Square Off Icon.png|{{color|white|'''{{Tooltip|Square Off|Utilitarian and effective. This is the choice of anyone who wants reliable German weapon engineering with some added extras.}}'''}}<br>[[File:PD3 Cash Icon color.png|18px]]10,000,000<br><br>[[File:Icon Grip Mod.png|24px]]Hardwood Grip<br>[[File:Icon Sight Mod.png|24px]]Box RDS<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Resilient|You take 10% less incoming damage to your armor, but deal 15% less base damage from all sources.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Square Off
+|damage_base=90.1 / 1.6
+|ammo_base=12 / 120
+|accuracy_base=73
+|handling_base=64
+|recoil_base=54
+|stability_base=32
+|damage_preset=90.1 / 1.6
+|ammo_preset=12 / 120
+|accuracy_preset=72
+|handling_preset=58
+|recoil_preset=54
+|stability_preset=35
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|negative|-1}}
+|handling_diff={{color|negative|-6}}
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|positive|+3}}
+|positive_stats=
+*{{color|positive|+10}} Overall Gunkick 
+|negative_stats=
+*{{color|negative|-5}} Targeting Speed
+}}
+</tabber>
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Signature 40 Preview.jpg|Inventory preview of the Signature 40.
+File:S40 Square Off Preview.jpg|Inventory preview of the Square Off Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:S40 Render 1 DM.jpg|Showcase of the Signature 40.
+File:S40 Render 2 DM.jpg|Another angle with the magazine out and Tac Grip.
+File:S40 Render 3 DM.jpg|Closeup of the slide with the Embossed Grip.
+File:S40 Render 4 DM.jpg|Showcasing the night sights of the Signature 40.
+File:S40 Render 5 DM.jpg|Right side of the Signature 40 with the default grip.
+File:S40 Render 6 DM.jpg|Right side of the weapon with the Embossed Grip.
+File:S40 Render 7 DM.jpg|Right side of the weapon with the Hardwood Grip.
+File:S40 Render 8 DM.jpg|Right side of the weapon with the Tac Grip
+</gallery>
+</tabber>
+==Trivia==
+*The Signature 40 is based on the SIG-Sauer P226 Legion.
+*The internal name for the Square Off Iconic is "The Brick".
+*Modeling and hard surfaces for the Signature 40 were created by Dmitry Bely.
+==References==
+*[https://www.artstation.com/artwork/zP4RJL Artstation Page]
+{{Navbox PD3 Weapons}}

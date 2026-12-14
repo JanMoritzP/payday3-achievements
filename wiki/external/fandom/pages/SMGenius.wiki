@@ -1,0 +1,11 @@
+{{SkillPD3New||Ninja|Special Ops|4|3|4|When you reload an empty magazine from your SMG, gain a buff that increases SMG damage by {{color|skillpd3|5%}} for {{color|skillpd3|10}} seconds. This buff can stack up to {{color|skillpd3|10}} times. Once the buff reaches its maximum stacks, it will expire after {{color|skillpd3|10}} seconds.|The duration of this SMG damage bonus refreshes whenever you break an enemy's armor layer. The buff now stacks up to {{color|skillpd3|20}} times.|image=SMGenius Icon.png}}
+
+== Mechanics ==
+The Basic version grants the heister a stackable 5% damage buff every time they reload. The buff can stack 10 times. Once the 10 stack cap is achieved, the buff will completely expire after 10 seconds.
+
+The Aced version changes the skill to refresh the duration of this stacking buff every time you break an enemy's armor layer. The buff's cap is now 20 instead of 10.
+
+== Strategy ==
+This is the pièce de résistance for any aspiring Ninja. Some noteworthy synergy is with the SMG Adept, Multitasker, and Cracked skills. A heister can use the armor damage buff from SMG Adept, abuse Multitasker Aced to be constantly reloading, firing, and maximizing uptime with this skill, and Cracked to just be doing overall even more damage. If one is investing into Special Ops seriously, the 5%-50% or 5%-100% damage buff this skill can provide should not be overlooked.{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

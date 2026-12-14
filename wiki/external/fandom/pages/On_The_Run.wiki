@@ -1,0 +1,13 @@
+{{SkillPD3New||Ninja|Ghost|4|3|4|While sprinting or sliding, and for {{color|skillpd3|2}} seconds afterwards, your Dodge chance increases by {{color|skillpd3|15%}}.|Shoot and reload SMGs while sprinting or sliding.|image=On The Run Icon.png}}
+
+== Mechanics ==
+The Basic version grants 15% more chance to Dodge while and for 2 seconds after either sprinting or sliding.
+
+The Aced version allows the heister to shoot and reload SMGs while sprinting or sliding.
+
+== Strategy ==
+The Basic version of this skill is fairly paramount to incentivizing movement (as per this branch's nature). A flat 15% chance to Dodge should not be overlooked, as typically a heister investing into Ninja will often be mobile at max speed (as long as you are constantly sprinting and sliding).
+
+The Aced version's existence is considerably unusual, as it is under the Ghost subtree that does not benefit from submachine gun skills like in the Special Ops subtree under Ninja. While it adds to the dodge chance for [[Dodge This]], this skill is only useful for those who takes advantage of submachine guns, and thus entirely useless outside of that particular niche. Additionally, with the introduction of weapon perks allowing for practically the same feature without the need to spend four skill points, the aced version has become effectively one of the most pointless waste of skills should a player opt for the weapon perk.{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

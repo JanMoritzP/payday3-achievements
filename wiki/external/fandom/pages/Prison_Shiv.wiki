@@ -1,0 +1,14 @@
+{{SkillPD3New||Conman|Cutthroat|3|1|1|Every {{color|skillpd3|5}} ammo boxes you pick up will restore {{color|skillpd3|1}} Throwing Knife, but you can no longer get knives from Ammo Bags.|It only takes {{color|skillpd3|3}} ammo boxes to build a Throwing Knife.|image=Prison Shiv Icon.png}}
+
+== Mechanics ==
+The Basic version allows the heister to regenerate or obtain Throwing Knives from ammo pickups left over from defeated enemies. The catch is that said heister can no longer use Ammo Bags to restock them as like any other Throwable.
+
+The Aced version reduces the amount of ammo pickups from 5 to only 3.
+
+== Strategy ==
+This perk promotes self-sustainability, but at the cost of being a double-edged sword. Being able to "manufacture" a Throwing Knife by simply running over ammo pickups is desirable. This is especially more potent if the other crewmembers didn't invest in or bring Ammo Bags. In all reality, the trade-off or penalty is fairly maneuverable since Throwing Knives can be retrieved, but further testing is needed to confirm this is still the case.
+
+== Trivia ==
+This perk name and mechanic play heavily into the idea and economy of prison shivs. Prison shivs are makeshift knives crafted or sharpened to a point out of other, commonplace items allowed or found in a prison. The fact this perk plays into being able to "make knives" but no longer being able to acquire them through "conventional means" is another layer.{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Conman Skills]]

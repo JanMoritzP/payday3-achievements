@@ -1,0 +1,13 @@
+{{SkillPD3New||Soldier|Juggernaut|2|1|2|Headshot kills reduce Armor Regeneration time by {{color|skillpd3|0.2}} seconds.|Headshot kill now reduce Armor Regeneration by {{color|skillpd3|0.6}} seconds.|image=Head Guard Icon.png}}
+
+==Mechanics==
+The Basic version lowers Armor Regeneration time by {{color|skillpd3|0.2}} seconds for killing enemies via headshots.
+
+The Aced version lowers Armor Regeneration time by {{color|skillpd3|0.6}} seconds for killing enemies via headshots.
+
+==Strategy==
+Assault Rifles that focus have a slower fire rate and require more precision can be used to great effect.
+
+For [[Armor Lining#Armor_Plate_Types|Plate Types]] that have a longer regeneration time, such as the Impact Plates, this can greatly reduce the amount of time needed to fully regenerate an armor chunk. 
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]
+{{Payday 3 skills}}

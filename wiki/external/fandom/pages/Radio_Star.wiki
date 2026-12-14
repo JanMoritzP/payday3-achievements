@@ -1,0 +1,12 @@
+{{SkillPD3New||Hacker|Black Hat|3|2|3|Hack a guard's radio to cause a distraction. The distracted guard will pause any action for {{color|skillpd3|5}} seconds. When the disturbance passes, the guard will return to their previous business. You must keep a line of sight on the guard to hack their radio. This ability has a cooldown of {{color|skillpd3|60}} seconds.|Radio hacks will distract a guard for {{color|skillpd3|10}} seconds. The cooldown reduces to {{color|skillpd3|20}} seconds.|image=Radio Star Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill gives the heister to remotely interact on a guard to cause their radio to distract the targeted guard and prevent them from taking any action or even noticing the heister for 5 seconds. The ability has a 60 second cooldown.
+
+The Aced version amplifies the Basic version by allowing the distraction to last 10 seconds instead of 5, and be used every 20 seconds as opposed to 60.
+
+== Strategy ==
+This skill is, once again, paramount to any stealth-enjoying heister. The intention of this skill is to allow the heister to commit to an action without being noticed by a guard, such as lockpicking a door, ducking into a room, etc. Typically, though, it's used as a "get out of the bad situation" free card. If a guard notices a heister and begins to move on them, their radio can be hacked in which the heister can navigate back to safety. However, note should be taken that if a guard was moving in on a heister before the radio was hacked, they will raise "Search" mode, and every active guard that will become much less static and less predictable in movement pattern.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

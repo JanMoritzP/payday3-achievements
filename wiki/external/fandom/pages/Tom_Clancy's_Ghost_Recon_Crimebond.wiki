@@ -1,0 +1,117 @@
+{{Quote|Heisting and special operations have a lot in common. High-stakes infiltrations, deadly foes, and an unstoppable determination to carry out the mission. This Crimebond gives you the signature gear of Tom Clancy’s Ghost Recon’s legendary operators. Wear it well.|The Shop Description}}
+{{Pd3dlc
+|name       = Tom Clancy's Ghost Recon Crimebond
+|image      = File:GR Crimebond.jpg
+|caption    = Tom Clancy's Ghost Recon Crimebond DLC art.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertaiment
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X&#124;S
+|release    = November 24, 2026
+|price      = $9.99 USD
+|type       = 6
+|store      = [https://store.steampowered.com/app/5548450/PAYDAY_3_Tom_Clancys_Ghost_Recon_Crimebond/ Steam Store]<br>[https://store.epicgames.com/p/payday-3-payday-3-tom-clancys-ghost-recon-crimebond-3dfd26?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=ghostrecon Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PAYDAY3CRIME03NA PlayStation Store]<br>[https://www.xbox.com/en-US/games/store/payday-3-tom-clancys-ghost-recon-crimebond/9P7FZKKT0LK8/?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=ghostrecon Xbox Store]
+}}
+The '''Tom Clancy's Ghost Recon Crimebond''' is the tenth paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]'', released on November 24, 2026, alongside Update 3.11.
+
+Once purchased, every item in the three sets will be available for purchase with in-game money in the Blackmarket's [[Crimebonds]] menu.
+
+Items marked in '''{{color|crimebond|orange}}''' <u>DO NOT</u> require DLC ownership to be purchased, instead being bought through [[Renown|Renown Levels]] - ownership of the DLC will cause these items to be purchasable with in-game cash instead. Items marked in '''{{color|dlc|yellow}}''' can only be purchased or acquired with DLC ownership.
+==Weapons==
+<tabber>
+Primary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Pilum MPAR Icon.png|link=Pilum MPAR|'''[[Pilum MPAR|{{color|crimebond|Pilum MPAR}}]]'''
+Gila LRR Icon.png|link=Gila LRR|'''[[Gila LRR|{{color|crimebond|Gila LRR}}]]'''
+</gallery>
+|-|Iconic=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+CAR4 516 Icon.png|link=CAR-4 (Payday 3)#Iconic|'''[[CAR-4 (Payday 3)#Iconic|{{color|dlc|CAR-4 "516"}}]]'''
+B500 Sharp Thunder Icon.png|link=Bullkick 500#Iconic|'''[[Bullkick 500#Iconic|{{color|dlc|Bullkick 500 "Sharp Thunder"}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>
+Shared=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Wayward Silencer.png|link=Template:UniExtAR|'''[[Template:UniExtAR|{{color|crimebond|Wayward Silencer}}]]'''
+Wayward Wrap Silencer.png|link=Template:UniExtAR|'''[[Template:UniExtAR|{{color|dlc|Wayward Wrap Silencer}}]]'''
+Alpha Scope.png|link=Template:UniSigNR|'''[[Template:UniSigMR|{{color|dlc|Alpha Scope}}]]'''
+Slim Wayward Optic.png|link=Template:UniSigAR|'''[[Template:UniSigAR|{{color|dlc|Slim Wayward Optic}}]]'''
+Wayward Optic.png|link=Template:UniSigAR|'''[[Template:UniSigAR|{{color|crimebond|Wayward Optic}}]]'''
+</gallery>
+|-|Pilum MPAR=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+PMPAR CQC Barrel.png|link=Pilum MPAR#Available Modifications|'''[[Pilum MPAR#Available Modifications|{{color|crimebond|CQC Barrel}}]]'''
+PMPAR Ranged Barrel.png|link=Pilum MPAR#Available Modifications|'''[[Pilum MPAR#Available Modifications|{{color|crimebond|Ranged Barrel}}]]'''
+PMPAR Compact Mag.png|link=Pilum MPAR#Available Modifications|'''[[Pilum MPAR#Available Modifications|{{color|crimebond|Compact Mag}}]]'''
+PMPAR Extended Mag.png|link=Pilum MPAR#Available Modifications|'''[[Pilum MPAR#Available Modifications|{{color|crimebond|Extended Mag}}]]'''
+PMPAR Quick-Pull Mag.png|link=Pilum MPAR#Available Modifications|'''[[Pilum MPAR#Available Modifications|{{color|crimebond|Quick-Pull Mag}}]]'''
+</gallery>
+|-|Gila LRR=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+GLRR CQC Barrel.png|link=Gila LRR#Available Modifications|'''[[Gila LRR#Available Modifications|{{color|crimebond|CQC Barrel}}]]'''
+GLRR Ranged Barrel.png|link=Gila LRR#Available Modifications|'''[[Gila LRR#Available Modifications|{{color|crimebond|Ranged Barrel}}]]'''
+GLRR Slitted Handguard.png|link=Gila LRR#Available Modifications|'''[[Gila LRR#Available Modifications|{{color|crimebond|Slitted Handguard}}]]'''
+GLRR Vented Handguard.png|link=Gila LRR#Available Modifications|'''[[Gila LRR#Available Modifications|{{color|crimebond|Vented Handguard}}]]'''
+GLRR Compact Mag.png|link=Gila LRR#Available Modifications|'''[[Gila LRR#Available Modifications|{{color|crimebond|Compact Mag}}]]'''
+GLRR Extended Mag.png|link=Gila LRR#Available Modifications|'''[[Gila LRR#Available Modifications|{{color|crimebond|Extended Mag}}]]'''
+GLRR Slim Stock.png|link=Gila LRR#Available Modifications|'''[[Gila LRR#Available Modifications|{{color|crimebond|Slim Stock}}]]'''
+</gallery>
+</tabber>
+===Weapon Cosmetics===
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Spartan Charm Icon.png|link=Charms (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|'''[[Charms (Payday 3)#Guns_Blazin'_Crimebond|{{color|crimebond|Spartan Charm}}]]'''
+Walker Tag Icon.png|link=Charms (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|'''[[Charms (Payday 3)#Guns_Blazin'_Crimebond|{{color|dlc|Walker Tag}}]]'''
+</gallery>
+==Throwable==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+GS-50 Mine Icon.png|link=GS-50 Mine|'''[[GS-50 Mine|{{color|crimebond|GS-50 Mine}}]]'''
+</gallery>
+
+==Appearance==
+<tabber>
+Emotes=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Countdown Icon.png|link=Emotes#Tom Clancy's Ghost Recon_Crimebond|'''[[Emotes#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Countdown}}]]'''
+Eyes Up Icon.png|link=Emotes#Tom Clancy's Ghost Recon_Crimebond|'''[[Emotes#Tom Clancy's Ghost Recon_Crimebond|{{color|crimebond|Eyes Up}}]]'''
+Move Up Icon.png|link=Emotes#Tom Clancy's Ghost Recon_Crimebond|'''[[Emotes#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Move Up}}]]'''
+Rally Icon.png|link=Emotes#Tom Clancy's Ghost Recon_Crimebond|'''[[Emotes#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Rally}}]]'''
+</gallery>
+|-|Gloves=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Kozak Gloves Icon.png|link=Gloves#Tom Clancy's Ghost Recon_Crimebond|'''[[Gloves#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Kozak Gloves}}]]'''
+Nomad Gloves Icon.png|link=Gloves#Tom Clancy's Ghost Recon_Crimebond|'''[[Gloves#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Nomad Gloves}}]]'''
+Walker Gloves Icon.png|link=Gloves#Tom Clancy's Ghost Recon_Crimebond|'''[[Gloves#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Walker Gloves}}]]'''
+</gallery>
+|-|Masks=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Kozak Headgear Icon.png|link=Masks (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|'''[[Masks (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Kozak Headgear}}]]'''
+Nomad Headgear Icon.png|link=Masks (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|'''[[Masks (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Nomad Headgear}}]]'''
+Walker Headgear Icon.png|link=Masks (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|'''[[Masks (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Walker Headgear}}]]'''
+</gallery>
+|-|Outfits=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Kozak Combat Rig Icon.png|link=Outfits#Tom Clancy's Ghost Recon_Crimebond|'''[[Outfits#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Kozak Combat Rig}}]]'''
+Nomad Combat Rig Icon.png|link=Outfits#Tom Clancy's Ghost Recon_Crimebond|'''[[Outfits#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Nomad Combat Rig}}]]'''
+Walker Combat Rig Icon.png|link=Outfits#Tom Clancy's Ghost Recon_Crimebond|'''[[Outfits#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Walker Combat Rig}}]]'''
+</gallery>
+</tabber>
+===Customization===
+<tabber>
+Colors=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Rattlesnake Camo Icon.png|link=Colors (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|'''[[Colors (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|{{color|crimebond|Rattlesnake Camo}}]]'''
+</gallery>
+|-|Mask Patterns=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Spartan Pattern Icon.png|link=Patterns (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|'''[[Patterns (Payday 3)#Tom Clancy's Ghost Recon_Crimebond|{{color|dlc|Spartan Pattern}}]]'''
+</gallery>
+|-|Weapon Paint Schemes=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Weapon Pattern 14 Icon.png|link=Weapon Paint Schemes#Tom Clancy's Ghost Recon_Crimebond|'''[[Weapon Paint Schemes#Tom Clancy's Ghost Recon_Crimebond|{{color|crimebond|Weapon Paint Scheme 14}}]]'''
+</gallery>
+</tabber>
+==External Links==
+*[https://www.paydaythegame.com/payday3/updates/ghostrecon/ Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Tom Clancy's Ghost Recon Crimebond DLC]]

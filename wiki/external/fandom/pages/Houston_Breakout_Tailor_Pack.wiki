@@ -1,0 +1,40 @@
+{{Quote|Pick a side of the law and stick to it, or play both sides and get paid twice. In the Houston Breakout you’ll find everything you need to blend in with criminals and law professionals.|Steam Store Description}}
+{{Pd3dlc
+|name       = Houston Breakout Tailor Pack
+|image      = File:HB Tailor.jpg
+|caption    = Houston Breakout Tailor Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Deep Silver
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X<br>Xbox Series S
+|release    = August 19, 2024
+|price      = $2.99 USD
+|type       = 5
+|store      = Steam Store<br>Epic Games Store<br>PlayStation Store<br>Xbox Store
+}}
+The '''Houston Breakout Tailor Pack''' is a paid [[Downloadable Content (Payday 3)|DLC]] for ''[[PAYDAY 3]]''. Released on August 19th, 2024, it is a part of the [[Downloadable Content (Payday 3)|Chapter 3 - Houston Breakout]] bundle.
+
+Once purchased, one copy of each Cosmetic will be automatically added to the player's inventory.
+
+==[[Masks (Payday 3)|Masks]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Breakout Icon.png|link=Masks (Payday 3)#Houston Breakout Tailor Pack DLC|'''[[Masks (Payday 3)#Houston Breakout Tailor Pack DLC|{{color|dlc|{{tooltip|Breakout|Though these two heisters don’t always see eye to eye, they now have more in common than either of them likes to admit. Hoxton and Houston both know why the caged clown sings, and they value freedom above all else. They did the time, now it’s time for crime!}}}}]]'''
+Dealmaker Icon.png|link=Masks (Payday 3)#Houston Breakout Tailor Pack DLC|'''[[Masks (Payday 3)#Houston Breakout Tailor Pack DLC|{{color|dlc|{{tooltip|Dealmaker|We’re not saying that all lawyers are demons, but it’s hard to deny that demons would make for excellent lawyers. They’re convincing, they can charm a jury, and all those Faustian bargains have made them experts at contract law. If this guy’s your attorney, remember to read the fine print.}}}}]]'''
+Hush Money Icon.png|link=Masks (Payday 3)#Houston Breakout Tailor Pack DLC|'''[[Masks (Payday 3)#Houston Breakout Tailor Pack DLC|{{color|dlc|{{tooltip|Hush Money|My apologies, your honor. It appears the witness is too busy counting the bribe we gave them to testify here today. I’m sure the jury will understand. That’s what we pay them for.}}}}]]'''
+Your Honor Icon.png|link=Masks (Payday 3)#Houston Breakout Tailor Pack DLC|'''[[Masks (Payday 3)#Houston Breakout Tailor Pack DLC|{{color|dlc|{{tooltip|Your Honor|When you wear this authoritative mask, hostages will treat you with the respect that you deserve. Their fate is in your hands, after all. You are their judge, their jury, and if they step out of line…their executioner.}}}}]]'''
+</gallery>
+==[[Outfits|Outfits]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Civil Suit Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Civil Suit|Whether you’re standing trial or launching an armed rescue, it is important to dress your best when you appear in court. The jury needs to respect you in either scenario. They will be less likely to rule in your favor, or behave themselves as hostages, if you dress like a slob. Make the most of that first impression!}}}}]]'''
+Court Order Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Courtorder|Hm. That’s interesting. The next witness is wearing a combat vest. Weird. Okay, they’re approaching the bench, and... Wait. Is that a clown mask? Why would the witness wear a— Oh, and they’ve got a gun. A big gun. Shit. Oh shit. That’s not the witness. THAT’S NOT THE WITNESS!}}}}]]'''
+Dangerous Habits Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Dangerous Habits|Nothing beats a good trench coat. It’s the uniform of choice for noir detectives and paranormal investigators the world over. A garment out of time, it always looks effortlessly cool on the right person. Today, that person is you. Pop your collar, say something witty, and disappear into the midnight fog.}}}}]]'''
+Judgement Day Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Judgement Day|Sometimes, the courtroom just can’t get itself under control. You bang the gavel over and over, but the yelling won’t stop. The accused lunges at the witness. The crowd goes wild, like it’s all one big show. This is a mockery of the judicial system, and it will not stand. Time for you to remind these deviants what real authority looks like. You will have order. Damn it all, there will be order in the court!}}}}]]'''
+</gallery>
+==[[Gloves|Gloves]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+FIK Premium Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|FIK Premium|German weapons manufacturer FIK gives out these limited-edition gloves to their premium customers. To qualify as “premium,” you need to buy a lot of guns. Like, an obscene number of guns. If you see someone wearing these, they are definitely armed and extremely dangerous.}}}}]]'''
+Jury Duty Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Jury Duty|Want to know the secret to getting out of jury duty? Don’t show up! Sure, it’s illegal, but you’re a bank robber. Illegal is kind of your thing.}}}}]]'''
+Latent Print Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Latent Print|Crime 101: Always wear gloves when you pull a heist. You don’t want to go through all that trouble just to get convicted over a stray fingerprint. It’s embarrassing!}}}}]]'''
+Unlawful Entry Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Unlawful Entry|You will never understand why people bother to lock their doors. You’re getting inside one way or the other. Why are they wasting everyone’s time?}}}}]]'''
+</gallery>
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]]

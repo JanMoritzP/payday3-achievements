@@ -1,0 +1,137 @@
+{{Pd3overkillweapons
+|name          = Karl Alfred M606
+|image         = Karl Alfred M606 Icon.png
+|caption       = '''{{color|dlc|THIS IS A SWEDISH WEAPON PACK ITEM!}}'''
+|variant       = 300,000
+|unlock        = 0
+|slot          = 3
+|type          = 3
+|rpm           = 1
+|damage        = 4500
+|armor_pen     = 1.0
+|ap            = 1.0
+|mag           = 1
+|max_ammo      = 3
+|int_name = M606}}{{description|This big, beautiful death machine has been wreaking havoc since WWII. Usually takes two people to load, but you look like you can handle it. Just don't burn off your crewmate's face in the back-blast!}}
+The '''Karl Alfred M606''' is an [[OVERKILL Weapons|OVERKILL Weapon]] in ''[[PAYDAY 3]]'', and available to players who own the [[Swedish Weapon Pack]] DLC, released on May 19th, 2026. 
+
+==Overview==
+The Karl Alfred M606 is a high damage explosive that explodes upon impact. Unlike the [[Marcom Mamba MGL]], the Karl Alfred M606 is able to kill multiple standard, even Heavy SWAT with a single rocket. However, the Karl Alfred M606 has a much smaller ammo pool, requiring more effective usage to make effectively use weapon, further hindered by its limited status as an OVERKILL Weapon. With the sight attached, the Karl Alfred M606 is able to be used effectively at longer ranges, aided by how rockets remain steady on the path fired from until they reach a surface.
+
+Because of how it detonates on impact, the Karl Alfred M606 is super effective against [[Shield (Payday 3)|Shields]]. On its own, a single rocket can be directly fired at the riot shield to either kill or heavily stagger the Shield. The rocket can also be fired to impact the area behind the Shield - which may also include coordinating SWAT - and either kill or stagger the Shield, along with any grouped enemies.
+
+The Karl Alfred M606 has unique ammo types that can greatly shift the usage of the weapon. If using the 84mm H.E.A.T Round, the rounds fired will instead have damage focused more on the target - and any enemies directly behind - the rocket hits rather than a larger area of effect. This mainly serves as another way to counter [[Bulldozer (Payday 3)|Bulldozers]] and Shields, fully guaranteeing the death of Shields when used. If using the 84mm Smoke Round, then damage will be reduced and instead have a smoke cloud that marks all enemies and heavily staggers them. The volume and affects of the smoke cloud can be increased through Fog Machine tree skills, along with additional benefits associated with the tree. Additionally, if the player has a weapon with the "Vampire" weapon perk and the Poisonous Gas skill, the player can fire an 84mm Smoke Round into a group of enemies, swap to the SMG, and the Damage over Time from the smoke rounds will proc the SMG's Vampire weapon perk, allowing for massive health and Adrenaline regeneration. 
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage
+*Explosive area of effect
+**Staggers enemies not killed by explosion
+*Highly customizable
+*Easily kills Shields
+*Can quickly kill Bulldozers
+*Effective at longer ranges
+**Rockets always remain on path fired
+|cons=
+*OVERKILL weapon 
+**Requires OVERKILL meter to be filled
+**Limited ammo
+**Switched weapon or interacting with certain objectives drops weapon
+*Lengthy reload
+*Low ammo pool
+**Ill advised against single enemies
+}}
+==Customization==
+<tabber>
+Ammo=
+{{Pd3weaponperks
+|name=84mm HE Grenade (Default)
+|image=KAM606 84mm HE Grenade
+|price=500,000
+|description=The default high explosive grenade affects a large radius dealing moderate damage to all enemies within it's area of effect. Has high probability to trigger heavy stagger in near proximity of the explosions. Can also damage and triggers enemy weak points.
+}}
+{{Pd3weaponperks
+|name=84mm H.E.A.T Grenade
+|image=KAM606 84mm H.E.A.T Grenade
+|price=500,000
+|description=Explodes in a small radius on impact and deal high piercing damage penetrating through the impacted target dealing the same damage to targets behind.
+}}
+{{Pd3weaponperks
+|name=84mm Smoke Grenade
+|image=KAM606 84mm Smoke Grenade
+|price=500,000
+|description=On impact deals a moderate amount of damage and spawns a large cloud of smoke obstructing the view for enemies. All enemies within its AOE are heavy staggered and marked. Skills affecting smoke grenades apply to this grenade.}}
+|-|Perk 1=
+{{Pd3weaponperks
+|name=Cull The Herd
+|image=KAM606 Perk 1
+|price=500,000
+|description=Enemies that are heavy staggered from firing or being hit by the M606 take {{color|skillpd3|30%}} additional damage for {{color|skillpd3|15}} seconds.
+}}
+{{Pd3weaponperks
+|name=Devastator 
+|image=KAM606 Perk 1
+|price=500,000
+|description=If a grenade from the M606 directly impacts an enemy and kills them, its reload speed is increased by {{color|skillpd3|60%}} and the next grenade fired deals {{color|skillpd3|20%}} extra damage. (Does not stack)
+}}
+{{Pd3weaponperks
+|name=Topped Up I
+|image=KAM606 Perk 1
+|price=500,000
+|description=M606 spawns with {{color|skillpd3|1}} additional grenade.
+}}
+|-|Perk 2=
+{{Pd3weaponperks
+|name=Kill Zone
+|image=KAM606 Perk 2
+|price=500,000
+|description=The fired grenades area of effect is increased {{color|skillpd3|25%}}.
+}}
+{{Pd3weaponperks
+|name=Mutilator
+|image=KAM606 Perk 2
+|price=500,000
+|description=Enemies affected by the M606 deal {{color|skillpd3|50%}} damage permanently. (Does not stack)
+}}
+{{Pd3weaponperks
+|name=Topped II
+|image=KAM606 Perk 2
+|price=500,000
+|description=M606 spawns with {{color|skillpd3|1}} additional grenade.
+}}
+</tabber>
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Karl Alfred M606 Preview.jpg|Inventory preview of the Karl Alfred M606.
+</gallery>
+|-|Render=
+<gallery>
+File:S WP Karl Alfred M606.jpg|Render of the Karl Alfred M606 from the store page.
+</gallery>
+</tabber>
+==Video==
+<gallery>
+File:PAYDAY 3- Swedish Weapon Pack – Official Announcement Trailer
+</gallery>
+==Trivia==
+*The Karl Alfred M606 is based on the Carl Gustaf M4 8.4 cm recoilless rifle, with a Aimpoint FCS 13RE.
+**Internally, the FCS 13RE is referred to as "ghast".
+**Each of the rounds are based off of real projectiles for the Carl Gustaf.
+***The default ammo is based on the 84mm FFV-441 Projectile.
+***The H.E.A.T. ammo is based on the 84mm HEAT 655-CS Projectile
+****The internal name for the H.E.A.T. round is "RSV", likely derived from "Riktad sprängverkan", Swedish for "shaped charge".
+***The Smoke ammo is based on the 84mm FFV-469 Projectile
+*The name of the weapon may be a reference to cartoon character Karl Alfred, the localized Swedish version of Popeye The Sailor.
+*While the description references the Carl Gustaf seeing combat in World War II, no 8.4 cm recoilless rifle ever saw combat until the Congo Crisis in the 60s, with the first Carl Gustaf M1 model being first being used in 1948.
+**The specific mention may be a reference to how the company that went on to develop the Carl Gustaf, Carl Gustafs Stads Gevärsfaktori, created a 20mm recoilless rifle that saw limited combat during World War II.
+**Sticking to the WWII theme, in-game designation may be a reference Willys M606 jeeps.
+*During development, the Karl Alfred M606 was named the "Karl Anders M606".
+*The Karl Alfred M606 can inflict friendly fire, albeit a small amount.
+*The Karl Alfred M606 has a back blast which can deal damage to both enemies and teammates.
+*The description references the real reloading process of the Carl Gustaf, typically done by one gunner and loader.
+{{Navbox PD3 Weapons}}
+[[Category: PAYDAY 3]] [[Category:Overkill weapons]] [[Category: Weapons (Payday 3)]]

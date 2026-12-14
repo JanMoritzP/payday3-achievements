@@ -1,0 +1,11 @@
+{{SkillPD3New|image=Breaking Point Icon.png||Soldier|Commando|3|2|3|Armor Penetration for Assault Rifles and LMGs increases by {{color|skillpd3|0.05}} for each hit that does not penetrate an enemy's armor. This bonus stacks infinitely and ends once an enemy is killed.|The Armor Penetration bonus increases to {{color|skillpd3|0.15}}.}}
+
+== Mechanics ==
+The Basic version raises Armor Penetration for Assault Rifles and LMGs by {{color|skillpd3|0.05}} for each hit that '''''does not''''' penetrate an enemy's armor. This number will stack infinitely for each hit and does not end until the enemy is killed.
+
+The Aced version raises the Armor Penetration from {{color|skillpd3|0.05}} to {{color|skillpd3|0.15}} per hit.
+
+== Strategy ==
+The Base and Aced version of this skill perform increasingly better the more armor an enemy has. Starting with the lowest ranks (Security Guards and First Responders), the benefits of this perk are null and void as they have no armor. As SWATs appear, then SWATs turn into Heavy SWATs, (and no forgetting the almighty Dozer) the effects of Breaking Point become more and more apparent.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

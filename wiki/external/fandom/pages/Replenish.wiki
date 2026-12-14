@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Replenish
+|tree = Mower
+|tier = 5
+|exp  = 5000
+|basic=  As long as you have {{color|edge|EDGE}}, you automatically pick up ammo dropped by enemies you have killed.}}
+==Mechanics==
+All ammo drops from enemies will be instantly picked up at any distance.  
+
+== Strategy ==
+With how extremely accessible {{color|edge|EDGE}} is, this skill allows for ammo dropped by enemies to be instantly picked up and added to your ammo pool. Great for weapons that thrive at longer distances, such as the [[Reinfeld 900S]].
+
+This skill pairs extremely well with [[Ammo Funnel]]. With these two skills allowing for ammo dropped by an enemy with both these skills to be instantly picked up and added to a weapon's magazine.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

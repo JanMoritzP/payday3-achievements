@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Pill Pusher|4|3|4|Your Medic Bags now heal {{color|skillpd3|100%}} of a heister's maximum health.|When you deploy a Medic Bag, you and all crewmates within {{color|skillpd3|10}} meters of the bag return to full health. This effect will revive and downed heisters within range.|image=Health Guru Icon.png}}
+
+== Mechanics ==
+The Basic version grants a Medic Bag's health kits to return '''any''' heister using it to return to 100% of their maximum health with just one interaction.
+
+The Aced version allows a Medic Bag to fully heal any heister (self included) to full health within 10 meters of the deployment of the Medic Bag. Any heister in this range will instantly be revived as well if downed.
+
+== Strategy ==
+There are a couple of caveats to this otherwise very strong perk. The point of this perk is to get extra mileage out of a Medic Bag. However, if interacting with a Medic Bag to gain Adrenaline, then the player will earn off of their Adrenaline bonuses. Using the Medic Bag while injured with the Basic Version of the skill twice will fully restore health but won't fully give the maximum amount of Adrenaline that can be gained. The Aced version, as stated before, is meant to give players maximum health when within the 10-meter range of a deployed Medic Bag. Situationally speaking, a time where reviving downed players with a Medic Bag is immensely situational. It should also be noted that this skill has no effect on the number of downs restored.{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

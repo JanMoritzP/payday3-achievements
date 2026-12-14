@@ -1,0 +1,11 @@
+{{SkillPD3New
+||image=Stockpile Frag Grenades Icon.png|Solider|Grenadier|2|1|2|If your loadout contains Frag Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Frag Grenade.|You now gain {{color|skillpd3|3}} additional Frag Grenades at the start of a heist.
+}}
+==Mechanics==
+The Basic version raises the total amount of [[Frag Grenade (Payday 3)|Frag Grenades]] by {{color|skillpd3|1}}.
+
+The Aced version raises the total amount of Frag Grenades by {{color|skillpd3|3}}.
+==Strategy==
+When Aced, this allows for the ability to carry {{color|skillpd3|7}} total Frag Grenades. Otherwise, there is not much inherent strategy.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

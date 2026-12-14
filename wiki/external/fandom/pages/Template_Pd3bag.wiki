@@ -1,0 +1,5 @@
+|- style="background-color:hsla(133, 75%, 50%, 0.1);"
+| style="border: 1px solid #000; text-align:left; font-weight:bold; padding-left:10px;" | {{Image tooltip|{{{1}}}|[[File:{{{5}}}_Preview.png|100px]]}}
+| style="border: 1px solid #000; text-align:center;" | {{{2}}}
+| style="border: 1px solid #000; text-align:center;" | {{{3}}}
+| style="border: 1px solid #000; text-align:center;" | {{{4}}}

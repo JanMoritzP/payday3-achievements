@@ -1,0 +1,16 @@
+{{SkillPD3New
+||image=Strong-Armed Icon.png|Conman|Imposter|1|2|3|You can use throwables while unmasked. This is considered an illegal action.
+|Reduce the movement penalty from carrying heavy bags and items.
+}}
+
+== Mechanics ==
+The Basic version of this skill allows you to throw grenades or knives while unmasked, which is considered an illegal action, thus will garner detection from [[Civilians (Payday 3)#Employees|employees]] and [[Social Stealth#Guards|guards]].
+
+The Aced version reduces the movement penalty from carrying heavy bags and items.
+
+== Strategy ==
+While this skill may sound utterly ridiculous to most stealth players, as throwables are obviously loud-oriented items (outside of [[Throwing Knife (Payday 3)|throwing knives]]) that would immediately alert everyone nearby, this can be easily abused for those using throwing knives or [[Flashbang Grenade|flashbangs]]. Using [[Hypersensitive]] (basic or aced) and [[Flash Mob]] basic, you can throw a flashbang at a guard, which will temporarily blind the guard and not cause the entire map to go on alert. Once the stun wears off, the guards will more often than not simply go about their business [[Social Stealth|without raising the alertness level to Search Mode]], allowing players  to get across tight spaces full of guards and get away with trespassing. Alternatively, one can simply go the more simple method of using a throwing knife, even if it costs a pager.
+
+The Aced version only makes it faster to transport bags, which would only be useful for doing exactly that. As most of the Imposter subtree is reliant on stealthy actions, this skill is only useful when carrying bags around and is incredibly expensive if not wasteful of skill points for any loud builds.{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

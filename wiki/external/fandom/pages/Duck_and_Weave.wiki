@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Duck and Weave
+|image = DuckandWeave
+|tree = Sharpshooter
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have {{color|rush|RUSH}}, you deal {{color|positive|25}}% more damage to enemies from behind. This bonus is reduced by {{color|positive|5}}% for each armor chunk you currently have beyond the first.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active, any damage against enemies from behind will then be increased by {{color|positive|25}}%. With that overall precent being lowered by every armor chunk in your current lining.
+
+== Strategy ==
+With {{color|rush|RUSH}} already likely active, this skill leans less into the suppressed playstyle of the [[Assassin]] line. However this skill does lean more into the single plate of the Assassin line, and [[Fortitude]] line.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

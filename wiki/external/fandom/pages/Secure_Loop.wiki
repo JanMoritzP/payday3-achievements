@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Secure Loop
+|tree = Infiltrator
+|tier = 2
+|exp  = 1000
+|basic=You can use one Runtime to make the security camera you're controlling loop its footage. Cameras looping their footage cannot detect you or anything out of the ordinary.
+If the camera is destroyed, you regain your Runtime use. If you apply a new Runtime when you're at max Runtimes, your oldest active one is removed.}}
+==Mechanics==
+When hacking a camera, any camera can be have a single loop applied. While the loop is active, the camera will not detect anything. If the camera is destroyed, the loop can be used on another camera. This is overridden by the [[Modifiers (Payday 3)|Cerberus Core Modifier]].
+==Strategy==
+This skill becomes extremely useful on stealth heists. Since any camera can be looped, this allows for the ability to loop a camera in an area before entering it.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

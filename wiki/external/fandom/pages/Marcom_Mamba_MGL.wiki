@@ -1,0 +1,102 @@
+{{Game-Tabs|pd2=Piglet|pd3=Marcom Mamba MGL}}{{Infobox weapon pd3
+|name           = Marcom Mamba MGL
+|image          = Marcom Mamba MGL Icon.png
+|variant        = 300,000
+|slot           = 3
+|wtype          = 0
+|type           = 2
+|ap             = 1.0
+|armor_pen      = 1.0
+|mag            = 6
+|max_ammo       = 12
+|rpm            = 180
+|damage         = 1200
+|ammo_b_min     = 0
+|ammo_b_max     = 0
+|reload_min     = 2.9333334
+|reload_max     = 2.9333334
+|equip_time     = 1.1818647
+|unequip_time   = 0.9
+|falloff_1_dam  = 1200
+|falloff_1_dist = 75
+|falloff_2_dam  = 900
+|falloff_2_dist = 200
+|falloff_3_dam  = 300
+|falloff_3_dist = 400
+|crit_mult_1    = 5.0
+|crit_dist_1    = 1000
+|crit_mult_2    = 3.0
+|crit_dist_2    = 3500
+|crit_mult_3    = 2.0
+|crit_dist_3    = 6000
+|crit_mult_4    = 1.5
+|crit_dist_4    = 10000
+|recoil         = N/A
+|stability      = N/A
+|accuracy       = N/A
+|handling       = N/A
+<!-- Base R.S.A.H values of OVERKILL weapons are unknown; they cannot be found in the game's own UI. -->
+|int_name     = Mamba}}{{Description|One grenade from this bad boy's enough to wipe out a whole squad of cops. You get six. Do the math.}}
+The '''Marcom Mamba MGL''' is an OVERKILL weapon in ''[[PAYDAY 3]]''.
+
+== Overview ==
+The Marcom Mamba MGL is a grenade launcher that uses the OVERKILL weapon mechanic. Once the bar is filled up, a drone will drop off the OVERKILL weapon. Each OVERKILL weapon will have a limited amount of ammo, once the ammo runs out, the OVERKILL weapon will become unusable. 
+
+The Mamba fires an explosive grenade that will explode, similar to the [[Frag Grenade (Payday 3)|Frag Grenade]]. Each grenade will either land on the ground and explode, or explode upon direct impact. Explosions will deal damage to any enemies within the blast range, either killing or staggering them. 
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* High damage
+* Highly effective crowd control
+|cons= 
+* Limited ammo
+* Requires OVERKILL bar to fill
+* Drops when switching weapons
+}}
+==Customization==
+<tabber>
+Perk 1=
+{{Pd3weaponperks
+|name=Cluster Bomb
+|image=Mamba Perk 1
+|description=Explosions from the Mamba fragment into {{color|skillpd3|4}} smaller cluster grenades, each dealing {{color|skillpd3|25%}} of the original explosion damage.
+}}
+
+{{Pd3weaponperks
+|name=Blast Trauma
+|image=Mamba Perk 1
+|description=Enemies within {{color|skillpd3|15}} meters of a Mamba explosion have their accuracy permanently reduced by {{color|skillpd3|40%}}. (This effect does not stack)
+}}
+
+{{Pd3weaponperks
+|name=Wrecker
+|image=Mamba Perk 1
+|description=Enemies directly hit by a Mamba grenade impact (not in the AOE of the explosion) lose {{color|skillpd3|30%}} of their armor plates.
+}}
+|-|Perk 2=
+{{Pd3weaponperks
+|name=Drum Loader
+|image=Mamba Perk 2
+|description=If you kill {{color|skillpd3|4}} enemies without reloading the Mamba, the next reload will be {{color|skillpd3|50%}} faster.
+}}
+
+{{Pd3weaponperks
+|name=Shockwave
+|image=Mamba Perk 2
+|description=Increases each Mamba explosion radius by {{color|skillpd3|20%}}.
+}}
+
+{{Pd3weaponperks
+|name=Shredding Sharpnel
+|image=Mamba Perk 2
+|description=Mamba explosions have {{color|skillpd3|50%}} higher armor penetration.
+}}
+</tabber>
+
+== Trivia ==
+* The Marcom Mamba MGL is based on the Milkor M32A1 MSGL (Multiple Shot Grenade Launcher).
+* The model name for the weapon, "Mamba", is named after a snake found in South Africa. Where the real life weapon is manufactured. 
+* In Update 1.4.0., the sight equipped on the Mamba was updated from the [[Classic RDS]] to an exclusive sight.
+** The updated Mamba sight is based on the DeltaPoint 2.5 equipped on a GRL M20301 Mount.
+{{Navbox PD3 Weapons}}

@@ -1,0 +1,144 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:256px; float:right; clear:right; margin-left:.5em; font-size:smaller; line-height:1.5em; color:white"
+! class="noticebg" colspan=2 style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; font-size:120%; padding-top: 0.6em; padding-bottom: 0.4em; line-height:1.6em" | <div style="float: right"></div> <span class="infobox-header"> {{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="2" style="padding:0em;" | [[File:{{{image|Placeholder.jpg}}}|256px|center]]<div style="line-height:1.4em; ; text-align:center"><small>{{{caption|}}}</small></div>
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em; text-align:left" | Heist Information 
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''[[Contractor (gameplay)|Contractor]]'''
+{{!}} style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" {{!}} {{#switch:{{{contract}}}|1=[[Shade]]|2=[[Shayu]]|3=[[The Butcher|Butcher]]|4=[[Vlad]]|5=[[Beckett]]|6=[[Mac]]|7=[[Blaine Keegan|Keegan]]|8=[[Vernon Locke|Locke]]}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Tactic'''
+{{!}} style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" {{!}} {{#switch:{{{loud or stealth}}}|1={{color|negative|Loud}}|2={{color|value|Stealth}}|3={{color|money|Any}}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''[[Loot (Payday 3)|Loot]]'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{loot|N/A}}} 
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Bag Total'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{bag|N/A}}} 
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Loose Loot Total'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{llt|N/A}}} 
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em; text-align:left; font-size:smaller; line-height:1.25em" | '''Payout Statistics'''
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Base Completion'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|money|{{{mic_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|money|{{{mic_har}}}}} (Hard)<br />{{color|money|{{{mic_ver}}}}} (Very Hard)<br />{{color|money|{{{mic_ovk}}}}} (Overkill)</span></td>
+</tr>
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Maximum Completion'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|money|{{{mac_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|money|{{{mac_har}}}}} (Hard)<br />{{color|money|{{{mac_ver}}}}} (Very Hard)<br />{{color|money|{{{mac_ovk}}}}} (Overkill)</span></td>
+</tr>
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''All Bags Bonus'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|money|{{{alb_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|money|{{{alb_har}}}}} (Hard)<br />{{color|money|{{{alb_ver}}}}} (Very Hard)<br />{{color|money|{{{alb_ovk}}}}} (Overkill)</span></td>
+</tr>
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Loose Loot Payout'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|positive|{{{llp_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|positive|{{{llp_har}}}}} (Hard)<br />{{color|positive|{{{llp_ver}}}}} (Very Hard)<br />{{color|positive|{{{llp_ovk}}}}} (Overkill)</span></td>
+</tr>
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em; text-align:left; font-size:smaller; line-height:1.25em" | '''Stealth Statistics''' 
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Stealth Completion'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|value|{{{sc_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|value|{{{sc_har}}}}} (Hard)<br />{{color|value|{{{sc_ver}}}}} (Very Hard)<br />{{color|value|{{{sc_ovk}}}}} (Overkill)</span></td> 
+</tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Minimum Bag Payout'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|value|{{{smip_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|value|{{{smip_har}}}}} (Hard)<br />{{color|value|{{{smip_ver}}}}} (Very Hard)<br />{{color|value|{{{smip_ovk}}}}} (Overkill)</span></td> 
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Maximum Bag Payout'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|value|{{{smap_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|value|{{{smap_har}}}}} (Hard)<br />{{color|value|{{{smap_ver}}}}} (Very Hard)<br />{{color|value|{{{smap_ovk}}}}} (Overkill)</span></td>
+</tr>
+|- 
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em; text-align:left; font-size:smaller; line-height:1.25em" | '''Loud Statistics''' 
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Loud Completion'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%">{{color|negative|{{{lc_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|negative|{{{lc_har}}}}} (Hard)<br />{{color|negative|{{{lc_ver}}}}} (Very Hard)<br />{{color|negative|{{{lc_ovk}}}}} (Overkill)</span></td>
+</tr>
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Minimum Bag Payout'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%">{{color|negative|{{{lmip_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|negative|{{{lmip_har}}}}} (Hard)<br />{{color|negative|{{{lmip_ver}}}}} (Very Hard)<br />{{color|negative|{{{lmip_ovk}}}}} (Overkill)</span></td>
+</tr>
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Maximum Bag Payout'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%">{{color|negative|{{{lmap_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|negative|{{{lmap_har}}}}} (Hard)<br />{{color|negative|{{{lmap_ver}}}}} (Very Hard)<br />{{color|negative|{{{lmap_ovk}}}}} (Overkill)</span></td>
+</tr>
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em; text-align:left; font-size:smaller; line-height:1.25em" | '''Other'''
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Time'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{time|N/A}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Location'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{place|N/A}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Achievement'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | <code>{{{achievement|N/A}}}</code>
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Heist Track'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{music|N/A}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Internal Name'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | <code>{{{int|N/A}}}</code>
+|}
+
+<noinclude>{{clr}}{{documentation}}
+[[Category:Infobox templates]]</noinclude>
+<!-- For Pasting purposes
+|mic_nom=
+|mic_har=
+|mic_ver=
+|mic_ovk=
+|mac_nom=
+|mac_har=
+|mac_ver=
+|mac_ovk=
+|alb_nom=
+|alb_har=
+|alb_ver=
+|alb_ovk=
+|llp_nom=
+|llp_har=
+|llp_ver=
+|llp_ovk=
+|bag_nom=
+|bag_har=
+|bag_ver=
+|bag_ovk=
+|llt_nom=
+|llt_har=
+|llt_ver=
+|llt_ovk=
+
+|sc_nom=
+|sc_har=
+|sc_ver=
+|sc_ovk=
+|smip_nom=
+|smip_har=
+|smip_ver=
+|smip_ovk=
+|smap_nom=
+|smap_har=
+|smap_ver=
+|smap_ovk=
+
+|lc_nom=
+|lc_har=
+|lc_ver=
+|lc_ovk=
+|lmip_nom=
+|lmip_har=
+|lmip_ver=
+|lmip_ovk=
+|lmap_nom=
+|lmap_har=
+|lmap_ver=
+|lmap_ovk=
+
+|int=
+|achievement=
+-->

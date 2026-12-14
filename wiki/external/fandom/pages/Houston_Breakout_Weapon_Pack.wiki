@@ -1,0 +1,88 @@
+{{Quote|Guns, guns, guns! The only thing better is guns that put out more bullets! Which is exactly what you get with the Houston Breakout Weapon Pack, three burstfire weapons slinging lead in 3-round bursts.|The Shop Description}}
+{{Pd3dlc
+|name       = Houston Breakout Weapon Pack
+|image      = File:HB Weapon.jpg
+|caption    = Houston Breakout Weapon Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertainment
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X/S
+|release    = August 19, 2024
+|price      = $3.99 USD
+|type       = 2
+|store      = [https://store.steampowered.com/app/2450697/PAYDAY_3_Houston_Breakout_Weapon_Pack/?gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Steam Store]<br>[https://store.epicgames.com/p/payday-3--houston-breakout-weapon-pack?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=houstonbreakout&utm_term=epic-store-weapon-pack&utm_content=website&gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PD3WEAPONCHAP3US?gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 PlayStation Store]<br>[https://www.xbox.com/en-us/games/store/payday-3-houston-breakout-weapon-pack/9nsqvwz9rp8f Xbox Store]
+}}
+The '''Houston Breakout Weapon Pack''' is the fourth paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]''. Released on August 19th, 2024, alongside the [[Downloadable Content (Payday 3)#Houston_Breakout_Heist|Houston Breakout heist]] and [[Houston Breakout Tailor Pack]], it is a part of the [[Downloadable Content (Payday 3)#Chapter_3_-_Houston_Breakout|Chapter 3 - Houston Breakout]] bundle.
+
+Once purchased, {{color|skillpd3|1}} blank variant of each weapon and cosmetic will be added to the player's inventory, with further weapon variants able to be purchased.
+==[[Weapons (Payday 3)|Weapons]]==
+<tabber>Primary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Chanit S3 Icon.png|link=Chanit S3|'''[[Chanit S3|{{color|dlc|Chanit S3}}]]'''
+M7 Pursuivant Icon.png|link=M7 Pursuivant|'''[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]'''
+</gallery>
+|-|Secondary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Picchio Duro 5 Icon.png|link=Picchio Duro 5|'''[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>Universal=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Square Claim.png|link=Square Claim|'''[[Square Claim|{{color|dlc|Square Claim}}]]'''
+Ridgecyl Silencer.png|link=Ridgecyl Silencer|'''[[Ridgecyl Silencer|{{color|dlc|Ridgecyl Silencer}}]]'''
+Vent Catch IDM2.png|link=Vent Catch IDM2|'''[[Vent Catch IDM2|{{color|dlc|Vent Catch IDM2}}]]'''
+</gallery>
+|-|Chanit S3=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+CS3 CQC Barrel.png|link=CQC Barrel|'''[[CQC Barrel|{{color|dlc|CQC Barrel}}]]'''
+CS3 Ranged Barrel.png|link=Ranged Barrel|'''[[Ranged Barrel|{{color|dlc|Ranged Barrel}}]]'''
+CS3 Compact Mag.png|link=Compact Mag|'''[[Compact Mag|{{color|dlc|Compact Mag}}]]'''
+CS3 Extended Mag.png|link=Extended Mag (Payday 3)|'''[[Extended Mag (Payday 3)|{{color|dlc|Extended Mag}}]]'''
+CS3 Quick-Pull Mag.png|link=Quick-Pull Mag|'''[[Quick-Pull Mag|{{color|dlc|Quick-Pull Mag}}]]'''
+CS3 Refined Stock.png|link=Refined Stock|'''[[Refined Stock|{{color|dlc|Refined Stock}}]]'''
+CS3 Fortified Stock.png|link=Fortified Stock|'''[[Fortified Stock|{{color|dlc|Fortified Stock}}]]'''
+</gallery>
+|-|M7 Pursuivant=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+M7P CQC Barrel.png|link=M7 Pursuivant#Available Modifications|'''[[M7 Pursuivant#Available Modifications|{{color|dlc|CQC Barrel}}]]'''
+M7P Ranged Barrel.png|link=M7 Pursuivant#Available Modifications|'''[[M7 Pursuivant#Available Modifications|{{color|dlc|Ranged Barrel}}]]'''
+M7P Compact Mag.png|link=M7 Pursuivant#Available Modifications|'''[[M7 Pursuivant#Available Modifications|{{color|dlc|Compact Mag}}]]'''
+M7P Extended Mag.png|link=M7 Pursuivant#Available Modifications|'''[[M7 Pursuivant#Available Modifications|{{color|dlc|Extended Mag}}]]'''
+M7P Quick-Pull Mag.png|link=M7 Pursuivant#Available Modifications|'''[[M7 Pursuivant#Available Modifications|{{color|dlc|Quick-Pull Mag}}]]'''
+M7P Bolstered Stock.png|link=M7 Pursuivant#Available Modifications|'''[[M7 Pursuivant#Available Modifications|{{color|dlc|Bolstered Stock}}]]'''
+</gallery>
+|-|Picchio Duro 5=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+PD5 Premier Grip.png|link=Premier Grip|'''[[Premier Grip|{{color|dlc|Premier Grip}}]]'''
+PD5 Tactical Grip.png|link=Tac Grip|'''[[Tac Grip|{{color|dlc|Tactical Grip}}]]'''
+PD5 Extended Mag.png|link=Extended Mag (Payday 3)|'''[[Extended Mag (Payday 3)|{{color|dlc|Extended Mag}}]]'''
+PD5 Quick-Pull Mag.png|link=Quick-Pull Mag|'''[[Quick-Pull Mag|{{color|dlc|Quick-Pull Mag}}]]'''
+PD5 Combat Stock.png|link=Combat Stock|'''[[Combat Stock|{{color|dlc|Combat Stock}}]]'''
+</gallery>
+</tabber>
+
+==Cosmetics==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Free Country Charm.png|link=Charms (Payday 3)#DLC|'''[[Charms (Payday 3)#|{{color|dlc|Free Country}}]]'''
+Gavel Sticker.png|link=Stickers#DLC|'''[[Stickers#DLC|{{color|dlc|Gavel}}]]'''
+</gallery>
+
+==Gallery==
+<gallery>
+File:HB WP Chanit S3.jpg|Render of the Chanit S3 from the store page.
+File:HB WP M7 Pursuivant.jpg|Render of the M7 Pursuivant from the store page.
+File:HB WP Picchio Duro 5.jpg|Render of the Picchio Duro 5 from the store page.
+</gallery>
+==Videos==
+<gallery>
+File:PAYDAY 3- Chapter 3 - Houston Breakout - Weapon Pack|Video showcase of the DLC contents.
+</gallery>
+==Trivia==
+*The theme of the selected weapons is based around burst-fire weapons.
+**However, in real-life, the M7 Pursuivant -  based on the Panzer Arms BP12 - is not select fire.
+**The choice of burst-fire weapons may be due this DLC being the third chapter in the Bad Apple campaign.
+*The opening sentence for The Shop description is a reference to the quote "Oooh. Guns, guns, guns! C'mon, Sal! The Tigers are playing... tonight." by the character Clarence Boddicker from ''RoboCop'' (1987).
+==External Links==
+*[https://www.paydaythegame.com/payday3/updates/houstonbreakout/?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=houstonbreakout&utm_term=webpage-houston-breakout&utm_content=website&gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Houston Breakout DLC]]

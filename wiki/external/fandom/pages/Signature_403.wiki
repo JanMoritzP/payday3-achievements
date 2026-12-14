@@ -1,0 +1,140 @@
+{{Infobox weapon pd3
+|name           = Signature 403
+|image          = Signature 403 Icon.png
+|purchase       = 75,000
+|variant        = 75,000
+|unlock         = 38
+|slot           = 2
+|wtype          = 3
+|type           = 2
+|damage         = 66
+|armor_pen      = 1.6
+|rpm            = 375
+|mag            = 17
+|max_ammo       = 170
+|ammo_b_min     = 4
+|ammo_b_max     = 6
+|reload_min     = 1.333
+|reload_max     = 1.833
+|equip_time     = 0.267
+|unequip_time   = 0.400
+|falloff_1_dam  = 66
+|falloff_1_dist = 1500
+|falloff_2_dam  = 49
+|falloff_2_dist = 2000
+|falloff_3_dam  = 38
+|falloff_3_dist = 2600
+|crit_mult_1    = 4.00
+|crit_dist_1    = 1500
+|crit_mult_2    = 3.70
+|crit_dist_2    = 2000
+|crit_mult_3    = 2.80
+|crit_dist_3    = 2600
+|recoil         = 55
+|stability      = 29
+|accuracy       = 65
+|handling       = 60
+|int_name    = S403}}{{Description|A versatile handgun with the U.S. Army's stamp of approval. Stable and reliable.}}
+The '''Signature 403''' is a pistol in ''[[PAYDAY 3]]'' that can be purchased from the [[Crimebonds#Armed Robbery|Assault Crimebond]].
+
+==Overview==
+The Signature 403 shares extremely similar stats to the [[Signature 40]], while remaining distinct and not an immediate upgrade or downgrade of the Signature 40.
+
+The strengths of the weapon are its larger magazine and ammo pool and headshot multiplier. While the overall damage from the Signature 403 is lower compared to the Signature 40, the headshot multiplier puts the Signature 403 on par with the Signature 40 for the amount of shots required to kill [[Enemies (Payday 3)|Standard and Heavy SWAT]].
+
+The shortcomings of the weapon are the previously mentioned lower damage, but also other smaller stat differences like worse handling and accuracy stats and a slower fire rate.
+
+Like other pistols, the Signature 403 does fall short at longer ranges, both due to increased inaccuracy and damage falloff.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High crit multiplier
+*Larger magazine size
+*Larger ammo pool
+|cons=
+*Low damage
+*Low stability
+*Slower fire rate
+}}
+
+==Available Modifications==
+<tabber>
+Barrel Extensions=
+{{UniExtPis}}
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Friction Grip
+|image        = S403 Friction Grip.png
+|source       = Base Game
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]
+|trivia       = *The Friction Grip is based on a custom grip sleeve for the SIG-Sauer P320-M17.
+|int_name     = Grip_S403_Friction
+|}}
+{{Infobox weapon mod pd3
+|name         = Ribbed Grip
+|image        = S403 Ribbed Grip.png
+|source       = Base Game
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]
+|trivia       = *The Ribbed Grip is based on the Hogue HandALL Beavertail Grip Sleeve.
+|int_name     = Grip_S403_Friction
+|}}
+{{Infobox weapon mod pd3
+|name         = Grained Grip
+|image        = S403 Grained Grip.png
+|source       = Base Game
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]
+|trivia       = *The Grained Grip is based on the TALON Grips Adhesive Grip for the SIG-Sauer P320-M17
+|int_name     = Grip_S403_Grained
+|}}
+
+|-|Magazine=
+{{UniMagPis|S403|S403|a SIG-Sauer 21 round magazine for the SIG-Sauer P320-M17|a Magpul 9x19mm Speedplate attached onto the default Signature 403 magazine|17|170|21|126|Base Game||Quick-Pull Mag|15}}
+
+|-|Sight=
+{{UniSigPis}}
+
+|-|Perk=
+{{UniPerPis}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+S403 Víbora de Mecha Icon.png|{{color|crimebond|'''{{Tooltip|Víbora de Mecha|TBA.}}'''}}<br>[[File:PD3 Cash Icon color.png|18px]]TBA<br><br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Failure to Stop|You take 10% less incoming damage to your armor, but deal 15% less base damage from all sources.}}
+</gallery>
+|-|Stat Differences
+</tabber>
+
+==Gallery==
+<gallery>
+File:Signature 403 Preview.jpg|Inventory preview of the Signature 403.
+</gallery>
+
+==Trivia==
+[[File:S403 Speedster Icon.png|256px|right|thumb|"This pistol is designed for speed. Quick reloads, flawless target acquisition, and more than manageable recoil." The description and icon for the Speedster preset.]]
+*The Signature 403 is based on the SIG-Sauer P320-M17.
+*The description references how the M17 had won the XM17 Modular Handgun System competition, and is now in service as the U.S. Army's sidearm.
+**Although the P320 model is a civilian model of the M17.
+**The description calling the pistol "Stable and reliable" may be a jab at the weapon's real history of spontaneous and unprompted discharges.
+*The Víbora de Mecha Iconic was originally named "The Speedster" and has been present within the game's files since launch.
+**The name of the Víbora de Mecha translates to "fuse viper."
+**The Signature 403 was the last weapon of the game's original weapon roster to not have an Iconic variant.
+{{Navbox PD3 Weapons}}

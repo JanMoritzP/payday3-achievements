@@ -1,0 +1,16 @@
+{{SkillPD3
+|name = Death Knell
+|image = DeathKnell
+|tree = Assassin
+|tier = 7
+|exp  = 10000
+|basic=  Any enemy affected by your throwables becomes marked.}}
+==Mechanics==
+All throwable's area of effect that affect all enemies will make them marked. 
+
+== Strategy ==
+All explosive throwables have an area of effect, with this area of affect being able to be increased with skills like [[Demolitionist]] basic or [[Tactician]] aced. [[Frag Grenade (Payday 3)|Frag Grenades]] may be less useful since they're mainly damage-oriented rather than other, more area-oriented throwables such as the [[Flashbang Grenade]] and [[Smoke Grenade]].
+
+This skill perfectly leans into skills that are in the [[Strategist]] tree, like [[Misdirect]]. With Smoke Grenades offering the largest area of effect, and thus the most effective way to mark large crowds of enemies. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,107 @@
+{{Weapon-Tabs|pd2=Signature|akimbo=Akimbo Signature|pd3=FIK PC9}}
+{{Infobox weapon pd3
+|name         = FIK PC9
+|image        = FIK PC9 Icon.png
+|purchase       = 565,000
+|variant       = 225,000
+|unlock        = 18
+|slot        = 1
+|wtype       = 4
+|type        = 1
+|damage        = 65.2
+|armor_pen     = 1.3
+|rpm           = 860
+|mag         = 30
+|max_ammo    = 300
+|ammo_b_min    = 8
+|ammo_b_max    = 11
+|reload_min  = 1.833
+|reload_max  = 2.167
+|equip_time    = 0.267
+|unequip_time  = 0.433
+|falloff_1_dam       = 65.2
+|falloff_1_dist      = 2000
+|falloff_2_dam     = 35
+|falloff_2_dist    = 3000
+|falloff_3_dam   = 29
+|falloff_3_dist  = 3500
+|crit_mult_1         = 1.20
+|crit_dist_1         = 2000
+|crit_mult_2       = 1.10
+|crit_dist_2       = 2500
+|crit_mult_3     = 1.00
+|crit_dist_3     = 3500
+|recoil        =79
+|stability     =40
+|accuracy      =62
+|handling      =55
+|int_name    = PC9}}{{Description|A sturdy submachine gun that uses AR design features to enhance range. Sexy stuff.}}
+The '''FIK PC9''' is a primary SMG in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''. It can be purchased from [[Gage]] in the Vendors menu.
+
+== Available Modifications ==
+<tabber>
+|-|Sight=
+{{UniSigSMG}}
+
+|-|Barrel Extension=
+{{UniExtPis}}
+
+|-|Magazine=
+{{UniMagWpn|FIKPC9|PC9|the 20 round magazine for the MPX|the 45 round magazine for the MPX|the Magpul Mag Assist for magazines chambered in 9x19 attached onto the default FIK PC9 magazine|30|300|20|400|35|210|Base Game|}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerSMG}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapons=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+Veteran Ranger Icon.png|{{color|white|'''{{Tooltip|Veteran Ranger|Not too many bells and whistles, but the AR platform is a marvel of versatility. This setup gives you a true working horse, and there are very few situations this horse can't handle.}}'''}}<br>Renown Vendor<br>[[File:Renown Icon.png|18px]]40<br><br>[[File:Icon Sight Mod.png|24px]]Viewpoint Sight<br>[[File:Icon Barrel Ext Mod.png|24px]]Compact Compensator<br>[[File:Icon Vertical Grip Mod.png|24px]]Angled Ghost Grip<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Ammo Feed|Whenever you pick up ammo, you gain 10% increased damage up to a maximum of 25%. This effect lasts 5 seconds. The timer refreshes on ammo pickup.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Veteran Ranger
+|ammo_base=30 / 300
+|accuracy_base=62
+|handling_base=55
+|recoil_base=79
+|stability_base=40
+|ammo_preset=30 / 300
+|accuracy_preset=64
+|handling_preset=49
+|recoil_preset=79
+|stability_preset=42
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|positive|+2}}
+|handling_diff={{color|negative|-6}}
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|positive|+2}}
+|positive_stats={{color|positive|+10}} Overall Gunkick<br>{{color|positive|+5}} Vertical Gunkick<br>{{color|positive|+5}} Overall Spread<br>{{color|positive|+5}} 
+Vertical Recoil<br>{{color|positive|+5}} Screen Shake Amplitude
+|negative_stats={{color|negative|-5}} Horizontal Recoil<br>{{color|negative|-5}} Targeting Speed<br>{{color|negative|-5}} Overall Swap Speed
+|notes=
+*{{color|skillpd3|1.3x}} sight magnification.
+}}
+</tabber>
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:FIK PC9 Preview.jpg|Inventory preview of the FIK PC9.
+</gallery>
+</tabber>
+
+== Trivia ==
+* The FIK PC9 is based on the SIG-Sauer MPX.
+** The "Veteran Ranger" Iconic is heavily based on the custom MPX used in ''John Wick 3.'' The description even references the infamous horse chase from the movie.
+*The FIK PC9 used by [[Enemies (Payday 3)|SWAT]] and [[Nader|Naders]] is equipped with an EOTech XPS2 sight and PEQ-15 laser and light.
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

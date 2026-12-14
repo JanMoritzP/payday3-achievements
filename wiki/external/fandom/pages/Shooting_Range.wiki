@@ -1,0 +1,14 @@
+The '''Shooting Range''' serves as a singleplayer location to test a heister's loadout.
+
+== Overview ==
+As its name suggests, the Shooting Range is a simple room for testing various builds or weapons in a controlled environment. There are displays showcasing your loadouts and cosmetics and you are able to swap them out individually.
+
+The shooting range itself has buttons modifying a target's range, starting from 10 meters to 45 meters.
+
+[[OVERKILL Weapons]] cannot called in; instead, there is a separate display for players to test out base OVERKILL weapons with no additional modifications or perks.
+
+== Trivia ==
+
+* It is possible to "fail" the Shooting Range "heist" by blowing yourself up.
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3]]

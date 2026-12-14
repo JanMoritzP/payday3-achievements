@@ -9,7 +9,7 @@
 
 - Calls: 3 (hook) · first seen 2026-12-14, last 2026-12-14
 - Mod event: [`heist.loud`](../events.md#heistloud)
-- Where: Road Rage (1), Rock the Cradle (1), Turbid Station (1)
+- Where: Rock the Cradle (1), Road Rage (1), Turbid Station (1)
 - Samples:
   - `[Road Rage t=73s] self=WBP_UI_Widget_RoomStatus_C Widget_RoomStatus`
   - `[Rock the Cradle t=26s] self=WBP_UI_Widget_RoomStatus_C Widget_RoomStatus`

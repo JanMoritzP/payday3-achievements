@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Social Engineering 
+|tree = Grifter 
+|tier = 3
+|exp  = 1000
+|basic=  As long as you're unmasked and have {{color|rush|RUSH}}, employees will ignore you performing illegal actions.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active, employees cannot detect any illegal actions. 
+
+== Strategy ==
+This skill is great use to performing various illegal actions. In heists like [[Diamond District]], there are various pieces of loose loot that can be picked up without alerting [[Civilians (Payday 3)#Employees|employees]]. Paired with [[Walk the Walk]], as long as heisters are not caught by cameras or guards, it allows one to freely commit any actions considered illegal or restricted (such as stealing, lockpicking, or trespassing) as long as {{color|rush|RUSH}} is active.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

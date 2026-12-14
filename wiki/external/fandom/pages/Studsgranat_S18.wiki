@@ -1,0 +1,64 @@
+The '''Studsgranat S18''' is an explosive throwable in ''[[PAYDAY 3]]'' and released in the [[Swedish Weapon Pack]] DLC on May 19th, 2026.
+{{Pd3throwable
+|name = Studsgranat S18
+|image = Studsgranat S18 Icon.png
+|image hud = Frag Grenade HUD.png
+|caption = '''{{color|dlc|THIS IS A SWEDISH WEAPON PACK ITEM!}}<br>'''A frag that leaps off the ground before exploding? Thanks, Sweden!
+|slot = Throwable
+|damage = 400
+|arm pen = 0
+|capacity = 3
+|radius = 8m
+|fuse= Held In Hand
+|time = 3s
+|int = SpringGrenade
+}}
+
+==Overview==
+The Studsgranat S18 shares extremely similar stats to the [[Frag Grenade (Payday 3)|Frag Grenade]], even sharing the same [[Skills (Payday 3)|Skills]] in the Grenadier tree. 
+
+The main gimmick of the Studsgranat S18 is that when thrown, it delays its explosion along with bouncing in the air before detonating. While seeming ineffective - due to the delayed detonation and distance between the Studsgranat S18 and enemies - SWAT will respond as if it's a standard grenade, simply diving onto the ground. While the Studsgranat S18 will not kill the SWAT that dive, it can still damage them and give an opening to kill them or stun them. As well, it can stagger [[Shield (Payday 3)|Shields]], due to how the fragments from the Studsgranat S18 are able to damage the Shield. 
+
+The effectiveness of the Studsgranat S18 can be increased by using Grenadier skills in the Soldier tree. The biggest adjustment can be removing the delayed launch into the air through the use of [[Sudden Impact]].
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Lethal throwable
+* Effective area denial
+* Distracts Shields
+* Staggers enemies not initially killed
+* Enemies not killed will lose most or all armor
+* Distracts enemies
+|cons=
+* Collateral risk against civilians
+* Possible self-inflicted damage
+* Ineffective against Bulldozers
+* Not suited for stealth
+* Detonation time starts while held
+}}
+
+== Skill Upgrades ==
+{{SkillPD3New
+|Bombs Away|image=Bombs Away Icon.png|Soldier|Grenadier|1|1|1|For every skill equipped in this branch, Frag Grenades deal {{color|skillpd3|7.5%}} more damage.|The explosion radius of Frag Grenades increases by {{color|skillpd3|0.25}} meters for every skill equipped in this branch.
+}}
+{{SkillPD3New
+|Burn Damage|image=Burn Damage Icon.png|Soldier|Grenadier|2|1|1|Enemies injured by your Frag Grenades suffer an additional {{color|skillpd3|15%}} damage from all sources.|Raise your Frag Grenade damage bonus to {{color|skillpd3|30%}}.
+}}
+{{SkillPD3New
+|Stockpile: Frag Grenades|image=Stockpile Frag Grenades Icon.png|Soldier|Grenadier|2|1|1|If your loadout contains Frag Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Frag Grenade.|You now gain {{color|skillpd3|3}} additional Frag Grenades at the start of a heist.
+}}
+{{SkillPD3New
+|Scavenger|image=Scavenger Icon.png|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.|The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+}}
+{{SkillPD3New
+|Sudden Impact|image=Sudden Impact Icon.png|Soldier|Grenadier|3|1|1|Frag Grenades now explode on impact.|If a Frag Grenade explodes by colliding with an enemy, it deals an additional {{color|skillpd3|40%}} damage.
+}}
+{{SkillPD3New
+|Mad Bomber|image=Mad Bomber Icon.png|Soldier|Grenadier|4|2|2|When your Frag Grenade explodes, it grants a {{color|skillpd3|25%}} chance to restore {{color|skillpd3|1}} Frag Grenade.|After exploding, your Frag Grenade will break into {{color|skillpd3|2}} smaller grenades that each deal {{color|skillpd3|30%}} of the original grenade's damage. Smaller grenades have a {{color|skillpd3|10%}} chance to restore {{color|skillpd3|1}} Frag Grenade.
+}}
+
+==Trivia==
+*The '''Studsgranat S18''' is based on Spränghandgranat 07 bouncing grenade.
+*The name of the weapon is derived from the Swedish words "studs" (bounce) and "granat" (grenade).
+{{Navbox PD3 Weapons}}

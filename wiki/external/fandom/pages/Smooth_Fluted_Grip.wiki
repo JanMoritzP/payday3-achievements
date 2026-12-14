@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Smooth Fluted Grip
+|image        = Smooth Fluted Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Smooth Fluted Grip is based on the HK G3 Steel SEF Navy Style Trigger Housing.
+|int_name     = Grip{{{1|_RG5}}}_SmoothFluted
+|}}

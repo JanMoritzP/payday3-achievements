@@ -1,0 +1,12 @@
+{{SkillPD3New||Hacker|Hitman|1|1|1|For every skill equipped in this branch, Handguns deal {{color|skillpd3|2.5%}} more damage to unmarked targets, or {{color|skillpd3|10%}} more damage to marked targets.|For every skill equipped in this branch, Handguns receive an accuracy bonus of {{color|skillpd3|5%}}.|image=Bullseye Icon.png}}
+
+== Mechanics ==
+The Basic version gives the heister a boost to damage of Handguns by 2.5% per skill equipped in the Hitman branch when shooting unmarked targets, and 10% per skill equipped in the same branch against marked targets.
+
+The Aced version grants Handguns a 5% boost to accuracy per skill equipped in the Hitman branch.
+
+== Strategy ==
+The Basic version of this skill provides an essentially permanent damage for Handgun-savvy heisters. This bonus is four times as evident when shooting marked targets. The Aced version's boost to accuracy assists when firing primarily from the hip, resulting in up to laser-accurate hip firing.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

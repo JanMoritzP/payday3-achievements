@@ -1,0 +1,107 @@
+[[File:Risks Icon.png|right|thumb|200px|Risks icon.]]Unlike ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]'', which difficulties modified specific elements of a heist, ''[[PAYDAY 3]]'' has optional modifiers that players can choose for greater challenges throughout a heist, but with the benefit of having significantly better rewards.
+
+Risks replaced the [[Modifiers (Payday 3)|Modifiers]] system in Update 3.11.
+
+== Gameplay ==
+Risks in ''PAYDAY 3'' differ from its predecessors and preceding Modifiers system by allowing players to willingly choose a challenge to impose on themselves in exchange for greater rewards. Risks are typically separated into Stealth and Loud categories and can either effect [[Social Stealth]] or how [[Enemies (Payday 3)|enemies]] behave.
+
+== Types of Risks ==
+{| cellpadding=1 style="background-color:hsla(0,0%,50%,.15); width:100%; max-width:100%;"
+|-
+! style="font-weight:normal; background-color:hsla(133, 75%, 50%, 0.4); text-align:center; width:190px; padding:6px;" | '''Risk'''
+! style="font-weight:normal; background-color:hsla(133, 75%, 50%, 0.4); text-align:center; padding:6px;" | '''Effects'''
+! style="font-weight:normal; background-color:hsla(133, 75%, 50%, 0.4); text-align:center; width:70px; padding:6px;" | '''Value'''
+{{Pd3risks
+| risk           = Bad Habits
+| loudeffect1    = Receive {{color|skillpd3|10%}} less healing from all health sources.
+| stealtheffect1 = Every {{color|skillpd3|20}} seconds, while in a Private or Secure Area, half of the players, rounded up, spawn a Point of Interest (POI). <br><br>Guards will investigated the POI without starting a search.<br><br>Old POIs are destroyed when a new one is created.
+| value1         = 1
+| loudeffect2    = Receive {{color|skillpd3|20%}} less healing from all health sources.
+| stealtheffect2 = Every {{color|skillpd3|15}} seconds, while in a Private or Secure Area, half of the players, rounded up, spawn a Point of Interest. 
+| value2         = 1
+| loudeffect3    = Receive {{color|skillpd3|30%}} less healing from all health sources.
+| stealtheffect3 = Every {{color|skillpd3|10}} seconds, while in a Private or Secure Area, half of the players, rounded up, spawn a Point of Interest (POI). 
+| value3         = 2
+}}
+{{Pd3risks
+| risk           = Enhanced Electronics
+| loudeffect1    = You can no longer shoot while being electrocuted by a [[Zapper]].
+| stealtheffect1 = There is no guard in the camera room. Cameras can not be permanently disabled.
+| value1         = 2
+}}
+{{Pd3risks
+| risk           = Picky Zipline
+| loudeffect1    = Bags can't be sent on ziplines unless carried.
+| stealtheffect1 = Bags can't be sent on ziplines unless carried.
+| value1         = 1
+}}
+{{Pd3risks
+| risk           = Police Drills
+| loudeffect1    = [[Enemies (Payday 3)|Enemy]] accuracy is increased by {{color|skillpd3|30%}}.
+| stealtheffect1 = All cameras are replaced with indestructible Titan cameras.
+| value1         = 3
+}}
+{{Pd3risks
+| risk           = Realistic Experience
+| loudeffect1    = [[Sniper (Payday 3)|Snipers]] no longer have a visible laser.
+| stealtheffect1 = Guard will detect you in Public Areas.
+| value1         = 3
+}}
+{{Pd3risks
+| risk           = Scrawny 
+| loudeffect1    = Bag weight tier increased by {{color|skillpd3|1}}. Maximum weight is unchanged.
+| stealtheffect1 = Bag weight tier increased by {{color|skillpd3|1}}. Maximum weight is unchanged.
+| value1         = 1
+| loudeffect2    = Bag weight tier increased by {{color|skillpd3|2}}. Maximum weight is unchanged.
+| stealtheffect2 = Bag weight tier increased by {{color|skillpd3|2}}. Maximum weight is unchanged.
+| value2         = 2
+}}
+{{Pd3risks
+| risk           = Sensory Overlord
+| loudeffect1    = [[Shield (Payday 3)|Shields]] have tactical flashlights that can blind you if viewed for an extended period.
+| stealtheffect1 = Radios will trigger randomly after a guard is taken out.
+| value1         = 1
+}}
+{{Pd3risks
+| risk           = Shrinkflation
+| loudeffect1    = Deployables have {{color|skillpd3|1}} charges. Empty deployables cannot be placed.
+| stealtheffect1 = The total number of radios before search begins is reduced by {{color|skillpd3|1}}.
+| value1         = 1
+| loudeffect2    = Deployables have {{color|skillpd3|2}} charges. Empty deployables cannot be placed.
+| stealtheffect2 = The total number of radios before search begins is reduced by {{color|skillpd3|2}}.
+| value2         = 2
+| loudeffect3    = Deployables have {{color|skillpd3|3}} charges. Empty deployables cannot be placed.
+| stealtheffect3 = The total number of radios before search begins is reduced by {{color|skillpd3|3}}.
+| value3         = 2
+}}
+{{Pd3risks
+| risk           = Ultra-Fast Fashion
+| loudeffect1    = All of your tools expire and self-destroy after {{color|skillpd3|15}} seconds after deployment and will not auto-replenish.
+| stealtheffect1 = All of your tools expire and self-destroy after {{color|skillpd3|15}} seconds after deployment and will not auto-replenish.
+| value1         = 1
+| loudeffect2    = All of your tools expire and self-destroy after {{color|skillpd3|15}} seconds after deployment and will not auto-replenish.
+| stealtheffect2 = All of your tools expire and self-destroy after {{color|skillpd3|15}} seconds after deployment and will not auto-replenish.
+| value2         = 2
+}}
+{{Pd3risks
+| risk           = Zero Tolerance
+| loudeffect1    = [[Zapper|Zapper]] batteries and [[Nader|Nader]] grenade belts no longer deal damage when detonated.
+| stealtheffect1 = [[Civilians (Payday 3)|Civilians]] treat unmasked players as masked in Private Areas.
+| value1         = 1
+| loudeffect2    = [[Shield (Payday 3)|Shield]] windows are unbreakable. The [[Techie|Techie's]] refraction shields are harder to see through from most angles.
+| stealtheffect2 = Cameras detect unmasked players in Public Areas
+| value2         = 2
+| loudeffect3    = [[Cloaker (Payday 3)|Cloakers]] are wearing refraction armor. [[Bulldozer (Payday 3)|Dozers]] can no longer be staggered.
+| stealtheffect3 = Guards immediately arrest you instead of escorting you out of Private Areas.
+| value3         = 2
+}}
+|}
+
+== Trivia ==
+*A select amount of Risks are inspired by the previous Modifiers system.
+**The stealth effect for Police Drills is based on Titan Cameras.
+**The loud effect for Sensory Overlord is based on Tactical Flashlights.
+**The stealth effect for Zero Tolerance 2 is based on Threat Detection System.
+**The stealth effect for Enhanced Electronics is based on AI Surveillance System.
+{{Navbox PAYDAY 3}}
+[[Category:Gameplay (Payday 3)]]

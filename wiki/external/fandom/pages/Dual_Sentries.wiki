@@ -1,0 +1,16 @@
+{{SkillPD3
+|name = Dual Sentries
+|tree = Engineer 
+|tier = 6
+|exp  = 10000
+|basic=  
+You can now deploy a second sentry turret, but all your turrets build heat 50% faster while shooting.}}
+==Mechanics==
+You can carry {{color|positive|1}} additional [[Sentry Turret]], however each Sentry will build up heat {{color|negative|50}}% faster.
+
+== Strategy ==
+The main appeal of this skill is having an additional [[Sentry Turret]], with the main drawback of having a {{color|negative|50}}% increased heat build up. Having already equipped previous skills in the Engineer line, the previous {{color|negative|50}}% heat build up can be greatly reduced and even zero out with the right skills as long as you have both the basic and aced version of [[Engineer]] and [[Cooling System]] equipped. 
+
+While the {{color|negative|50}}% increased heat build up may seem daunting, having double the firepower is extremely worth it. Staying in close proximity will likely prevent anything from going wrong with your Sentry Turrets, with each Sentry Turret being able to hold up on its own as long as they are placed smartly in chokepoints. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

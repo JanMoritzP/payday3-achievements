@@ -1,0 +1,84 @@
+{{Game-Tabs|pd2=Civilians|pd3=Civilians (Payday 3)|pdth=Civilians}}{{Quote|Don't kill the civilians, it'll cut into our profits!|[[Shade]] upset at a heister for killing a hostage due to cleaner expenses (unused dialogue)}}
+
+As customary across all ''PAYDAY'' games, aside from law enforcement enemies, most of the NPCs encountered in ''[[PAYDAY 3]]'' are '''civilians''', innocent bystanders who may be present when a heist begins. Civilians in ''PAYDAY 3'' have entirely new functionalities and mechanics, necessitating a new approach to them rather than simply tying them down and escorting them around the premises.
+
+== Gameplay ==
+A large number of civilians are present in all of ''PAYDAY 3''<nowiki/>'s maps. The implementation of [[Social Stealth]] adds a new layer of depth to approaching civilians in stealth, unlike in ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''. There are two types of civilians:
+
+# Civilians
+# Employees
+
+Unlike guards and cameras, civilians cannot detect a player in casing mode, though if they see a player masking up, will immediately begin panicking. Panicking civilians will usually either call the police or flee the map boundaries, causing stealth to break. As an alternative to killing poorly placed alerted civilians - like in the prior entries - some civilians can instead end up running to an area more strategically viable for controlling crowds. Alternatively, civilians can be escorted or grabbed as human shields, allowing for greater opportunities to hide them in places where guards are unlikely to investigate.
+
+Players may [[shout]] at civilians to intimidate them and get them to lie on the ground, or produce any kind of noise which gives the same result, such as shooting next to them. Alternatively, if a particularly stubborn civilian refuses to surrender, simply slam them via melee, which will immediately force them onto the ground (and can be safely done as it does no damage to them). Civilians on the ground can be restrained with cable ties to render them immobile until moved by the players, though civilians not restrained can have dangerous opportunities to escape and contact the police.
+
+=== Civilians ===
+Civilians are, similar to their appearance in prior ''PAYDAY'' entries, random NPCs who roam the map. Unlike the prior entries, they will completely ignore illegal activities, such as lockpicking, trespassing into secure areas or stealing valuable loot, as long as the player is unmasked.
+
+A civilian who detects a fully masked player will be shocked for a few moments, and if the player doesn't intervene, will attempt to either flee from the area or press a panic button if available. Once they leave the map or press the button, the alarm will be raised.
+
+=== Employees ===
+While employees are similar to civilians, employees of a heist are able to snuff out illegal activities that civilians typically ignore. They are appropriately dressed NPCs that are expected to be found working at the heist's location, such as bank employees, maintenance workers, or bartenders.
+
+Employees can detect the following activities:
+
+* Trespassing in a secure area
+* Lockpicking
+* Stealing illegal loose items
+* Committing illegal activities (typing on keypads, using keycards)
+If an employee detects a player committing illegal actions, they will approach you and call over the nearest guard to arrest you.
+
+Similar to civilians, an employee who detects a fully masked player will be shocked for a few moments, and if the player doesn't intervene, will attempt to either flee from the area or press a panic button if available. Once they leave the map or press the button, the alarm will be raised.
+
+=== VIP Civilians ===
+[[File:VIP civilian.png|thumb|A "VIP" civilian (Ryley Larsen) as highlighted in [[Diamond District]].]]
+In certain heists in ''PAYDAY 3'', there are special "VIP" characters whose presence are vital to the success of the mission or simply necessary for a mission objective (optional or not). Unlike in ''PAYDAY: The Heist'' or ''PAYDAY 2'', however, most "VIP" civilians can be killed, which often hinders heist progress. Heists where VIP civilians appear are listed below:
+
+* [[No Rest For The Wicked]]: three executives (considered employees) will roam the second floor. At least one of them is required for the vault's biometric scan. Killing all three executives will force the heist loud, as stealth is no longer possible.
+* [[Dirty Ice]]: the branch manager, [[Minor characters (Payday 3)#Ryley Larsen|Ryley Larsen]], will hang around near the receptionist desk in the main showroom. She is required to unlock the scanning room next to the VIP showroom, and will leave the heist after a short period of time, locking heisters out from a higher reward. She will be moved into the employee break room permanently if one uses the Distracted Manager favor.
+* [[Rock The Cradle]]: the club accountant, [[Minor characters (Payday 3)#Maximo Avila|Maximo Aiva]], found in the VIP area, will give players his business card and is needed to bypass the biometric scanner, should players choose to open the crypto wallet vault with a fake phone call. He will unlock the biometric scanner by himself for a short time if tricked with a fake phone call, but otherwise must be forced to open the vault by taking him as a human shield and throwing him onto the scanner.
+* [[Gold & Sharke]]: a randomly chosen employee from one of the three QR-locked offices is required to unlock the biometric scanner blocking the stairs to the second floor during loud. Otherwise, if the employee can't be located or is dead, the gate must be drilled open.
+* [[Touch The Sky]]: [[Mason Laurent]], the penthouse owner, must be forced onto the biometric scanner to unlock the hidden panic room in his office. If he is killed or reaches the panic room at any time, the panic room must be drilled or blown open. Once Mason reaches the panic room, he will become a unique [[Bulldozer (Payday 3)|Bulldozer]] variant wearing partial armor.
+* [[Turbid Station]]: a QUANTZ employee roaming the underground section must be forced onto a biometric scanner locking a room to a hackable computer, which is required for one of the trains containing loot. If killed, Shade will task players with scanning Wi-Fi signals instead.
+* [[Diamond District]]: Ryley Larsen can be found either outside the pink jewelry store or inside its garage. She is required to open the vault via biometric scanner, and will never leave the location (unless she escapes once the heist goes loud).
+* [[Shopping Spree]]: should the appropriate favor be used, Pietro can be kidnapped by the Payday gang. He must be escorted to the heist's designated extraction zone, which may either come in the form of stealing his favourite sports car on display, or via helicopter.
+
+== Handling Civilians/Hostages ==
+
+=== Cable Ties ===
+Cable ties are used to take civilians hostage. When civilians are ordered to lie down, a player can use cable ties to tie them up. This stops the [[Police Custody#Hostage Trading|hostages]] from running away and possibly alerting the police. Unlike previous ''PAYDAY'' entries, cable ties are infinite, but the speed of tying hostages can be sped up with [[Trade Broker]] aced.
+
+=== Hostages ===
+Although hostages remain relatively unchanged in ''PAYDAY 3'', hostages who had their cable ties removed by hostage rescue teams can no longer be tied down or intimidated, making their way out of the heist. In this state, they also cannot be damaged or killed.
+
+Law enforcement hostages no longer kneel on the ground and instead lie on the floor like any other hostages. They are also counted as civilians once they drop their weapons.
+
+=== Human Shield ===
+Civilians can be grabbed as human shields. Human shields automatically unties hostages. In stealth, this is used to move civilians around to specific areas that their pathfinding AI may struggle getting to. During loud, human shields can be used to negate portions of incoming fire, forcing enemies to close the gap between you and them.
+
+=== General ===
+When a civilian is tied, they will be unable to alert the police and unable to move, and must wait for a police officer to free them.
+
+Cable-tied hostages provide the following benefits:
+
+# Delaying the first [[Assault Waves|Assault Wave]] by negotiating with police during the first Control phase. The number of hostages that must be traded will continually increase. Skills within the [[Skills (Payday 3)#Puppet Master|Puppet Master skill subtree]] can help offset the amount of hostages needed to delay.
+# Trading for [[consumables]] in-between Control phases. Skills within the [[Skills (Payday 3)#Puppet Master|Puppet Master skill subtree]] can significantly increase the amount of consumables given.
+# Trading hostages to get crew members out of custody in-between assault waves.
+# Preventing hostages from escaping the premises, either in stealth or loud.
+# Force regular and special units to behave differently in the presence of hostages, especially if one has grabbed a hostage as a human shield.
+## Regular and Heavy SWATs will switch to their secondary pistols.
+## [[Nader]] units will use flashbangs instead of tear gas.
+
+== Achievements ==
+{{Achievement|Crowd Control|3=Complete Road Rage without letting a single civilian flee, die or be traded on Hard or above.|image=Crowd Control PD3.jpg}}{{Achievement|Insurance Policy|jpg|Complete Touch The Sky with 4 active human shields on Hard or above.}}
+
+== Trivia ==
+
+* Hostages originally did not trade armor repair kit consumables on ''PAYDAY 3''<nowiki/>'s launch.
+* Hostages will often speak should a heist go loud, usually begging to be let go, warning others to not resist, or expressing frustration at being taken hostage by the Payday gang.
+* Hostage voicelines will override any unique voices that a civilian or employee has, such as Mason Laurent, who has no unique hostage voicelines despite being an ex-[[Murkywater]] veteran.
+* Guards or law enforcement taken hostage via [[Scare Tactics]] have unique voicelines when being forced to surrender, but will become silent upon being tied down.
+* For unknown reasons, the law enforcements that spawn during the stealth phase of [[Cook Off (Payday 3)|Cook Off]] will play no voicelines when being dominated by [[Menacing]]. Additionally, the gangsters already apprehended by the police in the heist will have no unique voicelines despite operating a meth lab.
+* [[Shield (Payday 3)|Shield]] and regular SWAT units have unique voicelines reacting to a player holding a human shield.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

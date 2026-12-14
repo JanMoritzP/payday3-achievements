@@ -1,0 +1,15 @@
+== Note ==
+:The code is extremely simple and everything must be typed in manually when adding the template to a page.
+
+== Parameters ==
+:<b>|name</b> - Name of the enemy. If not given, the {{PAGENAME}} will be used instead.
+:|<b>image</b> - The image of the enemy. Example: Bulldozer PD3.jpg
+
+:<b>|type</b> - The type of enemy. This information must be typed in manually.
+:<b>|health</b> - How much health points the enemy has. This information must be typed in manually.
+:<b>|armor</b> - How much health points the enemy has. This information must be typed in manually.
+:<b>|hardness</b> - The resistance against armor penetration stat of weapons. This information must be typed in manually.
+:<b>|visorarmor</b> - The armor values of the visor (likely the visor on the shield and the bulldozer). This information must be typed in manually.
+:<b>|visorhardness</b> - The resistance against armor penetration stat of weapons. This information must be typed in manually.
+:<b>|int_name</b> - The internal name of the enemy in the game files. This information must be typed manually.
+:<b>|va</b> - Voice actor of the enemy/special unit.

@@ -1,0 +1,76 @@
+{{Quote|You sure you want to do this? We've never hit anything this big. You should have given me another week to vet the info.|[[Shade]] speaking to [[Houston]] at the start of the Tutorial.}}
+[[File:Tutorial Preview.png|right|thumb|200px|Preview of the Tutorial.]]
+The '''Tutorial''' serves as a basic introduction to ''[[PAYDAY 3]]''<nowiki>'</nowiki>s core gameplay mechanics. Taking place at [[First World Bank (Payday 3)|First World Bank]] during its after-hours, [[Shade]] oversees [[Houston]] as he infiltrates the bank.
+==Overview==
+The Tutorial is a basic and linear heist that is able to introduce gameplay mechanics in a controlled environment. 
+
+Upon playing the Tutorial, the player will be locked into using the following items in a set loadout:
+
+*Character set to Houston
+*[[CAR-4 (Payday 3)|CAR-4]] - with the [[Classic RDS]] equipped
+*[[Stryk 7]] - with the [[Obelisk Silencer]] and [[Slate RDS]] equipped
+*[[M135 Arges]]
+*[[Frag Grenade (Payday 3)|Frag Grenade]]
+*[[Micro Cam|Micro Cams]]
+*[[Ammo Bag (Payday 3)|Ammo Bag]]
+*[[Armor Lining#Specialist_Frame|Specialist Frame]] with {{color|skillpd3|2}} [[Armor Lining#Impact_Plate|Impact Plates]]
+*No [[Skills (Payday 3)|Skills]] equipped
+*[[Masks (Payday 3)#Moulds|The OG mask]]
+
+==Objectives== 
+#Reach the garage basement
+#Walk past the police
+#Reach the sewers
+##Get escorted
+##Use the lure
+##Sneak past the cameras
+#Get through the sewers
+##Get through the bars
+#Get through the metro tunnels
+##Put on your mask
+##Kill the guard
+##Answer the guard's radio
+##Hide the body
+#Infiltrate the bank
+##Force scan an employee
+##Tie up the employee
+#Disable the cameras
+##Find a blue keycard
+##Kill the guard
+##Answer the guard's radio
+#Locate the vault
+##Use the cameras
+#Reach the vault
+##Use the QR-reader to enter the bank
+##Tie up the employees
+#Access the vault
+##Find and enter the code: <2 randomly generated codes>
+#Loot the vault
+##Crack the safe
+#Leave the vault through the lasers
+#Prepare for combat
+##Place down an ammo bag
+##Trade the employees
+#Get out of the bank
+##Place a drill on the gate
+##Defend the drill
+##Remove the drill
+##Call in the OVERKILL weapon
+#Secure the loot
+#Escape
+
+==Trivia==
+*The internal name for the Tutorial is "pharaoh".
+**Audio related files refer to the Tutorial as "tuto_new".
+*One of Shade's lines - "I checked Bain's file. This was the bank where he first contacted you." - is likely a reference to the [[PAYDAY: The Web Series]], in which Houston alongside [[Chains]], [[Dallas]], and [[Wolf]], rob a branch of First World Bank in Washington DC in the first two episodes.
+**Although, the branch of First World Bank seen in The Web Series has a drastically different appearance and takes place in Washington DC as opposed to New York. Likely implying that Shade is simply referring to the conglomerate of locations rather than the specific branch.  
+[[File:Tutorials Preview Old.png|right|thumb|300px|Preview of the previous Tutorials.]]
+*Originally named the Killhouse, the game's tutorial was broken into four separate smaller levels, taking place in a warehouse and presumed safehouse. Each of the four sections focused on different aspects of the game - Loud, Crowd Control,  Stealth, and Casing Mode - rather than a singular linear level.
+**[[Chains]] was originally the primary heister to interact with Shade.
+**In the Crime.NET UI, the Killhouse was referred to as "Lessons".
+**The Killhouse was the only set of gameplay stored locally on the player's device. Making them the only part of the game fully accessible and playable without an internet connection.
+***Though this could only be achieved through playing on either a PlayStation or Xbox system, and without having a subscription to PlayStation Plus or Xbox Game Pass.
+**Originally, Shade insisted the player "go easy" on the actors she hired to populate the area. Despite this, real bullets and lethal force appear to be used.
+**The Crowd Control section of the Killhouse was used during ''PAYDAY 3''<nowiki>'</nowiki>s Peer-to-Peer and HEAT Meter play-tests to quickly reward players cash and levels in only the external beta mode.
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3]]

@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Frugal Thrower
+|tree = Infiltrator  
+|tier = 7
+|exp  = 10000
+|basic=  Throwables you use have a {{color|positive|20}}% chance to be replenished after they are destroyed.}}
+==Mechanics==
+All throwables have a {{color|positive|20}}% to be refunded when thrown.
+
+== Strategy ==
+While this does give the chance for throwables to be refunded, it's better to invest in [[Scrounger]] to maintain throwables. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

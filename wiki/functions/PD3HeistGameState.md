@@ -18,7 +18,7 @@
 `/Script/Starbreeze.PD3HeistGameState:Multicast_SetAssaultPhaseEndTime`
 
 - Calls: 21 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Road Rage (9), Turbid Station (9), Rock the Cradle (3)
+- Where: Turbid Station (9), Road Rage (9), Rock the Cradle (3)
 - Samples:
   - `[Road Rage t=88s] self=BP_HeistGameState_C BP_HeistGameState_C_2147471045  EndTime=267.661`
   - `[Road Rage t=118s] self=BP_HeistGameState_C BP_HeistGameState_C_2147471045  EndTime=268.662`
@@ -60,7 +60,7 @@
 
 - Calls: 20 (catalog) · first seen 2026-12-14, last 2026-12-14
 - Mod event: [`heist.loud`](../events.md#heistloud)
-- Where: Road Rage (7), Turbid Station (7), Rock the Cradle (6)
+- Where: Turbid Station (7), Road Rage (7), Rock the Cradle (6)
 - Samples:
   - `[Road Rage t=73s] self=BP_HeistGameState_C BP_HeistGameState_C_2147471045  HeistState=2`
   - `[Road Rage t=88s] self=BP_HeistGameState_C BP_HeistGameState_C_2147471045  HeistState=5`

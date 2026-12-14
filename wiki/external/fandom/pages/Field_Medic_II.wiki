@@ -1,0 +1,14 @@
+{{SkillPD3New
+||image=Field Medic II Icon.png|Conman|Pill Pusher|2|1|2|Your Medic Bag comes with {{color|skillpd3|1}} additional charge.|If your loadout contains a Medic Bag at the start of a heist, receive {{color|skillpd3|1}} additional Medic Bag.
+}}
+==Mechanics==
+The Base version raises the total amount of charges in a [[Medic Bag]] by {{color|skillpd3|1}}.
+
+The Aced version raises the total amount of deployable Medic Bags by {{color|skillpd3|1}}.
+==Strategy==
+The Base version allows for the ability to carry a Medic Bag with {{color|skillpd3|6}} total charges.
+
+The Aced version can greatly increase the amount of uses in a Medic Bag. Effectively doubling the total amount of charges with {{color|skillpd3|2}} Medic Bags.
+{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

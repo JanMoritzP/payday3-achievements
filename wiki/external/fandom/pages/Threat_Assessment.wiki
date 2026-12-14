@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Threat Assessment
+|tree = Strategist 
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have {{color|grit|GRIT}}, you take {{color|positive|20}}% less damage from any marked target.}}
+==Mechanics==
+While {{color|grit|GRIT}} is active, an additional {{color|positive|20}}% less damage from all marked enemies. 
+
+== Strategy ==
+When used with other marking and [[Assassin]] tree skills, along with [[Smoke Grenade|Smoke Grenades]]. Taking {{color|positive|20}}%  less damage from enemies, especially on Overkill, is extremely useful, especially since this is separate from the {{color|grit|GRIT}} buff.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

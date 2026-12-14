@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = 12G Obelisk Silencer
+|image        = 12G Obelisk Silencer.png
+|source       = Base Game
+|cost         = {{{1|200,000}}}
+|stat_1       = Overall Spread
+|stat_1_value = 5
+|stat_2       = Damage Distance
+|stat_2_value = -5
+|special      = S
+|comp         =
+<small>'''Shotguns:'''</small><br>[[Justicar|{{color|white|Justicar}}]]{{•}}[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Locomotive 12G (Payday 3)|{{color|freepd3|Locomotive 12G}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The 12G Obelisk Silencer is based on the SilencerCo Salvo 12G Suppressor.
+*The 12G Obelisk Silencer shares an identical name to the [[Obelisk Silencer]], this is due to both having extremely similar designs made by SilencerCo, albeit adjusted to fit their associated caliber.
+*Interestingly, the name choice of Obelisk is likely meant to sound similar to "Osprey", the real model name for the Obelisk Silencer. However, the 12G Obelisk has the model name of "Salvo".
+|int_name     = BarrelExt_12GObelisk
+|}}

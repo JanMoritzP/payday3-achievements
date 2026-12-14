@@ -1,0 +1,15 @@
+{{Infobox weapon mod pd3
+|name         = Angled Ghost Grip
+|image        = Angled Ghost Grip.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Spread
+|stat_1_value = 5
+|stat_2       = Horizontal Recoil
+|stat_2_value = 5
+|stat_3       = Vertical Recoil
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[KU-59|{{color|white|KU-59}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|white|Blyspruta MX63}}]]{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|white|SA A144}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[Mosconi 12 Classic|{{color|white|Mosconi 12 Classic}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[SG Compact-7|{{color|white|SG Compact-7}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[Russell JB-9|{{color|dlc|Russell JB-9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Angled Ghost Grip is based on the Fortis SHIFT Short Angled M-LOK Fore Grip.
+|int_name     = VerticalGrip_AngledGhost
+|}}

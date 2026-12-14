@@ -1,0 +1,124 @@
+{{Quote|Why bother with subtlety when appropriate force will do the job in a fraction of the time? The Brute Force Crimebond gives you everything you need to make a long story short, and look smashing while you do.|The Shop Description}}
+{{Pd3dlc
+|name       = Brute Force Crimebond
+|image      = File:BF Crimebond.jpg
+|caption    = Brute Force Crimebond keyart.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertaiment
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X/S
+|release    = September 22, 2026
+|price      = $9.99 USD
+|type       = 6
+|store      = [https://store.steampowered.com/app/5101770/PAYDAY_3_Brute_Force_Crimebond/ Steam Store]<br>[https://store.epicgames.com/p/payday-3-payday-3-brute-force-crimebond-cfffe5?lang=en-US Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PAYDAY3CRIME01NA PlayStation Store]<br>[https://www.xbox.com/en-US/games/store/payday-3-brute-force-crimebond/9pfs9c27jgfp Xbox Store]
+}}
+The '''Brute Force Crimebond''' is the eighth paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]'', released on September 22, 2026, alongside Update 3.9.
+
+Once purchased, {{color|skillpd3|1}} every item in the four sets will be available for purchase with in-game money in the Blackmarket's [[Crimebonds]] menu.
+
+Items marked in '''{{color|crimebond|orange}}''' <u>DO NOT</u> require DLC ownership to be purchased, instead being bought through [[Renown|Renown Levels]] - ownership of the DLC will cause these items to be purchasable with in-game cash instead. Items marked in '''{{color|dlc|yellow}}''' can only be purchased or acquired with DLC ownership.
+==Weapons==
+<tabber>
+Secondary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Locomotive 12G Icon.png|link=Locomotive 12G (Payday 3)|'''[[Locomotive 12G (Payday 3)|{{color|dlc|Locomotive 12G}}]]'''
+</gallery>
+|-|Overkill=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+OVE9050 Icon.png|link=OVE9050 |'''[[OVE9050 |{{color|crimebond|OVE9050}}]]'''
+</gallery>
+|-|Iconic=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Zokas-17 Insurgent Icon.png|link=Insurgent|'''[[Zokas-17#Iconic|{{color|crimebond|Zokas-17 "Insurgent"}}]]'''
+WAR-45 Midas Icon.png|link=Midas|'''[[WAR-45#Iconic|{{color|dlc|WAR-45 "Midas"}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>
+Universal=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Breacher Muzzle.png|link=Breacher Muzzle|'''{{color|dlc|Breacher Muzzle}}'''
+Torqued Choke.png|link=Torqued Choke|'''{{color|crimebond|Torqued Choke}}'''
+</gallery>
+|-|Locomotive 12G=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+L12G Light Grip.png|link=Locomotive 12G (Payday 3)#Avaiabile Modifications|'''{{color|dlc|Light Grip}}'''
+L12G Molded Grip.png|link=Locomotive 12G (Payday 3)#Avaiabile Modifications|'''{{color|dlc|Molded Grip}}'''
+L12G Raised Grip.png|link=Locomotive 12G (Payday 3)#Avaiabile Modifications|'''{{color|dlc|Raised Grip}}'''
+L12G Biofit Vertical Grip.png|link=Locomotive 12G (Payday 3)#Avaiabile Modifications|'''{{color|dlc|Biofit Vertical Grip}}'''
+L12G Skeletal Vertical Grip.png|link=Locomotive 12G (Payday 3)#Avaiabile Modifications|'''{{color|dlc|Skeletal Vertical Grip}}'''
+L12G Slim Vertical Grip.png|link=Locomotive 12G (Payday 3)#Avaiabile Modifications|'''{{color|dlc|Slim Vertical Grip}}'''
+</gallery>
+|-|OVE9050=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+OVE9050 Diamond Blade.png|link=OVE9050#Avaiabile Modifications|'''{{color|crimebond|Diamond Blade}}'''
+OVE9050 Silent Blade.png|link=OVE9050#Avaiabile Modifications|'''{{color|crimebond|Silent Blade}}'''
+OVE9050 Shredder Blade.png|link=OVE9050#Avaiabile Modifications|'''{{color|crimebond|Shredder Blade}}'''
+</gallery>
+</tabber>
+===Weapon Cosmetics===
+<tabber>
+Charms=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Deathgrip Icon.png|link=Charms (Payday 3)#Brute Force|'''[[Charms (Payday 3)#Brute Force|{{color|crimebond|Deathgrip}}]]'''
+Splitting Headache Icon.png|link=Charms (Payday 3)#Brute Force|'''[[Charms (Payday 3)#Brute Force|{{color|dlc|Splitting Headache}}]]'''
+</gallery>
+|-|Stickers=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Chains the Saw Man Icon.png|link=Stickers#Brute Force|'''[[Stickers#Brute Force|{{color|dlc|Chains the Saw Man}}]]'''
+Let it Rip Icon.png|link=Stickers#Brute Force|'''[[Stickers#Brute Force|{{color|dlc|Let it Rip}}]]'''
+Sawbreeze Icon.png|link=Stickers#Brute Force|'''[[Stickers#Brute Force|{{color|dlc|Sawbreeze}}]]'''
+Warning Saw! Icon.png|link=Stickers#Brute Force|'''[[Stickers#Brute Force|{{color|crimebond|Warning: Saw!}}]]'''
+</gallery>
+|-|OVERKILL Skins=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+OVE9050 Iconoclast 9050 Icon.png|link=OVE9050#Skins|'''[[OVE9050#Skins|{{color|dlc|Iconoclast 9050}}]]'''
+OVE9050 Maniac's 9050 Icon.png|link=OVE9050#Skins|'''[[OVE9050#Skins|{{color|dlc|Maniac's 9050}}]]'''
+OVE9050 Sabot 9050 Icon.png|link=OVE9050#Skins|'''[[OVE9050#Skins|{{color|dlc|Sabot 9050}}]]'''
+</gallery>
+</tabber>
+==Appearance==
+<tabber>
+Emotes=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Cut Throat Icon.png|link=Emotes#Brute Force|'''[[Emotes#Brute Force|{{color|dlc|Cut Throat}}]]'''
+Hush Icon.png|link=Emotes#Brute Force|'''[[Emotes#Brute Force|{{color|dlc|Hush}}]]'''
+Rock On Icon.png|link=Emotes#Brute Force|'''[[Emotes#Brute Force|{{color|crimebond|Rock On}}]]'''
+</gallery>
+|-|Gloves=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Anarchist's Chained Chaos Icon.png|link=Gloves#Brute Force|'''[[Gloves#Brute Force|{{color|dlc|Anarchist's Chained Chaos}}]]'''
+Choke Holds Icon.png|link=Gloves#Brute Force|'''[[Gloves#Brute Force|{{color|dlc|Choke Holds}}]]'''
+Maniac's Grip Icon.png|link=Outfits#Brute Force|'''[[Outfits#Brute Force|{{color|dlc|Maniac's Grip}}]]'''
+Meat Hooks Icon.png|link=Gloves#Brute Force|'''[[Gloves#Brute Force|{{color|crimebond|Meat Hooks}}]]'''
+</gallery>
+|-|Masks=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Face of Death Icon.png|link=Masks (Payday 3)#Brute Force|'''[[Masks (Payday 3)#Brute Force|{{color|dlc|Face of Death}}]]'''
+Maniac's Grin Icon.png|link=Masks (Payday 3)#Brute Force|'''[[Masks (Payday 3)#Brute Force|{{color|dlc|Maniac's Grin}}]]'''
+Street Anarchist Icon.png|link=Masks (Payday 3)#Brute Force|'''[[Masks (Payday 3)#Brute Force|{{color|dlc|Street Anarchist}}]]'''
+</gallery>
+|-|Outfits=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Abattoir Icon.png|link=Outfits#Brute Force|'''[[Outfits#Brute Force|{{color|crimebond|Abattoir}}]]'''
+Killer Fit Icon.png|link=Outfits#Brute Force|'''[[Outfits#Brute Force|{{color|dlc|Killer Fit}}]]'''
+Maniac's Garb Icon.png|link=Outfits#Brute Force|'''[[Outfits#Brute Force|{{color|dlc|Maniac's Garb}}]]'''
+Renegade Anarchist Icon.png|link=Outfits#Brute Force|'''[[Outfits#Brute Force|{{color|dlc|Renegade Anarchist}}]]'''
+</gallery>
+</tabber>
+
+===Customization===
+<tabber>Colors=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Reckless Use Icon.png|link=Colors (Payday 3)#Brute Force|'''[[Colors (Payday 3)#Brute Force|{{color|dlc|Reckless Use}}]]'''
+</gallery>
+|-|Patterns=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+In Half Icon.png|link=Patterns (Payday 3)#Brute Force|'''[[Patterns (Payday 3)#Brute Force|{{color|dlc|In Half}}]]'''
+Maniac Icon.png|link=Patterns (Payday 3)#Brute Force|'''[[Patterns (Payday 3)#Brute Force|{{color|dlc|Maniac}}]]'''
+</gallery>
+</tabber>
+
+==External Links==
+*[https://www.paydaythegame.com/payday3/updates/bruteforce/ Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Brute Force Crimebond DLC]]

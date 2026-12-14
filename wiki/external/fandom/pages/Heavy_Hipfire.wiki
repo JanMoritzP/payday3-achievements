@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Heavy Hipfire
+|tree = Gunslinger
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have {{color|edge|EDGE}}, hipfire shots will cause heavy stagger.}}
+==Mechanics==
+While {{color|edge|EDGE}} is active, all hipfire shots will inflict a heavy stagger effect.
+
+== Strategy ==
+A heavy stagger effect can be put to great use with shotguns because of their high volume of spread, like the [[FSA-12]] and [[M7 Pursuivant]] already thriving in this type of build. Since shotguns already have a large spread, shots can become even more effective in crowd control.
+
+Weapons with a high rate of fire that require more shots to kill enemies, like the [[Ziv Commando]] and [[FIK PC9]], can also thrive with stagger effects.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

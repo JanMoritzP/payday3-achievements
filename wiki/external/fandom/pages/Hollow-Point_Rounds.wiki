@@ -1,0 +1,13 @@
+{{SkillPD3New|image=Hollow-Point Rounds Icon.png||Soldier|Commando|3|2|3|Assault Rifles and LMGs deal {{color|skillpd3|15%}} more health damage.|Raises your health damage bonus from Assault Rifles and LMGs to {{color|skillpd3|40%}}.}}
+
+== Mechanics ==
+The Basic version raises the total health damage potential of Assault Rifles and LMGs up {{color|skillpd3|15%}}.
+
+The Aced version raises the total health damage potential of Assault Rifles and LMGs up {{color|skillpd3|40%}} from {{color|skillpd3|15%}}.
+== Strategy ==
+The Basic and Aced versions of this skill should be a serious consideration for any heister using Assault Rifles and LMGs. Given how Armor Penetration works, it's possible to bypass armor and deal damage directly to the enemy's health pool, resulting in faster time to kill. Even if not the case, more damage is still more damage. 
+
+== Trivia ==
+Hollow-point rounds are a special type of ammunition where the projectile, on impact, spreads and "flowers" out into a large spread internally of the target. Since this projectile acts this way, these specific types of rounds are typically worse at penetrating armor. In ''[[PAYDAY 3]]'' hollow-point rounds seemingly have all the benefits, with none of the drawbacks.  
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

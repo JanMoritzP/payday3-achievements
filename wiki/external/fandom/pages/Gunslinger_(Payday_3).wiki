@@ -1,0 +1,21 @@
+{{SkillPD3
+|name= Gunslinger
+|basic= Whenever you switch your weapon, you gain {{color|edge|EDGE}}.
+ADSing will end any {{color|edge|EDGE}} you have active
+<br/>
+|ace= Performing headshots with your weapon in hipfire will refresh any {{color|edge|EDGE}} you have.
+|image=Gunslinger pd3
+}}
+
+==Mechanics==
+Using the base version of this skill grants {{color|edge|EDGE}} if weapons are swapped (this includes Overkill weapons). Additionally, any time {{color|edge|EDGE}} is active, aiming down sights will end {{color|edge|EDGE}}.
+<br>
+
+Using the aced version of this skill allows for {{color|edge|EDGE}} to be refreshed upon headshot kills will hipfiring. 
+
+==Strategy== 
+The base version of this skill is the easiest way to gain {{color|edge|EDGE}}, however, at the cost of losing EDGE when aiming down sights. The aced version plays into hip firing more with an extremely accessible way to refresh {{color|edge|EDGE}}.
+
+Overall, hip firing skills work best with shotguns and revolvers, like the [[FSA-12]] and [[J&M Castigo 44]]. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

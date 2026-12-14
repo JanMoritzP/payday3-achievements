@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Engineer|3|2|3|You can now deploy an additional Sentry Turret.|You can deploy {{color|skillpd3|2}} additional Sentry Turrets, but all turrets build up {{color|skillpd3|100%}} more heat.|image=Sentry Squad Icon.png}}
+
+== Mechanics ==
+The Basic version simply allows the heister a total of two deployable Sentry Turrets.
+
+The Aced version allows the heister a total of three deployable Sentry Turrets. However, this comes at the drawback of Sentry Turrets building up heat twice as fast.
+
+== Strategy ==
+This skill is a strong contender for being the magnum opus of the Engineer skill tree. The basic version allows the heister to carry a total of two Sentry Guns at no penalty. The Aced version is more of a double-edged sword. You can three total deployable Sentry Turrets, but they all build heat 100% faster. Sentry Turrets firing or taking damage from gunfire or Techie's drones will accumulate twice the amount of heat. For reference, there are 6 skills in each tree, and twelve considering Aced versions '''(confirmation needed.)''' With the Sentry Operator skill and every other skill Aced in the Mechanic's Engineer tree, that's a bonus of 120% heat buildup reduction. Therefore, with every skill Aced including this one, the heister's Sentry Turrets only gain a 20% heat buildup reduction, nearly setting them back into their un-upgraded capability. Whether you need a little more or less gun is up to the heister.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

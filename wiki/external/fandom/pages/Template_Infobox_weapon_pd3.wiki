@@ -1,0 +1,334 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em"
+! class="noticebg" colspan=3 style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; font-size:120%; padding-top: 0.4em; padding-bottom: 0.4em; line-height:1.6em" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="3" style="padding:0em;" | [[File:{{{image|Placeholder.jpg}}}|256px|center]]<div style="line-height:1.4em; ; text-align:center"><small>{{{caption|}}}</small></div>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | Gameplay
+|-
+| '''Inventory Slot'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#switch:{{lc:{{{slot}}}}}
+|primary
+|1=[[:Category:Primary weapons (Payday 3)|Primary]]
+|secondary
+|2=[[:Category:Secondary weapons (Payday 3)|Secondary]]
+|overkill
+|3=[[:Category:Overkill weapons|Overkill]]
+}}
+|-
+| '''[[:Category:Weapons (Payday 3)|Weapon Type]]'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#switch:{{lc:{{{wtype}}}}}
+|ar
+|assault rifle
+|1=[[:Category:Assault Rifles (Payday 3)|Assault Rifle]]
+|sg
+|shotgun
+|2=[[:Category:Shotguns (Payday 3)|Shotgun]]
+|pistol
+|3=[[:Category:Pistols (Payday 3)|Pistol]]
+|smg
+|submachine gun
+|4=[[:Category:SMGs (Payday 3)|Submachine Gun]]
+|lmg
+|light machine gun
+|5=[[:Category:Light Machine Guns (Payday 3)|Light Machine Gun]]
+|dmr
+|marksman
+|marksman rifle
+|6=[[:Category:Marksman Rifles|Marksman Rifle]]
+|revolver
+|7=[[:Category:Revolvers|Revolvers]]
+|overkill
+|0=[[:Category:Overkill weapons|Overkill]]
+|{{ucfirst:{{lc:{{{wtype}}}}}}}
+}}
+|-
+| '''Firing Mode(s)'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | {{#switch:{{lc:{{{type}}}}}
+|fully automatic
+|automatic
+|1=Fully Automatic [[File:AutoIcon.png|13px]]
+|semi automatic
+|2=Semi-Automatic [[File:SemiIcon.png|13px]]
+|selective firing
+|3=Selective Firing [[File:AutoIcon.png|13px]] / [[File:SemiIcon.png|13px]]
+|bolt action
+|4=Bolt Action [[File:SemiIcon.png|13px]]
+|double action
+|5=Double Action [[File:SemiIcon.png|13px]]
+|single action
+|6=Single Action [[File:SemiIcon.png|13px]]
+|single shot
+|7=Single Shot [[File:SemiIcon.png|13px]]
+|pump action
+|8=Pump Action [[File:SemiIcon.png|13px]]
+|selective firing2
+|9=Selective Firing [[File:SemiIcon.png|13px]] / [[File:AutoIcon.png|13px]]
+|lever action
+|10=Lever Action [[File:SemiIcon.png|13px]]
+|break action
+|11=Break Action [[File:SemiIcon.png|13px]]
+|burst
+|burst fire
+|12=Burst Fire [[File:AutoIcon.png|13px]]
+|{{ucfirst:{{lc:{{{type}}}}}}}
+}}
+|-
+| {{Tooltip|'''Cost'''|Additional Variants cost ${{{variant}}}}}
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" |{{#if:{{{purchase<includeonly>|</includeonly>}}}|[[File:PD3 Cash Icon color.png|18px]]{{formatnum:{{formatnum:{{#replace:{{{purchase<includeonly>|</includeonly>}}}|[[File:PD3 Cash Icon color.png|18px]]|}}|R}}}}|'''Free'''}}
+|-
+! colspan={{#if:{{IsDesktop}}|3|2}} style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | [[Weapons (Payday 3)/WPMechanics|Statistics]]
+|-
+| '''Damage'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{damage<includeonly>|</includeonly>}}}</code>
+|-
+| '''Armor Penetration'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{armor_pen<includeonly>|</includeonly>}}}</code>
+|-
+| '''Recoil'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{recoil<includeonly>|</includeonly>}}}</code>
+|-
+| '''Stability'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{stability<includeonly>|</includeonly>}}}</code>
+|-
+| '''Accuracy'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{accuracy<includeonly>|</includeonly>}}}</code>
+|-
+| '''Handling'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{handling<includeonly>|</includeonly>}}}</code>
+|-
+| '''Rate Of Fire'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{rpm<includeonly>|</includeonly>}}}</code>
+|-
+| '''Magazine'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{mag<includeonly>|</includeonly>}}}</code>
+|-
+| '''Total Ammo'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{max_ammo<includeonly>|</includeonly>}}}</code>
+|-
+| colspan=3 |
+{| class="mw-collapsible mw-collapsed" width="300px" cellpadding=2 style="margin-left: -.4em; margin-bottom: -.3em; margin-right: -.4em; margin-top: -.4em; background: transparent; font-size:smaller; line-height: 1.5em"
+! style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" colspan=5 | Extra Weapon Statistics
+|-
+{{#if:{{{shotgun_shell|}}}|
+{{!}}-
+{{!}} style="width:35%" {{!}} '''Reload Time'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); width:18%; text-align: center" {{!}} '''Base Time'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); width:18%; text-align: center" {{!}} '''[[Quick Reload]]'''
+{{!}}-
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} First Shell
+{{!}} colspan=2 style="background-color:hsla(200, 100%, 50%, .15); text-align: center; line-height: 1.2em" {{!}} {{#iferror:{{#expr:{{{shotgun_shell|}}}+{{{shotgun_offset|}}}+{{{shotgun_enter|}}}round 2}}}}s
+{{!}} colspan=2 style="background-color:hsla(200, 100%, 50%, .15); text-align: center; line-height: 1.2em" {{!}} {{#iferror:{{#expr:({{{shotgun_shell|}}}+{{{shotgun_offset|}}}+{{{shotgun_enter|}}})/(1+.35)round 2}}}}s
+{{!}}-
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Each Additional Shell
+{{!}} colspan=2 style="background-color:hsla(200, 100%, 50%, .15); text-align: center; line-height: 1.2em" {{!}} {{#iferror:{{#expr:{{{shotgun_shell|}}}round 2}}}}s
+{{!}} colspan=2 style="background-color:hsla(200, 100%, 50%, .15); text-align: center; line-height: 1.2em" {{!}} {{#iferror:{{#expr:{{{shotgun_shell|}}}/(1+.35)round 2}}}}s
+{{!}}-
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Full Reload
+{{!}} colspan=2 style="background-color:hsla(200, 100%, 50%, .15); text-align: center; line-height: 1.2em" {{!}} {{#iferror:{{#expr:{{{shotgun_shell|}}}*({{{mag|}}}-1)+({{{shotgun_shell|}}}+{{{shotgun_offset|}}}+{{{shotgun_enter|}}}+{{{shotgun_exit|0.7}}})round 2}}}}s
+{{!}} colspan=2 style="background-color:hsla(200, 100%, 50%, .15); text-align: center; line-height: 1.2em" {{!}} {{#iferror:{{#expr:({{{shotgun_shell|}}}*({{{mag|}}}-1)+({{{shotgun_shell|}}}+{{{shotgun_offset|}}}+{{{shotgun_enter|}}}+{{{shotgun_exit|0.7}}}))/(1+.35)round 2}}}}s|
+{{!}} style="width:35%" {{!}} '''Reload Time'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); width:32.5%; text-align: center" {{!}} '''Tactical'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); width:32.5%; text-align: center" {{!}} '''Empty'''
+{{!}}-
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Base Time
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#iferror:{{#expr: {{{reload_min|}}}round 2}}}}}}s
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#iferror:{{#expr: {{{reload_max|}}}round 2}}}}}}s
+}}
+|-
+| '''Swap Speed'''
+| colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" | '''Draw'''
+| colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" | '''Holster'''
+|-
+| style="padding-left: 10px; line-height: 1.2em; " | Base Time
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{formatnum:{{#iferror:{{#expr: {{{equip_time|}}}round 2}}}}}}s
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{formatnum:{{#iferror:{{#expr: {{{unequip_time|}}}round 2}}}}}}s
+|-
+| '''Ammo Pickup Rate'''
+| colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" | '''Min'''
+| colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" | '''Max'''
+|-
+| style="padding-left: 10px; line-height: 1.2em; " | Ammo Pickup
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{{ammo_b_min|}}}
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{{ammo_b_max|}}}
+|-
+| '''Armor Penetration'''
+| colspan=4 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center"| '''Amount'''
+|-
+| style="padding-left: 10px; line-height: 1.2em; " | Penetration
+| colspan=4 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{{armor_pen|0.00}}}
+|-
+{{#ifexpr: ({{{armor_pen|0}}}+0.1) > 0.5 |
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} {{Image tooltip|style=left: -1em; width:150px; text-align:center; background-color: black|SWAT Health Damage|{{color|normal|Damage dealt to health before armor is broken}}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{#ifexpr: {{{armor_pen|0}}} > 0.5 | {{#ifexpr: {{{armor_pen|0}}} >= 1.5 |{{{damage}}}|{{#expr:({{{damage}}}*{{{pellets|1}}}/2)-({{{damage}}}*{{{pellets|1}}}-({{{damage}}}*{{{pellets|1}}}*{{{armor_pen|0}}}))round 2}}}}|0}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{#ifexpr: ({{{armor_pen|0}}}+0.1) > 0.5 | {{#ifexpr: ({{{armor_pen|0}}}+0.1) >= 1.5 |{{{damage}}}|{{#expr:({{{damage}}}*{{{pellets|1}}}/2)-({{{damage}}}*{{{pellets|1}}}-({{{damage}}}*{{{pellets|1}}}*({{{armor_pen|0}}}+0.1)))round 2}}}}|0}}
+{{!}}-
+}}
+{{#ifexpr: {{{armor_pen|0}}} > 1 or ({{{armor_pen|0}}}+0.1) > 1 |
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} {{Image tooltip|style=left: -1em; width:150px; text-align:center; background-color: black|Shield Health Damage|{{color|normal|Damage dealt to health before armor is broken}}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{#ifexpr: {{{armor_pen|0}}} >= 2 |{{{damage}}}|{{#ifexpr: ({{{damage}}}*{{{pellets|1}}})*({{{armor_pen}}}-1) <= 0 |0|{{#expr:({{{damage}}}*{{{pellets|1}}})*({{{armor_pen}}}-1)round 2}}}}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{#ifexpr: ({{{armor_pen}}}+0.1) >= 2 |{{{damage}}}|{{#expr:({{{damage}}}*{{{pellets|1}}})*(({{{armor_pen}}}+0.1)-1)round 2}}}}
+{{!}}-
+}}
+{{#if:{{{pellets<includeonly>|</includeonly>}}} |
+{{!}} '''Pellets'''
+{{!}} colspan=4 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" {{!}} '''Amount'''
+{{!}}-
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Per Shot
+{{!}} colspan=4 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{{pellets|}}}
+{{!}}-
+}}
+| '''Damage'''
+| colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" | '''Per Mag'''
+| colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" | '''Total'''
+|-
+| style="padding-left: 10px; line-height: 1.2em; " | Damage Total
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{formatnum:{{#iferror:{{#expr:{{{damage|}}}*{{{pellets|1}}}*{{{mag|}}}}}}}}}
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{formatnum:{{#iferror:{{#expr:{{{damage|}}}*{{{pellets|1}}}*{{{max_ammo|}}}}}}}}}
+|-
+| style="padding-left: 10px; line-height: 1.2em; " | Damage/Second
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{formatnum:{{#iferror:{{#expr:({{{damage|}}}*{{{pellets|1}}})/(60/{{{rpm|}}})round 2}}}}}}
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" | {{formatnum:{{#iferror:{{#expr:({{{damage|}}}*{{{pellets|1}}}*{{{max_ammo|}}})/((ceil(({{{max_ammo|}}}/{{{mag|}}}))-1)*{{#if:{{{shotgun_shell|}}} | ({{{shotgun_shell|}}}*({{{mag|}}}-1)+({{{shotgun_shell|}}}+{{{shotgun_enter|}}}))|{{{reload_max|}}}{{{reload_min_1|}}}{{{reload_bow|}}}{{{reload_kil_max|}}}{{{reload_smg_max|}}}{{{reload_cqb_max|}}}{{{reload_pis_max|}}}}}+(({{{max_ammo|}}}-ceil(({{{max_ammo|}}}/{{{mag|}}})))*(60/{{{rpm|}}})))round 2}}}}}}
+|-
+{{#if:{{{falloff_1_dam<includeonly>|</includeonly>}}}|
+{{!}} '''Damage Falloff'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" {{!}} '''Damage'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" {{!}} '''Distance'''
+{{!}}-
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Close Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{{falloff_1_dam|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{falloff_1_dist|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{falloff_2_dam<includeonly>|</includeonly>}}}|
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Medium Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{{falloff_2_dam|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{falloff_2_dist|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{falloff_3_dam<includeonly>|</includeonly>}}}|
+{{!}} style="padding-left: 10px; line-height: 1em; " {{!}} Long Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{{falloff_3_dam|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{falloff_3_dist|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{falloff_4_dam<includeonly>|</includeonly>}}}|
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Extreme Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{{falloff_4_dam|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{falloff_4_dist|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{falloff_5_dam<includeonly>|</includeonly>}}}|
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Maximum Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{{falloff_5_dam|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{falloff_5_dist|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{crit_mult_1<includeonly>|</includeonly>}}}|
+{{!}} '''Crit Multiplier Falloff'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" {{!}} '''Multiplier'''
+{{!}} colspan=2 style="background-color:hsla(133, 90%, 40%, 0.3); text-align: center" {{!}} '''Distance'''
+{{!}}-
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Close Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} x{{{crit_mult_1|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{crit_dist_1|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{crit_mult_2<includeonly>|</includeonly>}}}|
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Medium Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} x{{{crit_mult_2|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{crit_dist_2|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{crit_mult_3<includeonly>|</includeonly>}}}|
+{{!}} style="padding-left: 10px; line-height: 1.2em" {{!}} Long Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} x{{{crit_mult_3|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{crit_dist_3|0}}}/100}}}}m
+{{!}}-}}
+{{#if:{{{crit_mult_4<includeonly>|</includeonly>}}}|
+{{!}} style="padding-left: 10px; line-height: 1.2em; " {{!}} Extreme Range
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} x{{{crit_mult_4|}}}
+{{!}} colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); text-align: center; line-height: 1.2em" {{!}} {{formatnum:{{#expr:{{{crit_dist_4|0}}}/100}}}}m
+{{!}}-}}
+|}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); line-height:1.25em; text-align:left" | Other
+|-
+| '''Internal Name'''
+| colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); padding-left: 4px" | <code>{{{int_name<includeonly>|</includeonly>}}}</code>
+|-
+! colspan="3" style="border-bottom-left-radius: .25em; border-bottom-right-radius: .25em; line-height:1.5em; background-color:hsla(137, 54%, 30%, 0.3)" | <small><div style="float: right">{{Navbar|Infobox weapon pd3}}</div>[[{{{pagename|}}}#Available modifications|Mod stats]]</small>
+|}
+<!--Categories-->{{#if:{{{slot|}}}|[[Category: {{#switch:{{lc:{{{slot}}}}}
+|primary
+|1=Primary weapons (Payday 3)
+|secondary
+|2=Secondary weapons (Payday 3)
+|overkill
+|3=Overkill weapons
+}}]]|}}
+{{#if:{{{wtype|}}}|[[Category: {{#switch:{{lc:{{{wtype}}}}}
+|ar
+|assault rifle
+|1=Assault Rifles (Payday 3)
+|sg
+|shotgun
+|2=Shotguns (Payday 3)
+|pistol
+|3=Pistols (Payday 3)
+|smg
+|submachine gun
+|4=SMGs (Payday 3)
+|lmg
+|light machine gun
+|5=Light Machine Guns (Payday 3)
+|dmr
+|marksman
+|marksman rifle
+|6=Marksman Rifles
+|revolver
+|7=Revolvers
+|overkill
+|0=Overkill weapons
+|{{ucfirst:{{lc:{{{wtype}}}}}}}
+}}]]}}
+<noinclude>
+==Usage==
+<pre>
+{{Infobox weapon pd3
+|name           = 
+|image          = 
+|caption        = 
+|unlock         = 
+|slot           = 
+|wtype          = 
+|type           = 
+|price          = 
+|damage         = 
+|recoil         = 
+|stability      = 
+|accuracy       = 
+|handling       = 
+|rpm            = 
+|mag            = 
+|max_ammo       = 
+|reload_min     = 
+|reload_max     = 
+|ammo_b_min     = 
+|ammo_b_max     = 
+|armor_pen      = 
+|equip_time     = 
+|unequip_time   = 
+|falloff_1_dam  = 
+|falloff_1_dist = 
+|falloff_2_dam  = 
+|falloff_2_dist = 
+|falloff_3_dam  = 
+|falloff_3_dist = 
+|falloff_4_dam  = 
+|falloff_4_dist = 
+|crit_mult_1    = 
+|crit_dist_1    = 
+|crit_mult_2    = 
+|crit_dist_2    = 
+|crit_mult_3    = 
+|crit_dist_3    = 
+|crit_mult_4    = 
+|crit_dist_4    = 
+|int_name       = }}
+</pre>
+{{clr}}
+{{documentation}}
+[[Category:Infobox templates]]</noinclude>

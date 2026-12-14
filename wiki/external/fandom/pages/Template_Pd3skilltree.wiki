@@ -1,0 +1,49 @@
+{| cellpadding=2  style="float: left; background-color:hsla(0,0%,50%,.15); width: 100%"
+|-
+! width="10%" rowspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | '''Tier 4'''
+! width="90%" colspan="4" style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" |
+[[File:{{#if:{{{skill6icon|}}}|{{{skill6icon}}}|{{{skill6}}}}}.png|64px]]
+'''[[{{{skill6}}}|{{{skill6name|{{{skill6}}}}}}]]'''
+|-
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Basic (3 Pt):'''</center> {{{skill6basic}}}
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Ace (4 Pt):'''</center> {{{skill6ace}}}
+
+|-
+! width="10%" rowspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | '''Tier 3'''
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" |
+[[File:{{#if:{{{skill4icon|}}}|{{{skill4icon}}}|{{{skill4}}}}}.png|64px]]
+'''[[{{{skill4}}}|{{{skill4name|{{{skill4}}}}}}]]'''
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" |
+[[File:{{#if:{{{skill5icon|}}}|{{{skill5icon}}}|{{{skill5}}}}}.png|64px]]
+'''[[{{{skill5}}}|{{{skill5name|{{{skill5}}}}}}]]'''
+|-
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Basic (2 Pt):'''</center> {{{skill4basic}}}
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Ace (3 Pt):'''</center> {{{skill4ace}}}
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Basic (2 Pt):'''</center> {{{skill5basic}}}
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Ace (3 Pt):'''</center> {{{skill5ace}}}
+
+|-
+! width="10%" rowspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | '''Tier 2'''
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" |
+[[File:{{#if:{{{skill2icon|}}}|{{{skill2icon}}}|{{{skill2}}}}}.png|64px]]
+'''[[{{{skill2}}}|{{{skill2name|{{{skill2}}}}}}]]'''
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" |
+[[File:{{#if:{{{skill3icon|}}}|{{{skill3icon}}}|{{{skill3}}}}}.png|64px]]
+'''[[{{{skill3}}}|{{{skill3name|{{{skill3}}}}}}]]'''
+|-
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Basic (1 Pt):'''</center> {{{skill2basic}}}
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Ace (2 Pt):'''</center> {{{skill2ace}}}
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Basic (1 Pt):'''</center> {{{skill3basic}}}
+! width="22.5%" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Ace (2 Pt):'''</center> {{{skill3ace}}}
+
+|-
+! width="10%" rowspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4)" | '''Tier 1'''
+! width="90%" colspan="4" style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" |
+[[File:{{#if:{{{skill1icon|}}}|{{{skill1icon}}}|{{{skill1}}}}}.png|64px]]
+'''[[{{{skill1}}}|{{{skill1name|{{{skill1}}}}}}]]'''
+|-
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Basic (1 Pt):'''</center> {{{skill1basic}}}
+! width="45%" colspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.2)" | <center>'''Ace (1 Pt):'''</center> {{{skill1ace}}}
+
+|}
+{{clr}}

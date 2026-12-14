@@ -1,0 +1,14 @@
+{{Infobox weapon mod pd3
+|name         = SM-2 Sight
+|image        = Z17 SM-2 Sight.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Ovearll Swap Speed
+|stat_2_value = -10
+|special      = 1.15
+|comp         = <small>'''LMGs:'''</small><br>[[Zokas-17]]
+|trivia       = The SM-2 Sight is based on the SOTAC C-MORE 2MOA Red Dot.
+|int_name     = Sight_PFLK_SM-2
+|}}

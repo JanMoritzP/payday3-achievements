@@ -1,0 +1,17 @@
+{{SkillPD3
+|name = Engineer
+|tree = Engineer
+|tier = 1
+|exp  = Base Skill
+|basic= Equipping this skill increases the max heat build-up of your turret by {{color|positive|20}}%.
+|aced = Increase the max heat build-up of your sentry turret by another {{color|positive|20}}%.
+}}
+==Mechanics==
+Using the base version of this skill increases the amount the heat Sentry Turret can build up before getting disabled by {{color|positive|20}}%.
+
+Using the aced version of this skill grants the exact same bonus, acing this skill also stacks with the base version as well.
+
+==Strategy==
+This skill is great for [[Sentry Turret|Sentry Turrets]] as the amount of heat build is decreased, allowing for more use before the chance of the Sentry Turret from being unusable. Overall this skill is useful for heists that have a large amount of enemies. 
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

@@ -1,0 +1,14 @@
+{{SkillPD3New||Hacker|Hitman|3|2|3|Killing a marked enemy with a Handgun will ping the nearest unmarked target within {{color|skillpd3|10}} meters.|If you have one armor plate or less, killing a marked enemy with a Handgun will heal you for {{color|skillpd3|5}} points, or {{color|skillpd3|30}} points if you are below {{color|skillpd3|75%}} of your maximum health. If you are already at max health, you will receive Adrenaline.|image=Spatial Awareness Icon.png}}
+
+== Mechanics ==
+The Basic version grants the ability to kill a marked enemy, then automatically mark the next closest enemy within 10 meters.
+
+The Aced version grants another ability (that as long as the heister has one or no active armor plates) to regenerate 5 health points for killing a marked enemy, or 30 health points if at 75% or less health. If already at max health, this will grant Adrenaline.
+
+== Strategy ==
+For a quick and efficient Hitman, the Basic version of this skill can synergize with other Hitman skills and even downright save on Flashbang Grenades as there's no timed limit or quantity of enemies this skill can target. 
+
+The Aced version of this skill assists in some survivability for the heister. While the base health pool for a heister is currently unknown, being able to regenerate health can stack rapidly if shots are true.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

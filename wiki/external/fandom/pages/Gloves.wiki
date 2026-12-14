@@ -1,0 +1,190 @@
+{{Game-Tabs|pd2=Armors/Outfits|pd3=Gloves|aces=Gloves (Aces High)}}
+'''Gloves''' are a cosmetic option for players in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''.
+
+==Default (Character Preferred)==
+<tabber>Gloves=
+The '''Default Gloves''' are the character's default and exclusive gloves used in all heists.
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Heister Blues Preview.gif|{{Pd3infotip|Heister Blues|color=#ffffff||Made from a nitrile-latex blend, these iconic gloves are cut-resistant and sturdy. Thick enough not to leave any prints, but thin enough not to get in the way. Lockpicking, shooting, securing zip-ties, not a problem. These are your number one go-tos.}}
+Psycho Wraps Preview.gif|{{Pd3infotip|Psycho Wraps|color=#ffd400||I can't speak for their value as a forensic countermeasure. However, if you want to avoid fight bites when you’re busting heads, and watch the blood of your enemies soak into that coarse white fabric, these will do the job.<br><br>'''{{color|dlc|THIS IS A JACKET CHARACTER PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The model for [[Wolf|Wolf's]] pair of '''Heister Blues''' is a slightly different model from the rest of the characters.
+*The '''Psycho Wraps''' are the only gloves to show the player's fingers.
+*The description for the '''Psycho Wraps''' also mentions the "fight bite" hand injury, in which the knuckle of the hand is split open, caused by a strike to the mouth or tooth, leading to bacteria from the mouth to enter the exposed wound.
+</tabber>
+==Blackmarket==
+<tabber>Gloves=
+''These gloves can be purchased from the tailor [[Mr. Wright]] in the Blackmarket for [[C-Stacks]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Covert Latex 1 Gloves.png|{{Pd3infotip|Covert Latex 1|color=#ffffff||We all know and love the classic latex gloves, but these ones have a slim, nice streamlined look to them. No need to trade style for function. They're still great for retaining dexterity, and blood splatters wipe right off!<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Covert Latex 2 Gloves.png|{{Pd3infotip|Covert Latex 2|color=#ffffff||We all know and love the classic latex gloves, but these ones have a slim, nice streamlined look to them. No need to trade style for function. They're still great for retaining dexterity, and blood splatters wipe right off!<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Covert Latex 3 Gloves.png|{{Pd3infotip|Covert Latex 3|color=#ffffff||We all know and love the classic latex gloves, but these ones have a slim, nice streamlined look to them. No need to trade style for function. They're still great for retaining dexterity, and blood splatters wipe right off!<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Covert Latex 4 Gloves.png|{{Pd3infotip|Covert Latex 4|color=#ffffff||We all know and love the classic latex gloves, but these ones have a slim, nice streamlined look to them. No need to trade style for function. They're still great for retaining dexterity, and blood splatters wipe right off!<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Covert Latex 5 Gloves.png|{{Pd3infotip|Covert Latex 5|color=#ffffff||We all know and love the classic latex gloves, but these ones have a slim, nice streamlined look to them. No need to trade style for function. They're still great for retaining dexterity, and blood splatters wipe right off!<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Enforcers 1 Gloves.png|{{Pd3infotip|Enforcers 1|color=#ffffff||Tight, durable, and menacing. A favorite among hitmen and cat burglars, they’ll be perfect for someone in your line of work. So, it might not just be a style choice when someone is wearing these.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Enforcers 2 Gloves.png|{{Pd3infotip|Enforcers 2|color=#ffffff||Tight, durable, and menacing. A favorite among hitmen and cat burglars, they’ll be perfect for someone in your line of work. So, it might not just be a style choice when someone is wearing these.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Enforcers 3 Gloves.png|{{Pd3infotip|Enforcers 3|color=#ffffff||Tight, durable, and menacing. A favorite among hitmen and cat burglars, they’ll be perfect for someone in your line of work. So, it might not just be a style choice when someone is wearing these.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Enforcers 4 Gloves.png|{{Pd3infotip|Enforcers 4|color=#ffffff||Tight, durable, and menacing. A favorite among hitmen and cat burglars, they’ll be perfect for someone in your line of work. So, it might not just be a style choice when someone is wearing these.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Enforcers 5 Gloves.png|{{Pd3infotip|Enforcers 5|color=#ffffff||Tight, durable, and menacing. A favorite among hitmen and cat burglars, they’ll be perfect for someone in your line of work. So, it might not just be a style choice when someone is wearing these.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Harsh Grabbers 1 Gloves.png|{{Pd3infotip|Harsh Grabbers 1|color=#ffffff||Utilitarian and tacti-cool to the max! Not only are these of the highest quality, but they look the part. What’s the point of owning tactical gloves if they aren’t showy?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Harsh Grabbers 2 Gloves.png|{{Pd3infotip|Harsh Grabbers 2|color=#ffffff||Utilitarian and tacti-cool to the max! Not only are these of the highest quality, but they look the part. What’s the point of owning tactical gloves if they aren’t showy?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Harsh Grabbers 3 Gloves.png|{{Pd3infotip|Harsh Grabbers 3|color=#ffffff||Utilitarian and tacti-cool to the max! Not only are these of the highest quality, but they look the part. What’s the point of owning tactical gloves if they aren’t showy?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Harsh Grabbers 4 Gloves.png|{{Pd3infotip|Harsh Grabbers 4|color=#ffffff||Utilitarian and tacti-cool to the max! Not only are these of the highest quality, but they look the part. What’s the point of owning tactical gloves if they aren’t showy?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Harsh Grabbers 5 Gloves.png|{{Pd3infotip|Harsh Grabbers 5|color=#ffffff||Utilitarian and tacti-cool to the max! Not only are these of the highest quality, but they look the part. What’s the point of owning tactical gloves if they aren’t showy?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+High Torques 1 Gloves.png|{{Pd3infotip|High Torques 1|color=#ffffff||Solid, durable, and a seamless fit. They’re perfect for those intense firefights and go with every gun. Your hands will thank you.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+High Torques 2 Gloves.png|{{Pd3infotip|High Torques 2|color=#ffffff||Solid, durable, and a seamless fit. They’re perfect for those intense firefights and go with every gun. Your hands will thank you.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+High Torques 3 Gloves.png|{{Pd3infotip|High Torques 3|color=#ffffff||Solid, durable, and a seamless fit. They’re perfect for those intense firefights and go with every gun. Your hands will thank you.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+High Torques 4 Gloves.png|{{Pd3infotip|High Torques 4|color=#ffffff||Solid, durable, and a seamless fit. They’re perfect for those intense firefights and go with every gun. Your hands will thank you.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+High Torques 5 Gloves.png|{{Pd3infotip|High Torques 5|color=#ffffff||Solid, durable, and a seamless fit. They’re perfect for those intense firefights and go with every gun. Your hands will thank you.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Roughnecks 1 Gloves.png|{{Pd3infotip|Roughnecks 1|color=#ffffff||I once had a drink with a dude who worked on an oil rig. Built like a brick shithouse. A couple of frat boys with apparently no self-preservation went at him. And fuck, did he work them over with those ham-sized fists wrapped in worker gloves.<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Roughnecks 2 Gloves.png|{{Pd3infotip|Roughnecks 2|color=#ffffff||I once had a drink with a dude who worked on an oil rig. Built like a brick shithouse. A couple of frat boys with apparently no self-preservation went at him. And fuck, did he work them over with those ham-sized fists wrapped in worker gloves.<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Roughnecks 3 Gloves.png|{{Pd3infotip|Roughnecks 3|color=#ffffff||I once had a drink with a dude who worked on an oil rig. Built like a brick shithouse. A couple of frat boys with apparently no self-preservation went at him. And fuck, did he work them over with those ham-sized fists wrapped in worker gloves.<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Roughnecks 4 Gloves.png|{{Pd3infotip|Roughnecks 4|color=#ffffff||I once had a drink with a dude who worked on an oil rig. Built like a brick shithouse. A couple of frat boys with apparently no self-preservation went at him. And fuck, did he work them over with those ham-sized fists wrapped in worker gloves.<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Roughnecks 5 Gloves.png|{{Pd3infotip|Roughnecks 5|color=#ffffff||I once had a drink with a dude who worked on an oil rig. Built like a brick shithouse. A couple of frat boys with apparently no self-preservation went at him. And fuck, did he work them over with those ham-sized fists wrapped in worker gloves.<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+Sleek Drivers 1 Gloves.png|{{Pd3infotip|Sleek Drivers 1|color=#ffffff||It's all about speed and looking good. Though you usually have a getaway driver, you're still a driving force on the job. So why not wear a style that fits, even if it's just allegorically?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Sleek Drivers 2 Gloves.png|{{Pd3infotip|Sleek Drivers 2|color=#ffffff||It's all about speed and looking good. Though you usually have a getaway driver, you're still a driving force on the job. So why not wear a style that fits, even if it's just allegorically?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Sleek Drivers 3 Gloves.png|{{Pd3infotip|Sleek Drivers 3|color=#ffffff||It's all about speed and looking good. Though you usually have a getaway driver, you're still a driving force on the job. So why not wear a style that fits, even if it's just allegorically?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Sleek Drivers 4 Gloves.png|{{Pd3infotip|Sleek Drivers 4|color=#ffffff||It's all about speed and looking good. Though you usually have a getaway driver, you're still a driving force on the job. So why not wear a style that fits, even if it's just allegorically?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Sleek Drivers 5 Gloves.png|{{Pd3infotip|Sleek Drivers 5|color=#ffffff||It's all about speed and looking good. Though you usually have a getaway driver, you're still a driving force on the job. So why not wear a style that fits, even if it's just allegorically?<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Thicc Boys 1 Gloves.png|{{Pd3infotip|Thicc Boys 1|color=#ffffff||You know, sometimes you need to get shit done. Maybe there is some heavy-duty blacksmithing on the horizon, or that gun barrel of yours is too hot to handle. Either way, Thicc Boys is a perfect choice.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Thicc Boys 2 Gloves.png|{{Pd3infotip|Thicc Boys 2|color=#ffffff||You know, sometimes you need to get shit done. Maybe there is some heavy-duty blacksmithing on the horizon, or that gun barrel of yours is too hot to handle. Either way, Thicc Boys is a perfect choice.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Thicc Boys 3 Gloves.png|{{Pd3infotip|Thicc Boys 3|color=#ffffff||You know, sometimes you need to get shit done. Maybe there is some heavy-duty blacksmithing on the horizon, or that gun barrel of yours is too hot to handle. Either way, Thicc Boys is a perfect choice.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Thicc Boys 4 Gloves.png|{{Pd3infotip|Thicc Boys 4|color=#ffffff||You know, sometimes you need to get shit done. Maybe there is some heavy-duty blacksmithing on the horizon, or that gun barrel of yours is too hot to handle. Either way, Thicc Boys is a perfect choice.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Thicc Boys 5 Gloves.png|{{Pd3infotip|Thicc Boys 5|color=#ffffff||You know, sometimes you need to get shit done. Maybe there is some heavy-duty blacksmithing on the horizon, or that gun barrel of yours is too hot to handle. Either way, Thicc Boys is a perfect choice.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+</gallery>
+|-|Trivia=
+*The '''High Torques''' and '''Thicc Boys''' gloves feature in-universe weapons companies on their gloves, those being Reinfeld and Stryk.
+**Interestingly, the companies Reinfeld and Stryk are based on (Remington Arms and Glock GmbH) have not manufactured gloves in a similar style.
+</tabber>
+==Contracts==
+<tabber>Gloves=
+''These pairs of gloves are rewarded through completing their associated [[Contracts|Contract]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Flickshot Icon.png|{{Pd3infotip|Flickshot|color=#3e684e||Didn't see them? Doesn't matter. When your reflexes are this good, there are no surprises. Just more ticks for the body count.<br><br>'''{{color|contract|COMPLETE HAUTE COUTURE!}}'''}}
+Reflex Test Gloves.png|{{Pd3infotip|Reflex Test|color=#3e684e||According to Mr. Wright, these advanced gloves can improve the wearer's dexterity. Problem is, you already have incredible reflexes. Is this tech actually helping, or is it like painting a banana yellow? Ah well, they look cool regardless!<br><br>'''{{color|contract|COMPLETE DEXTERITY CHECK!}}'''}}
+Ringbearer Gloves.png|{{Pd3infotip|Ringbearer|color=#3e684e||What’s the fun of stealing rare diamonds if you can’t show them off? A little bling won’t hurt anybody! Unless you have to throw a punch. Even then, you'll leave a very expensive dent in someone's forehead. They should thank you for the privilege!<br><br>'''{{color|contract|COMPLETE LUCKY CHARM!}}'''}}
+Thrifty 80s Icon.png|{{Pd3infotip|Thrifty 80s|color=#3e684e||Knitted wool isn't great for chucking snowballs, but since you sling hot lead, all you have to care about is that sweet nostalgic look.<br><br>'''{{color|contract|COMPLETE SPECIAL ORDER}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Flickshot''' is named after the technique from shooter games that involve quickly moving the crosshair on a target to quickly land a shot before pulling away.
+*The '''Thrifty 80s''' references the real rise of knitted gloves during the 1980s in American fashion.
+</tabber>
+==Crimebonds==
+===Brute Force Crimebond===
+<tabber>Gloves=
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each pair of gloves can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Anarchist's Chained Chaos Icon.png|{{Pd3infotip|Anarchist's Chained Chaos|color=#fd6800||Break the chains of society that bind you to the false comforts of normalcy and be free!<br><br>'''{{color|crimebond|THIS IS AN ANARCHIST SET ITEM!}}'''}}
+Choke Holds Icon.png|{{Pd3infotip|Choke Holds|color=#fd6800||The guard has no clue you’re there as you sneak up behind him, going for that takedown. It's at moments like that, when you grab hold, that these are perfect. No risk of slippage. Hush now, go to sleep...<br><br>'''{{color|crimebond|THIS IS A KILLER SET ITEM!}}'''}}
+Maniac's Grip Icon.png|{{Pd3infotip|Maniac's Grip|color=#fd6800||Sometimes you have to be willing to get your hands dirty, to dig deep and really go for it... Oh dear, that's a lot of blood.<br><br>'''{{color|crimebond|THIS IS A MANIAC SET ITEM}}'''}}
+Meat Hooks Icon.png|{{Pd3infotip|Meat Hooks|color=#fd6800||Your grip on reality might be slipping, but at least you have a firm grip on whatever is in your hands.<br><br>'''{{color|crimebond|THIS IS A KILLER SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+</tabber>
+===Guns Blazin' Crimebond===
+<tabber>
+Gloves=
+''Requires the [[Guns Blazin' Crimebond]] DLC. Once purchased, each pair of gloves can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Desert Ropers Icon.png|{{Pd3infotip|Desert Ropers|color=#fd6800||Buckskin gloves are as durable as they are nimble. You can feel your finger wrap around the trigger of your iron with ease. They also keep the handle of your duffel bag from cutting into your hand under the weight of all that loot.<br><br>'''{{color|crimebond|THIS IS A GUNSLINGER SET ITEM!}}'''}}
+Día de los Muertos Gloves Icon.png|{{Pd3infotip|Día de los Muertos Gloves|color=#fd6800||Equally fitting for carrying a coffin during the funeral procession as reloading that gun. And they’re downright fabulous. That fine leather and detailed stitching scream handmade. That extra grip friction also makes you quicker on the draw.<br><br>'''{{color|crimebond|THIS IS A DESPERADO SET ITEM}}'''}}
+</gallery>
+|-|Trivia=
+</tabber>
+===Tom Clancy's Ghost Recon Crimebond===
+<tabber>
+Gloves=
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each pair of gloves can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Kozak Gloves Icon.png|{{Pd3infotip|Kozak Gloves|color=#fd6800||The missions might serve a different purpose for the Ghost Recon Hunter team, but heisters find nimble and resistant tactical gloves just as useful. The grippiness is perfect for controlling that recoil impulse. And being touchscreen-friendly with carbon-fiber knuckle protection, they are basically made for heisting.<br><br>'''{{color|crimebond|THIS IS A KOZAK SET ITEM!}}'''}}
+Nomad Gloves Icon.png|{{Pd3infotip|Nomad Gloves|color=#fd6800||Out there in the shit, you have to improvise. That's something Ghosts and heisters can agree on. Sometime it's not about a complete set, but about the earned scars. Your gun hand will stay protected, while the bandage on the other hand is worn as a badge of honor for battles survived.<br><br>'''{{color|crimebond|THIS IS A NOMAD SET ITEM!}}'''}}
+Walker Gloves Icon.png|{{Pd3infotip|Walker Gloves|color=#fd6800||There is something special about that trigger pull, that light pressure that decides if someone lives or dies. Gloves can be made thin, but nothing beats the feeling of truly connection with your weapon. Don't worry about DNA or fingerprints; a thin layer of applied silicone take care of that.<br><br>'''{{color|crimebond|THIS IS A WALKER SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+</tabber>
+==Tailor Packs==
+===Trifecta Lootbag===
+<tabber>Outfits=
+''Requires the [[Trifecta Lootbag]] DLC. Once purchased, {{color|skillpd3|1}} pair of gloves will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Cotton Stripes Gloves.png|{{Pd3infotip|Cotton Stripes|color=#ffd400||The old adage "less is more" has persisted for a reason. Simple, snug, and pristine, the Cotton Stripes are suitable for any occasion. And who knows, you might borrow some delicate art pieces, in which case these gloves will be perfect. You're robbing a gala.<br><br>'''{{color|dlc|THIS IS A TRIFECTA LOOTBAG ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*Originally the '''Cotton Stripes''' and its other bundled items were a pre-order exclusive before releasing as purchasable DLC on December 12th, 2023.
+</tabber>
+===Syntax Error Tailor Pack===
+<tabber>Gloves=
+''Requires the [[Syntax Error Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} pair of gloves will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Hard Knuckle Gloves.png|{{Pd3infotip|Hard Knuckle|color=#ffd400||Tonight’s special is a knuckle sandwich, and you’re serving it with extra pain. First one’s on the house. Order up!<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Make History Gloves.png|{{Pd3infotip|Make History|color=#ffd400||When John & Mason released their groundbreaking revolver design back in the 1800s, they changed the landscape of weapon development forever. Today, J&M is merging the classic with the modern, evolving their brand without losing that old-school reliability. These tactical gloves are the best way to handle J&M’s iconic selection of sidearms. Don’t be caught dead without them!<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Pulse Check Gloves.png|{{Pd3infotip|Pulse Check|color=#ffd400||If you want to make it in the heisting game, you can’t afford to fall behind the times. What was valuable last week could be worthless today. Security’s always getting tighter. A good thief needs to keep their finger on the pulse. Can’t do that? You’re history.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Stryk Force Gloves.png|{{Pd3infotip|Stryk Force|color=#ffd400||Stryk hard. Stryk fast. Make every shot count with Stryk firearms and weapon accessories. Tactical shooting gloves now available!<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The description for the '''Make History''' appears to attribute the in-game company, John & Mason, with the creation of design of the Colt Paterson. The Colt Paterson had a much greater impact on the production of firearms compared to the Model 1 made by Smith & Wesson.
+</tabber>
+===Boys In Blue Tailor Pack===
+<tabber>Gloves=
+''Requires the [[Boys In Blue Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} pair of gloves will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Digi Swipe Gloves.png|{{Pd3infotip|Digi Swipe |color=#ffd400||When you have one finger on the trigger and the other on the touchscreen while you hack into the bank’s security, you need to come prepared. As rugged and sleek as they come, these gloves incorporate those all-so-important touchscreen sensitive tips.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Elmer's Gloves.png|{{Pd3infotip|Elmer's|color=#ffd400||Part tactical, part recreational hunting attire. They're overall quite versatile. The kind of prey you come across on your outings, requires a bit of tactics to bring down. In other words, these are perfect for you!<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Star Cut Gloves.png|{{Pd3infotip|Star Cut|color=#ffd400||Bouncing at the club entrance, riding a motorcycle, or robbing a bank, these little gems won’t disappoint you. Don’t be fooled by their rough and ridged exterior; putting them on will be like taking your hands to a spa weekend.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Suave Grippers Gloves.png|{{Pd3infotip|Suvae Grippers|color=#ffd400||At a cocktail party, behind the wheel of a sports car, or bagging up piles of cash from a vault? These are perfect for all of those occasions and more. And when matched with a nicely cut suit, it’s a look too solid to beat.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The name of the '''Elmer's''' is likely a reference to Elmer Fudd, a hunter in ''Looney Tunes''.
+</tabber>
+===Houston Breakout Tailor Pack===
+<tabber>Gloves=
+''Requires the [[Houston Breakout Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} pair of gloves will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+FIK Premium Gloves.png|{{Pd3infotip|FIK Premium|color=#ffd400||German weapons manufacturer FIK gives out these limited-edition gloves to their premium customers. To qualify as “premium,” you need to buy a lot of guns. Like, an obscene number of guns. If you see someone wearing these, they are definitely armed and extremely dangerous.<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Jury Duty Gloves.png|{{Pd3infotip|Jury Duty|color=#ffd400||Want to know the secret to getting out of jury duty? Don’t show up! Sure, it’s illegal, but you’re a bank robber. Illegal is kind of your thing.<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Latent Print Gloves.png|{{Pd3infotip|Latent Print|color=#ffd400||Crime 101: Always wear gloves when you pull a heist. You don’t want to go through all that trouble just to get convicted over a stray fingerprint. It’s embarrassing!<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Unlawful Entry Gloves.png|{{Pd3infotip|Unlawful Entry|color=#ffd400||You will never understand why people bother to lock their doors. You’re getting inside one way or the other. Why are they wasting everyone’s time?<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The setup of the '''Latent Print''' gloves are a reference to the glove setup used during the O.J. Simpson criminal trial.
+*The brown outer glove in '''Latent Print''' reveals that they belonged to FBI Special Agent [[Rebecca Stone]].
+**Additionally the gloves feature "[[Gold & Sharke|Gold & Sharke Bank]]" as the recovery location. 
+*The description of the '''FIK Premium''' implies that the company is a fully German company, unlike SIG Sauer (the company FIK is meant to represent) which is both German and Swiss (and primarily attributed as Swiss).
+</tabber>
+===Fear & Greed Tailor Pack===
+<tabber>Gloves=
+''Requires the [[Fear & Greed Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} pair of gloves will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Blue Chip Gloves.png|{{Pd3infotip|Blue Chip|color=#ffd400||If you were a stock, you would be a pretty safe bet. No matter what happens, no matter how crazy things get, you always make a shit-ton of money.<br><br>'''|{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Market Crasher Gloves.png|{{Pd3infotip|Market Crasher|color=#ffd400||Every winner needs a loser, and in your case, that loser happens to be the world economy. You weren’t being greedy. You were being “disruptive”.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Necessary Evil Gloves.png|{{Pd3infotip|Necessary Evil |color=#ffd400||Be the rising fire.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Studded Gloves.png|{{Pd3infotip|Studded|color=#ffd400||This fashion statement packs one hell of a punch! Seriously, just look at those knuckle studs. Can you imagine taking a hit from those? To the face? Oof.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Blue Chip''' gloves are named after blue chip companies, which are companies known for being financially stable, often being seen as low-risk investments.
+*The '''Necessary Evil''' includes references to quotes said by Bane and scenes from ''The Dark Knight Rises''.
+**The '''Necessary Evil''' itself is named after the quote "I'm necessary evil".
+**The description is a reference to the chant from Bane and his henchmen: "the fire rises".
+</tabber>
+===Year 1 Edition===
+<tabber>Gloves=
+''Requires the Year 1 Edition. Once purchased, {{color|skillpd3|1}} copy of each outfit will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Golden Slate Gloves.png|{{Pd3infotip|Golden Slate|color=#ffd400||These won’t give you the Midas touch per se, but there's no greater rush of overindulgence than stealing valuables with your hands draped in the finest gold. I mean seriously, who gets to do that? You, that's who.<br><br>'''{{color|DLC|THIS IS A YEAR 1 EDITION BUNDLE ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*Originally, the '''Golden Slate''' was given as a reward for pre-ordering the Gold Edition of ''PAYDAY 3''.
+</tabber>
+==Infamous Rewards==
+<tabber>Gloves=
+''This pair of gloves is rewarded through completing their associated [[Infamous Rewards|Infamous Reward]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="192" orientation="square" bordercolor="transparent" bordersize="none">
+Gants Fleur-De-Lys Gloves.png|{{Pd3infotip|Gants Fleur-De-Lys|color=#006000||From adorning Gaulish coins to gracing the helmets of Scythian kings, this ancient symbol persists. Some believe it holds secrets, but in the end, the mystery it might reveal is in the eye of the beholder.<br><br>'''[[Infamous Rewards|{{color|darkgreen|COMPLETE THE END!}}]]'''}}
+</gallery>
+|-|Trivia=
+*The name of the '''Fleur-De-Lys''' combines the two French words for "Gloves" (Gants) and "Lily flower" (Fleur-De-Lis).
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

@@ -1,0 +1,13 @@
+{{SkillPD3
+|name= AP Turret
+|tree= Engineer
+|tier= 2
+|exp= 500
+|basic= Increases armor penetration of sentry turrets you deploy by {{color|positive|1}}.}}
+==Mechanics==
+[[Sentry Turret|Sentry Turrets]] by default have {{color|positive|50}}% armor penetration. This means they only do {{color|positive|15}} damage against armor, and can not deal health damage against an enemy until armor is broken.
+The AP Turret skill increases the sentry turret's armor penetration from {{color|positive|50}}% to {{color|positive|150}}%, which allows it to bypass armor and deal {{color|positive|15}} armor damage and {{color|positive|15}} health damage in the same shot. [[Shield (Payday 3)|Shields]] and [[Bulldozer (Payday 3)|Bulldozers]] will not take health damage until their armor is broken.
+== Strategy ==
+This skill is '''invaluable''' for Sentry Turret users, as it greatly reduces the number of shots required to kill armored enemies. Almost all enemies will die to the Sentry Turret before their armor is even broken.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

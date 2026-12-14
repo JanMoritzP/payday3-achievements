@@ -1,0 +1,13 @@
+{{SkillPD3New||Ninja|Special Ops|1|1|1|For every skill equipped in this branch, SMGs deal {{color|skillpd3|2%}} additional damage to enemy armor.|For every skill equipped in this branch, SMG spread reduces by {{color|skillpd3|6%}}.|image=SMG Adept Icon.png}}
+
+== Mechanics ==
+The Basic version increases the damage done to enemy armor by 2% for each skill invested in the Special Ops branch.
+
+The Aced version decreases the hip-fire spread of an SMG by 6% per skill invested in the Special Ops branch.
+
+== Strategy ==
+The Basic version is good for giving an SMG more punch, but it should be noted that the skill '''does not state''' it increases Armor Penetration, rather, the weapon simply does more damage to armor. The Aced version makes for tighter shooting from the hip, if such is something a heister desires. At 1 skill point investment each, this skill offers a solid quality of life upgrade for an aspiring Ninja at the lowest possible cost.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

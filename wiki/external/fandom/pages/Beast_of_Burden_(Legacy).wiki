@@ -1,0 +1,16 @@
+{{For|old version of the skill that was removed from PAYDAY 3|the current version of this skill|Beast Of Burden}}{{SkillPD3
+|name = Beast of Burden (Legacy)
+|image= Beast Of Burden
+|tree = Transporter
+|tier = 2
+|exp  = 500
+|basic= As long as you have {{color|rush|RUSH}}, carrying objects or bodies doesn't incur any movement penalties to you.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active, all bag types (except the for the following) will not incur any movement penalties.
+*Body
+*Drone Data
+*Gold
+==Strategy==
+This is a must-have skill when used alongside [[Power Lifter]]. Because of the removal of movement penalties, this allows for the ability to carry {{color|positive|2}} bags without having any movement penalties.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

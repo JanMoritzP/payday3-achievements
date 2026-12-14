@@ -1,0 +1,12 @@
+{{SkillPD3
+|name= Extra Munitions
+|tree= Demolitionist
+|tier= 7
+|exp= 8000
+|basic= Your throwable capacity is increased by {{color|positive|2}}.}}
+== Strategy ==
+As described, this skill increases the player's maximum throwable count by {{color|positive|2}}. This works with all throwables, and has no caveats to how throwables are gained or used. This makes Extra Munitions a perfect "bonus" skill, where unused skill points can be used for substantial gain. This skill has great potential in both stealth and loud gameplay:
+*Players using [[Throwing Knife (Payday 3)|Throwing Knives]] for stealth as distractions for guards get more uses before needing to use their ammo bags.
+*Players using [[Frag Grenade (Payday 3)|frag]] and [[Flashbang Grenade|Flashbang Grenades]] as part of their builds will have more breathing room, as the randomness of [[Scrounger]] can sometimes leave players without grenades at critical moments.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

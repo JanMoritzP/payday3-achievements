@@ -1,0 +1,23 @@
+{{SkillPD3
+|name = Solid
+|image = Solid
+|tree = Enforcer
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have both {{color|edge|EDGE}} and {{color|grit|GRIT}}, you're immune to stagger effects.}}
+
+==Mechanics==
+When both {{color|edge|EDGE}} and {{color|grit|GRIT}} are active, stagger effects or melee attacks from non-special and special enemies will no longer affect the player. 
+
+== Strategy ==
+This skill prevents the following stagger effects.
+
+*Shield's shield bash
+*Bulldozer's kick
+*SWAT melee attack with a human shield
+
+Having these effects mitigated can be utilized greatly. The main benefit is baiting either of the two specials to use their melee attacks, which works most effectively against Bulldozers. Since their kick is more drawn out, this gives a small window to attack.
+
+Additionally, this massively makes human shields effective. With [[Cloaker (Payday 3)|Cloakers]] and [[Bulldozer (Payday 3)|Bulldozers]] being the only ways to break or free a human shield. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

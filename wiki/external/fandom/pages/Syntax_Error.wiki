@@ -1,0 +1,194 @@
+{{Infobox Heist PD3|image=SE SELECT.png|loot=Drone data<br>Optional servers<br>AI Core|contractpayout=$300,000-$750,000 <b>(Normal)</b><br>$350,000-$900,000 <b>(Hard)</b><br>$450,000-$1,100,000 <b>(Very Hard)</b><br>$500,000-$1,250,000 <b>(Overkill)</b>|loud or stealth=3|contract=3|baglimit=9|loudstealthbonus=+600/TBA|int_name=DataCenter|realcontractpayout=$1,317,000 (Overkill)|int=DataCenter}}{{Description|You did the right thing in bringing this to me. This software has the potential to revolutionize drone warfare. We'll make a pretty penny. Scry Digital keeps all its vital servers underground. You will need to infiltrate the basement, find the correct servers, and verify their data through an access terminal. The building has an AI called [[SINS]] controlling all security systems. You might need to - how do they say - pull the plug.}}
+'''Syntax Error''' is the fourth and penultimate heist within Act 3 of ''[[PAYDAY 3]]'', contracted by [[The Butcher]].
+
+After Mayor Easton approves the full rollout of [[SINS]] into the city's security system, the [[Payday Gang]] infiltrate the Scry Digital data center in Ryan Park to destroy SINS.
+
+== Objectives==
+===Stealth===
+
+#Enter Scry Digital
+# Enter the basement 
+#*Find the basement door code
+#* Optional: Disable the metal detector
+#Find and verify the correct servers (3)
+# Optional: Infiltrate the AI control room
+# Optional: Setup the zipline
+#Secure the drone data server
+#Escape  
+#*Secure all loot
+
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=SE
+|name=Faster Escape Helicopter
+|desc=Bile will arrive sooner and decrease the amount of time in required the pick-up zone.
+|price=13
+}}
+{{Pd3favorsrows
+|heist=SE
+|name=QR Code Access
+|desc=A QR code will be placed and marked.
+|price=12
+}}
+{{Pd3favorsrows
+|heist=SE
+|name=Scrambled Drones 
+|desc=The Security Drones will only detect players if they are moving within the drone's field of vision.
+|price=12
+}}
+{{Pd3favorsrows
+|heist=SE
+|name=Security Laser Glitch 
+|desc=Each server room's lasers will randomly shut on or off.
+|price=5
+}}
+|}
+{{clr}}
+==Walkthrough ==
+
+=== Scanning ===
+
+Needing to be done in both loud and stealth the process of scanning the servers is the exact same, first has the player throwing in the bagged server into the scanning terminal. If the server has the drone data then it will play a sound and the server will not be able to taken out again. If the server does not contain the data then it will be able to bagged and taken as extra loot. If the server found does not contain the data, it must be taken out to scan the next server. As soon as the three servers are found, then a larger drone data case can be taken. This bag will slow the player down greatly, not allowing for them to sprint.
+
+===Stealing SINS===
+ScryDigital's AI, SINS, can be stolen by players and is hinted at by Shade. Although this originally awarded players challenge XP, due to the progression revamp system, the challenge is no longer available and SINS serves as an optional but very lucrative baggable loot. In order to steal SINS there must be ''two players''.
+
+SINS' containment is protected by two buttons:
+
+#A button directly behind SINS
+#A button located in the second floor office
+
+In order to unlock SINS' containment, two players must position themselves near the buttons. Once ready, both players '''must''' press the button at the same time. Upon completion, SINS' chamber will open and will net players the AI core itself, depriving Scry Digital of its prized AI and awarding the player a larger payout.
+
+<tabber>
+Stealth =
+
+The heist starts outside the data center, once inside there is a metal detector active, with a guard. This stage allows for two different ways of entering, depending on the whether the player wants to mask up. Although it is recommended to mask up due to the rest of the heist taking place in a secure area.
+
+If the player chooses to go in maskless, then a door to the right of the bathroom must be lock picked. However be mindful that the door is viewable in the guard's sight, if the player does not have the [[Quick Fingers]] skill, then a nearby digital sign can be used as a lure to distract the guard long enough. Once in, there is a vent to the left and the upper level security floor's camera room to the right. Do note that taking out the guard only disables the upper level cameras and does not affect the basement level cameras. Once through the vents, go up the stairs and into the office levels, this is a Private Area. On this floor contains the guard with the blue key card, but also the location of the code for the keypad. It will always be in the office, but will either be on the computer or inside the safe. Once the code is acquired, the player can traverse down. If the player wasn't already masked up, then mask up and enter the vent in the bathroom right next to the metal detector. If the player still wishes to remain maskless, then 
+
+Once in, the player will go down the stairs and into the data center. There are three different paths, the left is leads to the control room along with elevator. The middle leads to an entrance into server room A and B, along with leading to server room C one of the main hallways. The left leads to the a possible location for the red keycard to spawn and a control room, with a computer that once breached, reveals the location of where the desired servers are being held. Once in, the only objective is to locate and scan the desired servers.
+
+Some servers room can be entered using a QR code, with a single QR code being found on the heist. However the QR code can also be used to access a storage room, with a ladder bridge and vent access to server room A. Vents are the main way to enter server rooms, with a vent being above each server room that allows for. The final method is through the central control room, once in, there are panels connected to each server room. Once interacted with, the connected server room will open. To leave each server room permanently open, shut down the security system. 
+
+Once the data has been collected, the player must make their way back up to the ground level. This can be done by either using the Zipline connected to the elevator or through the stairs that came up. Due note, if the stairs are taken, a guard will come out of the elevator, and they will become the only guard to patrol that area. They can either be distracted using a [[Throwing Knife (Payday 3)|throwing knife]] or quietly taken out. Once back on the ground level, the van will park near the data center, near the stairs first used to access the upper level. After using the same vent, the door to outside is where the van will be reached. There is a large civilian presence, because of how slow the player will be when carrying the drone data, it is recommended to wait until few civilians are around. Additionally, only intimidating civilian that spot the player can be done because of the close proximity of the van. 
+
+|-|Loud =
+
+Going in loud, SINS will shut down access to the keypad. This requires to place a hacking device onto the keypad and wait, during this, hostages can be traded, however negotiations on this heist only last 30 seconds. During the hack, two additional attempts from SINS will shut down the hack, requiring for other ports to be adjusted to reconnect the signal. 
+
+Once in, a red key card must be found to enter the control room. The keycard will be on a stand, either next to the stairs to one of the cooling rooms or scanning area. After getting in, SINS' control panel must be hacked. However soon after, SINS will stop the attempted shut down. Requiring to shut down the cooling system.
+
+The location of both cooling valves is the same, however the order of which is different. Both follow the exact same steps, with the player shutting off the valve, and needing to protect another valve from both standard SWAT and Sabotage Squad. After each valve has been shut off, the hack can be resumed, along with either server room A or E being opened, allowing for scanning. Once the second cooling system has been shut off, the hack must be resumed and will finally shut down SINS. Once done, all server rooms will be accessible.
+
+Once scanned, the player must return to the control room, being able to enter a storage area that. In the elevator, there are set of three explosives. These must be taken, and then placed onto the wall of storage area, once placed they will blow a hole from the basement and into the nearby park. Taking the drone data, the player must hunker down and wait in the clearing for the helicopter to arrive. The timer for the helicopter will only pass if the player is waiting in the clearing. Once the helicopter arrives, the loot can be secured along with the escape being triggered.
+
+</tabber>
+
+== Variations ==
+
+* The red keycard location changes between three locations.
+* The location of the drone servers are randomized.
+* Where the digital key code is located.
+* Location of QR code.
+* Which door is locked.
+
+== Difficulty Changes ==
+
+== [[Challenges (Payday 3)|Challenges]] ==
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Normal or higher in Loud.
+|image = SE Scrambled Drones
+|name  = Scrambled Drones
+}}
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Hard or higher in Stealth.
+|image = SE QR Code Access
+|name  = QR Code Access
+}}
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Very Hard or higher in Stealth.
+|image = SE Security Laser Glitch
+|name  = Security Laser Glitch
+}}
+{{Pd3challenges
+|desc  = Complete [[Syntax Error]] on Overkill or higher in Loud.
+|image = SE Faster Escape Helicopter
+|name  = Faster Escape Helicopter
+}}
+
+==Gallery==
+<gallery>
+File:Syntax Error Screenshot 1.jpg
+File:Syntax Error Screenshot 2.jpg
+File:Syntax Error Screenshot 3.jpg
+File:Syntax Error Screenshot 4.jpg
+File:Techie Drones.png|The Techie drones introduced in the heist
+File:SINS.png|The SINS AI inside the ScryDigital building
+File:Pd3-syntaxerror-keyart.jpg|Syntax Error heist artwork
+</gallery>
+
+==Videos==
+<gallery>
+File:PAYDAY 3- Syntax Error Release Trailer|Syntax Error heist trailer
+</gallery>
+
+==Trivia==
+*The Scry Digital data center is based on the building at 2 Bryant Park. With the name of the fictional Ryan Park an overt reference to the real Bryant Park.
+*Syntax Error was originally released as paid DLC in Update 1.1.0 on December 12, 2023, before being delisted on August 23, 2026, in Update 3.8.
+**Owners of the DLC prior to it being listed were compensated with the [[Masks (Payday 3)#Compensation_Items|Blue Screen of Joy Iconic mask]].
+*This is the first heist in ''PAYDAY 3'' to utilize a unique camera mechanic: 
+**The public and private area on the surface are monitored by a lone security guard in a camera room. He can be killed to disable cameras permanently.
+** The secure basement area containing SINS and the server rooms are monitored by SINS itself, making it impossible to disable the cameras without destroying them (unless the Titan Camera modifiers are active).
+*[[File:Cars killing civilian.png|thumb|302x302px|Twitch's escape van and another vehicle running over civilians while leaving the premises, subsequently massacring tied down hostages]]Unusually, street vehicles and Twitch's Escape Van (when exiting the premises upon the heist going loud) that can be seen driving on the road normally, can commit vehicular manslaughter to civilians either cowering or tied down as hostages. While this will not subtract players' payout whatsoever, as it is technically an environmental kill not caused by the responsible player, it will cost players extra hostages.
+*During the heist, SINS will attempt to identify the player's character.
+**When SINS starts malfunctioning after disabling both cooling systems, it begins to confuse the six playable heisters from launch with six of the (at the time) "unaccounted for" heisters from ''[[PAYDAY 2]]''. Whether these signify potentially returning heisters is up to community interpretation.
+***[[Chains]] gets confused for [[Sokol]].
+***[[Dallas]] gets confused for [[Dragan]].
+***[[Hoxton]] gets confused for [[Houston]].
+***[[Joy]] gets confused for [[Clover]].
+***[[Pearl]] gets confused for [[Bonnie]].
+***[[Wolf]] gets confused for [[Sangres]].
+**SINS reveals Clover's full name upon malfunctioning: Rochelle Maloney.
+**SINS fails to successfully identify Clover, Houston or Jacket upon playing as either of them. This is despite the fact that SINS has information on at least two of them in its data files.
+***This is likely because the actor does not have voice actor recorded for any new heisters added post launch.
+*** SINS fails to successfully identify Clover and Houston upon playing as them. This is despite the fact that SINS has information on both of them in its data files, such as the former's real name and nationality.
+****This is likely because the actor does not have VO recorded for any new heisters added post launch.
+*Scry Digital's CEO is named Andrew Kang. He has come under fire for his social media comments.
+** He is likely a parody of both billionaires and influencers known for making inflammatory (and often politically-charged) comments.
+**The name of Andrew Kang may be a reference to Andrew Yang, an entrepreneur from New York City. 
+
+==Bugs==  
+* The windows in the control room are able to be mantled through, regardless of if they are broken or not.
+*Some small areas in the basement are public areas; namely a corner near the control room and a small area at the top of the upper stairs in the control room. Guards will not detect unmasked players here.
+*Civilians can occasionally die with no input and fall through the map when in stealth, causing the heist to go loud, since they fall into the basement to be discovered by a drone, guard or camera.
+{{Navbox PD3 Heists}}
+
+[[Category:PAYDAY 3 heists]]

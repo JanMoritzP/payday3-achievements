@@ -1,0 +1,115 @@
+==Combat==
+{{VL1|t=General|g=
+{{VL2|l=0|m=|s1=Engaging targets!}}
+{{VL2|l=0|m=|s1=Electroshock treatment, anyone?!}}
+{{VL2|l=0|m=|s1=I've got 50,000 volts for you!!!}}
+{{VL2|l=0|m=|s1=Charged and ready!}}
+{{VL2|l=0|m=|s1=I'm AMPED UP!}}
+{{VL2|l=0|m=|s1=Ready for lightning?}}
+{{VL2|l=0|m=|s1=Turning up the dial!}}
+{{VL2|l=0|m=|s1=I'm fully charged!}}
+{{VL2|l=0|m=|s1=I've got enough juice for ALL of you!!!}}
+{{VL2|l=0|m=|s1=Are you properly grounded?}}
+{{VL2|l=0|m=|s1=I'm gonna fry your NERVOUS SYSTEM!!!}}
+{{VL2|l=0|m=|s1=Catch the lightning!}}
+{{VL2|l=0|m=|s1=MMM THAT TINGLES!!!}}
+{{VL2|l=0|m=|s1=I'm a <u>grounded</u> kind of guy!}}
+{{VL2|l=0|m=|s1=Up the voltage!}}
+{{VL2|l=0|m=|s1=Cranking up the SPARKS!}}
+{{VL2|l=0|m=|s1=This is ELECTRIFYING!}}
+{{VL2|l=0|m=|s1=Energized and READY!}}
+{{VL2|l=0|m=|s1=I'm like lightning: I'LL KILL YA FOR FREE!!!}}
+{{VL2|l=0|m=|s1=Ride the lightning!}}
+}}
+==Sabotage==
+{{VL1|t=Sabotaging|g=
+{{VL2|l=0|m=|s1=They'll get a SHOCKING surprise!}}
+{{VL2|l=0|m=|s1=Rigged to sting!}}
+{{VL2|l=0|m=|s1=Can't wait to see them try THIS!}}
+{{VL2|l=0|m=|s1=See if you can resist this!}}
+{{VL2|l=0|m=|s1=Amping up the stakes!}}
+{{VL2|l=0|m=|s1=Raising the voltage!}}
+{{VL2|l=0|m=|s1=This will have <u>wire</u> consequences!}}
+{{VL2|l=0|m=|s1=Let's see ya try this one!}}
+{{VL2|l=0|m=|s1=EEEEELECTRIFYING!!!}}
+{{VL2|l=0|m=|s1=Come on! Try it! It's electrifying!}}
+{{VL2|l=0|m=|s1=The objective is to <u>amp</u> you up!}}
+{{VL2|l=0|m=|s1=This one's got some kick to it!}}
+{{VL2|l=0|m=|s1=This one's electrifying!}}
+{{VL2|l=0|m=|s1=This one's got some <u>sting</u> to it!}}
+{{VL2|l=0|m=|s1=Try touching THIS while grounded!}}
+}}
+
+{{VL1|t=Shock Mine|g=
+{{VL2|l=0|m=|s1=Shock mine set!}}
+{{VL2|l=0|m=|s1=Trap set and charged!}}
+{{VL2|l=0|m=|s1=Welcome to the mine field!}}
+{{VL2|l=0|m=|s1=Set to be shocked!}}
+{{VL2|l=0|m=|s1=Ready to <u>spark</u> up your life?}}
+{{VL2|l=0|m=|s1=This'll make 'em spark!}}
+{{VL2|l=0|m=|s1=All wired up and ready to go!}}
+{{VL2|l=0|m=|s1=Mind the zap!}}
+{{VL2|l=0|m=|s1=Setting: Booby <u>Zap</u>!}}
+{{VL2|l=0|m=|s1=<u>Shock</u> and load!}}
+{{VL2|l=0|m=|s1=Charging and trap set!}}
+{{VL2|l=0|m=|s1=50,000 volts, set and ready!}}
+{{VL2|l=0|m=|s1=MIIIIIIINE'S CHAAARGED!!!}}
+{{VL2|l=0|m=|s1=Why don't you step over HERE?!}}
+{{VL2|l=0|m=|s1=Better be grounded!}}
+{{VL2|l=0|m=|s1=Mine's powered up!}}
+}}
+==Taunting==
+{{VL1|t=Shocking Player|g=
+{{VL2|l=0|m=|s1=I smell something BURNING!!! HAHAHAHAHA!!!!}}
+{{VL2|l=0|m=|s1=Did you wet yourself?!}}
+{{VL2|l=0|m=|s1=Does it STING?!?!}}
+{{VL2|l=0|m=|s1=You shoulda worn BROWN PANTS!!!}}
+{{VL2|l=0|m=|s1=SHOCKED to see me?!}}
+{{VL2|l=0|m=|s1=HUHAHAHAHA!!!}}
+{{VL2|l=0|m=|s1=Perp immobilized!}}
+{{VL2|l=0|m=|s1=OHHH, that's gotta STING!!!}}
+{{VL2|l=0|m=|s1=CAN'T MOVE?!?! HAHAHAHA!!!!}}
+{{VL2|l=0|m=|s1=Don't bite your tongue off, now!}}
+{{VL2|l=0|m=|s1=Not wearing your rubber diaper?!?!}}
+{{VL2|l=0|m=|s1=BREAK DANCE, MOTHERFUCKER!!!}}
+{{VL2|l=0|m=|s1=Got cramps?!?! AAHAHAHAAHA!!!}}
+{{VL2|l=0|m=|s1=Don't worry, urine stains wash out!}}
+{{VL2|l=0|m=|s1=And that was on the LOW setting!!!}}
+{{VL2|l=0|m=|s1=Drool much?!?!?}}
+{{VL2|l=0|m=|s1=You call that DANCING?!?!?}}
+{{VL2|l=0|m=|s1=WHO ORDERED THE FRIED CLOWN?!?!}}
+}}
+==Hurt==
+{{VL1|t=Battery Explosion|g=
+{{VL2|l=0|m=|s1=Augh...so that's what it feels like...}}
+{{VL2|l=0|m=|s1=I can't feel my lips!}}
+{{VL2|l=0|m=|s1=Ohh...what a RUSH!'' ''ELECTRIFYING!!}}
+{{VL2|l=0|m=|s1=Th-that BURNS!!!}}
+{{VL2|l=0|m=|s1=Can't s-s-st-t-t-op t-tw-tw-twitching!}}
+{{VL2|l=0|m=|s1=Aww man, that HURT!!}}
+{{VL2|l=0|m=|s1=Wow...where am I???}}
+{{VL2|l=0|m=|s1=I'm juiced out!}}
+{{VL2|l=0|m=|s1=What's that buzzing sound?}}
+{{VL2|l=0|m=|s1=Oh no! My pants are wet!}}
+{{VL2|l=0|m=|s1=OWW!! Ugh, I felt that one!}}
+{{VL2|l=0|m=|s1=I'm seeing sparks...}}
+{{VL2|l=0|m=|s1=Ugh, what happened?}}
+{{VL2|l=0|m=|s1=Eugh, didn't anyone get the license plate?}}
+{{VL2|l=0|m=|s1=My teeth are tingling!}}
+{{VL2|l=0|m=|s1=I'm zapped!}}
+{{VL2|l=0|m=|s1=I...taste...metal!}}
+{{VL2|l=0|m=|s1=I almost bit my tongue off!}}
+}}
+==Trivia==
+*The line "Ride the lightning!" is likely a reference to the album of the same name by American thrash metal band Metallica.
+===Terminology===
+*"50,000 volts" references the standard amount of voltage pressure used in most tasers.
+*"Amping up" references the amperage current flow, which causes the subject's muscles to lock up.
+*"Are you properly grounded?" references the safety system that regulates the electrical flow.
+*"Fry your nervous system." references how taser units and their amperage target the nervous system.
+*"Don't bite your tongue off!" references how the body clenches, specifically the jaw, when under high voltage and amperage.
+*"Urine stains" references how the body loses various motor controls, such as the bladder, when under high voltage and amperage.
+*"I... taste... metal!" references the "electrolytic taste", coming from high exposure to high voltage.
+[[Category:Quotes]]
+[[Category:PAYDAY 3]]
+[[Category:Enemies]]

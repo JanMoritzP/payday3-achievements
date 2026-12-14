@@ -1,0 +1,9 @@
+{| class="sortable" style="text-align:center; width:100%; border-collapse:collapse; background-color:#0a0a0a; color:white; border: 1px solid #000;" cellpadding="4"
+|- style="background-color:hsla(133, 75%, 50%, 0.4); font-weight:bold;"
+! width="35%" style="border: 1px solid #000;" | Loot Type
+! width="15%" style="border: 1px solid #000;" | Heist
+! width="10%" style="border: 1px solid #000;" | Normal
+! width="10%" style="border: 1px solid #000;" | Hard
+! width="10%" style="border: 1px solid #000;" | Very Hard
+! width="10%" style="border: 1px solid #000;" | Overkill
+|-

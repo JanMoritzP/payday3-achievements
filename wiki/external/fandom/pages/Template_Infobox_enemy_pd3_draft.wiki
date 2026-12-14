@@ -1,0 +1,36 @@
+{| cellpadding=2 style="background-color:#131313; width:330px; float:right; clear:right; margin-bottom:.5em; margin-left:.5em; font-size:smaller; line-height:1.5em; color:white"
+! class="noticebg" colspan=2 style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; font-size:120%; padding-top: 0.6em; padding-bottom: 0.4em; line-height:1.6em" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="2" style="padding:0em;" | [[File:{{{image|Placeholder.jpg}}}|295px|center]]<div style="line-height:1.4em; ; text-align:center"><small>{{{caption|}}}</small></div>
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em" | '''Description'''
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Enemy type'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{type|N/A}}} 
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em" | '''Statistics'''
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Health'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{health|N/A}}} 
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Armor'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{armor|N/A}}} 
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Hardness'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{health|N/A}}} 
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em" | '''Extra Statistics'''
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Visor Armor'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{visorarmor|N/A}}} 
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Visor Hardness'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{visorhardness|N/A}}} 
+|-
+! colspan=2 style="background-color:hsla(141, 60%, 14%, 0.25); line-height:1.25em" | '''Other'''
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Internal name'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | <code>{{{int_name|N/A}}}</code>
+|}
+<noinclude>{{clr}}{{documentation}}
+[[Category:Infobox templates]]</noinclude>

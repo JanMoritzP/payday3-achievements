@@ -1,0 +1,23 @@
+{| cellpadding="2" align="center" ; background-color:hsla(0,0%,50%,.15); width: 100%; margin-left:18px; margin-top: 10px; margin-bottom:10px"
+|-
+! colspan="5" style="background-color:transparent; padding-left:4px; padding-top:0.5px;width:100%" |
+|-
+! colspan="5" class="noticebg" style="background-color:hsla(133, 79%, 19%, 0.5); padding-left:4px; padding-top:5px;padding-bottom:5px;width:100%; text-align: left" |<h2 class="mainpage-header">PAYDAY 3 Content</h2>
+|-
+! colspan="5" style="background-color:transparent; padding-left:4px; padding-top:3px;width:100%" |
+|-
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Kitted Out.jpg|64px|center|link=Weapons (Payday 3)]][[Weapons (Payday 3)|{{color|white|'''Weapons'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Closing the Account.jpg|64px|center|link=Downloadable Content (Payday 3)]][[Downloadable Content (Payday 3)|{{color|white|'''DLC'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Unlimited Power.jpg|64px|center|link=Skills (Payday 3)]][[Skills (Payday 3)|{{color|white|'''Skills'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Color Me Surprised.jpg|64px|center|link=Crimebonds]][[Crimebonds|{{color|white|'''Crimebonds'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Party Crasher.jpg|64px|center|link=Achievements (Payday 3)]][[Achievements (Payday 3)|{{color|white|'''Achievements'''}}]]
+|-
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Spec Ops.jpg|64px|center|link=Contracts]][[Contracts|{{color|white|'''Contracts'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:No One Cared Who I Was... PD3.jpg|64px|center|link=Masks (Payday 3)]][[Masks (Payday 3)|{{color|white|'''Masks'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Cleanin' It Out.jpg|64px|center|link=:Category:PAYDAY 3 heists]][[:Category:PAYDAY 3 heists|{{color|white|'''Heists'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Afterparty.jpg|64px|center|link=:Category:Special enemies (Payday 3)]][[:Category:Special enemies (Payday 3)|{{color|white|'''Special Enemies'''}}]]
+! width="20%" style="height: 100px; font-weight: normal; background-color:hsla(0,0%,50%,.05)" |[[File:Traffic Control.jpg|64px|center|link=PC update history (Payday 3)]][[PC update history (Payday 3)|{{color|white|'''Patch Notes'''}}]]
+|-
+! colspan="5" style="background-color:transparent; padding-left:4px; padding-top:3px;width:100%" |
+|-
+|}

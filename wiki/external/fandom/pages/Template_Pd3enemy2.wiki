@@ -1,0 +1,49 @@
+{| cellpadding=2 style="background:#131313; width:330px; float:right; clear:right; margin-bottom:.5em; margin-left:.5em; font-size:smaller; line-height:1.5em; color:white"
+! class="noticebg" colspan=2 style="background:hsla(133,79%,19%,0.5); text-align:center; font-size:120%; padding:0.6em 0 0.4em 0; line-height:1.6em" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan=2 style="padding:0;" | [[File:{{{image|Placeholder.jpg}}}|295px|center]]<div style="line-height:1.4em; text-align:center;"><small>{{{caption|}}}</small></div>
+|-
+! colspan=2 style="background:hsla(141,60%,14%,0.25); line-height:1.25em" | '''Description'''
+|-
+| style="background:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Enemy Type'''
+| style="background:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{type|N/A}}}
+|-
+! colspan=2 style="background:hsla(141,60%,14%,0.25); line-height:1.25em" | '''Statistics'''
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Maximum Base Health'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|white|{{{hb_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|white|{{{hb_har}}}}} (Hard)<br />{{color|white|{{{hb_ver}}}}} (Very Hard)<br />{{color|white|{{{hb_ovk}}}}} (Overkill)</span></td>
+</tr>
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Maximum Armor Health'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|white|{{{ma_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|white|{{{ma_har}}}}} (Hard)<br />{{color|white|{{{ma_ver}}}}} (Very Hard)<br />{{color|white|{{{ma_ovk}}}}} (Overkill)</span></td>
+</tr>
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">{{tooltip|'''Armor Plate Total'''|Armor Plate HP 50 below Overkill, 80 on Overkill}}</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|white|{{{ap_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|white|{{{ap_har}}}}} (Hard)<br />{{color|white|{{{ap_ver}}}}} (Very Hard)<br />{{color|white|{{{ap_ovk}}}}} (Overkill)</span></td>
+</tr>
+|-
+! colspan=2 style="background:hsla(141,60%,14%,0.25); line-height:1.25em" | '''Visor Statistics'''
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">'''Maximum Armor Health'''</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|white|{{{vma_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|white|{{{vma_har}}}}} (Hard)<br />{{color|white|{{{vma_ver}}}}} (Very Hard)<br />{{color|white|{{{vma_ovk}}}}} (Overkill)</span></td>
+</tr>
+|-
+<tr>
+<th style="background-color:hsla(0, 0%, 50%, 0.28)" align="left" valign="top" width="33%">{{tooltip|'''Armor Plate Total'''|Armor Plate HP 50 below Overkill, 80 on Overkill}}</th>
+<td style="background-color:hsla(0, 0%, 50%, 0.15)" align="left" valign="top" width="67%" >{{color|white|{{{vap_nom}}}}} (Normal)<span class="mw-collapsible mw-collapsed" data-expandtext="Show" data-collapsetext="Hide">{{color|white|{{{vap_har}}}}} (Hard)<br />{{color|white|{{{vap_ver}}}}} (Very Hard)<br />{{color|white|{{{vap_ovk}}}}} (Overkill)</span></td>
+</tr>
+|-
+! colspan=2 style="background:hsla(141,60%,14%,0.25); line-height:1.25em" | '''Other'''
+|-
+| style="background:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Internal Name'''
+| style="background:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | <code>{{{int_name|N/A}}}</code>
+|-
+| style="background:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Voice Actor'''
+| style="background:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{va|N/A}}}
+|}
+<noinclude>{{clr}}{{documentation}}
+[[Category:Infobox templates]]</noinclude>

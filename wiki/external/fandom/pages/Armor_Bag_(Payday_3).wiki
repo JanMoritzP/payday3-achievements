@@ -1,0 +1,43 @@
+{{Game-Tabs|pd2=Armor Bag|pd3=Armor Bag (Payday 3)}}
+The '''Armor Bag''' is a deployable in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''.
+{{Pd3deployable
+|name = Armor Bag
+|image = Armor Bag Icon.png
+|image hud = Armor Bag HUD.png
+|caption = Repairs your lost armor. Bite the bullet before the bullet bites you.
+|unlock = Level 2
+|slot = Deployable
+|capacity = 1
+|charge = 2
+|refill = Armor Plates
+|int = ArmorBag
+}}
+
+== Overview ==
+The Armor Bag is a deployable that repairs both damaged and broken armor plates. Each Armor Bag contains a number of charges. A base Armor Bag will allow for each charge to repair {{color|skillpd3|1}} full armor plate.
+
+The [[Skills (Payday 3)|Juggernaut Subtree in the Soldier Tree]] focuses on upgrading the Armor Bag.
+== Skill Upgrades ==
+{{SkillPD3New
+|Extra Protection|image=Extra Protection Icon.png|Soldier|Juggernaut|1|1|1|For every point in this skill line, gain {{color|skillpd3|1%}} damage reduction to armor chunks. Total Damage Reduction cannot exceed {{color|skillpd3|80%}}.|For every point of Trauma on your current armor chunk, gain {{color|skillpd3|0.1%}} damage reduction for every point in this skill tree.
+}}
+{{SkillPD3New
+|Head Guard|image=Head Guard Icon.png|Soldier|Juggernaut|2|1|2|Headshot kills reduce Armor Regeneration time by {{color|skillpd3|0.2}} seconds.|Headshot kills now reduce Armor Regeneration time by {{color|skillpd3|0.6}} Seconds.
+}}
+{{SkillPD3New
+|Armored Up I|image=Armored Up I Icon.png|Soldier|Juggernaut|2|1|2|Armor Bags come with {{color|skillpd3|1}} additional charge.|Armor Bags gain {{color|skillpd3|2}} more charges.
+}}
+{{SkillPD3New
+|Beast Of Burden|image=Beast Of Burden Icon.png|Soldier|Juggernaut|3|2|3|You can carry {{color|skillpd3|2}} bags at once. This will incur a movement penalty.|You no longer suffer a movement penalty while carrying {{color|skillpd3|2}} bags. This will not negate movement penalties from heavy bags.
+}}
+{{SkillPD3New
+|Armored Up II|image=Armored Up II Icon.png|Soldier|Juggernaut|3|2|3|Armor Bags gain {{color|skillpd3|2}} additional charges.|Deploying an Armor Bag fully restores armor for any heister within {{color|skillpd3|5}} meters.
+}}
+{{SkillPD3New
+|Bastion|image=Bastion Icon.png|Soldier|Juggernaut|4|3|4|Disengage from Zapper and Cloaker stun attacks. This ability has a {{color|skillpd3|45}} second cooldown.|Automatically deflect the Dozer's melee and Bull Rush attacks. You also face no movement penalty from the Nader's gas cloud.
+}}
+{{SkillPD3New
+|Human Resources|image=Human Resources Icon.png|Professional|Puppet Master|3|2|3|For every {{color|skillpd3|40}} hostages you trade, including bonus hostages from other skills, gain {{color|skillpd3|1}} deployable bag from your current loadout.|For every {{color|skillpd3|20}} hostages you trade, including bonus hostages from other skills, gain {{color|skillpd3|1}} deployable bag from your current loadout.
+}}
+{{Navbox PD3 Weapons}}
+[[Category:Deployables (Payday 3)]]

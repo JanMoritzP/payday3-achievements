@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Trad Grip Barrel
+|image        = KU59 Trad Grip Barrel.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Overall Swap Speed
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Damage Distance
+|stat_3_value = -5
+|stat_4       = Overall Spread
+|stat_4_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|white|KU-59}}]]
+|trivia       = *The Trad Grip Barrel is based on the PSAK-47 GF3-R Romanian With Wood Dong.
+|int_name     = Barrel_KU59_TradGrip
+|}}

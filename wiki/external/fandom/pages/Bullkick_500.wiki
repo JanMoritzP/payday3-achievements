@@ -1,0 +1,110 @@
+{{Infobox weapon pd3
+|name           = Bullkick 500
+|image          = Bullkick 500 Icon.png
+|caption       = '''{{color|dlc|THIS IS A BOYS IN BLUE WEAPON PACK ITEM!}}'''
+|variant        = 75,000
+|slot           = 2
+|wtype          = 7
+|type           = 2
+|damage         = 319
+|armor_pen      = 6
+|rpm            = 100
+|mag            = 5
+|max_ammo       = 50
+|ammo_b_min     = 1
+|ammo_b_max     = 2
+|reload_min     = 2.833
+|reload_max     = 2.833
+|equip_time     = 0.500
+|unequip_time   = 0.667
+|falloff_1_dam  = 319
+|falloff_1_dist = 1000
+|falloff_2_dam  = 205
+|falloff_2_dist = 2500
+|falloff_3_dam  = 145
+|falloff_3_dist = 10000
+|crit_mult_1    = 5.00
+|crit_dist_1    = 1400
+|crit_mult_2    = 4.50
+|crit_dist_2    = 1900
+|crit_mult_3    = 3.50
+|crit_dist_3    = 2600
+|recoil         = 79 
+|stability      = 24 
+|accuracy       = 34 
+|handling       = 21 
+|int_name    = Bullkick500}}{{Description|It's a goddamn handheld siege cannon! This revolver requires a firm grip if you wanna keep your wrists intact. However, if each shot from this kicks the shit out of you, imagine what it does to those on the business end? You'll be cancelling people's life subscriptions left and right.}}
+The '''Bullkick 500''' is a secondary revolver in ''[[PAYDAY 3]]'', added as part of the [[Boys In Blue Weapon Pack]] DLC.
+
+== Overview ==
+The '''Bullkick 500''' is a ridiculously powerful revolver capable of headshotting enemies at a decent rate. It is an excellent choice at dispatching [[Shield (Payday 3)|Shields]], effectively piercing the shield window and can be used to snipe a decent distance away, thus making this not too terrible of a tool at killing [[Sniper (Payday 3)|Snipers]].
+
+However, the '''Bullkick 500''' for all its power is held behind by its sluggish stats. Packing immense damage, it is offset by its slow reload, slow firing speed, wrist-breaking recoil, and also slow reloading speed. Its low magazine capacity necessitates precise aiming, as one miss or a bad shot means a bullet wasted on what could have been a clean headshot.
+
+One should be wary that the [[Bulldozer (Payday 3)|Bulldozer]] is almost entirely exempt from the '''Bullkick's''' strengths. Naturally, as Bulldozers have thick helmet visors, using this revolver against an enemy that requires consistent damage output and continuous fire to destroy its helmet is ill-advised, as its slow drawbacks mean a Bulldozer will kill you faster than the '''Bullkick''' can against one.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* Incredible damage
+* Great armor penetration
+|cons= 
+* Slow fire rate
+* Low magazine capacity
+* lengthy reload time
+* Awful recoil
+}}
+
+== Available Modifications ==
+<tabber>
+Barrel=
+{{:CQC Barrel|2|100,000|BK500CqcBarrel.png|The '''CQC Barrel''' is based on the 3.5 inch barrel for the Model 500.|Barrel_Bullkick500_CQC}}
+{{:Tac Barrel|7|100,000|BK500TacticalBarrel.png|The '''Tactical Barrel''' is based on the 7.5 inch barrel for the Model 500.|Barrel_Bullkick500_Tactical}}
+{{:Ranged Barrel|11|100,000|BK500RanBarrel.png|The '''Ranged Barrel''' is based on the 10.5 inch barrel for the Model 500.|Barrel_Bullkick500_Ranged}}
+
+|-|Magazine=
+{{:Unfluted Cylinder|4|100,000}}
+
+|-|Sight=
+{{:Box RDS|3|100,000}}
+{{:Snapshot Clear-Tag|8|100,000}}
+{{:Tactical Sight|12|50}}
+
+|-|Grip=
+{{:Tac Grip|5|100,000|BK500TacticalGrip.png|The '''Tactical Grip''' is based on the J-Frame VZ Twister Wrap Around Grip.|Grip_Bullkick500_Tactical|Tactical Grip}}
+{{:Biofit Grip|9|100,000|BK500BiofitGrip.png|The '''Biofit Grip''' is based on the Nill Grips Phil Hemphill J-Frame Wood Grip.|Grip_Bullkick500_Biofit}}
+{{:Hardwood Grip|13|100,000|BK500HardwoodGrip.png|The '''Hardwood Grip''' is based on the J-Frame Round Butt Full Round Grip.|Grip_Bullkick500_Hardwood}}
+
+|-|Barrel Extension=
+{{:Compact Compensator|1|10,000}}
+{{:Skeletonized Compensator|6|100,000}}
+{{:Parted Compensator|10|100,000}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+B500 Sharp Thunder Icon.png|{{color|white|'''{{Tooltip|Sharp Thunder|Why use a combat revolver? Authority and confidence. No need for a high-capacity magazine for those who hit what they're aiming for. One well-placed and powerful shot is usually enough to eliminate a target or break their very spirit. This is the weapon of a veteran alpha.}}'''}}<br>'''[[Crimebonds#Tom_Clancy's_Ghost_Recon|{{color|crimebond|Walker Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,130,000<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File: Icon Magazine Mod.png|24px]]Unfluted Cylinder<br>[[File: Icon Grip Mod.png|24px]]Tactical Grip<br>[[File: Icon Perk Mod.png|24px]]{{tooltip|Alpha Wolf|When you kill an enemy, there's a 15% chance to convert a non-Special enemy within 6.5 meters to fight on your side. Killing a Special enemy will guarantee this effect. You can have up to 2 converts.}}
+</gallery>
+|-|Stat Differences=
+TBA
+</tabber>
+
+== Trivia ==
+* The Bullkick 500 is based on the Smith & Wesson Model 500.
+* Despite being a weapon pack that is centered around weapons used by police or SWAT from across the globe, there are no reports of the Model 500 being used by any police or SWAT units.
+
+== Gallery ==
+<tabber>
+In-Game=
+<gallery>
+File:Bullkick 500 Preview.jpg|Inventory preview of the Bullkick 500.
+File:B500 Sharp Thunder Preview.jpg|Inventory preview of the Sharp Thunder Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:GR CB Sharp Thunder.jpg|Render of the Sharp Thunder Iconic from the Tom Clancy's Ghost Recon Crimebond store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

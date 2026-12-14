@@ -25,7 +25,7 @@
 
 - Calls: 488 (hook) · first seen 2026-12-14, last 2026-12-14
 - Mod event: [`damage.dealt`](../events.md#damagedealt)
-- Where: Turbid Station (240), Rock the Cradle (109), Road Rage (109), Party Powder (30)
+- Where: Turbid Station (240), Road Rage (109), Rock the Cradle (109), Party Powder (30)
 - Samples:
   - `[Road Rage t=140s] self=CH_SWAT_SMG_HEAVY_C CH_SWAT_SMG_HEAVY_C_2147466570  Damage=565.565  DamageCauser=BP_Throwable_FragGrenade_C BP_Throwable_FragGrenade_C_2147468582  DamageType=DT_Throwable_FragGrenade_C Default__DT_Throwable_FragGrenade_C  DamagedActor=CH_SWAT_SMG_HEAVY_C CH_SWAT_SMG_HEAVY_C_2147466570  HitInfos=userdata  InstigatedBy=BP_PlayerController_C BP_PlayerController_C_2147471148  Origin=ScriptStruct Vector  Params=ScriptStruct RadialDamageParams`
   - `[Road Rage t=140s] self=CH_SWAT_AR_HEAVY_C CH_SWAT_AR_HEAVY_C_2147466580  Damage=79.654  DamageCauser=BP_Throwable_FragGrenade_C BP_Throwable_FragGrenade_C_2147468582  DamageType=DT_Throwable_FragGrenade_C Default__DT_Throwable_FragGrenade_C  DamagedActor=CH_SWAT_AR_HEAVY_C CH_SWAT_AR_HEAVY_C_2147466580  HitInfos=userdata  InstigatedBy=BP_PlayerController_C BP_PlayerController_C_2147471148  Origin=ScriptStruct Vector  Params=ScriptStruct RadialDamageParams`
@@ -40,7 +40,7 @@
 `/Script/Starbreeze.SBZCharacter:Multicast_ActivateMelee`
 
 - Calls: 49 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (21), Party Powder (11), Rock the Cradle (11), Road Rage (6)
+- Where: Turbid Station (21), Rock the Cradle (11), Party Powder (11), Road Rage (6)
 - Samples:
   - `[Road Rage t=33s] self=CH_Chains_C CH_Chains_C_2147470720  InAnimationIndex=-1  bIsHeavy=false`
   - `[Road Rage t=37s] self=CH_Chains_C CH_Chains_C_2147470720  InAnimationIndex=-1  bIsHeavy=false`
@@ -101,7 +101,7 @@
 
 - Calls: 4 (catalog) · first seen 2026-12-14, last 2026-12-14
 - Mod event: [`humanshield.taken`](../events.md#humanshieldtaken)
-- Where: Rock the Cradle (2), Turbid Station (2)
+- Where: Turbid Station (2), Rock the Cradle (2)
 - Samples:
   - `[Rock the Cradle t=33s] self=CH_Empress_C CH_Empress_C_2147432084`
   - `[Rock the Cradle t=500s] self=CH_Fool_C CH_Fool_C_2147432378`
@@ -130,7 +130,7 @@
 `/Script/Starbreeze.SBZCharacter:Multicast_OnPickupCarryActor`
 
 - Calls: 4 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Rock the Cradle (2), Turbid Station (2)
+- Where: Turbid Station (2), Rock the Cradle (2)
 - Samples:
   - `[Rock the Cradle t=33s] self=CH_Empress_C CH_Empress_C_2147432084  NetID=24`
   - `[Rock the Cradle t=500s] self=CH_Fool_C CH_Fool_C_2147432378  NetID=7184`
@@ -143,7 +143,7 @@
 `/Script/Starbreeze.SBZCharacter:Multicast_OnThrowCarryActor`
 
 - Calls: 4 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Rock the Cradle (2), Turbid Station (2)
+- Where: Turbid Station (2), Rock the Cradle (2)
 - Samples:
   - `[Rock the Cradle t=35s] self=CH_Empress_C CH_Empress_C_2147432084  NetID=24  bInIsCarriedLastHitByIgnored=false`
   - `[Rock the Cradle t=504s] self=CH_Fool_C CH_Fool_C_2147432378  NetID=7184  bInIsCarriedLastHitByIgnored=false`
@@ -156,7 +156,7 @@
 `/Script/Starbreeze.SBZCharacter:Multicast_SetCurrentPlaceableIndex`
 
 - Calls: 16 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Party Powder (4), Road Rage (4), Rock the Cradle (4), Turbid Station (4)
+- Where: Turbid Station (4), Road Rage (4), Rock the Cradle (4), Party Powder (4)
 - Samples:
   - `[Road Rage t=2s] self=CH_Fool_C CH_Fool_C_2147470749  NewPlaceableIndex=0`
   - `[Road Rage t=2s] self=CH_Chains_C CH_Chains_C_2147470720  NewPlaceableIndex=0`

@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Breacher Muzzle
+|image        = Breacher Muzzle Icon.png
+|source       = Brute Force Crimebond
+|sourcedfrom  = Y
+|cost         = {{{1|700,000}}}
+|stat_1       = Horizontal Recoil
+|stat_1_value = 10
+|stat_2       = Horizontal Gunkick
+|stat_2_value = 5
+|stat_3       = Equip Speed
+|stat_3_value = -5
+|stat_4       = Recoil Recovery
+|stat_4_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Justicar|{{color|white|Justicar}}]]{{•}}[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Locomotive 12G (Payday 3)|{{color|freepd3|Locomotive 12G}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]
+|int_name     = BarrelExt_Breacher
+|}}

@@ -1,0 +1,135 @@
+{{Game-Tabs|pd2=Charms|pd3=Charms (Payday 3)}}
+'''Charms''' are a form of customization for weapons in ''[[PAYDAY 3]]''.
+
+==Blackmarket==
+===Weapons Vendor===
+''These charms are bought from [[Gage]] for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Blue 52 Charm.png|{{Pd3infotip|Blue 52|color=#ffffff||Heisting is a team sport, and sometimes it's good to remind yourself of that. If you push too far without your squad, things can go to shit really fast. Maybe having this will remind you to be a team player.}}
+Drunken Cab Charm.png|{{Pd3infotip|Druken Cab|color=#ffffff||When I came home drunk, my ex always asked me if I took a cab. I could honestly answer that I did. No need to explain that I always stole the damn things. That's why this thing tickles my funny bone to this day.}}
+K9 Charm.png|{{Pd3infotip|K9|color=#ffffff||If you are anything like me, you have a loving pooch at home. So having something that reminds you of your mutt while on a job is a huge morale booster. It's also a reminder that anyone who sets foot in your home will pull back a stump.}}
+Shamrock Charm.png|{{Pd3infotip|Shamrock|color=#ffffff||Clover is not one to rely on luck; this charm serves more as a reminder of home. However, she is still alive, and one might attribute that to a bit of luck. But maybe, she holds on to it as the many years of heisting might have sparked the tiniest bit of superstition in her.}}
+The Slam Charm.png|{{Pd3infotip|The Slam|color=#ffffff||I asked my ex-special forces buddy why he had this charm on his F69 AR. He said that it made him think of a cold Slam Ten while he was out on recon jobs in the desert. He's not a very deep thinker, but fair enough.}}
+Statue Of Robbery Charm.png|{{Pd3infotip|Statue of Robbery|color=#ffffff||When word of the Payday Gang's exploits got around, it didn't take long for street vendors and gun conventions to put these things up for sale. It feels great to be part of pop culture!}}
+Thicc Thug Charm.png|{{Pd3infotip|Thicc Thug|color=#ffffff||Sometimes, you just have to laugh at yourself. This little trinket is the classic depiction of a dumb robber. Oh, is that guy Bobblehead Bob still alive? Maybe he can get creative with it?}}
+</gallery>
+
+===Renown===
+''These charms are bought from [[Sergeant Johnson]] for [[Renown|Renown Levels]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Beach Party Charm.png|{{Pd3infotip|Beach Party|color=#ffffff||Whether you're on Kailua Beach or the Jersey Shore, a good beach ball will always get the party started. It's a scientific fact.}}
+Candy Cane Charm.png|{{Pd3infotip|Candy Cane|color=#ffffff||Did you know that this piece of candy is rumored to have been invented in Germany in 1670? It was a whole religious mass thing. But who has time for history when you choke down a dozen of these things to get high off the sugar rush.}}
+Crispy Pig Charm.png|{{Pd3infotip|Crispy Pig|color=#ffffff||Most people see a piece of bacon, end of story. But when it hangs off the gun of a heister, it means something very different. It's a symbolic war trophy of sorts. A statement of who the enemy is and that you have no qualms frying their ass if they get in your way.}}
+Comically Small Spoon Charm.png|{{Pd3infotip|Comically Small Spoon|color=#ffffff||Hey, don't pick on the small spoon. If you do, his big brother is gonna fuck you up.}}
+Dump Job Charm.png|{{Pd3infotip|Dump Job|color=#ffffff||Fortune 500 corporations don't reach the top because of their moral integrity. If you see one of these things while breaking into a warehouse. I suggest you run and cross your fingers that you got out in time. If you start melting, you didn't get out fast enough...}}
+Infomercial Charm.png|{{Pd3infotip|Infomercial|color=#ffffff||I get it, you know what you're doing. But at times it can be good to get back to basics. Pop this classic into your dusty VCR, and you'll be swimming in heist nostalgia. And if you wanna get out of that boring dinner with the in-laws, you can always make the excuse that you have to return to some videotapes...}}
+Moozey Heart Charm.png|{{Pd3infotip|Moozey Heart|color=#ffffff||Cuddly, steady, and safe. It might not be the most passionate and exciting kind of love, but it will go the distance. I promise you that much.}}
+Slides & Grinds Charm.png|{{Pd3infotip|Slides & Grinds|color=#ffffff||It used to be a simpler time, back in the day. Nothing was dangerous. Seatbelts? Nah, folks didn’t need ‘em. Airbags? They were a luxury item for wimps. Wearing a helmet when skating? Forget about it. Back then, you just rolled the dice and jumped on that board. Darwin Awards all around...}}
+</gallery>
+
+==Challenges==
+''These charms are earned through completing [[Challenges (Payday 3)#Hardcore Challenges|Hardcore Heist Challenges]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+It Is Not Meth Icon.png|{{Pd3infotip|It Is Not Meth|color=#ffffff||We know what this crystal isn't. But don't lick it. And, for fuck's sake, don't throw it or drop it. You know what, don't even touch this thing.<br><br>'''{{color|white|COMPLETE KISS THE CHIEF!}}'''}}
+Loan Sharke Icon.png|{{Pd3infotip|Loan Sharke|color=#ffffff||Don’t bother asking Gold & Sharke for a loan. They don't have any money left to give!<br><br>'''{{color|white|COMPLETE LOAN SHARK!}}'''}}
+Scales of Justice Icon.png|{{Pd3infotip|Scales of Justice|color=#ffffff||Houston is innocent until proven guilty, and thanks to you, the prosecution can’t prove a damn thing.<br><br>'''{{color|white|COMPLETE SCALES OF JUSTICE!}}'''}}
+</gallery>
+
+==Contracts==
+''These '''Charms''' are earned through the [[Contracts]] system.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+C-Suite Charm.png|{{Pd3infotip|C-Suite|color=#3e684e||There’s more money on this thumb drive than most people make in a year…And you’re using it to decorate your gun. Talk about a status symbol!<br><br>'''{{color|contract|COMPLETE CRYPTO DANCE}}'''}}
+Felony Amount Icon.png|{{Pd3infotip|Felony Amount|color=#3e684e||What's a little illegal meth among friends? Go ahead, keep it as a souvenir, or a quick pick-me-up. Ain't nothing but a sidenote on your record.<br><br>'''{{color|contract|COMPLETE BULLETS & BLOOD}}'''}}
+L 'Eau de Moo Charm.png|{{Pd3infotip|L 'Eau de Moo|color=#3e684e||Embrace the sophisticated scent of a multimedia icon. L'Eau de Moo offers fragrances of fun, friendship, and just a hint of methamphetamine.<br><br>'''{{color|contract|COMPLETE ON THE WATERFRONT}}'''}}
+Loot Brass Icon.png|{{Pd3infotip|Loot Brass|color=#3e684e||This is why you are here. No need to be coy.<br><br>'''{{color|contract|COMPLETE BAD TRIP}}'''}}
+The Pan Icon.png|{{Pd3infotip|The Pan|color=#3e684e||Good for cooking eggs and cracking faces. The best weapons are multipurpose!<br><br>'''{{color|contract|COMPLETE QUALITY CONTROL}}'''}}
+</gallery>
+
+==Crimebonds==
+===Brute Force===
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each charm can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Deathgrip Icon.png|{{Pd3infotip|Deathgrip|color=#fd6800||I'll have your money back when you pry it from my cold, dead hands!<br><br>'''{{color|crimebond|THIS IS A MANIAC CRIMEBOND ITEM!}}'''}}
+Splitting Headache Icon.png|{{Pd3infotip|Splitting Headache|color=#fd6800||Nothing quite ruins your day like a headache. Except maybe a saw blade to the forehead.<br><br>'''{{color|crimebond|THIS IS AN OVE9050 CRIMEBOND ITEM!}}'''}}
+</gallery>
+===Guns Blazin'===
+''Requires the [[Guns Blazin' Crimebond]] DLC. Once purchased, each charm can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Skinflint Skull Icon.png|{{Pd3infotip|Skinflint|color=#fd6800||Out here, a man can have all the money in the world, and a crippling fear of losing it. That matters little if you meet someone who is fixing to be generous with their bullets.<br><br>'''{{color|crimebond|THIS IS A GUNSLINGER CRIMEBOND ITEM!}}'''}}
+Trail Compass Icon.png|{{Pd3infotip|Trail Compass|color=#fd6800||People can never seem to agree if the horseshoe should be up or down for that luck to come callin'. Let’s hope it's up...<br><br>'''{{color|crimebond|THIS IS A BOUNTY HUNTER CRIMEBOND ITEM!}}'''}}
+</gallery>
+===Tom Clancy's Ghost Recon===
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each charm can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Spartan Charm Icon.png|{{Pd3infotip|Spartan Charm|color=#fd6800||Never forget the battle at Thermopylae, and the betrayal that doomed it.<br><br>'''{{color|crimebond|THIS IS A NOMAD CRIMEBOND ITEM!}}'''}}
+Walker Tag Icon.png|{{Pd3infotip|Walker Tag|color=#fd6800||"Nomad... Wonderland... is still gonna... happen..."<br>-Cole D. Walker<br><br>'''{{color|crimebond|THIS IS A NOMAD CRIMEBOND ITEM!}}'''}}
+</gallery>
+==Weapon Packs==
+===Syntax Error Weapon Pack===
+''Requires the [[Syntax Error Weapon Pack]] DLC. Once purchased, the charm will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Whistleblower Charm.png|{{Pd3infotip|Whistleblower|color=#FFD400||Someone wanted to walk the righteous path and copied all sorts of classified data from their employer. Little did the whistleblower know that you were gonna palm it. Who knows, this might hold information that will trigger the next big scandal.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR WEAPON PACK ITEM!}}'''}}
+</gallery>
+
+===Boys In Blue Weapon Pack===
+''Requires the [[Boys In Blue Weapon Pack]] DLC. Once purchased, the charm will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bullion Bar Icon.png|{{Pd3infotip|Bullion Bar|color=#FFD400||Golden earrings? Nah, you'd rather roll with a plump, solid piece of gold hanging from your weapon. Sure, it adds weight, but that doens't matter, as it adds way more in terms of bragging rights.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE WEAPON PACK ITEM!}}'''}}
+</gallery>
+
+===Houston Breakout Weapon Pack===
+''Requires the [[Houston Breakout Weapon Pack]] DLC. Once purchased, the charm will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Free Country Charm.png|{{Pd3infotip|Free Country|color=#FFD400||This little fella could be loaded with subtext! Is it a commentary on incarceration rates? A symbol for the ideological shackles of patriotism? Or, maybe, a charm is just a charm. Take your pick - you bought the damn thing.<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT WEAPON PACK ITEM!}}'''}}
+</gallery>
+
+===Fear & Greed Weapon Pack===
+<tabber>Charms=
+''Requires the [[Fear & Greed Weapon Pack]] DLC. Once purchased, the charm will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Lil' Jonah Charm.png|{{Pd3infotip|Lil' Jonah|color=#FFD400||You've got yourself a whale of a charm!<br><br>'''{{color|dlc|THIS IS A FEAR & GREED WEAPON PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Lil' Jonah''' has its name derived from how someone who is a "Jonah" can often bring bad luck.
+**Specifically, the pair of Jonah and a whale can be a reference to the Book of Jonah, in which the prophet of the same name is swallowed by a whale sent by God.
+**Additionally, a "whale" in the stock market is someone who holds a large stock portfolio.
+**While likely coincidentally, the charm and actor for the ''Wolf of Wall Street'' movie original character Donnie Azoff, Jonah Hill, share the same name.
+</tabber>
+
+==Character Packs==
+===Houston Character Pack===
+''Requires the free [[Houston Character Pack]] DLC. Once downloaded, the charm will added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+The Mechanic Charm.png|{{Pd3infotip|The Mechanic|color=#96c98e||Whenever there's time to kill at the safe house, Houston keeps busy by repairing and maintain the gang's escape van. Next time a wheel pops off during a high-speed chase, you know who to blame.<br><br>'''{{color|freepd3|THIS IS A HOUSTON CHARACTER PACK ITEM!}}'''}}
+</gallery>
+
+===Jacket Character Pack===
+''Requires the [[Jacket Character Pack (Payday 3)|Jacket Character Pack]] DLC. Once purchased, the charm will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Letterman Charm.png|{{Pd3infotip|Letterman|color=#ffd400||Crime is a sport, and you just made the varsity team! Show all those shows exactly who you play for.<br><br>'''{{color|dlc|THIS IS A JACKET CHARACTER PACK ITEM!}}'''}}
+</gallery>
+
+==Infamous Rewards==
+''These charms can be obtained by logging in to your nebula.starbreeze.com account and claiming their respective infamous rewards from the PAYDAY 2 to PAYDAY 3 cross promotion campaign.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Very Hard Charm.png|{{Pd3infotip|Very Hard|color=#0a561a||Yeah, you’ve done an alright job, I guess. You deserve a little something.}}
+Overkill Charm.png|{{Pd3infotip|Overkill|color=#0a561a||I’ll trust you to be the lookout while I do the heavy lifting. Seems like you know a thing or two about the heisting business.}}
+Mayhem Charm.png|{{Pd3infotip|Mayhem|color=#0a561a||Okay, I’ll put some respect on your name. You’re on crowd control, and I’ll take the vault.}}
+Death Wish Charm.png|{{Pd3infotip|Death Wish|color=#0a561a||Fuck yeah, now we’re talking! I know that you've got my back! We got this, no problem!}}
+Death Sentence Charm.png|{{Pd3infotip|Death Sentence|color=#0a561a||Hey, this is your show. Just tell me what to do, and I’m on it. I trust you with my life.}}
+Death Sentence, One Down Charm.png|{{Pd3infotip|Death Sentence, One Down|color=#0a561a||Alright, you’re the best heister I’ve ever seen, hands down. If you want to add some extra risk to get the adrenaline going, I’m with you all the way.}}
+</gallery>
+
+==Nebula==
+''This charm was part of a community reward. It is automatically added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+I $teal NY Charm.png|{{Pd3infotip|I $teal NY|color=#0a561a||This is basically why you're here. Right?}}
+</gallery>
+
+==Unused==
+''These '''Charms''' exist within the game files but are not currently being used.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Unused01 Charm.png|{{Pd3infotip|Unknown|color=#FFAA00||''NO DESCRIPTION''}}
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

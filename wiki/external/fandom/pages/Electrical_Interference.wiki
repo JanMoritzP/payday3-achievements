@@ -1,0 +1,12 @@
+{{SkillPD3New||Hacker|Black Hat|4|3|4|While your ECM Jammer is active, enemies become stunned for {{color|skillpd3|5}} seconds after anyone in your crew shoots them. This does not apply to Dozers.|When you destroy a Zapper's battery, regain {{color|skillpd3|1}} ECM Jammer.|image=Electrical Interference Icon.png}}
+
+== Mechanics ==
+The Basic version introduces a combat utility for ECM Jammers where when one is active, any targets (excluding Dozers) shot by '''any''' heister will stun said target for 5 seconds.
+
+The Aced version allows the heister to regain 1 ECM Jammer when destroying a Zapper's battery.
+
+== Strategy ==
+Giving ECM Jammers further utility. Typically, a heister may find it more suitable to eliminate a target within less than 5 seconds, putting to question the actual benefit of this perk. The Aced version is also a bit situational, as the Zapper's battery is a small target and a crewmate could end up "stealing" the battery kill, rendering the perk useless in that moment. Hacker's other skill, 'Bounty Hunter', may be more favorably applicable and consistent with even greater returns.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

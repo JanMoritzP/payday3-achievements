@@ -1,0 +1,12 @@
+{{SkillPD3New||Professional|Skull Trauma|2|1|2|Headshots with Sniper and Marksman rifles deal {{color|skillpd3|15%}} more damage.|Increase the reload speed of Sniper and Marksman rifles by {{color|skillpd3|20%}}.|image=Skull Trauma Icon.png}}
+
+== Mechanics ==
+The Base version raises the total headshot damage of Sniper/Marksman Rifles by 15%.
+
+The Aced version raises the reload speed of Sniper/Marksman Rifles by 20%.
+
+== Strategy ==
+While not game-breaking alterations, these skills provide a fairly small, but fairly nice quality-of-life boost to any heister aspiring to keep helmets flying at longer ranges. The damage boost of the Basic version is simply put: more is more, while the Aced version can be used to hedge the slower reload speed of the Extended Magazine on the R700 (which has no Magazine attachment to increase reload speed) or tune up the Spearfish 1895 Marksman Rifle (when used in conjunction with the Artisan Grip to make it more manageable to reload.)
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

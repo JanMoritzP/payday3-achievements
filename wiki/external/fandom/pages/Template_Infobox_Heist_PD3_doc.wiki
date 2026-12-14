@@ -1,0 +1,88 @@
+== Note ==
+:This documentation and coding was made by someone with zero knowledge of coding. Most of it was done through purely copy and pasting existing code into a new template.
+
+:For the sake of everyone's sanity, please do not code it like PD2's heist template. Thate source code is extremely bloated and I'd rather everyone just type it in manually since it's far more convenient.
+
+== Parameters ==
+:<b>|name</b> - Name of the heist. If not given, the {{PAGENAME}} will be used instead.
+:|<b>image</b> - Heist image, usually taken from the game files or from official press releases. Example: <code>Turbid Station.jpg</code>
+
+:<b>|contract</b> - Listed contractor for the heist.
+::<b>Accepted Inputs</b>
+::*Blank: N/A
+::*{{color|yellow|1}} for [[Shade]]
+::*{{color|yellow|2}} for [[Shayu]]
+::*{{color|yellow|3}} for [[The Butcher]]
+::*{{color|yellow|4}} for [[Vlad]]
+::*{{color|yellow|5}} for [[Beckett]]
+::*{{color|yellow|6}} for [[Mac]]
+::*{{color|yellow|7}} for [[Blaine Keegan]]
+::*{{color|yellow|8}} for [[Vernon Locke]]
+
+:<b>|loud or stealth (loud / stealth)</b> - Indicates whether it is possible to complete in loud or stealth.
+::<b>Accepted Inputs</b>
+::*{{color|yellow|1}} for Loud-only
+::*{{color|yellow|2}} for Stealth-only
+::*{{color|yellow|3}} for both Loud and Stealth
+
+:<b>|loudstealthbonus </b> - The bonus XP gained from completing the heist on loud or stealth. The number must be inserted manually (and numbers likely fluctuate between difficulties).
+
+
+:<b>|loot</b> - All securable loot types in the heist, seperated by <nowiki><br/></nowiki>. Left out if no loot is present. You must insert the loot names manually.
+
+:<b>|baglimit</b> - Maximum amount of bags securable in the heist. You must insert the number manually.
+
+:<b>|contractpayout</b> - Estimated contract payout. As the difficulties currently present in PD3 are Normal, Hard, Very Hard and Overkill, you must manually insert the numbers as well.
+
+:<b>|realcontractpayout</b> - The actual contract payout you earn when securing the maximum amount of loot in a heist. As the difficulties currently present in PD3 are Normal, Hard, Very Hard and Overkill, you must manually insert the numbers as well.
+
+How to use the infobox, the spaces aren't requied but done by each section for clarity. 
+
+|name=<br>
+|image=<br>
+|contract=<br>
+|loud or stealth=<br>
+|ep_normal=<br>
+|ep_hard=<br>
+|ep_veryhard=<br>
+|ep_overkill=<br>
+|loot=<br>
+|time=<br>
+|place=<br>
+
+|mip_normal=<br>
+|mip_hard=<br>
+|mip_veryhard=<br>
+|mip_overkill=<br>
+|map_normal=<br>
+|map_hard=<br>
+|map_veryhard=<br>
+|map_overkill=<br>
+|ll_normal=<br>
+|ll_hard=<br>
+|ll_veryhard=<br>
+|ll_overkill=<br>
+
+|mic_normal=<br>
+|mic_hard=<br>
+|mic_veryhard=<br>
+|mic_overkill=<br>
+|mac_normal=<br>
+|mac_hard=<br>
+|mac_veryhard=<br>
+|mac_overkill=<br>
+|sb_normal=<br>
+|sb_hard=<br>
+|sb_veryhard=<br>
+|sb_overkill=<br>
+|lb_normal=<br>
+|lb_hard=<br>
+|lb_veryhard=<br>
+|lb_overkill=<br>
+|alb_normal=<br>
+|alb_hard=<br>
+|alb_veryhard=<br>
+|alb_overkill=<br>
+|baglimit=<br>
+
+|int=<br>

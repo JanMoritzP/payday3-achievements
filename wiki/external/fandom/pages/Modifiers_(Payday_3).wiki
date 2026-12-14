@@ -1,0 +1,49 @@
+{{For|additional difficulty-based challenges that have been removed from [[PAYDAY 3]]|the new optional challenges that replaced Modifiers|Risks}}Unlike ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]'', which difficulties modified specific elements of a heist, ''[[PAYDAY 3]]'' had specific modifiers that differ per heist depending on what modifiers were present in each heist.
+
+==Gameplay==
+[[File:Modifiers.png|thumb|461x461px|Example of modifiers active on [[Touch The Sky]] (Overkill difficulty).]]
+Modifiers in ''PAYDAY 3'' were based on difficulties similar to ''PAYDAY 2''<nowiki/>'s difficulty changes, where the higher the difficulty, the more changes are made to certain heists, such as how many guards are present in the map.
+
+However, unlike ''PAYDAY 2'', where difficulty-exclusive changes such as Titan Cameras replacing normal cameras (which means cameras can no longer be damaged) appear, in ''PAYDAY 3'', modifiers randomly and drastically changed the playing field of a heist, be it making stealth more difficult by making cameras detect you outside of private or secure areas, or giving cops the ability to penetrate armor.
+
+Modifiers were only present on Very Hard and Overkill difficulties (one stealth and loud modifier each on Very Hard, and an additional stealth and loud modifier each on Overkill).
+
+==Types of Modifiers==
+===Stealth===
+{{Achievement|Cerberus Core|image=Modifier Cerberus Core.png|3=All hack runtimes will reset after {{color|skillpd3|5}} seconds.}}
+{{Achievement|Lead Guard|image=Modifier Lead Guard.png|3=A single Lead Guard will spawn and patrol around the heist. Their radio will go off an endless amount of times, additionally they will more of the heist map.}}
+{{Achievement|Titan Cameras|image=Modifier Titan Cameras.png|3=All cameras across the heist will be replaced with an indestructible camera.}}
+{{Achievement|AI Surveillance|image=Modifier AI Surveillance.png|3=There will be no guard present in the camera room.<br>{{color|negative|''Out of rotation as of Update 1.3.0''}}}}
+{{Achievement|Threat Detection System|image=Modifier Threat Detection System.png|3=Cameras will detect masked-off players in Public Areas.<br>{{color|negative|''Out of rotation as of Update 1.3.0''}}}}
+
+===Loud===
+{{Achievement|Calling Backup|image=Modifier Calling Backup.png|3=The total spawn limit of all special units (besides [[Cloaker (Payday 3)|Cloakers]] and [[Techie|Techies]]) will increase by {{color|skillpd3|1}}.}}
+{{Achievement|Tactical Flashlights|image=Modifier Tactical Flashlights.png|3=[[Shield (Payday 3)|Shields]] will come equipped with a tactical light that will blind players if looked at for an extended period of time.}}
+{{Achievement|Alpha Team|image=Modifier Alpha Team.png|3=All standard SWAT units will be replaced with Heavy SWAT.<br>{{color|negative|''Out of rotation as of Update 1.3.0''}}}}
+{{Achievement|Armor-Piercing Rounds|image=Modifier Armor-Piercing Rounds.png|3={{color|skillpd3|5%}} of damage taken from enemy gunfire will be applied to player health.<br>{{color|negative|''Out of rotation as of Update 1.3.0''}}}}
+{{Achievement|Crippling Tactics|image=Modifier Crippling Tactics.png|3=Special enemies' unique attack (such as a [[Zapper|Zapper's]] stun or [[Nader|Nader's]] gas) will remove any active {{color|edge|EDGE}}, {{color|grit|GRIT}}, {{color|rush|RUSH}} buffs.<br>{{color|negative|''Out of rotation as of Update 1.3.0''}}}}
+{{Achievement|Federal Negotiator|image=Modifier Federal Negotiator.png|3=At least one hostage will be needed in order to get a player out of custody.<br>{{color|negative|''Out of rotation as of Update 1.3.0''}}}}
+
+=== Unused Modifiers ===
+{{color|negative|''The following modifiers are currently not in the game and were discovered during the HEAT Meter beta test. The following images are PAYDAY Wiki placeholders.''}}{{Achievement|Bad Habit|image=Modifier Threat Detection System.png|3=The security room guard takes a smoke break, leaving the cameras unwatched.}}
+{{Achievement|Crackdown|image=Modifier Alpha Team.png|3=The next police wave hits harder and lasts longer.}}
+==Trivia ==
+
+*There was a community survey asking players about their thoughts on the modifiers and what they liked and disliked about them. The results for the top 3 most liked and disliked modifiers according to ''PAYDAY 3'' Blog Update #30<ref>https://www.paydaythegame.com/news/payday3/2024/09/medicbag-update30/</ref> were:
+**'''Top 3 Most Liked'''
+**#Combat Duo (32.2%)
+**#Titan Cameras (24.3%)
+**#Threat Detection (10%)
+**'''Top 3 Most Disliked'''
+**#Threat Detection (24.7%)
+**#Armor Piercing Rounds (21.6%)
+**#Lead Guard (15.3%)
+*Related to the survey above, the ''PAYDAY blog'' outlines the developers' surprise that Lead Guard were among the most disliked modifiers, in addition to Threat Detection System having a mixed reputation.
+*The Calling Backup modifier has gone through two name changes. In the original reveal blog post, it was named "Buddy System", before being renamed to "Combat Duo" before going under its current name.
+*The Bad Habits and Crackdown modifiers were leaked during the HEAT meter beta test, with them being implemented in the same update.
+
+==References ==
+<references />
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]
+[[Category:Gameplay (Payday 3)]]

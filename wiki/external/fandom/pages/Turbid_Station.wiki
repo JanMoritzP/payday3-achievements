@@ -1,0 +1,220 @@
+{{Game-Tabs|pd2=Murky Station|pd3=Turbid Station}}
+{{Quote|For instance, I've heard a tech company called QUANTZ is prepping to ship some microsatellite prototypes out of Turbid Station, an old railyard on Roosevelt Island. They've rigged the place with all kinds of befok security measures.|[[Vernon Locke|Locke]] offering the heist.}}
+{{Infobox Heist PD3
+|name= Turbid Station
+|image=TS SELECT.png
+|contract=8
+|loud or stealth=3
+|epr=220,000-1,440,000
+|loot=Satellite Prototype<br>Orbit Stabilizer<br>Solar Panel
+|bag=20
+|llt=0
+
+|mic_nom=55
+|mic_har=68
+|mic_ver=82
+|mic_ovk=95
+|mac_nom=199
+|mac_har=260
+|mac_ver=322
+|mac_ovk=383
+|alb_nom=400
+|alb_har=450
+|alb_ver=700
+|alb_ovk=1,000
+|llp_nom=TBA
+|llp_har=TBA
+|llp_ver=TBA
+|llp_ovk=TBA
+
+|sc_nom=200
+|sc_har=200
+|sc_ver=500
+|sc_ovk=750
+|smip_nom=224,000
+|smip_har=268,000
+|smip_ver=336,000
+|smip_ovk=380,000
+|smap_nom=854,000
+|smap_har=1,024,800
+|smap_ver=1,281,000
+|smap_ovk=1,451,800
+
+|lc_nom=TBA
+|lc_har=TBA
+|lc_ver=TBA
+|lc_ovk=TBA
+|lmip_nom=TBA
+|lmip_har=TBA
+|lmip_ver=TBA
+|lmip_ovk=TBA
+|lmap_nom=TBA
+|lmap_har=TBA
+|lmap_ver=TBA
+|lmap_ovk=TBa
+
+|time=11:00 PM
+|place=Roosevelt Island
+|achievement=N/A
+|int=Station<br>MurkyStation<br>rmk01
+}}
+
+'''Turbid Station''' (formerly known as '''[[Murky Station]]''') is the third heist within Act 3 of ''[[PAYDAY 3]]'', contracted by [[Shade]]. 
+
+Shade has been able to track down the final piece of the [[SINS]] network, which relies on satellite connection. With the help of [[Vernon Locke]], the [[Payday Gang]] steal satellite prototypes. 
+==Objectives==
+<tabber>
+Stealth=
+TBA
+|-|Loud=
+TBA
+</tabber>
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=TS
+|name=Fewer Drones 
+|desc=Less SINS drones will be present in the heist.
+|price=12
+}}
+{{Pd3favorsrows
+|heist=TS
+|name=More Lures 
+|desc=More lures will be placed in the heist.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=TS
+|name=Open Door Policy 
+|desc=All the QUANTZ train cars will already be opened.
+|price=15
+}}
+{{Pd3favorsrows
+|heist=TS
+|name=Time Flies 
+|desc=Bile will arrive sooner.
+|price=9
+}}
+|}
+{{clr}}
+==Walkthrough==
+<tabber>
+Stealth=
+The player starts immediately by masking up. The train yard can either be entered from using the stairs and walkway, or from the top and onto the train cars. The train yard itself is only a Private Area, allowing for the player to freely sprint around the heist. When using lighter Armor Frames, players can jump the between train cars.
+
+When inside the train yard, two of the QUANTZ train cars will be need to be breached by hacking the side panel on either side of the train cars. Once inside a train car, there are four distinct security measures that needed to be breached. The location of each of the breaching methods can either be found on a container or on the stairs near the spawn location, giving a general area on which of the tools or items are located. 
+
+The first will need a red keycard. The red keycard is found on a small rack, which can be quickly located by the music that admits from a nearby radio. The second will need an SSD, which is found next to a small console, which holds a laptop with access to the cameras on the basement level. The third is a QR code, which is only found on the train yard's supervisor. He will roam various parts of the train yard, leaving for the ability to either sneak behind during the hack or take him hostage and secure him. The fourth is through entering the correct code on a keypad. In order to find the correct code, the basement level control room will need to be accessed. The panel near the must be hacked which starts a the hacking process, with nearby routers that can be hacked in order to increase the speed of the hack. Once inside the control room, a computer must be hacked which will display the correct codes once done.
+
+Once the two satellites are secured, the escape is activated. 
+
+|-|Loud=
+Once the alarm has gone off, the QUANTZ train cars will need to be located and have their security panels hacked, located on either side of the train car. Once inside, there are three different ways to breach the train cars. Two of the train cars will need to have a lower security panel hacked, while another will need its computer hacked. The other requires the correct code on a keypad. '''Be sure you are prepared for this, as the constant assault waves will become increasingly oppressive during the later parts of the heist, especially on tougher difficulties.'''
+
+To find the correct code, the control room of the basement level will need to be accessed through hacking the security pad near the door. The panel will then progress until its unlocked, nearby routers can be hacked in order to speed up the hacking process. Once inside, the computer inside the control room must be hacked, which once breached, will display the code.
+
+Once the satellites have been gathered, a flare must be lit to signal [[Bile]]. He will arrive on top of the train cars, and once the two satellites are secured, the escape is activated. The Final Assault wave will also become active. 
+</tabber>
+== Variations ==
+*The location of access items, like the SSD and keycards.
+*Where the supervisor roams.
+*Where the underground camera room and control room are located.
+*The three loot boxes in the underground section will spawn in different locations.
+*The method of escape - either van or boat in stealth, or helicopter or boat on loud.
+*Where the satellite prototypes and loot spawn.
+
+==Difficulty Changes==
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Normal or higher in Stealth.
+|image = TS Fewer Drones
+|name  = Fewer Drones
+}}
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Hard or higher in Loud.
+|image = TS Time Flies
+|name  = Time Flies
+}}
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Very Hard or higher in Stealth.
+|image = TS Open Door Policy
+|name  = Open Door Policy
+}}
+{{Pd3challenges
+|desc  = Complete [[Turbid Station]] on Overkill or higher in Loud.
+|image = TS More Lures
+|name  = More Lures
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete [[Turbid Station]] without a security guard dying.
+}}
+
+
+==Differences from PAYDAY 2==  
+*Can be completed in loud.
+*The heist has been adapted for the new stealth features, such as the addition of public, private and secure areas as well as being able to hide or move under the train carts.
+*Train cart roofs are now accessible for added verticality.
+*Certain requirements to unlock some of the QUANTZ trains have been modified to better suit new stealth features, such as the hacking of the control room, using the router system.
+*The loot train doors now take a moment to be hacked open rather than opening the panel and hacking the door instantly. As guards are alerted by in-progress hacks, players must be extra careful when starting hacks.
+**[[ECM Jammer (Payday 3)|ECM Jammers]] no longer disrupt the door hacks.
+*Murkywater EMP bomb parts and assault rifles/pistols have been replaced with prototype satellite technology, solar panels, and orbit stabilizers.
+*The music that plays by the red keycards has been changed to a single looping track - [[Crude Awakening|On The Road]].
+
+==Gallery==
+
+==Videos ==
+<gallery>
+File:PAYDAY 3- Legacy Heists Release Trailer|Legacy Heists trailer
+</gallery>
+
+==Trivia==
+*Turbid Station was the first heist in ''PAYDAY 3'' that mandated stealth, with no option to go loud.
+**As of Update 3.5, The heist can now be completed in loud.
+*Internal files still refer to Turbid Station as its original Murky Station name.
+*The word "turbid" is an adjective, and is by all definitions a synonym of 'murky', referencing the heist's previous incarnation as Murky Station (and its association to the in-universe defunct Murkywater PMC). 
+**Turbid means:
+**#Having sediment or foreign particles stirred up or suspended; muddy.
+**#Heavy, dark, or dense, as smoke or fog.
+**#In a state of turmoil; muddled.
+*Despite Locke's contract dialogue and the loading screen, the heist is not actually set on Roosevelt Island. Instead, taking place off the base of the Roosevelt Island Bridge in Astoria Queens.
+*Despite being a Legacy Heist, none of the characters make any mention of the setting being familiar. This is unlike the other two current legacy heists, [[Cook Off (Payday 3)|Cook Off]] and [[First World Bank (Payday 3)|First World Bank]].
+**This is likely because of this location technically not being the same train station from it's previous incarnation, with Murkywater PMC being defunct for a while already.
+*Each of the QUANTZ train cars are named after moons that orbit Jupiter. 
+
+== Bugs ==
+* A barrel near the waterfront can lead players to taking an inordinate amount of infinite fall damage, though it require players to go out their way to find this specific barrel<ref>https://www.reddit.com/r/paydaytheheist/comments/18ptnnp/infinite_fall_damage_glitch_on_turbid_station/</ref>.
+
+==References==
+<references />
+{{Navbox PD3 Heists}}
+
+[[Category:PAYDAY 3 heists]]
+[[Category:PAYDAY 3 legacy heists]]

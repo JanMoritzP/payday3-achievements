@@ -1,0 +1,16 @@
+{{SkillPD3
+|name= Enforcer
+|basic= Whenever you kill 2 enemies within 4 seconds that are within 5 meters of you, you gain {{color|grit|GRIT}}.
+<br/>
+|ace= Whenever you kill 1 enemy within 5 meters range, if you have {{color|grit|GRIT}}, gain EDGE.
+}}
+==Mechanics==
+Using the base version of this skill activates {{color|grit|GRIT}} when killing two enemies in four seconds that are within five meters.
+<br>
+
+Using the aced version of this skill activates {{color|edge|EDGE}} when killing a single enemy within five meters.
+
+==Strategy== 
+The base version of this skill is the most accessible way of gaining {{color|grit|GRIT}}. The aced version is yet another way of gaining {{color|edge|EDGE}}, and is not generally recommend. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

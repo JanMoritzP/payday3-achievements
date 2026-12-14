@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Diamond Friction
+|image        = TAS12 Diamond Friction.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The Diamond Friction is based on a custom grip sleeve.
+|int_name     = Grip_TAS12_Grip2
+|}}

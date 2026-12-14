@@ -1,0 +1,77 @@
+{{Weapon-Tabs|pd2=Throwing Axe|pd3=Tomahawk}}
+{{Pd3projectile
+|name=Tomahawk
+|image=Tomahawk Icon
+|imagehud=Tomahawk HUD
+|caption='''[[Guns Blazin' Crimebond|{{color|dlc|THIS IS A GUNS BLAZIN' CRIMEBOND ITEM!}}]]'''
+|price=920,000
+|damage=350
+|ap=10
+|capacity=1
+|crit=5.0x
+|stun=3
+|velocity=35
+|encumber=20%
+|arc=1°
+|fan=14°
+|int=Tomahawk
+}}{{Description|The tactical tomahawk is always a solid choice. As a throwable weapon, it has a heft and blade that make it much more devastating than your run-of-the-mill throwing knife.}}
+The '''Tomahawk''' is a throwable weapon in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]'', added as part of the [[Guns Blazin' Crimebond]].
+
+==Overview==
+The Tomahawk is a projectile throwable that typically affects a single enemy. Upon impact against a surface, the Tomahawk will break and cannot be picked up. When the Tomahawk impacts against a body, the Tomahawk will instead remain intact and inside the body. By default, players can carry {{color|skillpd3|1}} Tomahawk.
+
+When thrown near a guard in stealth, they may come over and investigate the sound and object. After a few seconds, they will continue their patrol.
+
+The Tomahawk bears nearly identical stats to the [[Throwing Knife (Payday 3)|Throwing Knife]], with the Tomahawk having only a {{color|skillpd3|1}} base carrying capacity and {{color|skillpd3|10}} armor penetration.
+{{clr}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage
+*Higher armor penetration than the Throwing Knife
+*Suited for stealth
+|cons=
+*Effective against only either a single or two enemies
+*Lower capacity compared to the Throwing Knife
+*Requires additional accuracy
+}}
+
+==Skill Upgrades==
+{{SkillPD3New
+|Knife Expert|image=Knife Expert Icon.png|Conman|Cutthroat|1|1|1|If your starting loadout contains Throwing Knives, receive {{color|skillpd3|1}} additional knife for every skill equipped in this branch.|For every skill equipped in this branch, Throwing Knives will penetrate {{color|skillpd3|1}} enemy and hit whatever is behind them.
+}}
+{{SkillPD3New
+|Laceration|image=Laceration Icon.png|Conman|Cutthroat|2|1|1|Throwing Knives cause Bleeding on targets. Over a duration of {{color|skillpd3|8}} seconds, Bleeding enemies will suffer twice the damage of a Throwing Knife directly to their health.|The time it takes for an enemy to suffer their full Bleeding damage shortens to {{color|skillpd3|3}} seconds.
+}}
+{{SkillPD3New
+|Deep Wounds|image=Deep Wounds Icon.png|Conman|Cutthroat|2|1|1|Throwing Knives deal {{color|skillpd3|20%}} more damage.|Increase your Throwing Knife damage bonus to {{color|skillpd3|50%}}.
+}}
+{{SkillPD3New
+|Prison Shiv|image=Prison Shiv Icon.png|Conman|Cutthroat|3|1|1|Every {{color|skillpd3|5}} ammo boxes you pick up will restore {{color|skillpd3|1}} Throwing Knife, but you can no longer get knives from Ammo Bags.|It only takes {{color|skillpd3|3}} ammo boxes to build a Throwing Knife.
+}}
+{{SkillPD3New
+|Deep Wounds|image=Deep Wounds Icon.png|Conman|Cutthroat|3|1|1|Hurl {{color|skillpd3|2}} Throwing Knives at once in a deadly arc. This maneuver costs {{color|skillpd3|2}} Throwing Knives.|The number of Throwing Knives you can toss at once increases to {{color|skillpd3|3}}. This will only cost {{color|skillpd3|2}} knives.
+}}
+{{SkillPD3New
+|Hidden Blade|image=Hidden Blade Icon.png|Conman|Cutthroat|4|2|2|If you have at least {{color|skillpd3|1}} Throwing Knife, performing a quick melee on any enemy will spend the knife to instantly kill your target. This does not apply to Dozers. Throwing Knives used this way cannot be retrieved.|If you are out of Throwing Knives, you may still quick-kill enemies after a {{color|skillpd3|30}} second cooldown.
+}}
+{{SkillPD3New
+|Scavenger|image=Scavenger Icon.png|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.|The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+}}
+
+==Trivia==
+*The Tomahawk is not based on any real Tomahawk, instead being an original design for the game. 
+**The in-game Tomahawk bears a resemblance to the UnitedCutlery M48 Tactical Tomahawk and Stonewash Hammer Axe.
+
+==Gallery==
+<tabber>In-Game=
+<gallery>
+File:Tomahawk Preview.jpg|Inventory preview of the Tomahawk.
+</gallery>
+|-|Render=
+<gallery>
+File:GB CB Tomahawk.jpg|Render of the Tomahawk from the Guns Blazin' Crimebond collection's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

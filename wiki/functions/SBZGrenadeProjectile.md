@@ -19,7 +19,7 @@
 `/Script/Starbreeze.SBZGrenadeProjectile:Multicast_ReplicateExplosion`
 
 - Calls: 360 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (240), Rock the Cradle (60), Road Rage (60)
+- Where: Turbid Station (240), Road Rage (60), Rock the Cradle (60)
 - Samples:
   - `[Road Rage t=270s] self=BP_PlayerGrenadeProjectile_C BP_PlayerGrenadeProjectile_C_2147461072  Result=ScriptStruct SBZExplosionResult`
   - `[Road Rage t=270s] self=BP_PlayerGrenadeProjectileCluster_C BP_PlayerGrenadeProjectileCluster_C_2147461065  Result=ScriptStruct SBZExplosionResult`
@@ -34,7 +34,7 @@
 `/Script/Starbreeze.SBZGrenadeProjectile:Multicast_SetGrenadeProjectileVelocity`
 
 - Calls: 360 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (240), Rock the Cradle (60), Road Rage (60)
+- Where: Turbid Station (240), Road Rage (60), Rock the Cradle (60)
 - Samples:
   - `[Road Rage t=270s] self=BP_PlayerGrenadeProjectile_C BP_PlayerGrenadeProjectile_C_2147461072  ProjectileDirection=ScriptStruct Vector_NetQuantizeNormal`
   - `[Road Rage t=270s] self=BP_PlayerGrenadeProjectileCluster_C BP_PlayerGrenadeProjectileCluster_C_2147461070  ProjectileDirection=ScriptStruct Vector_NetQuantizeNormal`

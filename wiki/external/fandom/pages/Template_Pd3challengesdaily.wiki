@@ -1,0 +1,10 @@
+{| cellpadding=1 style="float: left; background-color:hsla(0,0%,50%,.15); width: 700px;"
+|-
+! style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4); text-align: center;" | '''Requirement'''
+! style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4); text-align: center;" | '''Rewards'''
+|-
+| width="500" style="background-color:hsla(133, 75%, 50%, 0.2); vertical-align: top; padding-left: 4px;" | {{{desc}}}
+| width="200" style="background-color:hsla(0,0%,50%,.15); vertical-align: middle; padding: 8px;" | <div style="display: flex; justify-content: space-around; align-items: flex-start; width: 100%;"><div style="flex: 1; text-align: center;">[[File:PD3 C-Stacks Icon.png|30px]]<br>{{color|skillpd3|{{Tooltip|30|C-Stacks}}}}</div><div style="flex: 1; text-align: center;">[[File:PD3 Infamy Points Icon.png|30px]]<br>
+{{color|skillpd3|{{Tooltip|400|Infamy Points}}}}</div></div>
+|}
+{{clr}}

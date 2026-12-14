@@ -1,0 +1,7452 @@
+{
+ "source": "https://payday.fandom.com (CC BY-SA 3.0)",
+ "scraped": "2026-12-14",
+ "weapons": [
+  {
+   "name": "CAR-4",
+   "page": "CAR-4 (Payday 3)",
+   "source": "base",
+   "int_name": [
+    "CAR4"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "Northwest B-9",
+   "page": "Northwest B-9",
+   "source": "base",
+   "int_name": [
+    "NWB9"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "VF-7S",
+   "page": "VF-7S",
+   "source": "base",
+   "int_name": [
+    "VF7S"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "KU-59",
+   "page": "KU-59",
+   "source": "crimebond",
+   "int_name": [
+    "KU59"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "Pilum MPAR",
+   "page": "Pilum MPAR",
+   "source": "crimebond",
+   "int_name": [
+    "Pilum"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "Adelig RG5",
+   "page": "Adelig RG5",
+   "source": "dlc",
+   "int_name": [
+    "RG5"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "Chanit S3",
+   "page": "Chanit S3",
+   "source": "dlc",
+   "int_name": [
+    "CS3"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "Skogskrigare AG-9",
+   "page": "Skogskrigare AG-9",
+   "source": "dlc",
+   "int_name": [
+    "Julius"
+   ],
+   "slot": "primary",
+   "cat": "ar",
+   "wtype": "ar"
+  },
+  {
+   "name": "Dual Outlaw",
+   "page": "Dual Outlaw",
+   "source": "dlc",
+   "int_name": [
+    "Outlaw",
+    "Dual_Outlaw"
+   ],
+   "slot": "primary",
+   "cat": "dual",
+   "wtype": "revolver"
+  },
+  {
+   "name": "Dual Grimshot",
+   "page": "Dual Grimshot",
+   "source": "crimebond",
+   "int_name": [
+    "Grimshot",
+    "Dual_Grimshot"
+   ],
+   "slot": "primary",
+   "cat": "dual",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "Zokas-17",
+   "page": "Zokas-17",
+   "source": "base",
+   "int_name": [
+    "PFLK"
+   ],
+   "slot": "primary",
+   "cat": "lmg",
+   "wtype": "lmg"
+  },
+  {
+   "name": "Blyspruta MX63",
+   "page": "Blyspruta MX63",
+   "source": "crimebond",
+   "int_name": [
+    "MX63"
+   ],
+   "slot": "primary",
+   "cat": "lmg",
+   "wtype": "lmg"
+  },
+  {
+   "name": "Reinfeld 900S",
+   "page": "Reinfeld 900S",
+   "source": "base",
+   "int_name": [
+    "R900S"
+   ],
+   "slot": "primary",
+   "cat": "marksman",
+   "wtype": "marksman"
+  },
+  {
+   "name": "Spearfish 1895",
+   "page": "Spearfish 1895",
+   "source": "base",
+   "int_name": [
+    "Spearfish"
+   ],
+   "slot": "primary",
+   "cat": "marksman",
+   "wtype": "marksman"
+  },
+  {
+   "name": "Gila LRR",
+   "page": "Gila LRR",
+   "source": "crimebond",
+   "int_name": [
+    "Osiris"
+   ],
+   "slot": "primary",
+   "cat": "marksman",
+   "wtype": "marksman"
+  },
+  {
+   "name": "SA A144",
+   "page": "SA A144",
+   "source": "crimebond",
+   "int_name": [
+    "A114"
+   ],
+   "slot": "primary",
+   "cat": "marksman",
+   "wtype": "marksman"
+  },
+  {
+   "name": "FIK-22 TLR",
+   "page": "FIK-22 TLR",
+   "source": "dlc",
+   "int_name": [
+    "FIK22"
+   ],
+   "slot": "primary",
+   "cat": "marksman",
+   "wtype": "marksman"
+  },
+  {
+   "name": "Reinfeld 880",
+   "page": "Reinfeld 880 (Payday 3)",
+   "source": "base",
+   "int_name": [
+    "R880"
+   ],
+   "slot": "primary",
+   "cat": "shotgun",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "Mosconi 12 Classic",
+   "page": "Mosconi 12 Classic",
+   "source": "crimebond",
+   "int_name": [
+    "Mosconi12C"
+   ],
+   "slot": "primary",
+   "cat": "shotgun",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "FSA-12G",
+   "page": "FSA-12G",
+   "source": "dlc",
+   "int_name": [
+    "FSA12"
+   ],
+   "slot": "primary",
+   "cat": "shotgun",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "M7 Pursuivant",
+   "page": "M7 Pursuivant",
+   "source": "dlc",
+   "int_name": [
+    "M7P"
+   ],
+   "slot": "primary",
+   "cat": "shotgun",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "TAS-12",
+   "page": "TAS-12",
+   "source": "dlc",
+   "int_name": [
+    "TAS12"
+   ],
+   "slot": "primary",
+   "cat": "shotgun",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "FIK PC9",
+   "page": "FIK PC9",
+   "source": "base",
+   "int_name": [
+    "PC9"
+   ],
+   "slot": "primary",
+   "cat": "smg",
+   "wtype": "smg"
+  },
+  {
+   "name": "Ziv Commando",
+   "page": "Ziv Commando",
+   "source": "base",
+   "int_name": [
+    "Commando"
+   ],
+   "slot": "primary",
+   "cat": "smg",
+   "wtype": "smg"
+  },
+  {
+   "name": "Atlantis S90",
+   "page": "Atlantis S90",
+   "source": "crimebond",
+   "int_name": [],
+   "slot": "primary",
+   "cat": "smg",
+   "wtype": "smg"
+  },
+  {
+   "name": "SG Compact-7",
+   "page": "SG Compact-7",
+   "source": "crimebond",
+   "int_name": [
+    "Compact7"
+   ],
+   "slot": "primary",
+   "cat": "smg",
+   "wtype": "smg"
+  },
+  {
+   "name": "ATK-7",
+   "page": "ATK-7",
+   "source": "dlc",
+   "int_name": [
+    "ATK7"
+   ],
+   "slot": "primary",
+   "cat": "smg",
+   "wtype": "smg"
+  },
+  {
+   "name": "WAR-45",
+   "page": "WAR-45",
+   "source": "dlc",
+   "int_name": [
+    "WAR45"
+   ],
+   "slot": "primary",
+   "cat": "smg",
+   "wtype": "smg"
+  },
+  {
+   "name": "Signature 40",
+   "page": "Signature 40",
+   "source": "base",
+   "int_name": [
+    "S40"
+   ],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "Tribune 32",
+   "page": "Tribune 32",
+   "source": "base",
+   "int_name": [
+    "T32"
+   ],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "Signature 403",
+   "page": "Signature 403",
+   "source": "crimebond",
+   "int_name": [
+    "S403"
+   ],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "SP Model 11",
+   "page": "SP Model 11",
+   "source": "crimebond",
+   "int_name": [
+    "SPM11"
+   ],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "Stryk 7",
+   "page": "Stryk 7",
+   "source": "crimebond",
+   "int_name": [
+    "Stryk7"
+   ],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "Garstini Viper .50AE",
+   "page": "Garstini Viper .50AE",
+   "source": "dlc",
+   "int_name": [
+    "GarstiniViper",
+    "GV50"
+   ],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "Jackknife SE5",
+   "page": "Jackknife SE5",
+   "source": "dlc",
+   "int_name": [
+    "SE5"
+   ],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "Picchio Duro 5",
+   "page": "Picchio Duro 5",
+   "source": "dlc",
+   "int_name": [],
+   "slot": "secondary",
+   "cat": "pistol",
+   "wtype": "pistol"
+  },
+  {
+   "name": "J&M Castigo 44",
+   "page": "J&M Castigo 44",
+   "source": "crimebond",
+   "int_name": [
+    "Castigo44"
+   ],
+   "slot": "secondary",
+   "cat": "revolver",
+   "wtype": "revolver"
+  },
+  {
+   "name": "Sforza Bison",
+   "page": "Sforza Bison",
+   "source": "crimebond",
+   "int_name": [
+    "Bison"
+   ],
+   "slot": "secondary",
+   "cat": "revolver",
+   "wtype": "revolver"
+  },
+  {
+   "name": "Bullkick 500",
+   "page": "Bullkick 500",
+   "source": "dlc",
+   "int_name": [
+    "Bullkick500"
+   ],
+   "slot": "secondary",
+   "cat": "revolver",
+   "wtype": "revolver"
+  },
+  {
+   "name": "Justicar",
+   "page": "Justicar",
+   "source": "base",
+   "int_name": [
+    "Justicar"
+   ],
+   "slot": "secondary",
+   "cat": "shotgun",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "Locomotive 12G",
+   "page": "Locomotive 12G (Payday 3)",
+   "source": "dlc",
+   "int_name": [
+    "Pocket"
+   ],
+   "slot": "secondary",
+   "cat": "shotgun",
+   "wtype": "shotgun"
+  },
+  {
+   "name": "Russell JB-9",
+   "page": "Russell JB-9",
+   "source": "dlc",
+   "int_name": [
+    "Yates"
+   ],
+   "slot": "secondary",
+   "cat": "smg",
+   "wtype": "smg"
+  }
+ ],
+ "overkill": [
+  {
+   "name": "Marcom Mamba MGL",
+   "page": "Marcom Mamba MGL",
+   "source": "base",
+   "int_name": [
+    "Mamba"
+   ],
+   "kind": "explosive"
+  },
+  {
+   "name": "Karl Alfred M606",
+   "page": "Karl Alfred M606",
+   "source": "dlc",
+   "int_name": [
+    "M606"
+   ],
+   "kind": "explosive"
+  },
+  {
+   "name": "HET-5 Red Fox",
+   "page": "HET-5 Red Fox",
+   "source": "crimebond",
+   "int_name": [
+    "HET5"
+   ],
+   "kind": "sniper"
+  },
+  {
+   "name": "M135 Arges",
+   "page": "M135 Arges",
+   "source": "crimebond",
+   "int_name": [
+    "Arges"
+   ],
+   "kind": "heavy"
+  },
+  {
+   "name": "Interceptor",
+   "page": "Interceptor",
+   "source": "crimebond",
+   "int_name": [
+    "Operator"
+   ],
+   "kind": "stealth"
+  },
+  {
+   "name": "OVE9050",
+   "page": "OVE9050",
+   "source": "crimebond",
+   "int_name": [
+    "Saw"
+   ],
+   "kind": "melee"
+  },
+  {
+   "name": "Sociopath",
+   "page": "Sociopath",
+   "source": "dlc",
+   "int_name": [
+    "The_Punch"
+   ],
+   "kind": "melee"
+  },
+  {
+   "name": "Bessy",
+   "page": "Bessy",
+   "source": "heist only",
+   "int_name": [
+    "Bessy"
+   ],
+   "kind": "other"
+  }
+ ],
+ "throwables": [
+  {
+   "name": "Frag Grenade",
+   "page": "Frag Grenade (Payday 3)",
+   "source": "base",
+   "damage": "150",
+   "summary": "Frag Grenade is a lethal explosive throwable in PAYDAY 3.",
+   "lethal": true
+  },
+  {
+   "name": "Flashbang Grenade",
+   "page": "Flashbang Grenade",
+   "source": "crimebond",
+   "damage": "0",
+   "summary": "Flashbang Grenade is a non-lethal stun throwable in PAYDAY 3, returning from PAYDAY 2.",
+   "lethal": false
+  },
+  {
+   "name": "GS-50 Mine",
+   "page": "GS-50 Mine",
+   "source": "crimebond",
+   "damage": "900",
+   "summary": "GS-50 Mine is a lethal explosive throwable in PAYDAY 3, added as part of the Tom Clancy's Ghost Recon Crimebond. It can be purchased from the Nomad Crimebond.",
+   "lethal": true
+  },
+  {
+   "name": "Shock Grenade",
+   "page": "Shock Grenade",
+   "source": "crimebond",
+   "damage": "0 / Insta-kills against Shields, Zappers, and Techies",
+   "summary": "Shock Grenade is a stun and lethal throwable in PAYDAY 3.",
+   "lethal": true
+  },
+  {
+   "name": "Smoke Grenade",
+   "page": "Smoke Grenade",
+   "source": "crimebond",
+   "damage": "0",
+   "summary": "Smoke Grenade is an explosive throwable in PAYDAY 3, returning from PAYDAY 2.",
+   "lethal": false
+  },
+  {
+   "name": "Snitch",
+   "page": "Snitch",
+   "source": "crimebond",
+   "lethal": true
+  },
+  {
+   "name": "Throwing Knife",
+   "page": "Throwing Knife (Payday 3)",
+   "source": "crimebond",
+   "damage": "150",
+   "summary": "Throwing Knife is a bladed throwable in PAYDAY 3, returning from PAYDAY 2.",
+   "lethal": true
+  },
+  {
+   "name": "Studsgranat S18",
+   "page": "Studsgranat S18",
+   "source": "dlc",
+   "damage": "400",
+   "summary": "Studsgranat S18 is an explosive throwable in PAYDAY 3 and released in the Swedish Weapon Pack DLC on May 19th, 2026.",
+   "lethal": true
+  },
+  {
+   "name": "Tomahawk",
+   "page": "Tomahawk",
+   "source": "dlc",
+   "damage": "350",
+   "summary": "|price=920,000 |damage=350 |ap=10 |capacity=1 |crit=5.0x |stun=3 |velocity=35 |encumber=20% |arc=1° |fan=14° |int=Tomahawk }} The Tomahawk is a throwable weapon in PAYDAY 3, returning from PAYDAY 2, added as part of the Guns Blazin' Crimebond.",
+   "lethal": true
+  }
+ ],
+ "deployables": [
+  {
+   "name": "Medic Bag",
+   "page": "Medic Bag",
+   "source": "base",
+   "summary": "Medic Bag is a deployable in PAYDAY 3, returning from PAYDAY: The Heist and PAYDAY 2."
+  },
+  {
+   "name": "Ammo Bag",
+   "page": "Ammo Bag (Payday 3)",
+   "source": "crimebond",
+   "summary": "Ammo Bag is a deployable in PAYDAY 3, returning from PAYDAY: The Heist and PAYDAY 2."
+  },
+  {
+   "name": "Armor Bag",
+   "page": "Armor Bag (Payday 3)",
+   "source": "crimebond",
+   "summary": "Armor Bag is a deployable in PAYDAY 3, returning from PAYDAY 2."
+  },
+  {
+   "name": "Sentry Turret",
+   "page": "Sentry Turret",
+   "source": "crimebond",
+   "damage": "15",
+   "summary": "Sentry Turret is a deployable in PAYDAY 3, returning from PAYDAY: The Heist and PAYDAY 2."
+  },
+  {
+   "name": "Snowy",
+   "page": "Snowy",
+   "source": "crimebond",
+   "summary": "THIS IS A HIGH-TECH CRIMEBOND ITEM!}}"
+  }
+ ],
+ "tools": [
+  {
+   "name": "Micro Cam",
+   "page": "Micro Cam",
+   "source": "base",
+   "summary": "Micro Cam is a tool in PAYDAY 3."
+  },
+  {
+   "name": "Bola Wrangler",
+   "page": "Bola Wrangler",
+   "source": "crimebond"
+  },
+  {
+   "name": "ECM Jammer",
+   "page": "ECM Jammer (Payday 3)",
+   "source": "crimebond",
+   "summary": "ECM Jammer is a tool in PAYDAY 3, returning from PAYDAY 2."
+  },
+  {
+   "name": "Infrasonic Mine",
+   "page": "Infrasonic Mine",
+   "source": "crimebond",
+   "summary": "Infrasonic Mine is a tool in PAYDAY 3."
+  },
+  {
+   "name": "Motion Sensor",
+   "page": "Motion Sensor",
+   "source": "crimebond",
+   "summary": "Motion Sensor is a tool in PAYDAY 3."
+  },
+  {
+   "name": "Trip Laser",
+   "page": "Trip Laser",
+   "source": "crimebond",
+   "summary": "Trip Laser is a tool in PAYDAY 3, added in Update 1.3.0."
+  }
+ ],
+ "other": [
+  {
+   "name": "Armor Frames",
+   "page": "Armor Lining",
+   "source": "base"
+  },
+  {
+   "name": "Consumables",
+   "page": "Consumables",
+   "source": "base",
+   "summary": "Consumables are a feature in PAYDAY 3 that serves as heist pickups, either spawning in random locations of a set heist, bonus from trading hostages, or dropping upon eliminating a special enemy."
+  }
+ ],
+ "heists": [
+  {
+   "name": "No Rest For The Wicked",
+   "page": "No Rest For The Wicked",
+   "group": "Family Ties",
+   "int_name": [
+    "Branch Bank",
+    "BB",
+    "BEBE",
+    "lvl06"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Money Pile",
+    "Gold"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Dirty Ice",
+   "page": "Dirty Ice",
+   "group": "Family Ties",
+   "int_name": [
+    "JewelryStore",
+    "Jewelry",
+    "lvl01"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Cheap Jewelry",
+    "Cleaned Cheap Jewelry",
+    "Expensive Jewelry",
+    "Cleaned Expensive Jewelry",
+    "Rare Stone"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Delivery Charge",
+   "page": "Delivery Charge",
+   "group": "Family Ties",
+   "int_name": [
+    "Shiya",
+    "lvl0015"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Money Pile",
+    "Small Money Pile",
+    "Artwork",
+    "Component Prototype"
+   ],
+   "bag_limit": "22 (Standard) / 30 (Max Capacity favor)",
+   "side_hustle": true
+  },
+  {
+   "name": "Cook Off",
+   "page": "Cook Off (Payday 3)",
+   "group": "Family Ties",
+   "int_name": [
+    "Villa",
+    "CookOff",
+    "rmk02"
+   ],
+   "tactic": "loud",
+   "loot": [
+    "Standard Meth",
+    "Pure Meth",
+    "Burnt Meth"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Diamond District",
+   "page": "Diamond District",
+   "group": "Family Ties",
+   "int_name": [
+    "DIDI"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Jewelry",
+    "Clean Jewelry",
+    "Rare stone"
+   ],
+   "bag_limit": "20",
+   "side_hustle": true
+  },
+  {
+   "name": "Party Powder",
+   "page": "Party Powder",
+   "group": "Family Ties",
+   "int_name": [
+    "bust"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Cocaine",
+    "Money",
+    "Meth (Standard, Pure, Burnt)"
+   ],
+   "bag_limit": "19",
+   "side_hustle": true
+  },
+  {
+   "name": "Shopping Spree",
+   "page": "Shopping Spree",
+   "group": "Family Ties",
+   "int_name": [
+    "DEMA"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Pure Meth",
+    "Rifles",
+    "Cocaine",
+    "Pietro Palatucci"
+   ],
+   "bag_limit": null,
+   "side_hustle": true
+  },
+  {
+   "name": "Rock The Cradle",
+   "page": "Rock The Cradle",
+   "group": "Reckoning",
+   "int_name": [
+    "Nightclub",
+    "lvl03"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Crypto Wallet",
+    "Cocaine",
+    "Small Money Pile",
+    "Painting"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Boys In Blue",
+   "page": "Boys In Blue",
+   "group": "Reckoning",
+   "int_name": [
+    "Fort"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Gold",
+    "Rare elements",
+    "Money",
+    "Cocaine"
+   ],
+   "bag_limit": "10",
+   "side_hustle": false
+  },
+  {
+   "name": "Houston Breakout",
+   "page": "Houston Breakout",
+   "group": "Reckoning",
+   "int_name": [
+    "Courthouse"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Houston's evidence",
+    "Physical evidence",
+    "Server",
+    "Optional evidence",
+    "Optional server"
+   ],
+   "bag_limit": "19",
+   "side_hustle": false
+  },
+  {
+   "name": "Road Rage",
+   "page": "Road Rage",
+   "group": "Reckoning",
+   "int_name": [
+    "Armored Transport",
+    "Transport",
+    "lvl05"
+   ],
+   "tactic": "loud",
+   "loot": [
+    "Rare Elements",
+    "Small Money Pile"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "First World Bank",
+   "page": "First World Bank (Payday 3)",
+   "group": "Reckoning",
+   "int_name": [
+    "one"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Money"
+   ],
+   "bag_limit": "21",
+   "side_hustle": false
+  },
+  {
+   "name": "Touch The Sky",
+   "page": "Touch The Sky",
+   "group": "Reckoning",
+   "int_name": [
+    "Penthouse"
+   ],
+   "tactic": "any",
+   "loot": [
+    "SSD",
+    "Money",
+    "Cocaine",
+    "Jewelry",
+    "Cigars",
+    "Figurine"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Under The Surphaze",
+   "page": "Under The Surphaze",
+   "group": "Reckoning",
+   "int_name": [
+    "ArtGallery"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Painting",
+    "Artwork"
+   ],
+   "bag_limit": "21",
+   "side_hustle": false
+  },
+  {
+   "name": "99 Boxes",
+   "page": "99 Boxes",
+   "group": "SINS of the Future",
+   "int_name": [
+    "CargoDocks"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Prototype",
+    "Money"
+   ],
+   "bag_limit": "8",
+   "side_hustle": false
+  },
+  {
+   "name": "Gold & Sharke",
+   "page": "Gold & Sharke",
+   "group": "SINS of the Future",
+   "int_name": [
+    "FirstPlayable"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Money"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Turbid Station",
+   "page": "Turbid Station",
+   "group": "SINS of the Future",
+   "int_name": [
+    "Station",
+    "MurkyStation",
+    "rmk01"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Satellite Prototype",
+    "Orbit Stabilizer",
+    "Solar Panel"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Syntax Error",
+   "page": "Syntax Error",
+   "group": "SINS of the Future",
+   "int_name": [
+    "DataCenter"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Drone data",
+    "Optional servers",
+    "AI Core"
+   ],
+   "bag_limit": "9",
+   "side_hustle": false
+  },
+  {
+   "name": "Fear & Greed",
+   "page": "Fear & Greed",
+   "group": "SINS of the Future",
+   "int_name": [
+    "Stonk"
+   ],
+   "tactic": "any",
+   "loot": [
+    "N/A (Loot is based on how much value was exchanged from the stock market)"
+   ],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Feeding Frenzy",
+   "page": "Feeding Frenzy",
+   "group": "Side Hustles",
+   "int_name": [
+    "SharkeNight"
+   ],
+   "tactic": "loud",
+   "loot": [
+    "Money"
+   ],
+   "bag_limit": null,
+   "side_hustle": true
+  },
+  {
+   "name": "Bank Withdrawal",
+   "page": "Bank Withdrawal",
+   "group": "Smash & Grab",
+   "int_name": [
+    "SnGBB"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Money"
+   ],
+   "bag_limit": "12",
+   "side_hustle": false
+  },
+  {
+   "name": "Search And Seizure",
+   "page": "Search And Seizure",
+   "group": "Smash & Grab",
+   "int_name": [
+    "SnGFO"
+   ],
+   "tactic": "any",
+   "loot": [
+    "Cocaine"
+   ],
+   "bag_limit": "16",
+   "side_hustle": false
+  },
+  {
+   "name": "Shooting Range",
+   "page": "Shooting Range",
+   "group": "Other",
+   "int_name": [],
+   "tactic": null,
+   "loot": [],
+   "bag_limit": null,
+   "side_hustle": false
+  },
+  {
+   "name": "Tutorial",
+   "page": "Tutorial",
+   "group": "Other",
+   "int_name": [],
+   "tactic": null,
+   "loot": [],
+   "bag_limit": null,
+   "side_hustle": false
+  }
+ ],
+ "loot": [
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Wrapped)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "33,000",
+    "39,600",
+    "49,500",
+    "56,100"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Dyed)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "16,500",
+    "19,800",
+    "24,750",
+    "28,050"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Large)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "33,000",
+    "39,600",
+    "49,500",
+    "56,100"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Medium)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "16,500",
+    "19,800",
+    "24,750",
+    "28,050"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "1,000",
+    "1,200",
+    "1,500",
+    "1,700"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Gold",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "47,300",
+    "56,700",
+    "70,900",
+    "80,400"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (Low)",
+   "heist": "Dirty Ice",
+   "values": [
+    "7,000",
+    "8,400",
+    "10,500",
+    "11,900"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (Low, Cleaned)",
+   "heist": "Dirty Ice",
+   "values": [
+    "15,000",
+    "18,000",
+    "22,500",
+    "25,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (High)",
+   "heist": "Dirty Ice",
+   "values": [
+    "13,000",
+    "15,600",
+    "19,500",
+    "22,100"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (High, Cleaned)",
+   "heist": "Dirty Ice",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Opal",
+   "heist": "Dirty Ice",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Crypto Wallet",
+   "heist": "Rock The Cradle",
+   "values": [
+    "250,000",
+    "300,000",
+    "375,000",
+    "425,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Cocaine (Bag)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "5,000",
+    "6,000",
+    "7,500",
+    "8,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "7,000",
+    "8,400",
+    "10,500",
+    "11,900"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Generic)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "15,000",
+    "18,000",
+    "22,500",
+    "25,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Jud)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "200,000",
+    "240,000",
+    "300,000",
+    "340,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Vicario)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "100,000",
+    "120,000",
+    "150,000",
+    "170,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Ladette, True)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "200,000",
+    "240,000",
+    "300,000",
+    "340,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Ladette, Fake)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "150,000",
+    "180,000",
+    "225,000",
+    "255,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Latrell)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "10,000",
+    "12,000",
+    "15,000",
+    "17,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Generic)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "15,500",
+    "18,600",
+    "23,250",
+    "26,350"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Statue",
+   "heist": "Under The Surphaze",
+   "values": [
+    "15,500",
+    "18,600",
+    "23,250",
+    "26,350"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Server (Sharke)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "55,000",
+    "66,000",
+    "82,500",
+    "93,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Large)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "70,000",
+    "84,000",
+    "105,000",
+    "119,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Component (Maximum)",
+   "heist": "99 Boxes",
+   "values": [
+    "295,000",
+    "354,000",
+    "442,500",
+    "501,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Component (Partial)",
+   "heist": "99 Boxes",
+   "values": [
+    "250,000",
+    "300,000",
+    "375,000",
+    "425,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Component (Minimum)",
+   "heist": "99 Boxes",
+   "values": [
+    "200,000",
+    "240,000",
+    "300,000",
+    "340,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "99 Boxes",
+   "values": [
+    "15,000",
+    "18,000",
+    "22,500",
+    "25,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "SSD",
+   "heist": "Touch The Sky",
+   "values": [
+    "350,000",
+    "420,000",
+    "525,000",
+    "595,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Cocaine (Bag)",
+   "heist": "Touch The Sky",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (Regular)",
+   "heist": "Touch The Sky",
+   "values": [
+    "22,000",
+    "26,400",
+    "33,000",
+    "37,400"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "Touch The Sky",
+   "values": [
+    "60,000",
+    "72,000",
+    "90,000",
+    "102,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Large)",
+   "heist": "Touch The Sky",
+   "values": [
+    "100,000",
+    "120,000",
+    "150,000",
+    "170,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Satellite Prototype",
+   "heist": "Turbid Station",
+   "values": [
+    "112,000",
+    "134,400",
+    "168,000",
+    "190,400"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Orbit Stabilizer",
+   "heist": "Turbid Station",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Solar Panel",
+   "heist": "Turbid Station",
+   "values": [
+    "45,000",
+    "54,000",
+    "67,500",
+    "76,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (Low)",
+   "heist": "Diamond District",
+   "values": [
+    "6,000",
+    "7,200",
+    "9,000",
+    "10,200"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (Low, Cleaned)",
+   "heist": "Diamond District",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (High)",
+   "heist": "Diamond District",
+   "values": [
+    "12,000",
+    "14,400",
+    "18,000",
+    "20,400"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Jewelry (High, Cleaned)",
+   "heist": "Diamond District",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Rare Stone",
+   "heist": "Diamond District",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "First World Bank",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Large)",
+   "heist": "First World Bank",
+   "values": [
+    "70,000",
+    "84,000",
+    "105,000",
+    "119,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Cocaine (Triad)",
+   "heist": "Party Powder",
+   "values": [
+    "42,500",
+    "51,000",
+    "63,750",
+    "72,250"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Meth (Standard)",
+   "heist": "Party Powder",
+   "values": [
+    "42,500",
+    "51,000",
+    "63,750",
+    "72,250"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Meth (Pure)",
+   "heist": "Party Powder",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Meth (Burnt)",
+   "heist": "Party Powder",
+   "values": [
+    "7,500",
+    "9,000",
+    "11,250",
+    "12,750"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "Party Powder",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "Delivery Charge",
+   "values": [
+    "20,000",
+    "24,000",
+    "30,000",
+    "34,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Large)",
+   "heist": "Delivery Charge",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Wrapped)",
+   "heist": "Delivery Charge",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Dyed)",
+   "heist": "Delivery Charge",
+   "values": [
+    "7,000",
+    "8,400",
+    "10,500",
+    "11,900"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Painting (Rare)",
+   "heist": "Delivery Charge",
+   "values": [
+    "27,000",
+    "32,400",
+    "40,500",
+    "45,900"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Component (Maximum)",
+   "heist": "Delivery Charge",
+   "values": [
+    "125,000",
+    "150,000",
+    "187,500",
+    "212,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Component (Partial)",
+   "heist": "Delivery Charge",
+   "values": [
+    "70,000",
+    "84,000",
+    "105,000",
+    "119,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Component (Minimum)",
+   "heist": "Delivery Charge",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Cocaine (Bag)",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Cocaine (Triad)",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Meth (Pure)",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Rifles",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Golden Moo",
+   "heist": "Shopping Spree",
+   "values": [
+    "125,000",
+    "150,000",
+    "187,500",
+    "212,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Drone Data",
+   "heist": "Syntax Error",
+   "values": [
+    "300,000",
+    "360,000",
+    "450,000",
+    "510,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Server (Unscanned)",
+   "heist": "Syntax Error",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Server (Scanned)",
+   "heist": "Syntax Error",
+   "values": [
+    "55,000",
+    "66,000",
+    "82,500",
+    "93,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "AI Core",
+   "heist": "Syntax Error",
+   "values": [
+    "100,000",
+    "120,000",
+    "150,000",
+    "170,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Gold",
+   "heist": "Boys In Blue",
+   "values": [
+    "52,000",
+    "62,400",
+    "78,000",
+    "88,400"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Cocaine (Bag)",
+   "heist": "Boys In Blue",
+   "values": [
+    "18,000",
+    "21,600",
+    "27,000",
+    "30,600"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "Boys In Blue",
+   "values": [
+    "18,000",
+    "21,600",
+    "27,000",
+    "30,600"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Rare Materials",
+   "heist": "Boys In Blue",
+   "values": [
+    "60,000",
+    "72,000",
+    "90,000",
+    "102,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Houston's Evidence",
+   "heist": "Houston Breakout",
+   "values": [
+    "80,000",
+    "96,000",
+    "120,000",
+    "136,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Evidence",
+   "heist": "Houston Breakout",
+   "values": [
+    "20,000",
+    "24,000",
+    "30,000",
+    "34,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Evidence (Scanned)",
+   "heist": "Houston Breakout",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Server",
+   "heist": "Houston Breakout",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Server (Scanned)",
+   "heist": "Houston Breakout",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Small)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "5,000",
+    "6,000",
+    "15,000",
+    "25,500"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Money Pile (Large)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "10,000",
+    "12,000",
+    "30,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Stealth",
+   "item": "Cocaine (Bag)",
+   "heist": "Search And Seizure",
+   "values": [
+    "6,500",
+    "7,800",
+    "16,575",
+    "33,150"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Wrapped)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "36,000",
+    "43,200",
+    "54,000",
+    "61,200"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Dyed)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "18,000",
+    "21,600",
+    "27,000",
+    "30,600"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Large)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "36,000",
+    "43,200",
+    "54,000",
+    "61,200"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Medium)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "18,000",
+    "21,600",
+    "27,000",
+    "30,600"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "1,000",
+    "1,200",
+    "1,500",
+    "1,700"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Gold",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "52,000",
+    "62,400",
+    "78,000",
+    "88,400"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Rare Materials",
+   "heist": "Road Rage",
+   "values": [
+    "80,000",
+    "96,000",
+    "120,000",
+    "136,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Road Rage",
+   "values": [
+    "26,500",
+    "31,800",
+    "39,750",
+    "45,050"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (Low)",
+   "heist": "Dirty Ice",
+   "values": [
+    "6,000",
+    "7,200",
+    "9,000",
+    "10,200"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (Low, Cleaned)",
+   "heist": "Dirty Ice",
+   "values": [
+    "12,000",
+    "14,400",
+    "18,000",
+    "20,400"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (High)",
+   "heist": "Dirty Ice",
+   "values": [
+    "12,000",
+    "14,400",
+    "18,000",
+    "20,400"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (High, Cleaned)",
+   "heist": "Dirty Ice",
+   "values": [
+    "20,000",
+    "24,000",
+    "30,000",
+    "34,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Opal",
+   "heist": "Dirty Ice",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Crypto Wallet",
+   "heist": "Rock The Cradle",
+   "values": [
+    "200,000",
+    "240,000",
+    "300,000",
+    "340,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Cocaine (Bag)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "10,000",
+    "12,000",
+    "15,000",
+    "17,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "20,000",
+    "24,000",
+    "30,000",
+    "34,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Generic)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Jud)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "150,000",
+    "180,000",
+    "225,000",
+    "255,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Vicario)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Ladette, True)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "150,000",
+    "180,000",
+    "225,000",
+    "255,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Ladette, Fake)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "100,000",
+    "120,000",
+    "150,000",
+    "170,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Latrell)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "10,000",
+    "12,000",
+    "5,000",
+    "17,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Generic)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "15,500",
+    "18,600",
+    "23,250",
+    "26,350"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Statue",
+   "heist": "Under The Surphaze",
+   "values": [
+    "15,500",
+    "18,600",
+    "23,250",
+    "26,350"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Server (Sharke)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "60,000",
+    "72,000",
+    "90,000",
+    "102,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Large)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "75,000",
+    "90,000",
+    "112,500",
+    "127,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Component (Maximum)",
+   "heist": "99 Boxes",
+   "values": [
+    "245,000",
+    "294,000",
+    "367,500",
+    "416,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Component (Partial)",
+   "heist": "99 Boxes",
+   "values": [
+    "200,000",
+    "240,000",
+    "300,000",
+    "340,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Component (Minimum)",
+   "heist": "99 Boxes",
+   "values": [
+    "150,000",
+    "180,000",
+    "225,000",
+    "255,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "99 Boxes",
+   "values": [
+    "15,000",
+    "18,000",
+    "22,500",
+    "25,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "SSD",
+   "heist": "Touch The Sky",
+   "values": [
+    "250,000",
+    "300,000",
+    "375,000",
+    "425,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Cocaine (Bag)",
+   "heist": "Touch The Sky",
+   "values": [
+    "20,000",
+    "24,000",
+    "30,000",
+    "34,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (Regular)",
+   "heist": "Touch The Sky",
+   "values": [
+    "15,000",
+    "18,000",
+    "22,500",
+    "25,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Touch The Sky",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Large)",
+   "heist": "Touch The Sky",
+   "values": [
+    "75,000",
+    "90,000",
+    "112,500",
+    "127,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Meth (Standard)",
+   "heist": "Cook Off",
+   "values": [
+    "55,000",
+    "66,000",
+    "82,500",
+    "93,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Meth (Pure)",
+   "heist": "Cook Off",
+   "values": [
+    "68,750",
+    "82,500",
+    "103,125",
+    "116,875"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Meth (Burnt)",
+   "heist": "Cook Off",
+   "values": [
+    "41,250",
+    "49,500",
+    "61,875",
+    "70,125"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (Low)",
+   "heist": "Diamond District",
+   "values": [
+    "6,000",
+    "7,200",
+    "9,000",
+    "10,200"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (Low, Cleaned)",
+   "heist": "Diamond District",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (High)",
+   "heist": "Diamond District",
+   "values": [
+    "12,000",
+    "14,400",
+    "18,000",
+    "20,400"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Jewelry (High, Cleaned)",
+   "heist": "Diamond District",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Rare Stone",
+   "heist": "Diamond District",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "First World Bank",
+   "values": [
+    "35,000",
+    "42,000",
+    "52,500",
+    "59,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Large)",
+   "heist": "First World Bank",
+   "values": [
+    "65,000",
+    "78,000",
+    "97,500",
+    "110,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Cocaine (Triad)",
+   "heist": "Party Powder",
+   "values": [
+    "42,500",
+    "51,000",
+    "63,750",
+    "72,250"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Meth (Standard)",
+   "heist": "Party Powder",
+   "values": [
+    "42,500",
+    "51,000",
+    "63,750",
+    "72,250"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Meth (Pure)",
+   "heist": "Party Powder",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Meth (Burnt)",
+   "heist": "Party Powder",
+   "values": [
+    "7,500",
+    "9,000",
+    "11,250",
+    "12,750"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Party Powder",
+   "values": [
+    "30,000",
+    "36,000",
+    "45,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Delivery Charge",
+   "values": [
+    "20,000",
+    "24,000",
+    "30,000",
+    "34,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Large)",
+   "heist": "Delivery Charge",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Wrapped)",
+   "heist": "Delivery Charge",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Dyed)",
+   "heist": "Delivery Charge",
+   "values": [
+    "7,000",
+    "8,400",
+    "10,500",
+    "11,900"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Painting (Rare)",
+   "heist": "Delivery Charge",
+   "values": [
+    "27,000",
+    "32,400",
+    "40,500",
+    "45,900"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Component (Maximum)",
+   "heist": "Delivery Charge",
+   "values": [
+    "125,000",
+    "150,000",
+    "187,500",
+    "212,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Component (Partial)",
+   "heist": "Delivery Charge",
+   "values": [
+    "70,000",
+    "84,000",
+    "105,000",
+    "119,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Component (Minimum)",
+   "heist": "Delivery Charge",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Cocaine (Bag)",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Cocaine (Triad)",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Meth (Pure)",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Rifles",
+   "heist": "Shopping Spree",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Golden Moo",
+   "heist": "Shopping Spree",
+   "values": [
+    "125,000",
+    "150,000",
+    "187,500",
+    "212,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Drone Data",
+   "heist": "Syntax Error",
+   "values": [
+    "320,000",
+    "384,000",
+    "480,000",
+    "544,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Server",
+   "heist": "Syntax Error",
+   "values": [
+    "35,000",
+    "42,000",
+    "52,500",
+    "59,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Server (Scanned)",
+   "heist": "Syntax Error",
+   "values": [
+    "65,000",
+    "78,000",
+    "97,500",
+    "110,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "AI Core",
+   "heist": "Syntax Error",
+   "values": [
+    "100,000",
+    "120,000",
+    "150,000",
+    "170,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Gold",
+   "heist": "Boys In Blue",
+   "values": [
+    "48,000",
+    "57,600",
+    "72,000",
+    "81,600"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Cocaine (Bag)",
+   "heist": "Boys In Blue",
+   "values": [
+    "18,000",
+    "21,600",
+    "27,000",
+    "30,600"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Boys In Blue",
+   "values": [
+    "18,000",
+    "21,600",
+    "27,000",
+    "30,600"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Rare Materials",
+   "heist": "Boys In Blue",
+   "values": [
+    "60,000",
+    "72,000",
+    "90,000",
+    "102,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Houston's Evidence",
+   "heist": "Houston Breakout",
+   "values": [
+    "80,000",
+    "96,000",
+    "120,000",
+    "136,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Evidence",
+   "heist": "Houston Breakout",
+   "values": [
+    "20,000",
+    "24,000",
+    "30,000",
+    "34,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Evidence (Scanned)",
+   "heist": "Houston Breakout",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Server",
+   "heist": "Houston Breakout",
+   "values": [
+    "25,000",
+    "30,000",
+    "37,500",
+    "42,050"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Server (Scanned)",
+   "heist": "Houston Breakout",
+   "values": [
+    "50,000",
+    "60,000",
+    "75,000",
+    "85,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Small)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "5,000",
+    "6,000",
+    "15,000",
+    "25,500"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Money Pile (Large)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "10,000",
+    "12,000",
+    "30,000",
+    "51,000"
+   ]
+  },
+  {
+   "section": "Loud",
+   "item": "Cocaine (Bag)",
+   "heist": "Search And Seizure",
+   "values": [
+    "6,500",
+    "7,800",
+    "16,575",
+    "33,150"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "ATM (SCB)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "No Rest For The Wicked",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Road Rage",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Road Rage",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Road Rage",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Dirty Ice",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Dirty Ice",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Dirty Ice",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Dirty Ice",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Dirty Ice",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Box (Large)",
+   "heist": "Dirty Ice",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Box (Long)",
+   "heist": "Dirty Ice",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Rock The Cradle",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Under The Surphaze",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Gold & Sharke",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Gold & Sharke",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Gold & Sharke",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "99 Boxes",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "99 Boxes",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "99 Boxes",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Touch The Sky",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Touch The Sky",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Touch The Sky",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Touch The Sky",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Touch The Sky",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "ATM (Generic)",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Box (Large)",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Box (Long)",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Diamonds",
+   "heist": "Diamond District",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "ATM (FWB)",
+   "heist": "First World Bank",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "First World Bank",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "First World Bank",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "First World Bank",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "First World Bank",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "First World Bank",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Party Powder",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Party Powder",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Party Powder",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Party Powder",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Party Powder",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Cocaine (Brick)",
+   "heist": "Party Powder",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Cocaine (Packet)",
+   "heist": "Party Powder",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Delivery Charge",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Delivery Charge",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Delivery Charge",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Pistol (Damascus)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Pistol (Extended)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Pistol (Scrollwork)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Cocaine (Brick)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "ATM (SCB)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Box (Large)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Box (Long)",
+   "heist": "Shopping Spree",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Syntax Error",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Syntax Error",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Syntax Error",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Syntax Error",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Syntax Error",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Boys In Blue",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Boys In Blue",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Boys In Blue",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Boys In Blue",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Boys In Blue",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Fear & Greed",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Fear & Greed",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Fear & Greed",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Hockey Statue",
+   "heist": "Fear & Greed",
+   "values": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "ATM (SCB)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Large)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Small)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Money Stack (Roll)",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Necklace",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "Ring",
+   "heist": "Bank Withdrawal",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Loose Loot",
+   "item": "TBA",
+   "heist": "TBA",
+   "values": [
+    "TBA",
+    "TBA",
+    "TBA",
+    "TBA"
+   ]
+  },
+  {
+   "section": "Other",
+   "item": "Armored Transport",
+   "heist": "Delivery Charge",
+   "values": [
+    "40,000",
+    "48,000",
+    "60,000",
+    "68,000"
+   ]
+  },
+  {
+   "section": "Other",
+   "item": "Pietro Palatucci",
+   "heist": "Shopping Spree",
+   "values": [
+    "180,000",
+    "216,000",
+    "270,000",
+    "306,000"
+   ]
+  },
+  {
+   "section": "Other",
+   "item": "Police Intel",
+   "heist": "Boys In Blue",
+   "values": [
+    "18,000",
+    "21,600",
+    "27,000",
+    "30,600"
+   ]
+  },
+  {
+   "section": "Other",
+   "item": "Houston",
+   "heist": "Houston Breakout",
+   "values": [
+    "20,000",
+    "40,000",
+    "60,000",
+    "80,000"
+   ]
+  },
+  {
+   "section": "Other",
+   "item": "Stocks (Max Value)",
+   "heist": "Fear & Greed",
+   "values": [
+    "50,000",
+    "75,000",
+    "100,000",
+    "1,200,000"
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "name": "Bulldozer",
+   "page": "Bulldozer (Payday 3)",
+   "type": "Heavy Extraction Unit",
+   "int_name": [
+    "dozer"
+   ]
+  },
+  {
+   "name": "Cloaker",
+   "page": "Cloaker (Payday 3)",
+   "type": "Reconnaissance & Infiltration Operator",
+   "int_name": [
+    "cloaker"
+   ]
+  },
+  {
+   "name": "Security Guard",
+   "page": "Enemies (Payday 3)",
+   "type": "Security Personnel",
+   "int_name": [
+    "cop_1",
+    "cop_2",
+    "cop_3",
+    "cop_4"
+   ]
+  },
+  {
+   "name": "Lead Guard",
+   "page": "Enemies (Payday 3)",
+   "type": "Advanced Security Personnel",
+   "int_name": [
+    "cop_1",
+    "cop_2",
+    "cop_3",
+    "cop_4"
+   ]
+  },
+  {
+   "name": "Bouncer",
+   "page": "Enemies (Payday 3)",
+   "type": "Nightclub Bouncer",
+   "int_name": [
+    "npc_lvl03"
+   ]
+  },
+  {
+   "name": "Patrol Officer",
+   "page": "Enemies (Payday 3)",
+   "type": "Police Security Personnel",
+   "int_name": [
+    "cop_1",
+    "cop_2",
+    "cop_3",
+    "cop_4"
+   ]
+  },
+  {
+   "name": "First Responder",
+   "page": "Enemies (Payday 3)",
+   "type": "First Response Unit",
+   "int_name": [
+    "cop_1",
+    "cop_2",
+    "cop_3",
+    "cop_4"
+   ]
+  },
+  {
+   "name": "SWAT Team",
+   "page": "Enemies (Payday 3)",
+   "type": "Tactical Responder",
+   "int_name": [
+    "cop_1",
+    "cop_2",
+    "cop_3",
+    "cop_4"
+   ]
+  },
+  {
+   "name": "Hostage Rescue Team",
+   "page": "Enemies (Payday 3)",
+   "type": "Civilian Rescuer",
+   "int_name": [
+    "cop_1",
+    "cop_2",
+    "cop_3",
+    "cop_4"
+   ]
+  },
+  {
+   "name": "Sabotage Squad",
+   "page": "Enemies (Payday 3)",
+   "type": "Objective Delayer",
+   "int_name": [
+    "cop_1",
+    "cop_2",
+    "cop_3",
+    "cop_4"
+   ]
+  },
+  {
+   "name": "Security Drone",
+   "page": "Enemies (Payday 3)",
+   "type": "Patrol Drone",
+   "int_name": []
+  },
+  {
+   "name": "Combat Drone",
+   "page": "Enemies (Payday 3)",
+   "type": "Attack Drone",
+   "int_name": []
+  },
+  {
+   "name": "Tactical Drone",
+   "page": "Enemies (Payday 3)",
+   "type": "Stun Drone / Buff Remover",
+   "int_name": []
+  },
+  {
+   "name": "Mason Laurent (boss Bulldozer)",
+   "page": "Enemies (Payday 3)",
+   "type": "Heavy Extraction Unit",
+   "int_name": [
+    "dozer"
+   ]
+  },
+  {
+   "name": "FBI Van",
+   "page": "FBI Van",
+   "type": "Vehicle",
+   "int_name": []
+  },
+  {
+   "name": "Nader",
+   "page": "Nader",
+   "type": "Urban Pacification Officer",
+   "int_name": [
+    "grenadier"
+   ]
+  },
+  {
+   "name": "Shield",
+   "page": "Shield (Payday 3)",
+   "type": "Tactical Shield Unit",
+   "int_name": [
+    "shield"
+   ]
+  },
+  {
+   "name": "Sniper",
+   "page": "Sniper (Payday 3)",
+   "type": "Sniper Unit",
+   "int_name": [
+    "sniper"
+   ]
+  },
+  {
+   "name": "Techie",
+   "page": "Techie",
+   "type": "Remote Weapons Engineer",
+   "int_name": [
+    "tower"
+   ]
+  },
+  {
+   "name": "Zapper",
+   "page": "Zapper",
+   "type": "Non-lethal Response Specialist",
+   "int_name": [
+    "taser"
+   ]
+  }
+ ],
+ "achievements": [
+  {
+   "name": "No One Cared Who I Was...",
+   "description": "Until I put on the mask."
+  },
+  {
+   "name": "Arts and Crafts",
+   "description": "Customize a mask."
+  },
+  {
+   "name": "Unlimited Power",
+   "description": "Have the EDGE, GRIT and RUSH buffs active at the same time. / Eating a donut is the only way to gain these buffs."
+  },
+  {
+   "name": "Danger, High Voltage",
+   "description": "Stun 4 law enforcers by destroying a Zapper's battery pack on Hard or above."
+  },
+  {
+   "name": "Guns Don't Kill People...",
+   "description": "Complete a heist after getting at least 50 turret kills on Hard or above."
+  },
+  {
+   "name": "Kitted Out",
+   "description": "Unlock all mods to a primary weapon."
+  },
+  {
+   "name": "Color Me Surprised",
+   "description": "Complete No Rest For The Wicked without letting a dye pack explode on Very Hard or above."
+  },
+  {
+   "name": "Just... One... More...",
+   "description": "Complete No Rest For The Wicked having opened all deposit boxes."
+  },
+  {
+   "name": "Crowd Control",
+   "description": "Complete Road Rage without letting a single civilian flee, die or be traded on Hard or above."
+  },
+  {
+   "name": "Traffic Control",
+   "description": "Complete Road Rage without the truck having stopped until the end on Overkill."
+  },
+  {
+   "name": "Cleanin' It Out",
+   "description": "Complete Dirty Ice having secured all cleaned jewelry bags on Overkill."
+  },
+  {
+   "name": "Smash and Grab",
+   "description": "Complete Dirty Ice within 120 seconds of spawning."
+  },
+  {
+   "name": "Afterparty",
+   "description": "Complete Rock The Cradle after surviving 4 full assaults on Very Hard or above."
+  },
+  {
+   "name": "Party Crasher",
+   "description": "Complete Rock The Cradle without having the VIP invitation in stealth on Hard or above."
+  },
+  {
+   "name": "Art Critic",
+   "description": "Complete Under The Surphaze having stolen all art from the 7 exhibitions on Very Hard or above."
+  },
+  {
+   "name": "True Connoisseur",
+   "description": "Steal the painting by Shanda Latrell in Under The Surphaze on Very Hard or above."
+  },
+  {
+   "name": "Closing the Account",
+   "description": "On Gold & Sharke empty the vault of its valuables and secure all the loot on Hard or above."
+  },
+  {
+   "name": "The Hard Way",
+   "description": "Complete Gold & Sharke in stealth without accessing the HR computer."
+  },
+  {
+   "name": "No Stone Unturned",
+   "description": "Complete 99 Boxes having secured the maximum amount of bags on Hard or above."
+  },
+  {
+   "name": "Tech Mogul",
+   "description": "On 99 Boxes secure both hi-tech devices at their maximum value on Very Hard or above."
+  },
+  {
+   "name": "Insurance Policy",
+   "description": "Complete Touch The Sky with 4 active human shields on Hard or above."
+  },
+  {
+   "name": "Spec Ops",
+   "description": "Complete Touch The Sky in stealth without killing a single guard on Overkill."
+  }
+ ],
+ "modifiers": [
+  {
+   "name": "Cerberus Core",
+   "description": "All hack runtimes will reset after 5 seconds."
+  },
+  {
+   "name": "Lead Guard",
+   "description": "A single Lead Guard will spawn and patrol around the heist. Their radio will go off an endless amount of times, additionally they will more of the heist map."
+  },
+  {
+   "name": "Titan Cameras",
+   "description": "All cameras across the heist will be replaced with an indestructible camera."
+  },
+  {
+   "name": "AI Surveillance",
+   "description": "There will be no guard present in the camera room. / Out of rotation as of Update 1.3.0"
+  },
+  {
+   "name": "Threat Detection System",
+   "description": "Cameras will detect masked-off players in Public Areas. / Out of rotation as of Update 1.3.0"
+  },
+  {
+   "name": "Calling Backup",
+   "description": "The total spawn limit of all special units (besides Cloakers and Techies) will increase by 1."
+  },
+  {
+   "name": "Tactical Flashlights",
+   "description": "Shields will come equipped with a tactical light that will blind players if looked at for an extended period of time."
+  },
+  {
+   "name": "Alpha Team",
+   "description": "All standard SWAT units will be replaced with Heavy SWAT. / Out of rotation as of Update 1.3.0"
+  },
+  {
+   "name": "Armor-Piercing Rounds",
+   "description": "5% of damage taken from enemy gunfire will be applied to player health. / Out of rotation as of Update 1.3.0"
+  },
+  {
+   "name": "Crippling Tactics",
+   "description": "Special enemies' unique attack (such as a Zapper's stun or Nader's gas) will remove any active EDGE, GRIT, RUSH buffs. / Out of rotation as of Update 1.3.0"
+  },
+  {
+   "name": "Federal Negotiator",
+   "description": "At least one hostage will be needed in order to get a player out of custody. / Out of rotation as of Update 1.3.0"
+  },
+  {
+   "name": "Bad Habit",
+   "description": "The security room guard takes a smoke break, leaving the cameras unwatched."
+  },
+  {
+   "name": "Crackdown",
+   "description": "The next police wave hits harder and lasts longer."
+  }
+ ],
+ "risks": [
+  {
+   "name": "Bad Habits",
+   "loud": "Receive 10% less healing from all health sources.",
+   "stealth": "Every 20 seconds, while in a Private or Secure Area, half of the players, rounded up, spawn a Point of Interest (POI). / / Guards will investigated the POI without starting a search. / / Old POIs are destroyed when a new one is created."
+  },
+  {
+   "name": "Enhanced Electronics",
+   "loud": "You can no longer shoot while being electrocuted by a Zapper.",
+   "stealth": "There is no guard in the camera room. Cameras can not be permanently disabled."
+  },
+  {
+   "name": "Picky Zipline",
+   "loud": "Bags can't be sent on ziplines unless carried.",
+   "stealth": "Bags can't be sent on ziplines unless carried."
+  },
+  {
+   "name": "Police Drills",
+   "loud": "Enemy accuracy is increased by 30%.",
+   "stealth": "All cameras are replaced with indestructible Titan cameras."
+  },
+  {
+   "name": "Realistic Experience",
+   "loud": "Snipers no longer have a visible laser.",
+   "stealth": "Guard will detect you in Public Areas."
+  },
+  {
+   "name": "Scrawny",
+   "loud": "Bag weight tier increased by 1. Maximum weight is unchanged.",
+   "stealth": "Bag weight tier increased by 1. Maximum weight is unchanged."
+  },
+  {
+   "name": "Sensory Overlord",
+   "loud": "Shields have tactical flashlights that can blind you if viewed for an extended period.",
+   "stealth": "Radios will trigger randomly after a guard is taken out."
+  },
+  {
+   "name": "Shrinkflation",
+   "loud": "Deployables have 1 charges. Empty deployables cannot be placed.",
+   "stealth": "The total number of radios before search begins is reduced by 1."
+  },
+  {
+   "name": "Ultra-Fast Fashion",
+   "loud": "All of your tools expire and self-destroy after 15 seconds after deployment and will not auto-replenish.",
+   "stealth": "All of your tools expire and self-destroy after 15 seconds after deployment and will not auto-replenish."
+  },
+  {
+   "name": "Zero Tolerance",
+   "loud": "Zapper batteries and Nader grenade belts no longer deal damage when detonated.",
+   "stealth": "Civilians treat unmasked players as masked in Private Areas."
+  }
+ ],
+ "challenges": [
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 2 different heists on Very Hard or higher difficulty."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 2 heists after surviving 3 assaults."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 2 different heists after the assault has started.."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 2 different heists after the assault has started."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 3 different heists before the alarm is raised."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 3 heists after getting 30 headshot kills."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 3 before the alarm is raised without having a silencer equipped."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 4 heists without going into custody."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 5 different heists."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Use 4 heist lures."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete 99 Boxes before the alarm is raised without killing a single security guard."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Cook Off after securing 10 bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Dirty Ice after cleaning at least 6 jewelry bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Gold & Sharke having secured all loot on Hard or higher difficulty."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete No Rest For The Wicked without a single dye pack exploding."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Road Rage on Hard or higher difficulty without getting downed once."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Rock The Cradle after securing the crypto wallet."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Touch The Sky having secured all loot on Hard or higher difficulty."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Turbid Station without a security guard dying."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Complete Under The Surphaze on Very Hard or higher."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Cut open 10 window or glass panels."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Destroy 10 locks."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Lockpick 10 locks."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Hack 10 different cameras."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Pick up a total of 40 ammo boxes dropped by law enforcers."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Pick up a total of 60 ammo boxes dropped by law enforcers."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Secure 10 artwork bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Secure 10 after the assault has started."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Secure 10 before the alarm is raised."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Secure 10 bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Secure 10 cocaine bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Secure 10 money bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Secure a total of 30 money bags personally on completed heists."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place 10 Armor Bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place 10 Medics Bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place 4 Ammo Bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place 4 Armor Bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place 4 Medics Bags."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place ECM Jammer 4 times."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place Micro Cams 4 times."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place Motion Sensors 4 times."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Place Infrasonic Mines 10 times."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Affect 4 different enemies with a Smoke Grenade."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Get 10 double kills with a non-OVK marksman rifle."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Get 4 kills with a single grenade."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 10 rappelling law enforcers."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 10 Snipers with a marksman rifle."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 15 enemies with a Throwing Knife."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 20 enemies with grenades."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 25 enemies with an OVERKILL Weapon."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 40 enemies using Sentry Turrets."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 40 enemies with a silenced weapon."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 5 enemies using the last bullet in the gun."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill 8 enemies with a single magazine."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Kill a special enemy while holding a human shield."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Manually mark 10 different enemies."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Mark 10 different enemies."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Mark 10 different enemies through a camera."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Mark 10 different enemies through a Micro Cam."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Mark 10 different special enemies."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Stun 20 enemies."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Trade 8 hostages for resources."
+  },
+  {
+   "section": "Daily",
+   "name": "",
+   "description": "Zip-tie 20 civilians."
+  },
+  {
+   "section": "Favors",
+   "name": "Code Breaker",
+   "description": "Complete No Rest For The Wicked on Normal or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Garbage Day",
+   "description": "Complete No Rest For The Wicked on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Keycard Location",
+   "description": "Complete No Rest For The Wicked on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Equipment Dead Drop",
+   "description": "Complete No Rest For The Wicked on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Distracted Manager",
+   "description": "Complete Dirty Ice on Normal or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Escape Van",
+   "description": "Complete Dirty Ice on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Rooftop Chopper",
+   "description": "Complete Dirty Ice on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Employee Entrance",
+   "description": "Complete Dirty Ice on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Boat Arrival",
+   "description": "Complete Delivery Charge on Normal or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Max Capacity",
+   "description": "Complete Delivery Charge on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Chilled Tech",
+   "description": "Complete Delivery Charge on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Road Rage Redux",
+   "description": "Complete Delivery Charge on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Faster Supply Drop",
+   "description": "Complete Cook Off on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "More Hostages",
+   "description": "Complete Cook Off on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Permanent Escape Van",
+   "description": "Complete Cook Off on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Longer Purity Window",
+   "description": "Complete Cook Off on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Faster Jewelry Scanner",
+   "description": "Complete Diamond District on Normal or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Inside Man",
+   "description": "Complete Diamond District on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Police Van",
+   "description": "Complete Diamond District on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Train Roof Helo Escape",
+   "description": "Complete Party Powder on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Rooftop Helo Escape",
+   "description": "Complete Party Powder on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Sewer Access",
+   "description": "Complete Party Powder on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Marked Crates",
+   "description": "Complete Party Powder on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Grand Opening",
+   "description": "Complete Shopping Spree on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Fire Sale",
+   "description": "Complete Shopping Spree on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Stealing Pietro",
+   "description": "Complete Shopping Spree on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Limited Edition",
+   "description": "Complete Shopping Spree on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Additional Secure Point",
+   "description": "Complete Rock The Cradle on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Vault Code Access",
+   "description": "Complete Rock The Cradle on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Crypto Wallet",
+   "description": "Complete Rock The Cradle on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Additional Keycard",
+   "description": "Complete Rock The Cradle on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Sewer Entrance",
+   "description": "Complete Boys In Blue on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Fake 911 Calls",
+   "description": "Complete Boys In Blue on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Mechanic Bribe",
+   "description": "Complete Boys In Blue on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Mechanic Bribe",
+   "description": "Complete Boys In Blue on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Elevator Access",
+   "description": "Complete Houston Breakout on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Closer Oxygen Canisters",
+   "description": "Complete Houston Breakout on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Start in the Garage",
+   "description": "Complete Houston Breakout on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Press Badge",
+   "description": "Complete Houston Breakout on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Additional Secure Point",
+   "description": "Complete Road Rage on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Unlocked Lockboxes",
+   "description": "Complete Road Rage on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Additional Explosives",
+   "description": "Complete Road Rage on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Stronger Signal",
+   "description": "Complete Road Rage on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Magnetic Lock Disabled",
+   "description": "Complete First World Bank on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Extra Thermite Bags",
+   "description": "Complete First World Bank on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Metal Detectors Disabled",
+   "description": "Complete First World Bank on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Elevator Equipment Drop",
+   "description": "Complete First World Bank on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Visitor Pass at Inside Man",
+   "description": "Complete First World Bank on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Window Cleaning Platform",
+   "description": "Complete Touch The Sky on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Stash of Explosives",
+   "description": "Complete Touch The Sky on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "VIP Keycard",
+   "description": "Complete Touch The Sky on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Window Cleaning Platform",
+   "description": "Complete Touch The Sky on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Dumpster Secure Point",
+   "description": "Complete Under The Surphaze on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Additional QR Key",
+   "description": "Complete Under The Surphaze on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Open Main Entrance",
+   "description": "Complete Under The Surphaze on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Faster Chopper",
+   "description": "Complete Under The Surphaze on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "No Night Shift",
+   "description": "Complete 99 Boxes on Normal or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Prototype Bags",
+   "description": "Complete 99 Boxes on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Additional Explosives",
+   "description": "Complete 99 Boxes on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Container C4",
+   "description": "Complete 99 Boxes on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Teller Door",
+   "description": "Complete Gold & Sharke on Normal or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Café Celebration",
+   "description": "Complete Gold & Sharke on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Thermal Lance Parts",
+   "description": "Complete Gold & Sharke on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Elevator Access",
+   "description": "Complete Gold & Sharke on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Fewer Drones",
+   "description": "Complete Turbid Station on Normal or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Time Flies",
+   "description": "Complete Turbid Station on Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Open Door Policy",
+   "description": "Complete Turbid Station on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "More Lures",
+   "description": "Complete Turbid Station on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Scrambled Drones",
+   "description": "Complete Syntax Error on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "QR Code Access",
+   "description": "Complete Syntax Error on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Security Laser Glitch",
+   "description": "Complete Syntax Error on Very Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Faster Escape Helicopter",
+   "description": "Complete Syntax Error on Overkill or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Start Inside the Exchange",
+   "description": "Complete Fear & Greed on Normal or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Relocated Stockbrokers",
+   "description": "Complete Fear & Greed on Hard or higher in Stealth."
+  },
+  {
+   "section": "Favors",
+   "name": "Shutters Control (LOUD)",
+   "description": "Complete Fear & Greed on Very Hard or higher in Loud."
+  },
+  {
+   "section": "Favors",
+   "name": "Sleeping Gas",
+   "description": "Complete Fear & Greed on Overkill or higher in Stealth."
+  },
+  {
+   "section": "Hardcore Challenges",
+   "name": "It Is Not Meth",
+   "description": "Complete Cook Off after cooking and securing 19 pure batches on Overkill or higher."
+  },
+  {
+   "section": "Hardcore Challenges",
+   "name": "Loan Sharke",
+   "description": "Complete Gold & Sharke on Overkill in under 11 minutes, secure all loot, and finish without anyone masking up."
+  },
+  {
+   "section": "Hardcore Challenges",
+   "name": "Scales of Justice",
+   "description": "Complete Houston Breakout on Overkill while holding the judge as a human shield."
+  },
+  {
+   "section": "Risks",
+   "name": "Shrinkflation 1",
+   "description": "Reach Infamy Level 20."
+  },
+  {
+   "section": "Risks",
+   "name": "Ultra Fast Fashion 1",
+   "description": "Reach Infamy Level 31."
+  },
+  {
+   "section": "Risks",
+   "name": "Bad Habits 1",
+   "description": "Reach Infamy Level 42."
+  },
+  {
+   "section": "Risks",
+   "name": "Zero Tolerance 1",
+   "description": "Reach Infamy Level 53."
+  },
+  {
+   "section": "Risks",
+   "name": "Scrawny 1",
+   "description": "Reach Infamy Level 63."
+  },
+  {
+   "section": "Risks",
+   "name": "Shrinkflation 2",
+   "description": "Reach Infamy Level 74."
+  },
+  {
+   "section": "Risks",
+   "name": "Ultra Fast Fashion 2",
+   "description": "Reach Infamy Level 85."
+  },
+  {
+   "section": "Risks",
+   "name": "Bad Habits 2",
+   "description": "Reach Infamy Level 96."
+  },
+  {
+   "section": "Risks",
+   "name": "Zero Tolerance 2",
+   "description": "Reach Infamy Level 107."
+  },
+  {
+   "section": "Risks",
+   "name": "Scrawny 2",
+   "description": "Reach Infamy Level 118."
+  },
+  {
+   "section": "Risks",
+   "name": "Shrinkflation 3",
+   "description": "Reach Infamy Level 128."
+  },
+  {
+   "section": "Risks",
+   "name": "Bad Habits 3",
+   "description": "Reach Infamy Level 139."
+  },
+  {
+   "section": "Risks",
+   "name": "Zero Tolerance 3",
+   "description": "Reach Infamy Level 150."
+  },
+  {
+   "section": "Risks",
+   "name": "Enhanced Electronics",
+   "description": "Hack 100 cameras."
+  },
+  {
+   "section": "Risks",
+   "name": "Picky Ziplines",
+   "description": "Secure 250 bags."
+  },
+  {
+   "section": "Risks",
+   "name": "Police Drills",
+   "description": "Kill 500 enemies using OVERKILL weapons."
+  },
+  {
+   "section": "Risks",
+   "name": "Realistic Experience",
+   "description": "Kill 250 special enemies."
+  },
+  {
+   "section": "Risks",
+   "name": "Sensory Overload",
+   "description": "Mark 50 guards."
+  }
+ ],
+ "legacy_challenges": [
+  {
+   "name": "(HEIST): Rowdy & Smooth",
+   "description": "Complete (HEIST) on Normal or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Quiet & Smooth",
+   "description": "Beat (HEIST) on Normal or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Rowdy & Smooth (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) (15, 30, 45, 60, 80, 100, 120, 150) times on Normal or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Quiet & Smooth (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) (15, 30, 45, 60, 80, 100, 120, 150) times on Normal or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Rowdy & Harsh",
+   "description": "Complete (HEIST) on Hard or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Quiet & Harsh",
+   "description": "Beat (HEIST) on Hard or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Rowdy & Harsh (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) (10, 20, 30, 40, 55, 70, 85, 100) times on Hard or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Quiet & Harsh (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) (10, 20, 30, 40, 55, 70, 85, 100) times on Hard or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Rowdy & Relentless",
+   "description": "Complete (HEIST) on Very Hard or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Quiet & Relentless",
+   "description": "Beat (HEIST) on Very Hard or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Rowdy & Relentless (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) (5, 10, 15, 25, 35, 50, 65, 80) times on Very Hard or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Quiet & Relentless (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) (5, 10, 15, 25, 35, 50, 65, 80) times on Very Hard or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Rowdy & Lethal",
+   "description": "Complete (HEIST) on Overkill or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Quiet & Lethal",
+   "description": "Beat (HEIST) on Overkill or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Rowdy & Lethal (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) ((3, 6, 10, 15, 20, 25, 30, 40) times on Overkill or higher difficulty after the Assault has started."
+  },
+  {
+   "name": "(HEIST): Repeat Offender Quiet & Lethal (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Beat (HEIST) (3, 6, 10, 15, 20, 25, 30, 40) times on Overkill or higher difficulty before the Assault has started."
+  },
+  {
+   "name": "(HEIST): Pay Dirt",
+   "description": "Escape with the maximum amount of bags."
+  },
+  {
+   "name": "(LOUD HEIST): Tough As Nails",
+   "description": "Escape without being downed after the assault has started."
+  },
+  {
+   "name": "No Rest For The Wicked: Proactive Kidnapper",
+   "description": "Tie up the bank manager before the objective where you need him."
+  },
+  {
+   "name": "No Rest For The Wicked: Fast Worker",
+   "description": "Flee before the blockers come up again."
+  },
+  {
+   "name": "Road Rage: Traffic Control",
+   "description": "Do not let the Armored Transport come to a halt during the escort."
+  },
+  {
+   "name": "Dirty Ice: One Of A Kind",
+   "description": "Find the rare loot."
+  },
+  {
+   "name": "Dirty Ice: Quiet Persuasion",
+   "description": "Successfully blackmail the manager in stealth on any difficulty."
+  },
+  {
+   "name": "Dirty Ice: Ice Cold",
+   "description": "Control the public showroom, take all its loot, and escape without tripping the alarm on OVERKILL difficulty."
+  },
+  {
+   "name": "Dirty Ice: Quick & Clean",
+   "description": "Access the Jewelry Workshop in under 5 minutes in stealth on OVERKILL difficulty."
+  },
+  {
+   "name": "Rock The Cradle: Party Crasher",
+   "description": "Before the assault has started, access the VIP area without any VIP identification and complete the heist in stealth."
+  },
+  {
+   "name": "Rock The Cradle: Self-Made",
+   "description": "Before the assault has started, access the VIP area with a self-printed invitation and complete the heist in stealth."
+  },
+  {
+   "name": "Rock The Cradle: Slow Dance",
+   "description": "Complete in full stealth without raising any alarms."
+  },
+  {
+   "name": "Under The Surphaze: Eclectic Tastes",
+   "description": "Steal and extract the loot from all seven exhibition rooms, and complete the heist."
+  },
+  {
+   "name": "Under The Surphaze: True Connoisseur",
+   "description": "Steal the centerpiece painting by Shanda Latrell in Under the Surphaze."
+  },
+  {
+   "name": "Gold & Sharke: Functional Training",
+   "description": "In stealth, secure all the loot from the vault by using the staircases only (not the elevator)."
+  },
+  {
+   "name": "99 Boxes: Speedrun",
+   "description": "Complete the heist in under 12 minutes."
+  },
+  {
+   "name": "99 Boxes: Tech Mogul",
+   "description": "Secure both hi-tech devices at their maximum value."
+  },
+  {
+   "name": "99 Boxes: Ghosting It",
+   "description": "Complete the level in stealth without killing any guards or taking down the security camera operator on Overkill."
+  },
+  {
+   "name": "Touch The Sky: Cool Customer",
+   "description": "Kidnap Mason while he is talking on the phone, scan his iris, and complete the level in stealth without harming him."
+  },
+  {
+   "name": "Touch The Sky: Grab & Crack",
+   "description": "Complete all mandatory objectives in loud and open the panic room by taking Mason to the Iris scanner."
+  },
+  {
+   "name": "Touch The Sky: Just A Whisper",
+   "description": "Complete in stealth without killing anyone on Overkill."
+  },
+  {
+   "name": "Turbid Station: Ghost Run",
+   "description": "Complete the heist in less than 7 minutes."
+  },
+  {
+   "name": "Turbid Station: Pacifist",
+   "description": "Complete the heist without any crew members killing anyone."
+  },
+  {
+   "name": "Turbid Station: Looting In The Dark",
+   "description": "Complete the heist on Overkill with all loot secured and without any crew members killing anyone."
+  },
+  {
+   "name": "Cook Off: Now We're Cooking With Gas",
+   "description": "Complete the heist without cooking a bad batch."
+  },
+  {
+   "name": "Cook Off: I Am The One Who Knocks",
+   "description": "Complete the heist with the maximum amount of bags and no bad batches."
+  },
+  {
+   "name": "Cook Off: Full Measure",
+   "description": "Complete the heist after cooking and securing 7 pure batches on Overkill or higher."
+  },
+  {
+   "name": "Syntax Error: I Implore You",
+   "description": "Steal the SINS AI core and extract with it."
+  },
+  {
+   "name": "Syntax Error: Rush To Blow",
+   "description": "Blow through the wall within 20 seconds after picking up the bag containing the combined drone data if the alarm has gone off."
+  },
+  {
+   "name": "Syntax Error: No Data Loss",
+   "description": "Don't let the combined drone data bag touch the ground on Overkill difficulty or higher. The one carrying this bag must not be downed while carrying it."
+  },
+  {
+   "name": "Syntax Error: The Hard Hack",
+   "description": "Decrypt every server and extract with them on Very Hard difficulty or higher."
+  },
+  {
+   "name": "Syntax Error: Neither Vent Nor Beep",
+   "description": "Complete the heist on the Very Hard difficulty or higher without having anyone in the crew use vents or raise the alarm."
+  },
+  {
+   "name": "Boys In Blue: Light As A Feather",
+   "description": "Complete the heist without triggering the alarm and without activating the weight-sensitive floor sensor."
+  },
+  {
+   "name": "Boys In Blue: Here, Little Piggy",
+   "description": "Successfully use the box of donuts to distract law enforcement."
+  },
+  {
+   "name": "Boys In Blue: Bulking Season",
+   "description": "As a Crew, eat all the donuts that aren't in the donut box."
+  },
+  {
+   "name": "Boys In Blue: Paid Streaming Service",
+   "description": "After the alarm has been raised, steal the police data that Vlad is looking for."
+  },
+  {
+   "name": "Boys In Blue: Bug Collection",
+   "description": "Before the alarm has been raised, plant the audio bugs in the police station."
+  },
+  {
+   "name": "Caught In 4K (I, II, III, IV, V)",
+   "description": "Mark (1, 50, 150, 300, 500) Security Camera(s)."
+  },
+  {
+   "name": "There You Are (I, II, III, IV, V)",
+   "description": "Mark (1, 50, 150, 300, 500) Security Guard(s)."
+  },
+  {
+   "name": "Just Like Butter (I, II, III, IV, V)",
+   "description": "Cut (1, 10, 30, 60, 100)"
+  },
+  {
+   "name": "Keymaster (I, II, III, IV, V)",
+   "description": "Pick (1, 10, 30, 60, 100) lock(s)."
+  },
+  {
+   "name": "Quid Pro Quo (I, II, III, IV, V)",
+   "description": "Trade (1, 20, 50, 100, 300) hotsage(s)."
+  },
+  {
+   "name": "Rush Job (I, II, III, IV, V)",
+   "description": "Sprint through (5, 20, 50, 100, 250) different doors."
+  },
+  {
+   "name": "Smash Hit (I, II, III, IV, V)",
+   "description": "Break (5, 20, 50, 100, 300) different display cases."
+  },
+  {
+   "name": "The Magic Word (I, II, III, IV, V)",
+   "description": "Hack (1, 10, 30, 60, 100) device(s)."
+  },
+  {
+   "name": "Ad Hoc (I, II, III, IV)",
+   "description": "Revive a crewmate (1, 10, 30, 60) time(s)."
+  },
+  {
+   "name": "Combat Grade!",
+   "description": "Reach Infamy Level 8"
+  },
+  {
+   "name": "Dressed To Kill!",
+   "description": "Reach Infamy Level 18"
+  },
+  {
+   "name": "Second Skin",
+   "description": "Reach Infamy Level 26"
+  },
+  {
+   "name": "Heavily Plated!",
+   "description": "Reach Infamy Level 34"
+  },
+  {
+   "name": "Shocking Revelation!",
+   "description": "Reach Infamy Level 39"
+  },
+  {
+   "name": "Easy Pickings (I, II, III, IV, V, VI, VII)",
+   "description": "Defeat (50, 100, 200, 350, 500, 750, 1000) enemies with the (WEAPON)."
+  },
+  {
+   "name": "Deadeye (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) enemy/enemies with a headshot using the (Weapon - Excluding all DLC weapons and Mabma MGL)."
+  },
+  {
+   "name": "Target Sighted (I, II, III, IV, V)",
+   "description": "Defeat (20, 50, 100, 200, 400) enemies while aiming down sights with the (CAR-4, VF-7S, RG5, PC9, WAR-45 ATK-7, Reinfeld 880, 22 TLR, and Castigo 44)."
+  },
+  {
+   "name": "Free-For-All (I, II, III, IV, V)",
+   "description": "Defeat (20, 50, 100, 200, 400) enemies while firing from the hip with the (KU-59, Ziv Commando, Mosconi 12, and FSA-12G)."
+  },
+  {
+   "name": "Cheapskate (I, II, III, IV, V)",
+   "description": "Defeat 3 enemies without reloading (5, 15, 30, 50, 75) times using the (Northwest, Bison, FSA-12 and Bullkick)"
+  },
+  {
+   "name": "Takedown (I, II, III, IV, V)",
+   "description": "Defeat (10, 50, 100, 200, 400) Heavy SWAT with a headshot using the (A144, Compact-7, 22 TLR, RG5 and Bullkick)"
+  },
+  {
+   "name": "Hush-Hush (I, II, III, IV, V)",
+   "description": "Defeat (10, 50, 100, 200, 400) with the suppressor equipped on the (Signature 40, Signature 403, Model 11, Stryk 7, WAR-45 and ATK-7)"
+  },
+  {
+   "name": "Ranged Kill (I, II, III, IV, V)",
+   "description": "Defeat (10, 50, 100, 200, 400) enemies with the Reinfeld 900S from over 50 meters away."
+  },
+  {
+   "name": "Obliteration (I, II, III, IV, V)",
+   "description": "Defeat 2 enemies with one Mamba grenade (5, 15, 30, 50, 75) times."
+  },
+  {
+   "name": "Spec Ops (I, II, III, IV, V)",
+   "description": "Defeat (10, 50, 100, 200, 400) special with the HET-5 Red Fox"
+  },
+  {
+   "name": "Starter Kit (I, II, III)",
+   "description": "Complete a heist using the (WEAPON) with a mod equipped."
+  },
+  {
+   "name": "Geared Up (I, II, III)",
+   "description": "Complete a heist with 4 mod slots filled on the (WEAPON) with the weapon equipped."
+  },
+  {
+   "name": "Invested (I, II, III)",
+   "description": "Complete a heist with all base mods unlocked for the (WEAPON) with the weapon equipped."
+  },
+  {
+   "name": "Pirate Radio (I, II, III, IV, V)",
+   "description": "Use (2, 5, 10, 20, 35) ECMs."
+  },
+  {
+   "name": "It's Stunning (I, II, III, IV, V)",
+   "description": "Stun (5, 15, 30, 50, 75) different enemies with the Infrasonic Mine."
+  },
+  {
+   "name": "Shutterbug (I, II, III, IV, V)",
+   "description": "Place (1, 10, 30, 60, 100) Micro Camera(s)."
+  },
+  {
+   "name": "X-Ray (I, II, III, IV, V)",
+   "description": "Mark (1, 50, 150, 300, 500) different guard(s) or law enforcement using the Motion Sensor."
+  },
+  {
+   "name": "Lead Dispenser (I, II, III, IV)",
+   "description": "Deploy (1, 10, 50, 100) Ammo Bag(s)."
+  },
+  {
+   "name": "King Of Kevlar (I, II, III, IV)",
+   "description": "Deploy (1, 10, 50, 100) Armor Bag(s)."
+  },
+  {
+   "name": "Autokill (I, II, III, IV)",
+   "description": "Deploy a Sentry/Defeat (30, 70, 120) enemies with a Sentry Turret."
+  },
+  {
+   "name": "Fragged & Bagged (I, II, III, IV)",
+   "description": "Defeat (1, 20, 50, 100) enemy/enemies with a Frag Grenade."
+  },
+  {
+   "name": "Senseless (I, II, III, IV)",
+   "description": "Affect (1, 20, 50, 100) different enemy/enemies with a Flash Bang."
+  },
+  {
+   "name": "Smoking 'Em If You Got 'Em (I, II, III, IV)",
+   "description": "Affect (1, 10, 50, 100) enemy/enemies with Smoke."
+  },
+  {
+   "name": "Wheel Of Death (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) enemy/enemies with a Throwing Knife."
+  },
+  {
+   "name": "Slip 'N Slide (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) enemy/enemies while sliding."
+  },
+  {
+   "name": "Keep Your Friends Close (I, II, III, IV)",
+   "description": "Use human shields for a total of (180, 600, 1500, 3600) seconds during an Assault."
+  },
+  {
+   "name": "Soft Cover Shootout (I, II, III, IV)",
+   "description": "Defeat (1, 10, 50, 100) enemy/enemies while using a human shield."
+  },
+  {
+   "name": "Soft Cover Deadeye (I, II, III, IV)",
+   "description": "Defeat (1, 10, 50, 100) enemy/enemies with Headshot while using a human shield."
+  },
+  {
+   "name": "Exit The Ninja (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) Cloaker(s)."
+  },
+  {
+   "name": "De-Cloaker (I, II, III, IV)",
+   "description": "Save a crewmate from (1, 10, 30, 60) Cloaker(s)."
+  },
+  {
+   "name": "Wrecking Crew (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) Dozer(s)."
+  },
+  {
+   "name": "Facelift (I, II, III, IV)",
+   "description": "Shoot off (1, 10, 30, 60) Dozer faceplate(s)."
+  },
+  {
+   "name": "Choke On This! (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) Nader(s)."
+  },
+  {
+   "name": "Warning Hazard (I, II, III, IV)",
+   "description": "Shoot (1, 10, 30, 60) grenade belt on a Nader."
+  },
+  {
+   "name": "Soft Underbelly (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) Shield(s)."
+  },
+  {
+   "name": "Shoot The Glass (I, II, III, IV)",
+   "description": "Break the glass on (1, 10, 30, 60) enemy/enemies Riot Shield."
+  },
+  {
+   "name": "Tit For Tat (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) Sniper(s)."
+  },
+  {
+   "name": "Electric Boogaloo (I, II, III, IV)",
+   "description": "Defeat (1, 10, 30, 60) Zapper(s)."
+  },
+  {
+   "name": "Electroshock Thearpy (I, II, III, IV)",
+   "description": "Destroy (1, 10, 30, 60) Zapper battery/batteries."
+  },
+  {
+   "name": "Grounded (I, II, III, IV, V)",
+   "description": "Save a crewmate from a Zapper (1, 10, 30, 60, 100) time(s)."
+  },
+  {
+   "name": "Fire When Ready",
+   "description": "Complete the Loud Combat Tutorial"
+  },
+  {
+   "name": "Too Cool For School",
+   "description": "Complete the Social Stealth Tutorial"
+  },
+  {
+   "name": "Fox in the Henhouse",
+   "description": "Complete the Stealth Detection Tutorial"
+  },
+  {
+   "name": "Not A Crowd Pleaser",
+   "description": "Complete Crowd Control Tutorial"
+  },
+  {
+   "name": "Cook Off: Kiss The Chief",
+   "description": "Complete the heist after cooking and securing 19 pure patches on Overkill or higher."
+  },
+  {
+   "name": "Person Of Interest (I, II, III, IV, V)",
+   "description": "Reach Infamy Level (4, 14, 21, 34, 46)"
+  },
+  {
+   "name": "Suspect (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Reach Infamy Level (52, 58, 62, 71, 75, 84, 90, 99)"
+  },
+  {
+   "name": "Wanted (I, II, III, IV, V)",
+   "description": "Reach Infamy Level (100, 101, 106, 111, 117)"
+  },
+  {
+   "name": "Most Wanted (I, II, III, IV, V, VI, VII, VIII)",
+   "description": "Reach Infamy Level (123, 127, 130, 134, 138, 142, 146, 149)"
+  },
+  {
+   "name": "Sentry Duty!",
+   "description": "Research Engineer Skill Line"
+  },
+  {
+   "name": "Kevlar & Ceramics!",
+   "description": "Reach Infamy Level 2"
+  },
+  {
+   "name": "Flashy!",
+   "description": "Reach Infamy Level 7"
+  },
+  {
+   "name": "Stunning It!",
+   "description": "Reach Infamy Level 10"
+  },
+  {
+   "name": "To The Point!",
+   "description": "Reach Infamy Level 16"
+  },
+  {
+   "name": "Intercept It!",
+   "description": "Reach Infamy Level 20"
+  },
+  {
+   "name": "Smoke Screen!",
+   "description": "Reach Infamy Level 27"
+  },
+  {
+   "name": "Sensing It!",
+   "description": "Reach Infamy Level 30"
+  },
+  {
+   "name": "Overkill Munitions: III",
+   "description": "Reach Infamy Level 40"
+  },
+  {
+   "name": "Barrels Of Fun!",
+   "description": "Reach Infamy Level 100"
+  },
+  {
+   "name": "Affect 4 different enemies with a smoke grenade.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 2 different heists on Very Hard or higher difficulty.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 2 heists after surviving 3 assaults.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 3 different heists after the assault has started.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 3 different heists before the alarm is raised.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 3 heists after getting 30 headshot kills",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 3 heists before the alarm is raised without having a silencer equipped.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 4 heists without going into custody.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 5 different heists.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete 99 Boxes before the alarm is raised without killing a single security guard.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Cook Off after securing 10 bags.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Dirty Ice after cleaning at least 6 jewelry bags.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Gold & Sharke having secured all loot on Hard or higher difficulty.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete No Rest for the Wicked without a single dye pack exploding.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Road Rage on Hard or higher difficulty without getting downed once.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Rock the Cradle after securing the crypto wallet.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Touch the Sky having secured all loot on Hard or higher difficulty.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Turbid Station without a security guard dying.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Complete Under the Surphaze on Very Hard or higher.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Cut open 10 windows or glass panels.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "(Destroy, Lockpick) 10 locks.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Gain the (Edge, Grit, Rush) buff 20 times.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Get 10 double kills with a non-OVK marksman rifle.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Get 4 kills with a single grenade.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Hack 10 different cameras.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 10 rappelling law enforcers.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 10 snipers with a marksman rifle.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 15 enemies with a throwing knife.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 20 enemies with grenades",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 25 enemies with an Overkill Weapon.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 40 enemies using Sentry Turrets.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 40 enemies with a silenced weapon.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 5 enemies using the last bullet in the gun.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill 8 enemies with a single magazine.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Kill a special while holding a human shield.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Manually mark 10 different enemies.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Mark 10 different enemies through a camera.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Mark 10 different enemies through a micro camera.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Mark 10 different specials",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Pick up a total of 40 ammo boxes dropped by law enforcement.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Pick up a total of 60 loose cash or valuables on completed heists.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Place 10 (Armor, Medic) Bags.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Place 4 (Ammo, Armor, Medic) Bags",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Place (ECM Jammer, Micro Camera, Motion Sensor) 4 Times.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Place Infrasonic Mine 10 Times.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Secure 10 artwork bags.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Secure 10 bags after the assault has started.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Secure 10 bags before the alarm is raised.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Secure 10 bags.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Secure 10 cocaine bags.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Secure 10 money bags.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Secure a total of 30 bags personally on completed heists.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Stun 20 enemies.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Trade 8 hostages for resources.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Use 4 heist lures.",
+   "description": "400 IP and 30 C-Stacks"
+  },
+  {
+   "name": "Zip-tie 20 civilians.",
+   "description": "400 IP and 30 C-Stacks"
+  }
+ ],
+ "skills": [
+  {
+   "name": "Ammo Specialist",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Your reserve ammo capacity is increased by 20%. Ammo Bags you deploy have 2 additional charges.",
+   "ace": "Whenever you pick up ammo, if your current weapon's magazine is full, you gain EDGE if you don’t have it.",
+   "legacy": false
+  },
+  {
+   "name": "Assassin",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Whenever you kill an enemy with a suppressed weapon, gain RUSH.",
+   "ace": "Whenever you manually mark a guard or law enforcement, refresh RUSH.",
+   "legacy": false
+  },
+  {
+   "name": "CQC Specialist",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Whenever you grab a human shield, gain or refresh RUSH.",
+   "ace": "Whenever you perform a takedown, gain or refresh GRIT.",
+   "legacy": false
+  },
+  {
+   "name": "Demolitionist",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Explosions caused by your shot or throwables have their area of effect increased by 20%.",
+   "ace": "Whenever you cause an explosion, gain or refresh RUSH.",
+   "legacy": false
+  },
+  {
+   "name": "Enforcer",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Whenever you kill 2 enemies within 4 seconds that are within 5 meters of you, you gain GRIT.",
+   "ace": "Whenever you kill 1 enemy within 5 meters range, if you have GRIT, gain EDGE.",
+   "legacy": false
+  },
+  {
+   "name": "Escapist",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Whenever you are masked-up and sprint for at least 3 seconds gain RUSH.",
+   "ace": "If you have RUSH available and slide, it's consumed, and you gain or refresh EDGE.",
+   "legacy": false
+  },
+  {
+   "name": "Grifter",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "As long as you are masked off, if you are within 1 meter of a civilian or employee, gain RUSH.",
+   "ace": "When you mask on, any civilians and employees within 10 meters that can see you will become intimidated.",
+   "legacy": false
+  },
+  {
+   "name": "Gunslinger",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Whenever you switch your weapon, you gain EDGE. ADSing will end any EDGE you have active",
+   "ace": "Performing headshots with your weapon in hipfire will refresh any EDGE you have.",
+   "legacy": false
+  },
+  {
+   "name": "Hacker",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "You can hack cameras to gain access to the area's CCTV system. This functions as though you had accessed the heist's security room. You gain one Runtime.",
+   "ace": "You can overload a device that already has an active Runtime. This will cause an electrical explosion that will stun anyone within range and destroy the device. You gain one additional Runtime.",
+   "legacy": false
+  },
+  {
+   "name": "Manipulator",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "You tie and trade hostages 50% faster.",
+   "ace": "Whenever you trade a hostage, they count as 1 additional hostage.",
+   "legacy": false
+  },
+  {
+   "name": "Medic",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "You revive teammates 20% faster. Medic bags you deploy have 2 additional charges.",
+   "ace": "When you start reviving a teammate, you gain GRIT. As long as you have GRIT, you take 40% less damage when reviving a teammate.",
+   "legacy": false
+  },
+  {
+   "name": "Mower",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Every 35 bullets you shoot, gain EDGE.",
+   "ace": "Whenever you reload a weapon with an empty magazine, refresh EDGE.",
+   "legacy": false
+  },
+  {
+   "name": "Scrambler",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "You can hack drones by spending one runtime. Stealth drones stop moving and are unable to detect you or your crewmates for 7 seconds, after which the stealth drone will continue working as normal and your runtime will be refunded to you. Combat drones will become indestructible for 6 seconds and fight on your side, after which they will self-destruct and your runtime will be refunded to you. You gain one runtime.",
+   "ace": "Whenever you place a tool, gain RUSH.",
+   "legacy": false
+  },
+  {
+   "name": "Sharpshooter",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Stand still for 1.5 seconds while aiming down sights or scopes and gain EDGE.",
+   "ace": "Performing a headshot while aiming down sight will refresh your EDGE.",
+   "legacy": false
+  },
+  {
+   "name": "Strategist",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "You can mark 1 additional target. Your marks last 20% longer.",
+   "ace": "You can mark 1 additional target. Your marks last 20% longer.",
+   "legacy": false
+  },
+  {
+   "name": "Tank",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "Increase the regeneration speed of your armor chunks by 20%. Armor bags you deploy have 2 additional charges.",
+   "ace": "Whenever one of your armor chunks breaks, gain or refresh GRIT",
+   "legacy": false
+  },
+  {
+   "name": "Template:SkillPD3",
+   "tree": "",
+   "line": "",
+   "tier": "",
+   "basic": "",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Fully Loaded",
+   "tree": "Ammo Specialist",
+   "line": "",
+   "tier": "3",
+   "basic": "Ammo Bags you deploy have 2 additional charges.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "High Grain",
+   "tree": "Ammo Specialist",
+   "line": "",
+   "tier": "5",
+   "basic": "All placed Ammo Bags increase armor penetration by 0.2 for 30 seconds after interaction, for you and all your crewmates. Every additional crew member equipped with this skill increases weapon damage by 5% on top of that.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Mag Throw",
+   "tree": "Ammo Specialist",
+   "line": "",
+   "tier": "6",
+   "basic": "As long as you have RUSH, any ammo drops you pick up are also given to crew members within 10-meters. This won’t trigger the Mag Throw skill of other players.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Plate Up",
+   "tree": "Ammo Specialist",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have GRIT, ammo drops will instantly regenerate your current armor chunk.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Scrounger",
+   "tree": "Ammo Specialist",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have EDGE, ammo drops have a 10% chance of replenishing one of your throwables.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Top Up",
+   "tree": "Ammo Specialist",
+   "line": "",
+   "tier": "7",
+   "basic": "Interacting with any ammo bag will restore an additional 20% ammo and fully restock your throwables.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Assassin's Mettle",
+   "tree": "Assassin",
+   "line": "",
+   "tier": "6",
+   "basic": "If you have one armor chunk or less, killing a marked enemy with a suppressed weapon will heal you for 5 health, or 10 health if you are also below 50% of your max health. If you are already at max health, you will receive adrenaline.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Death Knell",
+   "tree": "Assassin",
+   "line": "",
+   "tier": "7",
+   "basic": "Any enemy affected by your throwables becomes marked.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Drop Cloth",
+   "tree": "Assassin",
+   "line": "",
+   "tier": "3",
+   "basic": "Whenever you kill a guard with a suppressed weapon, their body can't be detected during the first 10 seconds. Any radios from guards you kill this way won't activate until the 10 seconds have passed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Killer Kinesthetics",
+   "tree": "Assassin",
+   "line": "",
+   "tier": "5",
+   "basic": "Whenever you kill a marked enemy with a suppressed weapon, the nearest unmarked enemy within 10 meters of the target will become marked.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Skimming the Ground",
+   "tree": "Assassin",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you are wielding a suppressed weapon, your crouching movement speed is increased by 20%. This can't let you move faster than your current armor speed penalty allows.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Electrical Interference",
+   "tree": "Black Hat",
+   "line": "Hacker",
+   "basic": "While your ECM Jammer is active, enemies become stunned for 5 seconds after anyone in your crew shoots them. This does not apply to Dozers.",
+   "ace": "When you destroy a Zapper’s battery, regain 1 ECM Jammer."
+  },
+  {
+   "name": "Pump The Jam",
+   "tree": "Black Hat",
+   "line": "Hacker",
+   "basic": "Active ECM Jammers mark cameras, FBI vans, and all Special-type enemies for your crew.",
+   "ace": "If your loadout contains ECM Jammers at the start of a heist, receive 1 additional ECM Jammer."
+  },
+  {
+   "name": "Cover-Up",
+   "tree": "CQC Specialist",
+   "line": "",
+   "tier": "7",
+   "basic": "Taking down a guard will automatically answer their radio if it wasn't already answered.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Groundskeeper",
+   "tree": "CQC Specialist",
+   "line": "",
+   "tier": "3",
+   "basic": "You perform takedowns 60% faster.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Pin Puller",
+   "tree": "CQC Specialist",
+   "line": "",
+   "tier": "4",
+   "basic": "If you have GRIT and shove away a SWAT you held as a human shield, GRIT is consumed, and the SWAT's smoke grenade is triggered when they land. Only one grenade per SWAT can be triggered. You move 5% faster while holding a human shield.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Pressure Points",
+   "tree": "CQC Specialist",
+   "line": "",
+   "tier": "6",
+   "basic": "Corpses you've left after performing a takedown need to be examined in detail before civilians and guards realize they are dead.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Savage Takedown",
+   "tree": "CQC Specialist",
+   "line": "",
+   "tier": "5",
+   "basic": "Whenever you grab a human shield, any civilian within 5 meters will immediately become intimidated.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Soft Assets",
+   "tree": "CQC Specialist",
+   "line": "",
+   "tier": "2",
+   "basic": "If you have RUSH and shove away a SWAT you held as a human shield, RUSH is consumed, and you repair your current armor chunk if it's damaged. This ability only triggers once per enemy. You move 5% faster while holding a human shield.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Deep Wounds",
+   "tree": "Conman",
+   "line": "Cutthroat",
+   "basic": "Throwing Knives deal 20% more damage.",
+   "ace": "Increase your Throwing Knife damage bonus to 50%."
+  },
+  {
+   "name": "Hidden Blade",
+   "tree": "Conman",
+   "line": "Cutthroat",
+   "basic": "If you have at least 1 Throwing Knife, performing a quick melee on any enemy will spend the knife to instantly kill your target. This does not apply to Dozers. Throwing Knives used this way cannot be retrieved.",
+   "ace": "If you are out of Throwing Knives, you may still quick-kill enemies after a 30 second cooldown."
+  },
+  {
+   "name": "Knife Expert",
+   "tree": "Conman",
+   "line": "Cutthroat",
+   "basic": "If your starting loadout contains Throwing Knives, receive 1 additional knife for every skill equipped in this branch.",
+   "ace": "For every skill equipped in this branch, Throwing Knives will penetrate 1 enemy and hit whatever is behind them."
+  },
+  {
+   "name": "Laceration",
+   "tree": "Conman",
+   "line": "Cutthroat",
+   "basic": "Throwing Knives cause Bleeding on targets. Over a duration of 8 seconds, Bleeding enemies will suffer twice the damage of a Throwing Knife directly to their health.",
+   "ace": "The time it takes for an enemy to suffer their full Bleeding damage shortens to 3 seconds."
+  },
+  {
+   "name": "Prison Shiv",
+   "tree": "Conman",
+   "line": "Cutthroat",
+   "basic": "Every 5 ammo boxes you pick up will restore 1 Throwing Knife, but you can no longer get knives from Ammo Bags.",
+   "ace": "It only takes 3 ammo boxes to build a Throwing Knife."
+  },
+  {
+   "name": "Blast Shield",
+   "tree": "Demolitionist",
+   "line": "",
+   "tier": "5",
+   "basic": "Available GRIT is consumed to negate any damage you would normally receive for explosions caused by you.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Blowback",
+   "tree": "Demolitionist",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have RUSH, non-special enemies damaged by your explosions lose all armor.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Cooker",
+   "tree": "Demolitionist",
+   "line": "",
+   "tier": "2",
+   "basic": "Whenever you hold a throwable for at least 1 second before throwing it, gain GRIT.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Extra Munitions",
+   "tree": "Demolitionist",
+   "line": "",
+   "tier": "7",
+   "basic": "Your throwable capacity is increased by 2.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Overcooked",
+   "tree": "Demolitionist",
+   "line": "",
+   "tier": "6",
+   "basic": "Any throwable or weapon you use that has an explosive component will no longer run on a timer but will immediately explode on impact with the environment or an NPC.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Shell Shock",
+   "tree": "Demolitionist",
+   "line": "",
+   "tier": "3",
+   "basic": "Any enemies damaged by your explosions get a permanent penalty of 20% to their accuracy. This effect does not stack.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Combat Reload",
+   "tree": "Enforcer",
+   "line": "",
+   "tier": "5",
+   "basic": "Whenever you reload a weapon while the magazine still has ammo, refresh EDGE and GRIT.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Face to Face",
+   "tree": "Enforcer",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as you have both EDGE and GRIT, you deal 10% extra damage to targets within 5 meters of you.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Quick Reload",
+   "tree": "Enforcer",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have both GRIT and EDGE, you have increased reload speed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Shock & Awe",
+   "tree": "Enforcer",
+   "line": "",
+   "tier": "7",
+   "basic": "Killing an enemy within 8 meters of you has a chance to stagger all non-Special enemies within 5 meters of you.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Solid",
+   "tree": "Enforcer",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have both EDGE and GRIT, you're immune to stagger effects.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "AP Turret",
+   "tree": "Engineer",
+   "line": "",
+   "tier": "2",
+   "basic": "Increases armor penetration of sentry turrets you deploy by 1.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Cooling System",
+   "tree": "Engineer",
+   "line": "",
+   "tier": "3",
+   "basic": "Reduce heat build-up from damage, electrical explosions or hack attempts by 30% for all turrets.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Detonation",
+   "tree": "Engineer",
+   "line": "",
+   "tier": "4",
+   "basic": "Whenever your turret overheats, it will cause an explosion that damages NPCs in an area.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Dual Sentries",
+   "tree": "Engineer",
+   "line": "",
+   "tier": "6",
+   "basic": "You can now deploy a second sentry turret, but all your turrets build heat 50% faster while shooting.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Engineer",
+   "tree": "Engineer",
+   "line": "",
+   "tier": "1",
+   "basic": "Equipping this skill increases the max heat build-up of your turret by 20%.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Spin Cycle",
+   "tree": "Engineer",
+   "line": "",
+   "tier": "5",
+   "basic": "Your sentry turret can now rotate 360° degrees to acquire its targets.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Targeted Fire",
+   "tree": "Engineer",
+   "line": "",
+   "tier": "7",
+   "basic": "Your turrets will switch targets to whichever enemy you mark manually, if it's within line of sight. If you mark multiple enemies, it will prioritize the last one you marked.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Artificial Ally",
+   "tree": "Engineer",
+   "line": "Mechanic",
+   "basic": "Your crew receives 10% more ammo from ammo pickups while standing within 2 meters of your Sentry Turret.",
+   "ace": "Sentry Turrets can now rotate a full 360 degrees."
+  },
+  {
+   "name": "Machine War",
+   "tree": "Engineer",
+   "line": "Mechanic",
+   "basic": "When a Sentry Turret kills an enemy, its damage increases by 3%. This bonus ends if your turret overheats or is removed from the field.",
+   "ace": "The Sentry Turret's damage bonus increases to 5% and applies to all other turrets in your network. This group bonus no longer ends if you pick up a turret, and any case of overheating only reduces the bonus by 20%."
+  },
+  {
+   "name": "Repair Job",
+   "tree": "Engineer",
+   "line": "Mechanic",
+   "basic": "Perform a quick melee on your Sentry Turret to reduce its heat buildup by 5%.",
+   "ace": "Your quick melee now reduces the Sentry Turret's heat buildup by 25%. Zap your turret with a Shock Grenade to cool it down completely."
+  },
+  {
+   "name": "Sentry Operator",
+   "tree": "Engineer",
+   "line": "Mechanic",
+   "basic": "Gain access to the Sentry Turret. Turrets build up heat during combat, and will shut down if overheated. Pick up your turret to cool it off. The Sentry Turret's heat limit increases by 10% for each point in this skill line.",
+   "ace": "The Sentry Turret's Armor Penetration raises by 0.1 for each point in this skill line."
+  },
+  {
+   "name": "Sentry Squad",
+   "tree": "Engineer",
+   "line": "Mechanic",
+   "basic": "You can now deploy 1 additional Sentry Turret.",
+   "ace": "You can deploy 2 additional Sentry Turrets, but all turrets build up heat 100% faster."
+  },
+  {
+   "name": "Shields Up",
+   "tree": "Engineer",
+   "line": "Mechanic",
+   "basic": "Sentry Turrets suffer 20% less heat buildup from enemy attacks and interference.",
+   "ace": "The reduction to your Sentry Turret's heat buildup increases to 50%."
+  },
+  {
+   "name": "Balanced",
+   "tree": "Escapist",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have RUSH and an enemy or effect would stagger you, instead consume RUSH and ignore the stagger.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Battering Ram",
+   "tree": "Escapist",
+   "line": "",
+   "tier": "5",
+   "basic": "As long as you have EDGE, GRIT, or RUSH, you can sprint or slide through locked doors to breach them. Only effective on doors with locks that can be picked or shot.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Disengage",
+   "tree": "Escapist",
+   "line": "",
+   "tier": "7",
+   "basic": "Nader gas grenades no longer prevent you from sprinting. Once per heist, you can free yourself from a Cloaker or Zapper, after which you can't be disabled by them again for 5 seconds.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Move & Cover",
+   "tree": "Escapist",
+   "line": "",
+   "tier": "3",
+   "basic": "If you have EDGE available and vault or mantle, it's consumed, and you gain or refresh GRIT.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Slide Tackle",
+   "tree": "Escapist",
+   "line": "",
+   "tier": "4",
+   "basic": "If you have GRIT and slide into one or more non-Special enemies, you consume GRIT and stagger those enemies.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Swift",
+   "tree": "Escapist",
+   "line": "",
+   "tier": "6",
+   "basic": "Your base sprinting speed is increased when masked on is increased by 10%.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Fortitude",
+   "tree": "Fortitude",
+   "line": "",
+   "tier": "1",
+   "basic": "Increase your base maximum health by 50. / If you have no Adrenaline and you heal to or above maximum health, you gain or refresh GRIT.",
+   "ace": "The maximum number of \"downs\" you can have is increased by 1, and your bleedout time is extended by 50%.",
+   "legacy": false
+  },
+  {
+   "name": "Health Siphon",
+   "tree": "Fortitude",
+   "line": "",
+   "tier": "2",
+   "basic": "When a crewmate heals using one of your Medic Bags, you heal for 40% of the amount they healed. Any amount of healing gained this way that exceeds your total health is gained as Adrenaline instead.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Pain Asymbolia",
+   "tree": "Fortitude",
+   "line": "",
+   "tier": "6",
+   "basic": "As long as you have Adrenaline and either EDGE, GRIT, , the effects of these buffs are doubled, and you take 10% less damage to your Adrenaline.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Stockpile",
+   "tree": "Fortitude",
+   "line": "",
+   "tier": "7",
+   "basic": "If you have a deployable bag in your loadout, it has 2 additional charges.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Supraphysiological",
+   "tree": "Fortitude",
+   "line": "",
+   "tier": "4",
+   "basic": "Whenever you gain Adrenaline, you gain 10% additional Adrenaline for each \"down\" you currently have.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Unyielding",
+   "tree": "Fortitude",
+   "line": "",
+   "tier": "3",
+   "basic": "Your maximum health is increased by 15 for each \"down\" you currently have.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Walking Tall",
+   "tree": "Fortitude",
+   "line": "",
+   "tier": "5",
+   "basic": "Your Adrenaline degrades 25% slower for each \"down\" you currently have. If you have any amount of Adrenaline, you can use First Aid Kits to pause its degradation for 15 seconds.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Open Mic",
+   "tree": "Grifter",
+   "line": "",
+   "tier": "4",
+   "basic": "You answer radios 50% faster.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Slippery",
+   "tree": "Grifter",
+   "line": "",
+   "tier": "7",
+   "basic": "After getting cuffed by a guard, you can break free by lockpicking the cuffs.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Social Engineering",
+   "tree": "Grifter",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as you're unmasked and have RUSH, employees will ignore you performing illegal actions.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Walk the Walk",
+   "tree": "Grifter",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you are unmasked and have RUSH, cameras can't detect you trespassing in private areas. (They will still detect you performing an illegal action.)",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Quick Draw",
+   "tree": "Gunsinger",
+   "line": "",
+   "tier": "7",
+   "basic": "Increase your weapon swap speed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Finisher",
+   "tree": "Gunslinger",
+   "line": "",
+   "tier": "4",
+   "basic": "If you have EDGE, the last shot of your magazine will consume it to deal 200% more damage.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "From the Hip",
+   "tree": "Gunslinger",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have EDGE, your hipfire spread is decreased.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Heavy Hipfire",
+   "tree": "Gunslinger",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as you have EDGE, hipfire shots will cause heavy stagger.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Locked and Loaded",
+   "tree": "Gunslinger",
+   "line": "",
+   "tier": "5",
+   "basic": "As long as you have EDGE, ammo pick-ups for your unequipped weapons are added directly to those weapons' magazines. If your magazine is full, it's added to your reserves instead.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Appliance Breach",
+   "tree": "Hacker",
+   "line": "",
+   "tier": "3",
+   "basic": "You can activate lures from a distance, as long as you have a clear line of sight.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Glitch Protocol",
+   "tree": "Hacker",
+   "line": "",
+   "tier": "5",
+   "basic": "You can hack a guard's radio to cause a disturbance, stopping and distracting them, pausing any action they are doing. You must have a line of sight to the guard to hack them. The guard is distracted for 5 seconds, after which they will go back to their previous action. If the guard was escorting a player, the guard will go back to patrolling. If the guard was about to detain a player, the guard will go into Search mode instead. Using this ability has a cooldown of 60 seconds.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Routed Ping",
+   "tree": "Hacker",
+   "line": "",
+   "tier": "4",
+   "basic": "You can spend a Runtime to make the hacked camera automatically mark any guards or law enforcement within its range. Targets stay marked for 5 seconds after leaving the camera's view and do not count towards your maximum number of marked targets",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Signal Catch",
+   "tree": "Hacker",
+   "line": "",
+   "tier": "7",
+   "basic": "You can answer radios remotely if you have a line of sight to the guard's body.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Flash Mob",
+   "tree": "Hacker",
+   "line": "Flashpoint",
+   "basic": "Flashbang Grenades are silent, making them undetectable to anyone outside the flash radius.",
+   "ace": "Civilians caught by your Flashbang Grenades cannot flee or receive help from Hostage Rescue for 120 seconds."
+  },
+  {
+   "name": "Hypersensitive",
+   "tree": "Hacker",
+   "line": "Flashpoint",
+   "basic": "If your Flashbang Grenade hits an enemy before colliding with an object or surface, it will detonate on impact.",
+   "ace": "If your Flashbang Grenade detonates on impact with an enemy, the Flashbang's stun duration will last twice as long."
+  },
+  {
+   "name": "Shine On",
+   "tree": "Hacker",
+   "line": "Flashpoint",
+   "basic": "For each point in this skill line, the stun duration of Flashbang Grenades increases by 7.5%.",
+   "ace": "The range of Flashbang Grenades increases by 4% for every point in this skill line."
+  },
+  {
+   "name": "Spotlight",
+   "tree": "Hacker",
+   "line": "Flashpoint",
+   "basic": "Enemies caught by your Flashbang Grenades are marked for the entire crew.",
+   "ace": "If you kill a marked enemy while they are stunned by your Flashbang Grenade, they will drop an additional ammo box."
+  },
+  {
+   "name": "Stockpile: Flashbang Grenades",
+   "tree": "Hacker",
+   "line": "Flashpoint",
+   "basic": "If your loadout contains Flashbang Grenades at the start of a heist, receive 1 additional Flashbang Grenade.",
+   "ace": "You now gain 3 additional Flashbang Grenades at the start of a heist."
+  },
+  {
+   "name": "Sunburn",
+   "tree": "Hacker",
+   "line": "Flashpoint",
+   "basic": "Enemies affected by your Flashbang Grenades take 10% more damage for every skill equipped in this branch.",
+   "ace": "Enemies affected by your Flashbang Grenades will lose half their armor layers. This effect can only happen once per enemy."
+  },
+  {
+   "name": "Bagger",
+   "tree": "Infiltrator",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have RUSH, you bag loot 50% faster.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Blade Bouncer",
+   "tree": "Infiltrator",
+   "line": "",
+   "tier": "5",
+   "basic": "Your throwing knifes will ricochet off the environment up to 2 times. The throwing knife will do extra damage for each bounce.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Frugal Thrower",
+   "tree": "Infiltrator",
+   "line": "",
+   "tier": "7",
+   "basic": "Throwables you use have a 20% chance to be replenished after they are destroyed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Infiltrator",
+   "tree": "Infiltrator",
+   "line": "",
+   "tier": "1",
+   "basic": "Whenever you successfully pick a lock, kill an enemy with a throwing knife, or pick up loose cash, gain or refresh RUSH",
+   "ace": "Whenever a guard begins to detect you, gain RUSH.",
+   "legacy": false
+  },
+  {
+   "name": "Quick Fingers",
+   "tree": "Infiltrator",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have RUSH, a successful lockpick jiggle will immediately pick the lock.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Retriever",
+   "tree": "Infiltrator",
+   "line": "",
+   "tier": "3",
+   "basic": "Your throwing knives won't break on impact with the environment.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Secure Loop",
+   "tree": "Infiltrator",
+   "line": "",
+   "tier": "2",
+   "basic": "You can use one Runtime to make the security camera you're controlling loop its footage. Cameras looping their footage cannot detect you or anything out of the ordinary. If the camera is destroyed, you regain your Runtime use. If you apply a new Runtime when you're at max Runtimes, your oldest active one is removed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Master Trader",
+   "tree": "Manipulator",
+   "line": "",
+   "tier": "7",
+   "basic": "Every hostage you trade between assault waves reduces the next player's time in custody by 10 seconds; the minimum time spent in custody is capped at 10 seconds. This time reduction resets after any player has been taken into custody.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Menacing",
+   "tree": "Manipulator",
+   "line": "",
+   "tier": "5",
+   "basic": "You can shout at guards, SWAT or Heavy SWAT within 5 meters of you to force them to surrender. As long as you're aiming at them, they will go down on their knees and drop their weapon. Any damage dealt to them or taking your aim off of them interrupts this process. Once fully surrendered, the SWAT obeys all the rules of a civilian, including any penalties of killing them. You can't have more than one SWAT as a hostage at any time.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Negotiator",
+   "tree": "Manipulator",
+   "line": "",
+   "tier": "4",
+   "basic": "Trading hostages for resources now yields 2 additional Consumables of the type you're due to receive.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Overbearing",
+   "tree": "Manipulator",
+   "line": "",
+   "tier": "2",
+   "basic": "Your shout range for intimidating civilians is increased by 20%. Civilians stay down 50% longer after being shouted down. You can now order up to 3 tied hostages to follow you.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Silver Tongue",
+   "tree": "Manipulator",
+   "line": "",
+   "tier": "3",
+   "basic": "Trading Employees, Guards or Law Enforcement counts as trading an additional hostage.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Stockholm Syndrome",
+   "tree": "Manipulator",
+   "line": "",
+   "tier": "6",
+   "basic": "When you're downed, you can shout at a tied down or cowering hostage within range to try and reach you and revive you.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Electric Tenderizer",
+   "tree": "Mechanic",
+   "line": "Electrician",
+   "basic": "For each time a Shock Grenade pulse hits the same enemy, that enemy will take 10% additional damage from all sources.",
+   "ace": "The damage bonus Shock Grenades inflict on enemies increases to 25%."
+  },
+  {
+   "name": "Highly Conductive",
+   "tree": "Mechanic",
+   "line": "Electrician",
+   "basic": "Each time a Shock Grenade pulse hits an enemy, they lose 1 layer of armor for as long as they are stunned. The enemy regains these layers once the stun wears off.",
+   "ace": "Enemies killed while affected by your Shock Grenade will emit an electric pulse. This new pulse benefits from all other Electrician skills, but only enemies impacted from an actual Shock Grenade will emit additional pulses."
+  },
+  {
+   "name": "Renewable Energy",
+   "tree": "Mechanic",
+   "line": "Electrician",
+   "basic": "Shock Grenades now pulse 2 additional times before expiring.",
+   "ace": "Destroying a Zapper's battery or landmine restores 1 Shock Grenade."
+  },
+  {
+   "name": "Shock Factor",
+   "tree": "Mechanic",
+   "line": "Electrician",
+   "basic": "For each point in this skill line, the blast radius of Shock Grenades increases by 4%.",
+   "ace": "For each point in this skill line, the electricity from Shock Grenades bounces 1 additional time."
+  },
+  {
+   "name": "Stockpile: Shock Grenades",
+   "tree": "Mechanic",
+   "line": "Electrician",
+   "basic": "If your loadout contains Shock Grenades at the start of a heist, receive 1 additional Shock Grenade.",
+   "ace": "Raise the duration of Shock Grenade stuns to 60%."
+  },
+  {
+   "name": "Stunned",
+   "tree": "Mechanic",
+   "line": "Electrician",
+   "basic": "The stun duration from Shock Grenades increases by 25%.",
+   "ace": "Raise the duration of Shock Grenade stuns to 60%."
+  },
+  {
+   "name": "Code Blue",
+   "tree": "Medic",
+   "line": "",
+   "tier": "5",
+   "basic": "Whenever a teammate is downed or disabled, you gain or refresh RUSH. / As long as you have RUSH, you pick up teammates 30% faster.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Combat Medic",
+   "tree": "Medic",
+   "line": "",
+   "tier": "3",
+   "basic": "If you have GRIT, successfully reviving your teammate will give both you and that teammate damage immunity for 5 seconds.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Extra Charge",
+   "tree": "Medic",
+   "line": "",
+   "tier": "3",
+   "basic": "Medic Bags you deploy have 2 additional charges.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Steady Hands",
+   "tree": "Medic",
+   "line": "",
+   "tier": "2",
+   "basic": "All placed Medic Bags heal you and your crewmates for an additional 20% upon interaction. Every additional crew member equipped with this skill increases the bonus by another 5%.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Triage",
+   "tree": "Medic",
+   "line": "",
+   "tier": "6",
+   "basic": "If you have EDGE, GRIT and RUSH, you will heal an additional 15 health for each buff that is active when you interact with a medic bag. You interact 50% faster with Medic Bags and First Aid Kits.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Walking Pharmacy",
+   "tree": "Medic",
+   "line": "",
+   "tier": "7",
+   "basic": "Your consumable capacity is increased by 2.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Ammo Funnel",
+   "tree": "Mower",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have EDGE, ammo you pick up is directly added to your equipped weapon's magazine. If your magazine is full, it's added to your reserves instead.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Recoil Handling",
+   "tree": "Mower",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have EDGE, your weapon recoil is reduced.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Replenish",
+   "tree": "Mower",
+   "line": "",
+   "tier": "5",
+   "basic": "As long as you have EDGE, you automatically pick up ammo dropped by enemies you have killed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Sprint Loaded",
+   "tree": "Mower",
+   "line": "",
+   "tier": "7",
+   "basic": "You can reload while sprinting.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Suppressive Fire",
+   "tree": "Mower",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as you have EDGE, every shot from your weapon has a chance to inflict a heavy stagger.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Brain Fog",
+   "tree": "Ninja",
+   "line": "Fog Machine",
+   "basic": "Enemies affected by your Smoke Grenade deal 20% less damage while caught in its cloud. This effect will continue for 5 seconds after they escape the smoke.",
+   "ace": "This damage penalty increases to 50%."
+  },
+  {
+   "name": "Escape Artist",
+   "tree": "Ninja",
+   "line": "Fog Machine",
+   "basic": "If you become downed with any Smoke Grenades in your possession, deploy a Smoke Grenade instead and gain a fixed 100% chance to Dodge for 6 seconds. This ability refreshes after 120 seconds, and costs 1 down. No other modifiers affect this Dodge chance. It does not apply to fall damage or Zapper stuns.",
+   "ace": "While this ability is active, any headshot damage you inflict while standing in a Smoke Grenade's cloud increases by 4444%."
+  },
+  {
+   "name": "Heavy Smoker",
+   "tree": "Ninja",
+   "line": "Fog Machine",
+   "basic": "For every point in this skill line, the range of Smoke Grenades increases by 4%.",
+   "ace": "The duration of Smoke Grenades increases by 6% for every point in this skill line."
+  },
+  {
+   "name": "Poisonous Gas",
+   "tree": "Ninja",
+   "line": "Fog Machine",
+   "basic": "Enemies suffer 10 points of health damage per second while standing in your Smoke Grenade cloud. This does not affect Dozers and Naders.",
+   "ace": "The damage from your smoke clouds increases to 25 health points per second."
+  },
+  {
+   "name": "Smokescreen",
+   "tree": "Ninja",
+   "line": "Fog Machine",
+   "basic": "If you have any chance to Dodge, it doubles while you are standing in a Smoke Grenade's cloud. If you have no chance to Dodge, you instead gain 25% Dodge.",
+   "ace": "Your Smoke Grenade clouds apply this Dodge bonus to all crew members. Multiple instances of this skill do not stack."
+  },
+  {
+   "name": "Stockpile: Smoke Grenades",
+   "tree": "Ninja",
+   "line": "Fog Machine",
+   "basic": "If your loadout contains Smoke Grenades at the start of a heist, receive 1 additional Smoke Grenade.",
+   "ace": "You now gain 3 additional Smoke Grenades at the start of a heist."
+  },
+  {
+   "name": "Doctor's Orders",
+   "tree": "Pill Pusher",
+   "line": "Conman",
+   "basic": "For every skill equipped in this branch, revive crewmates 5% faster.",
+   "ace": "Immediately after you revive a crewmate, both of you are immune to damage for a finite period: 0.4 seconds for every skill equipped in this branch."
+  },
+  {
+   "name": "Field Medic I",
+   "tree": "Pill Pusher",
+   "line": "Conman",
+   "basic": "Your Medic Bag comes with 1 additional charge.",
+   "ace": "Your Medic Bag gains 2 more charges."
+  },
+  {
+   "name": "Field Medic II",
+   "tree": "Pill Pusher",
+   "line": "Conman",
+   "basic": "Your Medic Bag comes with 1 additional charge.",
+   "ace": "If your loadout contains a Medic Bag at the start of a heist, receive 1 additional Medic Bag."
+  },
+  {
+   "name": "Health Guru",
+   "tree": "Pill Pusher",
+   "line": "Conman",
+   "basic": "Your Medic Bags now heal 100% of a heister's maximum health.",
+   "ace": "Whenever you deploy a Medic Bag, you and all crewmates within 10 meters of the bag return to full health. This effect will revive any downed heisters within range."
+  },
+  {
+   "name": "Pain Tolerance",
+   "tree": "Pill Pusher",
+   "line": "Conman",
+   "basic": "Any damage inflicted on your Adrenaline is reduced by 10%.",
+   "ace": "You gain 25 Adrenaline when you steal loose cash, perform a takedown, kill an enemy with a Throwing Knife, revive a crewmate, or when a crewmate uses your Medic Bag."
+  },
+  {
+   "name": "Scar Tissue",
+   "tree": "Pill Pusher",
+   "line": "Conman",
+   "basic": "Your maximum health increases by 20 for each down you suffer.",
+   "ace": "Increase your maximum health bonus for each down by 40."
+  },
+  {
+   "name": "Bullet Frenzy",
+   "tree": "Professional",
+   "line": "Ammo Specialist",
+   "basic": "Once a heister interacts with your Ammo Bag, they deal 20% more damage with primary and secondary weapons, as well as throwables, for 12 seconds.",
+   "ace": "Raise the damage bonus from your Ammo Bags to 50%."
+  },
+  {
+   "name": "Munitions Expert",
+   "tree": "Professional",
+   "line": "Ammo Specialist",
+   "basic": "For every point in this skill line, your Ammo Bags restore 5% additional ammo to all heisters.",
+   "ace": "Your Ammo Bags restore 1 additional throwable for every skill equipped in this branch. / / Throwables can only be restored up to your maximum carrying capacity, which you may increase through other skills."
+  },
+  {
+   "name": "Premium Bag",
+   "tree": "Professional",
+   "line": "Ammo Specialist",
+   "basic": "When you deploy an Ammo Bag, all heisters within 5 meters regain 2 throwables.",
+   "ace": "Once a heister interacts with your Ammo Bag, they gain 0.8 Armor Penetration on their primary and secondary weapons for 12 seconds."
+  },
+  {
+   "name": "Utility Belt",
+   "tree": "Professional",
+   "line": "Ammo Specialist",
+   "basic": "Increase the total number of throwables you can carry by 2.",
+   "ace": "The number of extra throwables you can carry raises to 5."
+  },
+  {
+   "name": "Human Resources",
+   "tree": "Professional",
+   "line": "Puppet Master",
+   "basic": "For every 40 hostages you trade, including bonus hostages from other skills, gain 1 deployable bag from your current loadout.",
+   "ace": "For every 20 hostages you trade, including bonus hostages from other skills, gain 1 deployable bag from your current loadout."
+  },
+  {
+   "name": "Cam Distortion",
+   "tree": "Scrambler",
+   "line": "",
+   "tier": "6",
+   "basic": "Cameras within 0.5 meters of ECM Jammers you own are disabled. This effect starts when the ECM Jammer is placed and lasts until the ECM Jammer is removed or used up. Disabled cameras can't be hacked and all active runtimes on them are refunded.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Extra Pockets",
+   "tree": "Scrambler",
+   "line": "",
+   "tier": "4",
+   "basic": "If you have a tool in your loadout, you start the heist with 50% more tools of that type, rounded up (minimum one additional tool).",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Full Recall",
+   "tree": "Scrambler",
+   "line": "",
+   "tier": "7",
+   "basic": "You can interact with placed gadgets you own to put them back in your inventory. Consumable gadgets can only be picked back up if they haven't been used.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Kinetic Short-Circuit",
+   "tree": "Scrambler",
+   "line": "",
+   "tier": "5",
+   "basic": "As long as you have RUSH and an ECM Jammer is active, Guards, First Responders, and SWAT will become stunned for 5 seconds whenever you shoot them. Whenever you destroy a Zapper's battery, you replenish one ECM Jammer (this effect does not require RUSH).",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Signal Scan",
+   "tree": "Scrambler",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as your ECM Jammer is active, all cameras, Snipers, Techies, and the FBI vehicle within the heist are marked for your crew.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Speed Hack",
+   "tree": "Scrambler",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have RUSH and an ECM Jammer is active, your hacking attempts, phone searches and QR code interactions are 50% faster and radios of guards you kill are answered instantly.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Collateral Control",
+   "tree": "Sharpshooter",
+   "line": "",
+   "tier": "2",
+   "basic": "If you destroy an environmental hazard or a Special enemy's weak point, like the Zapper's battery or the Nader's belt, the explosion will only affect enemies.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Cutting Shot",
+   "tree": "Sharpshooter",
+   "line": "",
+   "tier": "5",
+   "basic": "As long as you have EDGE, your armor penetration is increased.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Duck and Weave",
+   "tree": "Sharpshooter",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have RUSH, you deal 25% more damage to enemies from behind. This bonus is reduced by 5% for each armor chunk you currently have beyond the first.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Headhunter",
+   "tree": "Sharpshooter",
+   "line": "",
+   "tier": "6",
+   "basic": "As long as you have EDGE and are aiming down sights, headshot kills with primary or secondary weapons will restore 1 ammo to your weapon's magazine. This ability has a cooldown of 1.5 seconds.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Long Shot",
+   "tree": "Sharpshooter",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as you have EDGE and are aiming down sights, distance penalties do not apply to headshot multipliers.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Precision Shot",
+   "tree": "Sharpshooter",
+   "line": "",
+   "tier": "4",
+   "basic": "When aiming down a scope, your shot will consume any EDGE you have. When this happens, your shot will do extra damage based on your scope magnification.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Speed Aim",
+   "tree": "Sharpshooter",
+   "line": "",
+   "tier": "7",
+   "basic": "Increase your ADS and scope speed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Rifleman",
+   "tree": "Soldier",
+   "line": "Commando",
+   "basic": "For every skill equipped in this branch, Assault Rifles and LMGs gain an additional 0.1 Armor Penetration. Each Enemy wears a set number of armor layers. If your Armor Penetration is equal to or higher than that number, attacks damage their health directly. If not, attacks damage their armor layers.",
+   "ace": "Assault Rifle and LMG reload speed increases by 2.5% for every skill equipped in this branch. This bonus doubles when reloading an empty magazine."
+  },
+  {
+   "name": "Bombs Away",
+   "tree": "Soldier",
+   "line": "Grenadier",
+   "basic": "For every skill equipped in this branch, Frag Grenades deal 7.5% more damage.",
+   "ace": "The explosion radius of Frag Grenades increases by 0.25 meters for every skill equipped in this branch."
+  },
+  {
+   "name": "Burn Damage",
+   "tree": "Soldier",
+   "line": "Grenadier",
+   "basic": "Enemies injured by your Frag Grenades suffer an additional 15% damage from all sources.",
+   "ace": "Raise your Frag Grenade damage bonus to 30%."
+  },
+  {
+   "name": "Mad Bomber",
+   "tree": "Soldier",
+   "line": "Grenadier",
+   "basic": "When your Frag Grenade explodes, it grants a 25% chance to restore 1 Frag Grenade.",
+   "ace": "After exploding, your Frag Grenade will break into 2 smaller grenades that each deal 30% of the original grenade's damage. Smaller grenades have a 10% chance to restore 1 Frag Grenade."
+  },
+  {
+   "name": "Scavenger",
+   "tree": "Soldier",
+   "line": "Grenadier",
+   "basic": "Ammo pickups offer a 2% chance to restore 1 Throwable.",
+   "ace": "The chance to restore a throwable from an ammo pickup raises to 5%."
+  },
+  {
+   "name": "Stockpile: Frag Grenades",
+   "tree": "Soldier",
+   "line": "Grenadier",
+   "basic": "If your loadout contains Frag Grenades at the start of a heist, receive 1 additional Frag Grenade.",
+   "ace": "You now gain 3 additional Frag Grenades at the start of a heist."
+  },
+  {
+   "name": "Sudden Impact",
+   "tree": "Soldier",
+   "line": "Grenadier",
+   "basic": "Frag Grenades now explode on impact.",
+   "ace": "If a Frag Grenade explodes by colliding with an enemy, it deals an additional 40% damage."
+  },
+  {
+   "name": "Armored Up I",
+   "tree": "Soldier",
+   "line": "Juggernaut",
+   "basic": "Armor Bags come with 1 additional charge.",
+   "ace": "Armor Bags gain 2 more charges."
+  },
+  {
+   "name": "Armored Up II",
+   "tree": "Soldier",
+   "line": "Juggernaut",
+   "basic": "Armor Bags gain 2 additional charges.",
+   "ace": "Deploying an Armor Bag fully restores armor for any heister within 5 meters."
+  },
+  {
+   "name": "Bastion",
+   "tree": "Soldier",
+   "line": "Juggernaut",
+   "basic": "Disengage from Zapper and Cloaker stun attacks. This ability has a 45 second cooldown.",
+   "ace": "Automatically deflect the Dozer's melee and Bull Rush attacks. You also face no movement penalty from the Nader's gas cloud."
+  },
+  {
+   "name": "Beast Of Burden",
+   "tree": "Soldier",
+   "line": "Juggernaut",
+   "basic": "You can carry 2 bags at once. This will incur a movement penalty.",
+   "ace": "You no longer suffer a movement penalty while carrying 2 bags. This will not negate movement penalties from heavy bags."
+  },
+  {
+   "name": "Extra Protection",
+   "tree": "Soldier",
+   "line": "Juggernaut",
+   "basic": "For every point in this skill line, gain 1% damage reduction to armor chunks. Total Damage Reduction cannot exceed 80%.",
+   "ace": "For every point of Trauma on your current armor chunk, gain 0.1% damage reduction for every point in this skill tree."
+  },
+  {
+   "name": "Head Guard",
+   "tree": "Soldier",
+   "line": "Juggernaut",
+   "basic": "Headshot kills reduce Armor Regeneration time by 0.2 seconds.",
+   "ace": "Headshot kills now reduce Armor Regeneration time by 0.6 Seconds."
+  },
+  {
+   "name": "Combat Marking",
+   "tree": "Strategist",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have EDGE, you deal an extra 10% damage against any marked target.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Marked for Death",
+   "tree": "Strategist",
+   "line": "",
+   "tier": "7",
+   "basic": "Whenever you are downed or disabled by an enemy, that enemy and up to 5 enemies within 5 meters of you are marked..",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Misdirect",
+   "tree": "Strategist",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have RUSH, you have a 20% chance of avoiding taking damage from shots fired by marked enemies.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Threat Assessment",
+   "tree": "Strategist",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as you have GRIT, you take 20% less damage from any marked target.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Coup de Grâce",
+   "tree": "Tactician",
+   "line": "",
+   "tier": "3",
+   "basic": "If you have EDGE, you will deal 10% more damage when you shoot a staggered or stunned enemy.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Crowd Control",
+   "tree": "Tactician",
+   "line": "",
+   "tier": "2",
+   "basic": "Civilians affected by your flashbang will cower for a duration that is twice as long as if you had shouted them down. Civilians affected by your smoke grenade will stop moving unless you order them to follow you.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Discombobulate",
+   "tree": "Tactician",
+   "line": "",
+   "tier": "4",
+   "basic": "Enemies affected by your flashbangs suffer a 40% debuff for the duration of the stun and for 5 seconds after it wears off. Enemies affected by your smoke grenade suffer a 40% damage debuff while in the smoke, and it has a duration of 5 seconds after they have escaped the smoke.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Expose",
+   "tree": "Tactician",
+   "line": "",
+   "tier": "5",
+   "basic": "Shots fired at enemies affected by your flashbang will ignore armor for as long as they are stunned.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Scramble",
+   "tree": "Tactician",
+   "line": "",
+   "tier": "7",
+   "basic": "Any stun effects you apply last 20% longer.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Tactician",
+   "tree": "Tactician",
+   "line": "",
+   "tier": "1",
+   "basic": "Whenever you stun or stagger an enemy, gain EDGE.",
+   "ace": "Your flashbang and smoke grenade area of effect is increased by 20%.",
+   "legacy": false
+  },
+  {
+   "name": "Armor Up",
+   "tree": "Tank",
+   "line": "",
+   "tier": "4",
+   "basic": "Interacting with any armor bag will also repair your current armor chunk.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Clean Slate",
+   "tree": "Tank",
+   "line": "",
+   "tier": "7",
+   "basic": "If you have no armor, you can interact with an Armor Repair Kit to restore 1 armor chunk.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Extra Plates",
+   "tree": "Tank",
+   "line": "",
+   "tier": "3",
+   "basic": "Your armor bag has 2 additional charges.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Hardy",
+   "tree": "Tank",
+   "line": "",
+   "tier": "2",
+   "basic": "When one of your armor chunks breaks, you gain damage immunity for 2 seconds.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Last Man Standing",
+   "tree": "Tank",
+   "line": "",
+   "tier": "5",
+   "basic": "If damage would normally down you, you can instead consume available If you have GRIT to stay on your feet and become immune to damage for 4 seconds, plus an additional 2 seconds for each crewmate that's downed or in custody. After this effect has been applied, you can't gain GRIT until you heal using a Medic Bag or First Aid Kit, or until you're downed.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Beast of Burden",
+   "tree": "Transporter",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have RUSH, carrying objects or bodies doesn't incur any movement penalties to you.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Brutal Carry",
+   "tree": "Transporter",
+   "line": "",
+   "tier": "3",
+   "basic": "As long as you have GRIT, any civilian or employee who sees you carrying a body will immediately become intimidated.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Catapult",
+   "tree": "Transporter",
+   "line": "",
+   "tier": "7",
+   "basic": "You throw bags 30% farther.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Deep Pockets",
+   "tree": "Transporter",
+   "line": "",
+   "tier": "4",
+   "basic": "If you have a deployable bag in your loadout, you start the heist with 1 extra deployable of that type, but all your deployable bags have 2 less charges (minimum 1).",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Power Lifter",
+   "tree": "Transporter",
+   "line": "",
+   "tier": "5",
+   "basic": "You can carry up to two bags. This incurs a movement penalty.",
+   "ace": "",
+   "legacy": false
+  },
+  {
+   "name": "Transporter",
+   "tree": "Transporter",
+   "line": "",
+   "tier": "1",
+   "basic": "Whenever you pick up a bag or body, gain or refresh RUSH. Whenever you throw a bag or body, you lose RUSH.",
+   "ace": "Whenever you pick up a bag or body, gain or refresh GRIT. Whenever you throw a bag or body, you lose GRIT.",
+   "legacy": false
+  },
+  {
+   "name": "Quick Draw",
+   "tree": "Gunsinger",
+   "line": "",
+   "tier": "7",
+   "basic": "Increase your weapon swap speed.",
+   "ace": "",
+   "legacy": true
+  },
+  {
+   "name": "Steady Hands",
+   "tree": "Medic",
+   "line": "",
+   "tier": "2",
+   "basic": "All placed Medic Bags heal you and your crewmates for an additional 20% upon interaction. Every additional crew member equipped with this skill increases the bonus by another 5%.",
+   "ace": "",
+   "legacy": true
+  },
+  {
+   "name": "Ammo Funnel",
+   "tree": "Mower",
+   "line": "",
+   "tier": "4",
+   "basic": "As long as you have EDGE, ammo you pick up is directly added to your equipped weapon's magazine. If your magazine is full, it's added to your reserves instead.",
+   "ace": "",
+   "legacy": true
+  },
+  {
+   "name": "Beast of Burden (Legacy)",
+   "tree": "Transporter",
+   "line": "",
+   "tier": "2",
+   "basic": "As long as you have RUSH, carrying objects or bodies doesn't incur any movement penalties to you.",
+   "ace": "",
+   "legacy": true
+  }
+ ],
+ "consumables": [
+  "First Aid Kits",
+  "Armor Repair Kits",
+  "Ammo Kits",
+  "Donuts"
+ ]
+}

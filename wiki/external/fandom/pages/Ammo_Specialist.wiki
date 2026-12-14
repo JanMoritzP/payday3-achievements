@@ -1,0 +1,17 @@
+{{SkillPD3
+|name= Ammo Specialist
+|basic= Your reserve ammo capacity is increased by {{color|positive|20}}%. Ammo Bags you deploy have {{color|positive|2}} additional charges.<br/>
+|ace= Whenever you pick up ammo, if your current weapon's magazine is full, you gain {{color|edge|EDGE}} if you don’t have it.}}
+
+==Mechanics==
+
+Using the basic version of this skill increases both your total ammo capacity by {{color|positive|20}}%, and increase the total amount of uses for an [[Ammo Bag (Payday 3)|Ammo Bag]] by {{color|positive|2}}.
+<br>
+
+Using the aced version of this skill you are able to only gain {{color|edge|EDGE}} when picking up dropped ammo with a full magazine. 
+
+==Strategy== 
+
+There is not much inherit strategy with this skill, the total amount of charges in an [[Ammo Bag (Payday 3)|Ammo Bag]] increasing the total ammo capacity can be good for using [[Armor Lining|armor frames]] that decrease the amount of total ammo, such as the [[Armor Lining#Mercenary_Frame|Mercenary Frame]]. While the aced version of this skill can be used as a method of gaining {{color|edge|EDGE}}, there are other skills that require less points and are more effective in gaining {{color|edge|EDGE}}, such as [[Gunslinger (Payday 3)|Gunslinger basic]] or [[Sharpshooter (Payday 3)|Sharpshooter basic]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

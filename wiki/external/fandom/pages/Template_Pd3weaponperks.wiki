@@ -1,0 +1,8 @@
+{| cellpadding=1 style="float: left; background-color:hsla(0,0%,50%,.15); width: 640px;"
+|-
+! colspan="2" style="font-weight: normal; background-color:hsla(133, 75%, 50%, 0.4); text-align: center;" | '''{{{name}}}'''
+|-
+| rowspan="2" width="128" style="background-color:hsla(0,0%,50%,.15); text-align: center; vertical-align: middle;" | [[File:{{{image}}}.png|192px]]<br>{{#if:{{{price|}}}|[[File:{{{imageicon1|PD3 Cash Icon color}}}.png|18px|text-bottom]] {{{price}}}|''(Always Available)''}}</br>
+| width="512" style="background-color:hsla(133, 75%, 50%, 0.2); vertical-align: top; padding-left: 4px;" | {{{description}}}
+|}
+{{clr}}

@@ -1,0 +1,20 @@
+{{SkillPD3
+|name= Assassin
+|image= AssassinBase
+|basic= Whenever you kill an enemy with a suppressed weapon, gain {{color|rush|RUSH}}.
+<br/>
+|ace= Whenever you manually mark a guard or law enforcement, refresh {{color|rush|RUSH}}.
+}}
+
+==Mechanics==
+Using the base version of this skill grants {{color|rush|RUSH}} upon killing an enemy with a suppressed gun. 
+<br>
+
+Using the aced version of this skill then allows for {{color|rush|RUSH}} to be refreshed upon marking a guard or law enforcement. 
+
+==Strategy== 
+The base version of this skill is yet another extremely accessible method of gaining {{color|rush|RUSH}}, which is pivotal for builds in the Assassin tree. The aced version of this skill then allows for RUSH to then be refreshed, one of the few skills to have the ability to refresh {{color|rush|RUSH}}. 
+
+Paired with the basic and aced versions of [[Strategist]] allows for the ability to mark more enemies, making the aced version of this skill allows for more chances to quickly refresh {{color|rush|RUSH}}.
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

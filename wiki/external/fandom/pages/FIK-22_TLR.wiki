@@ -1,0 +1,106 @@
+{{Infobox weapon pd3
+|name           = FIK-22 TLR
+|image          = FIK-22 TLR Icon.png
+|caption        = '''{{color|dlc|THIS IS A SYNTAX ERROR WEAPON PACK ITEM!}}'''
+|variant        = 225,000
+|slot           = 1
+|wtype          = 6
+|type           = 2
+|damage         = 54.0
+|armor_pen      = 1.5
+|rpm            = 900
+|mag            = 25
+|max_ammo       = 250
+|ammo_b_min     = 5
+|ammo_b_max     = 7
+|reload_min     = 2.333
+|reload_max     = 2.667
+|equip_time     = 0.267
+|unequip_time   = 0.433
+|falloff_1_dam  = 54
+|falloff_1_dist = 2000
+|falloff_2_dam  = 39
+|falloff_2_dist = 2500
+|falloff_3_dam  = 36
+|falloff_3_dist = 3000
+|crit_mult_1    = 3.80
+|crit_dist_1    = 2000
+|crit_mult_2    = 4.20
+|crit_dist_2    = 2500
+|crit_mult_3    = 4.76
+|crit_dist_3    = 3000
+|recoil         = 64
+|stability      = 39
+|accuracy       = 45
+|handling       = 41
+|int_name    = FIK22}}{{Description|To get a kill, you need to hit the mark. What this rifle lacks in power, it makes up for with its superior fire rate and mag size.}}
+The '''FIK-22 TLR''' is a primary marksman rifle in ''[[PAYDAY 3]]'', available to players who own the [[Syntax Error Weapon Pack]], released on December 12th, 2023.
+==Overview ==
+Compared to its counterparts, like the [[Reinfeld 900S]] and the [[SA A144]], the FIK-22 TLR deals much less damage. However, unlike those two weapons, the FIK-22 TLR comes with a high 25 ammo capacity by default which can be increased further with the Extended Mag mod. Its rate of fire is also significantly higher, which can offset its low damage if fired rapidly.
+
+Despite ammo being the weapon's greatest strength, the FIK-22 TLR is lacking as not only a marksman rifle with merely average accuracy, but as a weapon in general. Its low damage means more shots to kill enemies, even with headshots. The armor penetration for the FIK-22 TLR, despite it being decent, utterly fails to compensate for its poor damage, to which the Reinfeld 900S and the SA A144 shares the same exact armor penetration value and still serves the marksman role better than the FIK-22 TLR ever could. 
+
+However, most of the weapon's shortcomings are greatly alleviated by using [[Head Games]] and other [[Skills (Payday 3)|Skills]] in the Longshot branch, such as [[Skull Trauma]] and [[Armor-Piercing]].
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros= 
+*High reserve ammo
+*High ammo pickup rate
+*High ammo capacity
+*Fast reload
+*Decent armor penetration
+*Decent stability
+*Greatly benefits from Skills
+| cons = 
+*Low damage for a marksman rifle
+**Weakest of all the marksman rifles currently in ''PAYDAY 3''; some non-marksman weapons are stronger
+*Obstructive ironsights
+}}
+
+==Modifications==
+<tabber>
+Barrel=
+{{UniBarWpn|FIK22TLR|FIK22|Ruger 14 inch barrel for the Ruger 10/22 Tactical|Ruger 20 inch barrel for the Ruger 10/22 Tactical|Syntax Error Weapon Pack|Y}}
+
+|-|Barrel Extension=
+{{UniExtPis}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{UniMagWpn|FIK22TLR|FIK22|the Ruger BX-25 15-round magazine|the Ruger BX-25 35-round magazine|the Magpul Mag Assist for .22 LR magazines attached onto the default FIK-22 TLR magazine|25|250|15|300|35|210|Syntax Error Weapon Pack|Y}}
+
+|-|Sight=
+{{UniSigMR}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerMR}}
+</tabber>
+
+==Trivia==
+*The FIK-22 TLR is based on the Ruger 10/22 Takedown, with a Takedown Chassis made by Engineered Silence with a BCM Mod 0 grip and LaRue RAT stock.
+*The default iron sights are the same as the [[Tagged Iron Sight]]. Usually, the Tagged Iron Sight is reserved as a modification to shotguns.
+*Since the [[Shopping Spree]] keyart, the FIK-22 TLR has appeared extremely frequently in other keyart for updates.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:FIK-22 TLR Preview.jpg|Inventory preview of the FIK-22 TLR.
+</gallery>
+|-|Render=
+<gallery>
+File:SE WP FIK-22 TLR.jpg|Render of the FIK-22 TLR from the Syntax Error Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]
+[[Category:Marksman Rifles]]

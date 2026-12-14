@@ -1,0 +1,73 @@
+{{Infobox character|image=File: Bile.jpg|caption=Bile in the Ace Pilot asset image|name=Bile|language=English|voiced=(''PAYDAY 2'') Randy Hames (''PAYDAY 3'') Doug Cockle|portrayed=Glenn Wrage (''PAYDAY 2'')|quotes=1|class=Pilot}}{{Quote|Almost there. Just dodging a rat in the sky.|Bile in ''[[PAYDAY 3]]''.}}
+
+'''Bile''' is a helicopter pilot formerly under the employment of [[Bain]] and, after Bain's 'retirement', [[Shade]]. He often appears to assist the Payday crew in various scenarios, such as emergency extraction or loot retrieval and is capable of being called in on short notice and reaching a destination within 3 minutes or less, usually appearing if the Payday crew forgoes stealth. He appears in both ''[[PAYDAY 2]]'' and ''[[PAYDAY 3]]''.
+
+== Background ==
+Not much is known about Bile, aside from being the Payday gang's primary helicopter pilot, effectively replacing Alex from [[PAYDAY: The Heist|''PAYDAY: The Heist'']]. He assists the gang in ''PAYDAY 2'' and ''PAYDAY 3''.
+
+In most heists he appears in, Bile is calm and collected, patiently waiting for the Payday gang to deliver bags or to drop off cargo for them whenever requested. However, Bile's calm demeanour dissipates whenever he gets under fire, especially on heists such as [[Panic Room (Payday 2)|Panic Room]], where he asks the gang to take out the snipers on the surrounding rooftops then panicking after the magnet to the titular Panic Room is attached due to the cops firing on him. Even when he panics, though, Bile remains patient with the Payday gang and rarely ever demand they quickly reach him, as seen in [[the Alesso Heist]], [[Dirty Ice]] and [[Fear & Greed]].{{clr}}
+==Heist Appearances==
+<tabber>PAYDAY 2=
+*In [[Rats]], Bile will be called in on the third day to act as the loot extraction helicopter pilot; if the crew chooses to stay and take the money on the bus, Bain will call Bile in, Bile will appear within several minutes and hover over the edge of the bridge, ready to take any money bags on board. He will remain there under heavy police fire but he will abort should he take too much fire from police units. It is also possible that Bile is also the same pilot that extracts the crew if their escape vehicle was derailed between Day 2 and Day 3. On the third day he will arrive at a random location as a loot drop helicopter and hold his position for 2 to 4 minutes before being forced to retreat due to heavy Police and SWAT fire.
+*In [[Watchdogs]], Bile will be called in if the escape car is shot down and the driver is killed. His general arrival will take around 2-3 minutes. After the crew is extracted, Bile sets them off between Dock 8 and 9 on the second day, and the crew will have to make their way quickly to the coke. He is also possibly the extraction pilot on the second day.
+*In [[Mallcrasher]] he will pilot the escape chopper stealth or loud as of Update #23.
+*In [[Big Oil]] Day 2 he will pick up and deliver cold fusion engines and extract the crew should they not have obtained the airplane keys in Day 1.
+*In the [[Transport: Train Heist]], Bile assists the crew by delivering the Thermal Drills to the site.
+*In the [[Hotline Miami]] heist, Bile delivers the tow cable in Day 1 once the secret hatch is found and the cars in the courtyard have been torched. Bile will also deliver the thermal drill used to open the Commissar's vault on Day 2.
+*In [[The Diamond]], Bile must be called in to extract the crew rather than extracting by van if the alarm is raised at any point.
+*In [[The Bomb: Dockyard]], Bile must be summoned by the crew to deliver C4 charges to destroy the dockyard gates, if they were still closed prior to the alarm being raised.
+*In [[Hoxton Revenge]], Bile will deliver the thermal drill used to open the Panic Room at the FBI Safehouse and will be responsible for the crew's extraction should the mission go south.
+*In [[The Alesso Heist]], Bile will drop a shipping container through the top floor skylight in GenSec Stadium during Loud to secure any lootbags and allow the crew to escape safely inside.
+*In [[Aftershock]], Bile will drop off a bag of C4 so the crew can blow up a wall to use a [[Vehicles#Moving Truck|truck]] behind said wall, and at the end of the heist, Bile will lift the heister-and-safe-loaded truck out of the scene.
+*In [[The Biker Heist]], Bile will fly close to the last traincar on Day 2, allowing the gang to jump down onto the train. He will fly off and return once the gang retrieves the brain-computer interface device, flying close to the train to allow players to secure any loot they find and escape.
+*In [[Panic Room (Payday 2)|Panic Room]], he replaces Alex but behaves the same, in which he may drop the bag of C4 on the balcony or ground level instead of the roof.
+*In [[Stealing Xmas]], where he drops off a bag of C4 to blow the glass roof off of the mall and extracts the crew by airlifting the Christmas tree.
+*In [[Scarface Mansion]], after going loud, he will drop several cars into the ocean and one on top of the mansion itself using a magnet hanging under the heli.
+*In [[Heat Street (Payday 2)|Heat Street]], where he is called in by [[Vernon Locke]] to assist the PAYDAY Gang by airlifting them and their target out.
+*In [[Henry's Rock]], where he is summoned to extract the two boxes, any artifacts, and the crew.
+*While not mentioned, Bile is seen to be serving as the escape pilot in [[Hell's Island]].
+*In [[No Mercy (Payday 2) |No Mercy]], Bain calls in Bile to provide aerial extraction of the crew after they secure 2 vials of infected blood. However, with the chance of the elevator crashing down, he may not appear at all.
+*In [[San Martín Bank]], after discovering that the vault was actually much more fortified than what Vlad's intel suggested, a more powerful drill will have to be used to crack the vault open. Bile will drop three bags of the Beast drill outside the bank after lighting a flare.
+{{clr}}
+|-|PAYDAY 3=
+*In [[No Rest For The Wicked]], upon going loud, Bile will drop off the equipment bags needed, either the thermite cage or thermal lance parts. If he initially drops off the cage, then he will return twice with extra bags of thermite. Bile also serves as a possible loud escape.
+*In [[Dirty Ice]], Bile serves as the primary loud escape. He will initially land in the middle of the street near Ashton Fine. However, should the player take too long, and Bile will leave due to the significant police presence and later return at the waterfront. If the Police Chopper favor is active, then Bile will land on the roof of the building behind Ashton Fine, and remain there permanently. 
+*In [[Delivery Charge]], Bile serves as two possible escapes on loud. He will either remain at the roof of the garage, or drop off loot cage parts that must be assembled. 
+*In [[Cook Off (Payday 3)|Cook Off]], Bile will deliver extra ingredients if signaled by the player.
+*In [[Diamond District]], Bile serves as the default escape in loud. He will either drop off a loot cage that must be assembled, or temporally land near the IDE building. However, should the player take too long, Bile will leave this spot and return after a few minutes.
+*In [[Party Powder]], upon going loud, Bile will drop off the thermite needed to breach the warehouse containing the meth lab. If either the Rooftop Helo Escape or Train Roof Helo Escape favors are active, then Bile will extract the player.
+*In [[Shopping Spree]], Bile serves the primary escape if the Moo & You store is targeted in loud. If the Stealing Pietro favor is active, then Bile will arrive and extract Pietro.
+*In [[Rock The Cradle]], Bile is the loud escape, arriving when the loot cage's loot quota is met.
+*In [[Houston Breakout]], upon going loud, Bile will initially drop off the thermal lance parts, before returning to extra [[Houston]] when players rendezvous in the rotunda. He will then become the primary escape.
+*In [[Road Rage]], Bile is the primary escape.
+*In [[First World Bank (Payday 3)|First World Bank]], Bile may drop off the thermite cage if its not stored on site, followed by a guaranteed supply drop of extra thermite bags if the Elevator Equipment Drop isn't active. He also serves as a possible loud escape.
+*In [[Touch The Sky]], upon going loud, Bile will drop off the bag of thermite used for the cigar room. He will then become the primary escape.
+*In [[Under The Surphaze]], Bile serves as the primary loud escape.
+*In [[99 Boxes]], if the Container C4 isn't active, Bile will drop off the thermite used to breach the Wixia containers.
+*In [[Gold & Sharke]], upon going loud, Bile will drop off the thermal lance parts if the Thermal Lance Parts favor isn't active. He then serves as the primary escape.
+*In [[Turbid Station]], Bile serves as the primary loud escape.
+*In [[Syntax Error]], Bile serves as the loud escape. 
+*In [[Fear & Greed]], Bile serves as the only heist escape. In stealth, he will land near the Financial Exchange and in loud, he will land at the building across from the Financial Exchange. If the player takes too long, then Bile will flee.
+*In [[Feeding Frenzy]], Bile will drop off the player and a bag of thermite in order to enter the bank. On rare occasion, when both bags of explosives are used, Bile will return and become the primary escape.
+</tabber>
+==Trivia==
+=== ''PAYDAY 2''===  
+* While for the most part Bile is not actually able to be seen in-game, in [[The Biker Heist]] he is close enough to the train he is able to be seen.
+*While Bile is generally calm-speaking when arriving to the gangs' destination, in [[The Alesso Heist]] he is extremely impatient and tells the heisters to hurry up with putting the money bags in the container.
+
+===''PAYDAY 3''===  
+*Bile's helicopter is based on the Bell 429 Global Ranger/Global Bell Ranger Chopper.
+** On the tail boom, the identification number - GBRC-15 - is a play on the name '''G'''lobal '''B'''ell '''R'''anger '''C'''hopper.
+*** The ID number is a fictional stand-in, as real 429s have a single letter prefix followed by a number sequence.
+**** Interestingly, the prefix "g" is used for choppers registered in the United Kingdom. 
+*A copy of Bile's helicopter used to be seen dropping off [[OVERKILL Weapons]] once players request it.
+* Similar to his impatience in [[The Alesso Heist]], Bile will tell the heisters to hurry up in [[Dirty Ice]] and [[Fear & Greed]] because of significant police presence, regardless of how many police are actually present. 
+**Bile will still leave the players behind early in the latter heist even on stealth.
+*Despite Bile being the one to pilot the gang's helicopters, if one inspects the helicopter closely during bag dropoffs, they will soon notice that - unlike in ''PAYDAY 2'' - Bile is inexplicably absent from the pilot's seat.
+**This is likely because Bile did not receive a new model for ''PAYDAY 3'', similar to how [[Twitch]] always has the windshield blackened, meaning that neither Bile nor Twitch received new models for ''PAYDAY 3''.
+*While Bile re-used his voice-lines from ''PAYDAY 2'' in the beta, he received a new voice actor, Doug Cockle, in the final version.
+**Cockle is best known for being the actor of ''Geralt of Rivia'' from ''The Witcher'' series.
+{{Navbox PAYDAY 3}}
+{{Navbox PAYDAY 2}}
+[[Category:Characters (Payday 2)]]
+[[Category:Characters (Payday 3)]]

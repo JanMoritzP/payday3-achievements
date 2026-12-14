@@ -1,0 +1,198 @@
+{{Infobox heister
+|title=Wolf
+|image=Image:Wolf.png
+|caption=Wolf's mask
+|image fbi=Wolf FBI Files.png
+|image sketch=sketch-german-large.jpg
+|paper=Jpn-alpha-paperwolf.png
+|caption fbi=Wolf's profile image in the FBI Files
+|class=[[Upgrades|Technician]]<br>– <small>(''PAYDAY: The Heist'')</small><br>[[Skills#Technician|Technician]] & [[Perk Decks#Muscle|Muscle]]<br>– <small>(''PAYDAY 2'')</small>
+|affiliations=[[The Payday Gang]]
+|name=N/A
+|hair=Light brown (bald, facial hair only)
+|eyes=Blue
+|age=32 - <small>(''PAYDAY: The Heist'')</small><br>34 - <small>(''PAYDAY 2'')</small><br>44 - <small>(''PAYDAY 3'')</small>
+|height=6' 0"
+|build=Slender - <small>(''PAYDAY 2'')</small><br>Chubby - <small>(''PAYDAY 3'')</small>
+|features=Balding head
+|language=English, Swedish
+|ethnicity=Caucasian
+|country=[[File:Flag of Sweden.svg|22px|Sweden]] Swedish
+|series=''[[PAYDAY: The Heist]]''<br>''[[PAYDAY: The Web Series]]''<br>''[[PAYDAY 2]]''<br>''[[PAYDAY 3]]''
+|portrayed=[http://www.imdb.com/name/nm3086148/ Ulf Andersson]:<br>– <small>(''PAYDAY: The Heist'')</small><br>– <small>(''PAYDAY 2'')</small><br>Nick Benseman:<br>– <small>(''PAYDAY: The Web Series'', episodes 1-2)</small><br>Matt Poalise:<br>– <small>(''PAYDAY: The Web Series'', episodes 1-2)</small><br>[http://www.imdb.com/name/nm4027995/ Christian Hicks]:<br>– <small>(''PAYDAY: The Web Series'', episodes 3-onwards)</small>
+|voiced=[http://www.imdb.com/name/nm3086148/?ref_=fn_al_nm_1 Ulf Andersson]:<br>– <small>(''PAYDAY The Heist'')</small> <br>– <small>(''PAYDAY 2'')</small><br>[http://www.imdb.com/name/nm8131896/?ref_=fn_al_nm_1 Nicklas Berglund]:<br>– <small>(''PAYDAY 3'')</small>
+|room=Wolf's Workshop
+|int_name=german
+|image PD3=WolfPD3.jpg|image PD2=WolfPD2.jpg|image PD:TH=WolfPDTH.jpg||gear_ranged=[[AK]]<br>
+[[GL40]]<br>
+[[STRYK]]<br>
+-<small>(PAYDAY: The Heist)</small>}}
+{{Description2|{{Color|Value|'''FBI Files''': For his affinity for explosives and capability with hardware, we consider this one to be the Technician in the group. Further study by our profiling teams in Behavioral Analysis suggest that "Wolf" could be psychotic, as evidenced by his sudden shifts of mood.<br><br>From the few corroborated accounts we have, "Wolf" does not appear to be a US national. His voice carries a distinct Scandinavian accent, suggesting he is Norwegian or Swedish.}}}}
+{{Quote|Segern är vår, segern är vår, vi har vunnit, segern är vår! (Victory is ours, victory is ours, we have won, victory is ours!)|Wolf's victory cry upon finishing a job}}
+'''Wolf''' is a software developer from Sweden and a playable character in the ''PAYDAY'' series. He wears the red and white clown mask and is voiced by [http://www.imdb.com/name/nm3086148/ Ulf Andersson] in ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]'' and [https://www.imdb.com/name/nm8131896/?ref_=fn_al_nm_1 Nicklas Berglund] in ''[[PAYDAY 3]]''.
+__TOC__
+
+===Before ''PAYDAY: The Heist''===
+Wolf was a law abiding citizen until the age of 30. He was the founder of a successful software development company and lived a serene family life with his wife and two kids.
+
+During the worldwide economic slump of the late 2000's, Wolf's company temporarily had only one client. The client got cold feet and wanted out. Rather than simply pulling out and having to pay a fine for breach of contract, the client starved Wolf's company to death by delaying payments for bogus reasons.
+
+Wolf, still thinking that he could preserve the client's trust, took personal loans to keep the project afloat – but the client had already made up its mind and Wolf's destiny was sealed. His company went bankrupt, and because of his personal loans the bank went after his personal assets. Soon he was living amongst the shattered remains of his former life – homeless and disillusioned.
+
+At this point he had a mental breakdown and invited a new self to cope with reality, taking inspiration from the countless action movies he had watched while growing up. He now pursues a criminal career with the same determination that drove him when he used to run his company.<ref>https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24240/manuals/86653c43d3828c235f7cd5fe41a1896422bba293/PAYDAY_Manual_20120906.pdf?t=1782408687</ref>
+
+Bain states in the ''PAYDAY 2'' CRIME.NET/CONTACT_DATABASE that after Wolf's company went bankrupt, Wolf snapped, left his family and went on a robbery spree, never looking back.
+
+While Wolf was a law abiding citizen until the age of 30, his age as of ''PAYDAY: The Heist'' was 32, meaning there was a two-year gap in time between Wolf becoming a criminal and the events of ''PAYDAY: The Heist''.
+
+===General===
+Happy-go-lucky one second and mad as hell the next. After his mental breakdown he reinvented his personality and it is now a mash-up of action movie characters and his own ideas of what criminals should be like: Loyal to their peers but batshit crazy and without any form of respect for the law or those who work to uphold it.
+
+Bain states in the ''PAYDAY 2'' CRIME.NET/CONTACT_DATABASE that Wolf is one damaged individual who is messed up in the head, and that Wolf thinks the score is some kind of game, the good thing being that he is never bothered by hesitation or regrets. Bain also describes Wolf as a movie-quoting killing machine and says that Wolf used to be a liability, but that he is now dependable.
+
+*Wolf sometimes gives [[Hoxton]] nicknames when he interacts with him, calling him Hoxtilicious, Hoxtatron, El Hoxo, Hoxtinator, Hoxtable, The Hox, Hoxtinite, and Hoxstifier in ''PAYDAY: The Heist'' and ''PAYDAY 2'', and Hoxtorama, Hoxie, Hoxtilicious and Hoxtatron in ''PAYDAY 3''. Before Hoxton was added to ''PAYDAY 2'', Wolf would call [[Houston]] these nicknames in ''PAYDAY 2'', because Houston was called Hoxton at the time.
+**Likewise, Hoxton will sometimes refer to Wolf as Wolfie in all three games.
+*Wolf is repeatedly depicted using shotguns, such as in ''PAYDAY: The Web Series'', and ''PAYDAY 2'': The Hoxton Breakout Trailer. It is however first in ''PAYDAY 3'' where the skill tree associated with him, Mechanic, buffs shotguns.
+*Wolf is the only original crew member who has not recruited a new member. [[Dallas]] recruited Houston, [[Chains]] recruited [[John Wick]], and Hoxton recruited [[Clover]] and [[Bonnie]].
+
+===''PAYDAY: The Heist''===
+*In ''PAYDAY: The Heist'', Wolf is the Technician. The unlockable items in the Technician upgrades are the [[STRYK]] machine pistol, [[AK]] assault rifle, [[GL40]] grenade launcher, and the deployable [[sentry gun]].
+*Wolf seems to have extensive knowledge of technology. In [[Undercover]], when the IRS system is being hacked, the hack reads WolfRoot. In [[Counterfeit]], he proclaims, "Damn, a Franz Jäger" when inspecting the safe. This also hints at the fact that he is the Technician of the crew.
+**Franz Jäger is a reference to either the Danish movie series "Olsen Gang", a series of heist movies in which the safes and security systems are often said to be made by this fictitious Berlin-based company, or the Swedish movie series "Jönssonligan", which was an adaptation of the former.
+
+===''PAYDAY: The Web Series''===
+*During the first two episodes, Wolf is not portrayed by his voice actor, Ulf Andersson, but by Nick Benseman (Wolf Stunt) and Matt Poalise (Wolf Stand-In). Ulf Andersson confirms that he has never portrayed Wolf in live-action in his interview with The Criminal Network and says that the reason he was credited may have been because one of his music tracks was used at the end of the first ''PAYDAY: The Web Series'' episode.<ref>https://youtu.be/aOcd531nqkI?feature=shared&t=1945</ref>
+**Wolf is portrayed by Christian Hicks from the third ''PAYDAY: The Web Series'' episode and onward.
+*Wolf wears a blonde wig during the heist in the first two episodes of ''PAYDAY: The Web Series'', obviously to hide his baldness and make himself even harder to identify. He never does this in-game or in any other trailer.
+*Wolf carries a Mossberg 590 with a rifle stock in episodes 1 and 2 of ''PAYDAY: The Web Series''.
+
+===''PAYDAY 2''===
+*Of all available heisters, Wolf was the only one to have no criminal background before his company's downfall led to him meeting Bain and joining the gang. Before his business went bankrupt, Wolf was a law-abiding citizen with a family whom he financially supported. Most of his knowledge about heisting also initially came from the many crime films he watched instead of real-life experiences.
+*When in a tight spot or bad/stressful situation, Wolf will sometimes speak straight Swedish.
+*Like [[Clover]], Wolf seems to have a deep fear of special units, often shrieking out their names in terror when he spots them. This goes especially for [[Cloaker (PAYDAY: The Heist)|Cloakers]] (while calling them out, he might add that they travel in groups). He also shows the greatest amount of satisfaction and relief out of anyone else on the team when he kills a special unit.
+*Wolf is the most aggressive out of the team concerning hostages that are attempting to run, swearing at them and threatening to kill them when he orders them to lie down, which is hardly surprising given his mental state and propensity for violence.
+*Wolf is depicted as the "Technician" in the ''PAYDAY: The Heist'' "Upgrades" menu, and again in ''PAYDAY 2''.
+*Wolf's class, the Technician, is the only specialization tree to retain its name from PAYDAY: The Heist.
+*Despite Wolf's preference for shotguns, he is often portrayed wielding the JP36 rifle (modified with the Compact Foregrip and See More Sight) on the ''PAYDAY 2'' cover art, the poster for the Bomb Heists, and the teaser picture for the Hype Train Event's Heist Updates stretch goal.
+**This is likely because the JP36 is a support rifle, and the Technician is a support class.
+*Wolf is seen wielding the [[Compact-5 (Payday 2)|Compact-5]] in the Skills menu.
+**On the same page, Wolf can also be seen carrying a [[Sentry Gun (Payday 2)|Sentry Gun]], which is notable seeing how his skill menu background is the only one to feature equipment from that respective tree.
+*Wolf seems to have the most items in the [[Laundromat Safe House|old Safe House]]. There are three boxes labeled Wolf at the entrance of the Safe House, behind Lady Justice.
+*The song that Wolf sometimes sings when finishing a heist is a celebratory jingle used in Scandinavia during sports events if the team manages to win gold called "Segern är vår!" (Victory is ours!)
+*Wolf was taken into custody at one point during the ''PAYDAY 2'': The Hoxton Breakout Trailer, though he was freed immediately when Dallas defeated his two captors, without the need for a trade. This sequence is more akin to a player freeing a crewmate who was cuffed by a security guard than a typical custodial release. Alternatively, it could be interpreted to be like one crewmate reviving another downed crewmate who is on the verge of going into custody.
+*Wolf is the first crew member to visibly take down a special unit in live-action media, specifically a [[Bulldozer (Payday 2)|Bulldozer]] whom he kills in the ''PAYDAY 2'': The Hoxton Breakout Trailer, by overpowering the unit and inserting a drill through the eye hole in its visor. A somewhat similar maneuver can be performed in-game with the [[OVE9000]] Saw.
+**Wolf also kills one of the security guards escorting Hoxton by stabbing the security guard in the forehead with an unknown sharp object.
+*In the ''PAYDAY 2'': Hotline Miami DLC trailer, Wolf can be seen silently interrogating a Russian Mafia member, battering the man to a bloody mess, and handcuffing a phone in his hands before leaving him to the mercy of [[Jacket]] from Hotline Miami.
+*Sometimes, at the beginning of [[Mallcrasher]], Bain will say, "This is strictly material, not personnel damage. This means you, Wolf." This references Wolf's predisposition toward violence.
+*Sometimes, at the beginning of [[Nightclub]], Bain will say, "And Wolf, stay off the dance floor." This likely means that Wolf has at some point gone on the dance floor during a heist, and that Bain does not want this to occur again.
+**Similarly, in the Heist Briefing for [[The Alesso Heist]], Bain will say, "Oh, and Wolf - stay off the dance floor."
+*According to an [[Aldstone]] Safe House voice line, Wolf sleepwalks occasionally and fires guns while doing so.
+*''In PAYDAY 2'', Wolf is the only character in the gang to vocally react to being tased by a [[Taser (Payday 2)|Taser]], babbling uncontrollably. This is a leftover from ''PAYDAY: The Heist'', where every character would do this.
+*Wolf stutters extensively when answering pagers in ''PAYDAY 2''.
+*Despite being bald in ''PAYDAY: The Heist'' and ''PAYDAY 2'', Wolf's sketch in the FBI Files depicts him with a short but visible buzz cut.
+*Wolf did not appear unmasked in any of the ''PAYDAY: The Web Series'' episodes or live-action trailers until the ''PAYDAY 2'': Hardcore Henry Packs Trailer.
+*Bain states the following about Wolf in the ''PAYDAY 2'' CRIME.NET/CONTACT_DATABASE:
+**"What's there to say about Wolf? Well, what's there not to say? I think he's taking singing lessons. Once, he screamed at civilians with such force that every single individual in the whole back lobby peed themselves. Even Dallas."
+**"Wolf. I heard he led a normal, average Joe life, running a successful software company. Then, some foul play from one of his clients put him in debt, and the company went bankrupt. He totally snapped. Left his family and went on a robbery spree. Never looked back."
+**"Wolf is one damaged individual. Messed up in the head. Like he thinks the score's some kind of game. The good thing is, he's never bothered by hesitation. Or regrets."
+**"Wolf. Just your average movie-quoting killing machine. He used to be a liability, but now, he's as dependable as... Swedish quality furniture."
+
+===''PAYDAY 3''===
+{{Quote|Ooh, it's kind of a blur, man. I'm just glad it's over. Started to go crazy...|Wolf about his time in retirement between ''PAYDAY 2'' and ''PAYDAY 3''}}
+*Wolf is voiced by Nicklas Berglund in ''PAYDAY 3'', as Ulf Andersson is no longer part of Overkill Software/Starbreeze Studios.
+*Emails in the [[Dragan Files]] ARG imply that Wolf frequently shows off his programming skills, as indicated by [[Shade]] in one email telling him to keep quiet regarding the Crime.net update.
+**Despite his alleged computer skills, Wolf has a somewhat laughable moment where he is unable to tell whether he is logged into Crime.net, as seen when he logs onto Crime.net and asks what the password is despite being logged in.
+*Wolf has no confirmed real name or alias other than Wolf. This is confirmed by the Wolf On Wall Street poster, as he is credited as 'Wolf as Wolf' when other characters with confirmed real names or aliases are credited as 'Real Name/Alias as Heister Name'.<ref>https://images.app.goo.gl/WyktdBgM82dSF9cp7</ref>
+*Following the release of the [[Boys In Blue]] DLC, where Houston's alias is revealed to be Franklin Steele, Wolf is the only member of the original crew who does not have an alias or presumable real name.
+*Wolf is heavily implied to be a substance abuser, likely favoring methamphetamine.
+**This was first speculated by [[SINS]] in [[Syntax Error]].
+**The [[Contracts#Other|Bad Trip and Truckstop Gear contracts]] heavily imply this, with Truckstop Gear requiring the completion of [[Cook Off (Payday 3)|Cook Off]].
+***While the name of the Bad Trip contract may imply hallucinogenic drugs, it is possible to have a bad trip on methamphetamine, usually considered as methamphetamine psychosis. 
+**In-game, Wolf's eyes are seen constantly darting, likely a symptom of nystagmus.
+**The increase in Wolf's paranoia from ''PAYDAY 2'' to ''PAYDAY 3'' is likely to have been caused by his use of drugs.
+
+===Trivia===
+[[File:Nonononononono.png|thumb|325px|Wolf with his bindle.]]
+*Ulf Andersson also worked as Designer for ''PAYDAY: The Heist'' and ''PAYDAY 2'', though he left Starbreeze in 2015. "After working on the first two PAYDAY games, Ulf Andersson was overworked, to the point that he eventually suffered a 10-hour-long psychosis that caused him to have a brief stint in a mental institution – and he left Starbreeze."<ref>https://10chambers.com/10years/</ref>
+**Almir Listo stated the following about the topic in a comment on Reddit May 4 2015: "Ulf's decided to move on from both OVERKILL and Starbreeze. He's staying on board as a consultant to us for the coming 24 months. He'll still be the VA and the face of Wolf."<ref>https://www.reddit.com/r/paydaytheheist/comments/34t4bo/ulf_andersson_leaving_starbreeze/</ref>
+**Ulf Andersson stated the following about the topic in a post on Facebook October 16 2015: "A lot of people have been asking about when I will do more voice acting for Wolf, regrettably I have to inform everyone that it looks like I won't be."<ref>https://www.facebook.com/Shonuffian/posts/187263621607220</ref>
+**Likely as a nod to Ulf Andersson's departure, Wolf was seen holding a bindle on the Road to Crimefest page between the end of the event and the 6th day of Crimefest 2015 (the announcement of the Wolf Cards). After that, his sprite was removed from the website.
+*Due to Ulf Andersson's departure, Wolf lacks several voice lines that other heisters have. Old voice lines have been reused where other heisters received brand new ones. This includes splicing together old voice lines to create new ones.
+**Wolf does not have callouts for other heisters aside from [[Dallas]], [[Hoxton]] and [[Chains]].
+**Wolf's Safe House voice lines are reused Pager lines.
+***However, in Update 242 of December 18, 2025, it was revealed that Ulf Andersson agreed to reprise his role as Wolf thanks to the efforts of Simon Viklund and [[Sidetrack Games]], the new developers of ''PAYDAY 2''. This included adding new Wolf voice lines for marking and killing [[Medic|Medics]], replacing the spliced-together ones, and also marking [[SWAT Turret|Turrets]] and [[Captain Winters|Captain Winters]].
+*Wolf's background was paraphrased from Ulf Andersson's history. Wolf's company is a homage to the Swedish software company [[Wikipedia: Grin (company)|GRIN]], founded by the Andersson brothers in 1997, which, after a client ([[Wikipedia: Square Enix|Square Enix]], project Fortress in 2008) decided to withdraw from an affiliated project without compensation, drove GRIN to bankruptcy. [[Overkill Software]] was founded from the remnants of GRIN by the very same people and would go on to develop ''PAYDAY: The Heist'', a game about crimes and heisting.
+**[[The Grin|The Grin]] mask bears the same references.
+**Wolf's voice actor, Ulf Andersson, also voices the crew's helicopter pilot, Alex.
+*During development, the following nicknames were considered but scrapped: The Swede, Svensken (The Swede in Swedish), or Shotgun Kjell (pronounced roughly as "Shotgun Shell", but "Kjell" is a typical Swedish name, which causes the nickname to sound like a Swedish-sounding nod to [https://en.wikipedia.org/wiki/Machine_Gun_Kelly Machine Gun Kelly], an American Prohibition-era gangster and robber.)
+**"Shotgun Kjell" might be a reference to ''Kjeld Jensen'' in the Danish television show [[Wikipedia: Olsen Gang|Olsen Gang]] and its Swedish adaptation [[Wikipedia: Jönssonligan|Jönssonligan]], which the ''PAYDAY'' games were partly based on.
+*Wolf was intended to be a German during the earlier stages of development, as evidenced by his internal name and assets related to him being indexed as such in the game files.
+
+===[[Achievements (Payday 2)]]===
+{{Achievement|Original Heisters|png|In the [[First World Bank (Payday 2)|First World Bank]] job, complete the heist from start on the OVERKILL difficulty or above with a full player lobby using all 4 characters from the ''PAYDAY: The Heist'' crew, [[Reinfeld 880|Reinfeld]] Shotguns and [[Bernetti 9]] Pistols.}}
+
+==References==
+{{Reflist}}
+
+==Video==
+<gallery position="center" widths="200">
+PAYDAY The Heist - Wolf Quotes|All Wolf in-game Quotes from PAYDAY: The Heist.
+Payday 2 - Wolf Pager Responses
+</gallery>
+
+==Gallery==
+<tabber>
+PAYDAY: The Heist=
+<gallery spacing="small" captionalign="center" captionsize="large" hideaddbutton="true">
+Wolf.jpg|''Payday: The Heist''<nowiki/><nowiki>'s Wolf, masked and unmasked.</nowiki>
+Pdthwolf1.jpg|Wolf as seen in-game.
+Pdthwolf2.png|Ditto
+</gallery>
+|-|
+PAYDAY 2=
+<gallery spacing="small" captionalign="center" captionsize="large" hideaddbutton="true">
+PD2techwolf1.png|Wolf as depicted in the Skills menu.
+PD2_char_Wolf_unmasked.png|As depicted in-game without his mask.
+Wolf Casing Mode.jpg|Wolf in casing mode.
+Wolf Hotline Miami.png|Wolf in the [[Hotline Miami (DLC)|Hotline Miami]] trailer.
+sketch-german-large.jpg|Wolf sketch from the FBI Files.
+WolfIcon.jpg|[[Masks (Payday 2)#Default (Preferred Character)|Payday 2 Default]]
+Mega Wolf.gif|Wolf's mega mask.
+</gallery>
+|-|
+PAYDAY: The Heist Masks=
+<gallery spacing="small" captionalign="center" captionsize="large" hideaddbutton="true" widths="150">
+Clowns Wolf.png|[[Masks#Clown|Clown]]
+Beeef Wolf.png|[[Masks#Beeef|Beeef]]
+Alienware Wolf.png|[[Masks#Alienware|Alienware]]
+Presidential Wolf.png|[[Masks#Presidential|Presidential]]
+Golden Wolf.png|[[Masks#Golden|Golden]]
+Infected Wolf.png|[[Masks#Infected|Infected]]
+Troll Wolf.png|[[Masks#Troll|Troll]]
+Soundtrack Wolf.png|[[Masks#Soundtrack|Soundtrack]]
+Halloween Wolf.png|[[Masks#Halloween|Halloween]]
+Vyse Wolf.png|[[Masks#Vyse's|Vyse's]]
+Secret Wolf.png|[[Masks#Secret|Secret]]
+End of the World Wolf.png|[[Masks#End of the World|End of the World]]
+</gallery>
+|-|
+PAYDAY 3 =
+<gallery>
+PD 3 Outfit - Wolf.png|Wolf full body shot
+B18-wolf-midsummer.jpg|Wolf celebrating Midsummer.
+Wolf Contracts Portrait.png|As depicted in the Contracts menu.
+</gallery>
+</tabber>
+
+{{Navbox PAYDAY 3}}
+
+
+{{Navbox PAYDAY 2}}
+
+{{Navbox PAYDAY 1}}
+
+[[de:Wolf]]
+[[ru:Вулф]]
+[[Category:Characters]]
+[[Category:Characters (Payday 2)]]
+[[Category:Characters (Payday 3)]]

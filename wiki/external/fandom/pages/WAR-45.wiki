@@ -1,0 +1,131 @@
+{{Infobox weapon pd3
+|name           = WAR-45
+|image          = WAR-45 Icon.png
+|caption        = '''{{color|dlc|THIS IS A SYNTAX ERROR WEAPON PACK ITEM!}}'''
+|variant        = 225,000
+|slot           = 1
+|wtype          = 4
+|type           = 1
+|damage         = 86.4
+|armor_pen      = 0.9
+|rpm            = 650
+|mag            = 25
+|max_ammo       = 250
+|ammo_b_min     = 7
+|ammo_b_max     = 9
+|reload_min     = 2.167
+|reload_max     = 2.500
+|equip_time     = 0.400
+|unequip_time   = 0.533
+|falloff_1_dam  = 86.4
+|falloff_1_dist = 2000
+|falloff_2_dam  = 51
+|falloff_2_dist = 3000
+|falloff_3_dam  = 43
+|falloff_3_dist = 3500
+|crit_mult_1    = 1.10
+|crit_dist_1    = 2000
+|crit_mult_2    = 1.05
+|crit_dist_2    = 3000
+|crit_mult_3    = 1.00
+|crit_dist_3    = 3500
+|recoil         = 76
+|stability      = 54
+|accuracy       = 63
+|handling       = 38
+|int_name    = WAR45}}{{Description|WAR! Huh, yeah! What is it good for? Designing the strongest SMG around! Good God!}}
+The '''WAR-45''' is a primary submachine gun in ''[[PAYDAY 3]]'', added as part of the [[Syntax Error Weapon Pack]] DLC.
+
+== Overview ==
+The WAR-45 is a submachine gun with a slower firerate when compared to other SMGs, while boasting a much larger damage output. 
+
+By itself, the weapon is capable of taking down several enemy units in a single magazine. Its decent accuracy, stability and recoil stats makes the WAR-45 dependable.
+
+Despite its reliability, the WAR-45 suffers from low firerate and is somewhat inadequate compared to its contemporary submachine guns, such as the [[ATK-7]]. The low ammo capacity per magazine also makes the gun require reloading more often than it feels like it should, which is doubly problematic considering the weapon's longer reload time compared to other SMGs. This makes the WAR-45 a somewhat middle ground choice for a submachine gun.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*Higher damage compared to other SMGs
+*Great stability and recoil stats
+|cons=
+*Terrible base armor penetration
+*Low magazine capacity
+*Lower rate of fire compared to other SMGs
+*Long reload time compared to other SMGs
+}}
+
+== Available Modifications ==
+<tabber>
+Barrel Extension=
+{{UniExtPis}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{UniMagWpn|WAR45|WAR45|the 15-round magazine for the UMP/SMG-45|the 45 round magazine for the UMP/SMG-45|the Magpul Speedplate for magazines chambered in .45 ACP|25|250|15|300|35|210|Syntax Error Weapon Pack|Y}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Sight=
+{{UniSigSMG}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerSMG}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+WAR-45 Midas Icon.png|{{color|white|'''{{Tooltip|Midas|This thing won't turn anything into gold. But it's very helpful if someone stands in the way of that shimmering pile of treasure. Don't mind the blood stains; they come out easily.}}'''}}<br>'''[[Crimebonds#Brute_Force|{{color|crimebond|Maniac Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,000,000<br><br>[[File:Icon Barrel Ext Mod.png|24px]]Obelisk Silencer<br>[[File:Icon Magazine Mod.png|24px]]Quick-Pull Mag<br>[[File:Icon Sight Mod.png|24px]]Compact RDS<br>[[File:Icon Stock Mod.png|24px]]Minimized Hook Stock<br>[[File:Icon Vertical Grip Mod.png|24px]]Angled Ghost Grip<br>[[File:Icon Perk Mod.png|24px]]{{Tooltip|Midas Touch|For each critical hit, gain 0.4 armor penetration until you reload the weapon (Max: 5). Each critical hit that penetrates armor breaks one more layer.}}</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Midas
+|ammo_base=25 / 250
+|accuracy_base=63
+|handling_base=38
+|recoil_base=76
+|stability_base=54
+|ammo_preset=25 / 250
+|accuracy_preset=62
+|handling_preset=44
+|recoil_preset=75
+|stability_preset=55
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|negative|-1}}
+|handling_diff={{color|positive|+6}}
+|recoil_diff={{color|negative|-1}}
+|stability_diff={{color|positive|+1}}
+|positive_stats={{color|positive|+5}} Horizontal Recoil<br>{{color|positive|+5}} Overall Gunkick<br>{{color|positive|+10}} Overall Spread<br>{{color|positive|+15}} Reload Speed<br>{{color|positive|+15}} Sprint To Fire Speed<br>{{color|positive|+10}} Targeting Speed
+|negative_stats={{color|negative|-5}} Damage Distance<br>{{color|negative|-15}} Hipfire Spread<br>{{color|negative|-10}} Overall Recoil<br>{{color|negative|-5}} Vertical Recoil
+|notes=
+*{{color|skillpd3|1.15x}} sight magnification.
+*Damage falloff ranges {{color|negative|decreased}} by {{color|skillpd3|1.92m}}.
+}}
+</tabber>
+
+==Trivia==
+*The WAR-45 is based on the LWRC SMG-45 with changes done to the stock and magazine.
+*The description references the lyrics to the song "War" by Edwin Starr. 
+**While the description does use a play on words with the in-game name of the weapon manufacturer, the real SMG-45 was not created in response to any conflict.
+*The WAR-45 is the first paid DLC weapon to receive a Iconic.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:WAR-45 Preview.jpg|Inventory preview of the WAR-45.
+File:WAR-45 Midas Preview.jpg|Inventory preview of the Midas Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:SE WP WAR-45.jpg|Render of the WAR-45 from the Syntax Error Weapon Pack's store page.
+File:BF CB Midas.jpg|Render of the Midas Iconic from the Brute Force Crimebond collection's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

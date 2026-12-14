@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Sprint Loaded
+|tree = Mower
+|tier = 7
+|exp  = 10000
+|basic=  You can reload while sprinting.}}
+==Mechanics==
+Reloading a weapon can be done while sprinting.
+
+== Strategy ==
+There is not much inherent skill; it's a great quality of life skill to have if you have spare skill points.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

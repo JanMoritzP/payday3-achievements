@@ -1,0 +1,129 @@
+{{Game-Tabs|pd2=Eagle Heavy|pd3=VF-7S}}
+{{Infobox weapon pd3
+|name           = VF-7S
+|image          = VF-7S Icon.png
+|purchase       = 565,000
+|variant        = 225,000
+|unlock         = 77
+|slot           = 1
+|wtype          = 1
+|type           = 1
+|damage         = 130.0
+|armor_pen      = 2.5
+|rpm            = 550
+|mag            = 20
+|max_ammo       = 200
+|ammo_b_min     = 4
+|ammo_b_max     = 6
+|reload_min     = 2.833
+|reload_max     = 3.167
+|equip_time     = 0.467
+|unequip_time   = 0.667
+|falloff_1_dam  = 130
+|falloff_1_dist = 1500
+|falloff_2_dam  = 120
+|falloff_2_dist = 2500
+|falloff_3_dam  = 110
+|falloff_3_dist = 3500
+|crit_mult_1    = 4.60
+|crit_dist_1    = 1500
+|crit_mult_2    = 4.10
+|crit_dist_2    = 2500
+|crit_mult_3    = 3.40
+|crit_dist_3    = 3500
+|recoil         = 60 
+|stability      = 42 
+|accuracy       = 69
+|handling       = 24 
+|int_name    = VF7S}}{{Description|A high-precision rifle used by military specialists all over the goddamn globe.}}
+The '''VF-7S''' is a primary assault rifle in ''[[PAYDAY 3]]''.
+
+== Overview ==
+The '''VF-7S''' is one of the more powerful full-auto weapons, with high damage and armor penetration. When utilized with the right skills the VF-7S can mow down entire waves of cops by itself. It is especially powerful when going for headshots, which is effective against [[Shield (Payday 3)|Shield]] units.
+
+Its greatest weakness are its low magazine capacity and extremely terrible recoil control. While vertical recoil can thankfully be mitigated, its horizontal recoil is atrocious and suffers from low stability as well. These issues can be ignored if one chooses to hipfire or if they just do single shots instead. Despite these issues, the VF-7S is one of the best rifles in the game.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros=
+*Highest damage of all ARs
+*Second highest armor penetration of all ARs
+*Above-average crit range
+|cons=
+*Low magazine size
+*Slowest firing speed of all ARs
+*Slowest handling out of all ARs (targeting speed, reload, swap)
+*Low stability, high recoil
+*Slow reload speed}}
+
+== Available Modifications ==
+<Tabber>
+Sight=
+{{UniSigAR}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Barrel=
+{{UniBarWpn|VF7S|VF7S|the 12 inch barrel for the SCAR-H|the 16 inch barrel for the SCAR-H}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{UniMagWpn|VF7S|VF7S|the 20-round magazine for the SCAR-H|a Magpul Windowed PMAG Gen3 for 7.62|the Magpul Mag Assist for magazines chambered in 7.62 attached onto the default VF-7S magazine|20|200|10|200|30|180|Base Game||Quick-Pull Mag|15|This attachment does not affect the ammo pick-up rate|remains unchanged}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerAR}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+Featherlight Icon.png|{{color|white|'''{{Tooltip|Featherlight|Don’t let the name fool you. This battle rifle doesn’t pull any punches. With a dark and sinister palette, this beast aims for speed. With its light mag and skeletonized grip, you’re off to the races, my friend. Kill 'em if you got 'em!}}'''}}<br>[[File:PD3 Cash Icon.png|18px]]20,000,000<br><br>[[File:Icon Stock Mod.png|24px]]Light Frame Stock<br>[[File:Icon Grip Mod.png|24px]]Perforated Grip<br>[[File:Icon Perk Mod.png|24px]]{{Tooltip|Accelerator|When you slide, you gain RUSH: move 10% faster for 20 seconds.}}</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Featherlight
+|ammo_base=20/200
+|accuracy_base=69
+|handling_base=24
+|recoil_base=60
+|stability_base=42
+|ammo_preset=20/200
+|accuracy_preset=66
+|handling_preset=29
+|recoil_preset=58
+|stability_preset=41
+|ammo_diff={{color|gray|0}}/{{color|gray|0}} 
+|accuracy_diff={{color|negative|-3}}
+|handling_diff={{color|positive|+5}}
+|recoil_diff={{color|negative|-2}}
+|stability_diff={{color|negative|-1}}
+|positive_stats={{color|positive|+15}} Sprint To Fire Speed<br>{{color|positive|+15}} Targeting Speed
+|negative_stats={{color|negative|-10}} Hipfire Spread<br>{{color|negative|-5}} Overall Gunkick<br>{{color|negative|-5}} Overall Recoil
+}}
+</tabber>
+
+== Tips ==
+*The VF-7S is best used as a single-shot weapon, as its low magazine size and long reload discourages prolonged firing.
+*It is not recommended to use the Compact Mag, as it lowers the already small magazine to the ''smallest full-auto magazine'' in the game at only {{color|skillpd3|10}} bullets.
+**Conversely, the Quick-Pull Mag provides '''triple''' the reload speed increase while not decreasing the magazine size. It is simply a direct upgrade to the compact magazine.
+
+== Trivia ==
+* The VF-7S is based on the [[wikipedia:FN SCAR|FN SCAR-H]], also known by its military designation, the Mk. 17 STD (Standard), as seen from the length of its barrel and 7.62x51mm STANAG magazine.
+** Using the Short Barrel gives the VF-7S the appearance of the Mk. 17 CQC (Close Quarters Combat) variant, with the Long Barrel it's the Mk. 17 LB (Long Barrel) variant.
+
+==Gallery==
+<gallery>
+File:VF-7S Preview.jpg|Inventory preview of the VF-7S.
+File:VF7S Featherlight Preview.jpg|Inventory preview of the Featherlight Iconic.
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:Assault Rifles (Payday 3)]]

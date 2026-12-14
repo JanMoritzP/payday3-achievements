@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Cover-Up
+|tree = CQC Specialist 
+|tier = 7
+|exp  = 10000
+|basic=  Taking down a guard will automatically answer their radio if it wasn't already answered.}}
+==Mechanics==
+Killing a guard via a takedown will immediately answer their radio. 
+
+== Strategy ==
+There is not much inherent strategy; this can be a time-saving and quality-of-life skill overall during stealth.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

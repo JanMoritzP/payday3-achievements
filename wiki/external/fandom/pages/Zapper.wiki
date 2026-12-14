@@ -1,0 +1,65 @@
+{{Game-Tabs|pdth=Taser (PAYDAY: The Heist)|pd2=Taser (Payday 2)|pd3=Zapper}}
+{{Infobox enemy pd3
+|name=Zapper
+|type=Non-lethal Response Specialist
+|image=PD3 Zapper New.png
+|hb_nom=500
+|hb_har=550
+|hb_ver=625
+|hb_ovk=700
+|ma_nom=100
+|ma_har=150
+|ma_ver=200
+|ma_ovk=400
+|ap_nom=2
+|ap_har=3
+|ap_ver=4
+|ap_ovk=5
+|int_name=taser
+|va=[https://www.imdb.com/title/tt28418375/characters/nm3274162?ref_=ttfc_fc_cl_t16&#124; Sam Fink]
+}}
+{{Quote|They'll get a SHOCKING surprise!|Zapper preparing to shock a heister|Zapper preparing to shock a heister}} {{Voice|Tsr_Sabotage_Obj_Ste_01.wav}}
+
+The '''Zapper''' is a special enemy in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''. He is voiced by Sam Fink.
+
+== Behavior ==
+The Zapper functions similarly to its [[Taser (PAYDAY: The Heist)|previous]] [[Taser (Payday 2)|counterparts]] in combat. When they enter attack range, they will charge a taser they carry with a high-pitched whirr. They are incredibly aggressive and will almost always instantly activate their taser upon seeing a heister. 
+
+If the Zapper is not interrupted before they fire, they will electrocute the player they are looking at, which disables movement and independent action except looking around, partially locks their facing direction, and automatically fires their current weapon. If the stun effect lasts long enough, they will lose control of their gun entirely, firing it into the air. Eventually, electrocution will down a player outright if not interrupted, at which point the Zapper will seek a new target. 
+
+When not actively fighting, Zappers will deploy shock mines that apply a brief, but very annoying, variant of their electrocution effect. 
+==Strategies==
+On lower difficulties, while zapping a heister, the Zapper and the zapped player are both marked until the effect ends, allowing other players to notice and respond.
+
+Due to how aggressive Zappers are, it is imperative that heisters prioritize targeting Zappers as they will almost always immediately activate their tasers, especially given their deceptively long range.
+
+Shooting the large battery pack on the Zapper will kill them, and cause any nearby [[Enemies (Payday 3)|enemies]] to also become zapped. [[Shock_Grenade|Shock Grenades]] will also kill Zappers instantly.
+
+Shock mines can also be shot, exploding with a smaller radius when they are. Shock mines can be very easy to miss if not careful, so be mindful and vigilant.
+
+== Quotes ==
+{{main|Zapper/Voicelines (Payday 3)}}
+
+== Bugs ==
+* Zappers will occasionally spawn running around without their weapons equipped. Their behavior will resume as normal when they approach a player.
+
+== Trivia ==
+* According to SINS in the [[Syntax Error]] heist, the in-universe classification of Zappers is "'''N'''on-lethal '''R'''esponse '''S'''pecialist" (N.R.S.).
+* The Zapper's taser is based on the Axon TASER 7.
+* The Zapper is not called 'Taser' anymore due to the name being copyrighted by [https://taser.com AXON], hence being renamed.
+** The Zapper is still called the Taser in the internal files of ''PAYDAY 3''.
+* Instead of a modified rifle, the Zapper holds the X26P handheld taser, which is ironically a product of [https://taser.com/ AXON], given that Taser is now a copyrighted name.
+* The only distinctive features of the Zapper are the goggles with yellow lenses, the yellowish-green strip on the top of the vest, and yellowish-green gloves, making it easy to confuse it with the basic and heavy SWATS alongside the [[Nader]].
+* Strangely, the Zapper is seen wearing what appeared to be riot gear instead of ballistic protection unlike his previous counterparts.
+* When being electrocuted, a blue lightning overlay will appear on the sides of the screen.
+* Shooting the battery pack on a Zapper's belt and stunning 4 other enemies with it on the Hard difficulty or above rewards the player with the "Danger, High Voltage" achievement.
+* Before Update #26, the Zapper carried a modified [[SG Compact-7]] alongside their taser.
+
+== Gallery ==
+<gallery>
+File:Zapper pd3.jpg|Steam Trading Card art of the Zapper.
+File:Zapper PD3.png|The Zapper's original design in-game.
+</gallery>{{Navbox PAYDAY 3}}
+[[Category:Enemies (Payday 3)]]
+[[Category:PAYDAY 3]]
+[[Category:Special enemies (Payday 3)]]

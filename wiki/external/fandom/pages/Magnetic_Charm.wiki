@@ -1,0 +1,13 @@
+{{SkillPD3New||Professional|Magnetic Charm|2|1|2|Every guard, employee, or law enforcement you trade counts as {{color|skillpd3|1}} additional hostage.|Command up to {{color|skillpd3|5}} hostages to follow you at once.|image=Magnetic Charm Icon.png}}
+
+== Mechanics ==
+The Basic version makes any guard, employee, or law enforcement traded count as one additional hostage.
+
+The Aced version allows the heister to move up to a maximum of five hostages at once.
+
+== Strategy ==
+The Basic Version of this skill is low cost and otherwise a bit low return. A skill like Trade Broker is much more effective at what the Basic version of this skill does, though the extra count does help with gathering [[consumables]] or negotiating before the first [[Assault Waves#PAYDAY 3|assault wave]]. However, the Aced version of this skill is helpful when used in tandem with skills like Insurance Plan, and otherwise getting any and all hostages to a safe/convenient place quickly.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

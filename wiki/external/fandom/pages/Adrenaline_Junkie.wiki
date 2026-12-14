@@ -1,0 +1,15 @@
+{{SkillPD3New
+||image=Adrenaline Junkie Icon.png|Conman|Imposter|1|1|1|For every point in this skill line, all Adrenaline you gain increases by {{color|skillpd3|5}}%.
+|If you have no Adrenaline while at full health, walking unmasked within {{color|skillpd3|1}} meter of a civilian will give you {{color|skillpd3|20}} Adrenaline.
+}}
+==Mechanics==
+The Base version will buff all gained Adrenaline by {{color|skillpd3|5}}% for every point active within the tree, with the buff capping at {{color|skillpd3|120}}%
+
+The Aced version allows for the ability to gain Adrenaline when walking within {{color|skillpd3|1}} meter of a civilian while unmasked.
+==Strategy==
+The Base version can be greatly utilized for builds that rely on Adrenaline, as investing any large amount of points into the tree will greatly increase Adrenaline.
+
+While Adrenaline itself is not useful in unmasked stealth, the Aced version pairs well with [[Thrill Seeker]], allowing for a small movement buff and way to retain Adrenaline.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Conman Skills]]

@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Voyeur Scope
+|image        = Voyeur Scope.png
+|source       = Fear & Greed Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Targeting Speed
+|stat_2_value = -10
+|stat_3       = Sprint to Fire Speed
+|stat_3_value = -5
+|special      = 1.5
+|comp         = <small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Voyeur Scope is based on the Trijicon ACOG 4x32 USMC Combat Scope.
+|int_name     = Sight_Voyeur
+|}}

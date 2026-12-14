@@ -1,0 +1,19 @@
+{{SkillPD3
+|name = Walking Pharmacy
+|tree = Medic
+|tier = 7
+|exp  = 10000
+|basic= Your consumable capacity is increased by 2.|image=Field Surgery}}
+==Mechanics==
+The maximum amount of [[consumables]] you can carry is increased by {{color|positive|2}}.
+
+==Strategy==
+With the addition of [[Armor Lining|Armor 2.0]], the amount of consumables that the player can carry fluctuate. With the Mercenary Frame lowering the amount of consumables you can carry to just 2, this skill can allow you to carry the same amount as the Medtech Frame without skills. Additionally, pairing with the Medtech frame can allow for carrying 6 consumables in total. 
+
+Other than that, there is not much inherit strategy with this skill. 
+==Trivia==
+* The original skill's ability was:
+**"Interacting with any Medic Bag will restore an additional {{color|positive|10}}% of your max health and restore {{color|value|1}} "down"."
+*** The original strategy was that, although it states that the skill only applies to Medic Bags, '''any''' First Aid Kit that the player uses will have its healing increased by {{color|positive|10}}%. This provides great utility as First Aid Kits are often pre-placed around the map. This also boosts the healing done by First Aid Kits dropped by traded hostages, and from asset placements. This was fixed in a later update.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

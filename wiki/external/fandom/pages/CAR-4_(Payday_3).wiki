@@ -1,0 +1,124 @@
+{{Game-Tabs|pd2=CAR-4|pd3=CAR-4 (Payday 3)}}
+{{Infobox weapon pd3
+|name           = CAR-4
+|image          = CAR-4 Icon.png
+|variant        = 225,000
+|slot           = 1
+|wtype          = 1
+|type           = 1
+|damage         = 90.0
+|armor_pen      = 2.8
+|ap             = 2.8
+|rpm            = 720
+|mag            = 30
+|max_ammo       = 300
+|ammo_b_min     = 6
+|ammo_b_max     = 8
+|reload_min     = 2.333
+|reload_max     = 2.667
+|equip_time     = 0.400
+|unequip_time   = 0.533
+|falloff_1_dam  = 90
+|falloff_1_dist = 1500
+|falloff_2_dam  = 85
+|falloff_2_dist = 2500
+|falloff_3_dam  = 80
+|falloff_3_dist = 3500
+|crit_mult_1    = 3.70
+|crit_dist_1    = 1500
+|crit_mult_2    = 2.96
+|crit_dist_2    = 2500
+|crit_mult_3    = 2.59
+|crit_dist_3    = 3500
+|recoil         = 75
+|stability      = 45
+|accuracy       = 71
+|handling       = 42
+|int_name    = CAR4}}{{Description|The everyman's rifle, this well-rounded carbine is a must-have when shit hits the fan.}}
+The '''CAR-4''' is an assault rifle in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''. It is one of the two starting weapons all players begin with, the other being the [[Signature 40]].
+
+== Overview==
+The CAR-4, for a starter weapon, holds up surprisingly decently even as better options such as the [[VF-7S]] and the [[Adelig RG5]] become available. Like its description states, it's quite literally the "everyman's rifle".
+
+Having stable recoil, stability, accuracy and a great ammo pickup rate, the CAR-4 is an all-rounded starting rifle that holds itself up even in heists on the Overkill difficulty, with some attachments improving the handling of the rifle much better. Despite being decent and viable even as a starter weapon, its armor penetration stat of {{color|skillpd3|2.8}} can prove a bit problematic against [[Enemies (Payday 3)|Heavy SWAT]], [[Shield (Payday 3)|Shield]], and [[Bulldozer (Payday 3)|Bulldozer]] units on higher difficulties, which will demand a bit of investment into skills that enhance the CAR-4's performance such as the Commando skill subtree.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*Versatile
+*Good starter weapon
+*All-rounder stat
+|cons=
+*Unimpressive range
+*Slightly low armor penetration stat
+}}
+==Available Modifications==
+<tabber>
+Sight=
+{{UniSigAR}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Barrel=
+{{UniBarWpn}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{UniMagWpn}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerAR}}
+</tabber>
+==Iconic==
+<tabber>
+Iconics=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+CAR4 Monument Icon.png|{{color|white|'''{{Tooltip|Monument|When you need to run the gauntlet and drop enemies that are in your face, this AR is hard to beat. It's kitted and finely tuned for frantic short-range engagements, allowing you to cover a lot of ground while striking down your enemies with lightning speed.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]200<br><br>[[File:Icon Barrel Mod.png|24px]]CQC Barrel<br>[[File:Icon Barrel Ext Mod.png|24px]]Express Muzzle Break<br>[[File:Icon Stock Mod.png|24px]]Padded Tube<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Browbeater|Shooting an unsilenced weapon will shout all civilians down within a 10 meter radius. Civilians are shouted down for 50% longer.}}
+CAR4 Old Faithful Icon.png|{{color|white|'''{{Tooltip|Old Faithful|When the old mixes with the new, wonderful things can happen. This classic gets shit done! Fitted with some quality-of-life additions, the Old Faithful will keep you mowing and stealing in just about any situation.}}'''}}<br>Available From Infamous Rewards<br><br>[[File:Icon Barrel Ext Mod.png|24px]]Hybrid Muzzle Break<br>[[File:Icon Magazine Mod.png|24px]]Quick-Pull Mag<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Veteran|When you kill an enemy, you have a 15% chance to immediately add the dropped ammo into the magazine. Excess ammo goes into the ammo inventory.}}
+CAR4 Queen's Revenge Icon.png|{{color|white|'''{{Tooltip|Queen's Revenge|Clover nabbed this one from the UK's Ranger Regiment in one of her recent runs and made it her own. Lovingly attuned, detailed, and fitted with personalized accessories, the Queen's Revenge is a force to be reckoned with. Silent, accurate, and with decent range, Clover tends to put it to good use.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]50<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File:Icon Barrel Ext Mod.png|24px]]Cylindric Silencer<br>[[File:Icon Grip Mod.png|24px]]Tac Grip<br>[[File:Icon Magazine Mod.png|24px]]Quick-Pull Mag<br>[[File:Icon Sight Mod.png|24px]]Tactical Sight<br>[[File:Icon Stock Mod.png|24px]]HQ<br>[[File:Icon Vertical Grip Mod.png|24px]]Quick Hold Grip<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Spray & Pray|Every 4th shot deals critical hit damage.}}
+CAR4 516 Icon.png|{{color|white|'''{{Tooltip|516|As the Swiss Army knife of ARs, the 516 is a tactical powerhouse. Made equally for all-out infantry frontline warfare and urban room clearing, it stands up to the harshest of circumstances. Hold the line, or control a room; this masterpiece won’t disappoint.}}'''}}<br>'''[[Crimebonds#Tom_Clancy's_Ghost_Recon|{{color|crimebond|Nomad Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,100,000<br><br>[[File:Icon Barrel Ext Mod.png|24px]]Piped Silencer<br>[[File:Icon Perk Mod.png|24px]]Tactical Laser<br>[[File:Icon Grip Mod.png|24px]]Tac Grip<br>[[File:Icon Magazine Mod.png|24px]]Quick-Pull Mag<br>[[File:Icon Sight Mod.png|24px]]Square Claim<br>[[File:Icon Stock Mod.png|24px]]HQ<br>[[File:Icon Vertical Grip Mod.png|24px]]Angled Ghost Grip<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Tap Fire|The first 3 shots each time you pull the trigger have their headshot multiplier increased by 50%.}}
+</gallery>
+|-|Stat Differences=
+</tabber>
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:CAR-4 Preview.jpg|Inventory preview of the CAR-4.
+File:CAR4 Monument Preview.jpg|Inventory preview of the Monument Iconic.
+File:CAR4 Queen's Revenge Preview.jpg|Inventory preview of Clover's Queen's Revenge Iconic.
+File:CAR4 516 Preview.jpg|Inventory preview of the 516 Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:GR CB 516.jpg|Render of the 516 Iconic from the Tom Clancy's Ghost Recon Crimebond store page.
+</gallery>
+</tabber>
+==Trivia==
+*The CAR-4 is based on the Colt LE6920.
+**Despite the CAR-4 more closely resembling the LE6920, audio files still refer to it as the M4A1.
+*Every Iconic for the CAR-4 are based on different variants of AR-15s or weapons based on the original AR-15.
+**The shortened barrel on the "Monument" classifies it as a Colt Mk 18.
+**The "Old Faithful" uses a Colt SP1 lower receiver and a Colt 609/XM177E1 upper receiver.
+**A majority of the "Queen's Revenge" uses many attachments from the British Army's configuration of the Knight's Armament Company (KAC) L403A1, like the Optic Suite L900A1 sight, PRT short suppressor, and M-LOK handguard. The lower receiver is also modeled after the KAC KS-1.
+**The 20-inch barrel of the "Centurion" classifies to as a Colt RO901.
+**The "516" is based on the SIG Sauer SIG516.
+[[File:CAR4 Centurion Icon.png|192px|right|thumb|The Centurion's icon.]]
+*An additional Iconic for the CAR-4 remains in the files - the Centurion.
+**The Centurion was likely set to have the Ranged Barrel, Indent Compensator, Tac Grip, Tactical Sight, HQ, and Quick Hold Grip.
+*Unlike ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]'', which featured the AMCAR rifle as the starter weapon, ''PAYDAY 3'' instead has the CAR-4 be the starting weapon.
+**The AMCAR does appear on the receiver of the Old Faithful, implying AMCAR is likely meant to be the game's stand-in for ArmaLite.
+*The A.I. teammates have exclusive attachments, like a Geissele URG-I upper receiver and Magpul PMAG. The SWAT team uses the same configurations, along with more exclusive attachments like an EOTech XPS2 sight and PEQ-15 laser and light.
+**These configurations appear as loot in [[Shopping Spree]] inside the Corvo Gunstore.
+<references />
+{{Navbox PD3 Weapons}}

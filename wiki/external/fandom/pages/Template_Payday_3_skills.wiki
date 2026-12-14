@@ -1,0 +1,972 @@
+<tabber>Soldier=
+
+==Juggernaut==
+The best offense is a kickass defense.
+
+{{SkillTree3.1
+
+| skill1      = Extra Protection
+| skill1icon  = Extra Protection Icon | link=Extra Protection
+| skill1basic = For every skill equipped in this branch, gain {{color|skillpd3|1%}} damage reduction to armor plates. Total damage reduction cannot exceed {{color|skillpd3|80%}}.
+| skill1ace   =For every point of Trauma on your current armor plate, gain {{color|skillpd3|0.1%}} for every skill equipped in this branch.
+
+| skill2      = Head Guard
+| skill2icon  = Head Guard Icon | link=Head Guard
+| cost2A   = 2
+| skill2basic = Headshot kills reduce Armor Regeneration time by {{color|skillpd3|0.2}} seconds.
+| skill2ace   = Headshot kill now reduce Armor Regeneration by {{color|skillpd3|0.6}} seconds.
+
+| skill3      = Armored Up I
+| skill3icon  = Armored Up I Icon | link=Armored Up I
+| cost3A   = 2
+| skill3basic = Armor Bags come with {{color|skillpd3|1}} additional charge.
+| skill3ace   = Armor Bags gain {{color|skillpd3|2}} more charges.
+
+| skill4      = Beast Of Burden
+| skill4icon  = Beast Of Burden Icon | link=Beast Of Burden
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = You can carry {{color|skillpd3|2}} bags at once. This will incur a movement penalty.
+| skill4ace   = You no longer suffer a movement penalty while carrying {{color|skillpd3|2}} bags. This will not negate movement penalties from heavy bags.
+
+| skill5      = Armored Up II
+| skill5icon  = Armored Up II Icon | link=Armored Up II
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = Armor Bags gain {{color|skillpd3|2}} additional charges.
+| skill5ace   = Deploying an Armor Bag fully restores armor for any heister within {{color|skillpd3|5}} meters.
+
+| skill6      = Bastion
+| skill6icon  = Bastion Icon | link=Bastion
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = Automatically deflect the Dozer's melee and Bull Rush attacks.<br> You also face no movement penalty from the Nader's gas cloud.
+| skill6ace   = Disengage from Cloaker and Zapper Stun Attacks. This skill has a {{color|skillpd3|60}} second cooldown.
+}}
+
+==Commando==
+Gain proficiency with [[Assault Rifles]] and [[LMGs]].
+
+{{SkillTree3.1
+
+| skill1      = Rifleman
+| skill1icon  = Rifleman Icon | link=Rifleman
+| skill1basic = For every skill equipped in the Commando branch, Assault Rifles and LMGs gain an additional {{color|skillpd3|0.1}} Armor Penetration.<br>Each enemy wears a set number of armor layers. If your Armor Penetration is equal to or higher than that number, attacks damage their health directly. If not, attacks damage their armor layers.
+| skill1ace   = Assault Rifle and LMG reload speed increases by {{color|skillpd3|2.5%}} for every skill equipped in the Commando branch. This bonus doubles when reloading an empty magazine.
+
+| skill2      = Focus Fire
+| skill2icon  = Focus Fire Icon | link=Focus Fire
+| cost2A   = 2
+| skill2basic = Each hit with an Assault Rifle or LMG boosts your accuracy by {{color|skillpd3|2%}}, while each miss decreases it by {{color|skillpd3|2%}}.<br>This accuracy modifier resets when you reload or swap weapons.
+| skill2ace   = Each hit with an Assault Rifle or LMG also boosts your stability by {{color|skillpd3|3%}}, while each miss decreases it by {{color|skillpd3|1%}}.<br><br>This stability modifier resets when you reload or swap weapons.
+
+| skill3      = Stockpile: Assault
+| skill3icon  = Stockpile Assault Icon | link=Stockpile: Assault
+| cost3A   = 2
+| skill3basic = Carry {{color|skillpd3|30%}} more Assault Rifle and LMG reserve ammo.
+| skill3ace   = Raise your Assault Rifle and LMG ammo bonus to {{color|skillpd3|80%}}.
+
+| skill4      = Breaking Point
+| skill4icon  = Breaking Point Icon | link=Breaking Point
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = Armor Penetration for Assault Rifles and LMGs increases by {{color|skillpd3|0.05}} for each hit that does not penetrate an enemy's armor.
+| skill4ace   = This Armor Penetration bonus increases to {{color|skillpd3|0.15}}.
+
+| skill5      = Hollow-Point Rounds
+| skill5icon  = Hollow-Point Rounds Icon | link=Hollow-Point Rounds
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = Assault Rifles and LMGs deal {{color|skillpd3|15%}} more health damage.
+| skill5ace   = Raise your health damage bonus from Assault Rifles and LMGs to {{color|skillpd3|40%}}.
+
+| skill6      = Ammo Funnel
+| skill6icon  = Ammo Funnel Icon | link=Ammo Funnel
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = If you kill an enemy that still has armor intact with an Assault Rifle or LMG, you will automatically receive their ammo drop.
+| skill6ace   = Ammo gained from this skill goes directly into your Assault Rifle or LMG's magazine.
+}}
+
+==Grenadier==
+Get the most out of your [[Frag Grenade (Payday 3)|Frag Grenades]].
+
+{{SkillTree3.1
+
+| skill1      = Bombs Away
+| skill1icon  = Bombs Away Icon | link=Bombs Away
+| skill1basic = For every skill equipped in the Grenadier branch, Frag Grenades deal {{color|skillpd3|7.5%}} more damage.
+| skill1ace   = The blast radius of Frag Grenades increases by {{color|skillpd3|0.25 metres}} for every skill equipped in the Grenadier branch.
+
+| skill2      = Burn Damage
+| skill2icon  = Burn Damage Icon | link=Burn Damage
+| cost2A   = 1
+| skill2basic = Enemies injured by your Frag Grenades suffer an additional {{color|skillpd3|15%}} damage from all sources.
+| skill2ace   = Raise your Frag Grenade damage bonus to {{color|skillpd3|30%}}.
+
+| skill3      = Stockpile: Frag Grenades
+| skill3icon  = Stockpile Frag Grenades Icon | link=Stockpile: Frag Grenades
+| cost3A   = 1
+| skill3basic = If your starting loadout contains Frag Grenades, receive {{color|skillpd3|1}} additional Frag Grenade.
+| skill3ace   = You now gain {{color|skillpd3|3}} additional Frag Grenades.
+
+| skill4      = Scavenger
+| skill4icon  = Scavenger Icon | link=Scavenger
+| cost4B   = 1
+| cost4A   = 1
+| skill4basic = Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.<br><br>Throwables can only be restored up to your maximum carrying capacity, which you may increase through other skills.
+| skill4ace   = The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+
+| skill5      = Sudden Impact
+| skill5icon  = Sudden Impact Icon | link=Sudden Impact
+| cost5B   = 1
+| cost5A   = 1
+| skill5basic = Frag Grenades now explode on impact.
+| skill5ace   = If a Frag Grenade explodes by colliding with an enemy, it deals an additional {{color|skillpd3|40%}} damage.
+
+| skill6      = Mad Bomber
+| skill6icon  = Mad Bomber Icon | link=Mad Bomber
+| cost6B   = 2
+| cost6A   = 2
+| skill6basic = When your Frag Grenade explodes, it grants a {{color|skillpd3|25%}} chance to restore {{color|skillpd3|1}} Frag Grenade.
+| skill6ace   = After exploding, your Frag Grenade will break into {{color|skillpd3|2}} smaller grenades that each deal {{color|skillpd3|30%}} of the original grenade's damage.<br>>Smaller grenades have a {{color|skillpd3|10%}} chance to restore {{color|skillpd3|1}} Frag Grenade.
+}}
+
+|-| Ninja=
+
+==Ghost==
+Dodge, chop, pick, slide, and... dodge.
+
+{{SkillTree3.1
+
+| skill1      = Dodge This
+| skill1icon  = Dodge This Icon | link=Dodge This
+| skill1basic = For every skill equipped in the Ghost branch, gain a permanent {{color|skillpd3|2%}} chance to Dodge incoming damage.<br>Your maximum Dodge chance will cap at {{color|skillpd3|80%}}. For each active armor plate, it will decrease by {{color|skillpd3|20%}}.
+| skill1ace   = Standing still for {{color|skillpd3|2}} seconds increases your Dodge chance by {{color|skillpd3|1.5%}} for every skill equipped in the Ghost branch.<br>Once activated, this boost gradually drops back to {{color|skillpd3|0%}}, over a period of {{color|skillpd3|3}} seconds.
+
+| skill2      = Judo Chop
+| skill2icon  = Judo Chop Icon | link=Judo Chop
+| cost2A   = 2
+| skill2basic = Quick melee an unalerted guard to kill them instantly.
+| skill2ace   = Guards must examine your Judo Chop victims closely before they realise a murder has taken place.
+
+| skill3      = Flow State
+| skill3icon  = Flow State Icon | link=Flow State 
+| cost3A   = 2
+| skill3basic = Taking non-environmental damage increases your Dodge chance by {{color|skillpd3|2%}} until you perform a successful Dodge.
+| skill3ace   = Raises your Dodge bonus from damaged suffered to {{color|skillpd3|6%}}.
+
+| skill4      = Locksmith
+| skill4icon  = Locksmith Icon | link=Locksmith
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = It only takes {{color|skillpd3|1}} lockpick jiggle to successfully pick a lock.
+| skill4ace   = Perform a quick melee to unlock doors and lockers.<br>This ability only works on locks that can be picked. If you melee a breachable door, it will unlock instead of breaking.
+
+| skill5      = Under Pressure
+| skill5icon  = Under Pressure Icon | link=Under Pressure
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = Successfully dodging any damage restores {{color|skillpd3|2}} points of health.
+| skill5ace   = When health is at maximum, these points are converted to Adrenaline.
+
+| skill6      = On The Run
+| skill6icon  = On The Run Icon | link=On The Run
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = While sprinting or sliding, and for {{color|skillpd3|2}} seconds afterward, your Dodge chance increases by {{color|skillpd3|15%}}.
+| skill6ace   = Shoot and reload SMGs while sprinting or sliding.
+}}
+
+==Special Ops==
+Gain proficiency with [[SMGs]].
+
+{{SkillTree3.1
+
+| skill1      = SMG Adept
+| skill1icon  = SMG Adept Icon | link=SMG Adept
+| skill1basic = For every skill equipped in the Special Ops branch, SMGs deal {{color|skillpd3|2%}} additional damage to enemy armor.
+| skill1ace   = For every skill equipped in the Special Ops branch, SMG spread reduces by {{color|skillpd3|6%}}.
+
+| skill2      = Multitasker
+| skill2icon  = Multitasker Icon | link=Multitasker
+| cost2A   = 2
+| skill2basic = When you break an enemy's armor layer with an SMG, that enemy becomes heavily staggered.
+| skill2ace   = Perform a quick melee on an enemy while wielding an SMG to reload it instantly.<br>This skill has a cooldown of {{color|skillpd3|8}} seconds.
+
+| skill3      = Stockpile: SMG
+| skill3icon  = Stockpile SMG Icon | link=Stockpile: SMG 
+| cost3A   = 2
+| skill3basic = Carry {{color|skillpd3|30%}} more SMG reserve ammo.
+| skill3ace   = Raise your SMG ammo bonus to {{color|skillpd3|80%}}.
+
+| skill4      = Cracked
+| skill4icon  = Cracked Icon | link=Cracked
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = When you break an enemy's armor layer with an SMG, that enemy suffers {{color|skillpd3|10%}} additional damage from all sources.
+| skill4ace   = The extra damage enemies suffer when you break their armor with an SMG raises to {{color|skillpd3|30%}}.
+
+| skill5      = Steady Hands
+| skill5icon  = Steady Hands Icon | link=Steady Hands
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = When you use an SMG to kill an enemy within {{color|skillpd3|6}} metres, gain a buff that increases your SMG's hip fire accuracy. For kills further than {{color|skillpd3|6}} metres, gain a buff that increases ADS accuracy with SMGs.<br>Each buff lasts for {{color|skillpd3|4}} seconds.
+| skill5ace   = Killing an enemy with an SMG increases both hipfire and ADS accuracy, regardless of distance.<br>The duration of these buffs increases to {{color|skillpd3|6}} seconds.
+
+| skill6      = SMGenius
+| skill6icon  = SMGenius Icon | link=SMGenius
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = When you reload an empty magazine from your SMG, increase damage with SMGs by {{color|skillpd3|8%}}.<br>This buff can stack up to {{color|skillpd3|5}} times. Once the buff reaches its maximum stacks, it will expire after {{color|skillpd3|10}} seconds.
+| skill6ace   = The duration of this SMG damage bonus refreshes whenever you break an enemy’s armor layer.<br>The buff now stacks up to {{color|skillpd3|10}} times
+}}
+
+==Fog Machine==
+Care for a [[Smoke Grenade]]?
+
+{{SkillTree3.1
+
+| skill1      = Heavy Smoker
+| skill1icon  = Heavy Smoker Icon | link=Heavy Smoker
+| skill1basic = For every skill equipped in the Fog Machine branch, the range of Smoke Grenades increases by {{color|skillpd3|4%}}.
+| skill1ace   = The duration of Smoke Grenades increases by {{color|skillpd3|6%}} for every skill equipped in the Fog Machine branch.
+
+| skill2      = Brain Fog
+| skill2icon  = Brain Fog Icon | link=Brain Fog
+| cost2A   = 1
+| skill2basic = Enemies affected by your Smoke Grenade deal {{color|skillpd3|20%}} less damage while caught in its cloud.<br>This effect will continue for {{color|skillpd3|4}} seconds after they escape the smoke.
+| skill2ace   = This damage penalty increases to {{color|skillpd3|30%}}.<br>Smoke Grenades now mark affected enemies, as well as civilians.
+
+| skill3      = Stockpile: Smoke Grenades
+| skill3icon  = Stockpile Smoke Grenades Icon | link=Stockpile: Smoke Grenades 
+| cost3A   = 1
+| skill3basic = If your starting loadout contains Smoke Grenades, receive {{color|skillpd3|1}} additional Smoke Grenade.
+| skill3ace   = You now gain {{color|skillpd3|3}} additional Smoke Grenades.
+
+| skill4      = Poisonous Gas
+| skill4icon  = Poisonous Gas Icon | link=Poisonous Gas
+| cost4B   = 1
+| cost4A   = 1
+| skill4basic = Enemies suffer {{color|skillpd3|15}} points of health damage per second while standing in your Smoke Grenade cloud.<br>This does not affect Dozers and Naders.
+| skill4ace   = The damage from your smoke clouds increases to {{color|skillpd3|40}} health points per second.
+
+| skill5      = Smokescreen
+| skill5icon  = Smokescreen Icon | link=Smokescreen
+| cost5B   = 1
+| cost5A   = 1
+| skill5basic = If you have any chance to Dodge, it doubles while you are standing in a Smoke Grenade's cloud.<br>If you have no chance to Dodge, you instead gain {{color|skillpd3|25%}} Dodge.
+| skill5ace   = Your Smoke Grenade clouds apply this Dodge bonus to all crew members.<br>Multiple instances of this skill do not stack.
+
+| skill6      = Escape Artist
+| skill6icon  = Escape Artist Icon | link=Escape Artist
+| cost6B   = 2
+| cost6A   = 2
+| skill6basic = If you become downed with any Smoke Grenades in your possession, deploy a Smoke Grenade instead and gain a fixed {{color|skillpd3|100%}} chance to Dodge for {{color|skillpd3|5}} seconds.<br>This ability refreshes after {{color|skillpd3|180}} seconds, and costs {{color|skillpd3|1} down. No other modifiers affect this Dodge chance. It does not apply to fall damage or Zapper stuns.
+| skill6ace   = While this ability is active, any headshot damage you inflict while standing in a Smoke Grenade's cloud increases by {{color|skillpd3|4,444%}}
+}}
+
+|-| Mechanic=
+
+==Engineer==
+Embrace the robot apocalypse.
+
+{{SkillTree3.1
+
+| skill1      = Sentry Operator
+| skill1icon  = Sentry Operator Icon | link=Sentry Operator
+| skill1basic = The Sentry Turret's heat limit increases by {{color|skillpd3|10%}} for every skill equipped in the Engineer branch.<br>Turrets build up heat during combat, and will shut down if overheated. Pick up your turret to cool it off.
+| skill1ace   = The Sentry Turret's Armor Penetration raises by {{color|skillpd3|0.1}} for every skill equipped in the Engineer branch.
+
+| skill2      = Artificial Ally
+| skill2icon  = Artificial Ally Icon | link=Artificial Ally
+| cost2A   = 2
+| skill2basic = Heisters receive {{color|skillpd3|10%}} of an ammo pickup for every second they stand within {{color|skillpd3|5}} metres of your Sentry Turret.<br>There is a {{color|skillpd3|1%}} chance that this pickup will restore a throwable.
+| skill2ace   = Sentry Turrets can now rotate a full {{color|skillpd3|360°}}.
+
+| skill3      = Repair Job
+| skill3icon  = Repair Job Icon | link=Repair Job 
+| cost3A   = 2
+| skill3basic = Perform a quick melee on your Sentry Turret to reduce its heat buildup by {{color|skillpd3|10%}}.
+| skill3ace   = Your quick melee now reduces the Sentry Turret's heat buildup by {{color|skillpd3|20%}}.<br>Zap your turret with a Shock Grenade to cool it down completely
+
+| skill4      = Shields Up
+| skill4icon  = Shields Up Icon | link=Shields Up
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = Sentry Turrets suffer {{color|skillpd3|20%}} less heat buildup from enemy attacks and interference.
+| skill4ace   = The reduction to your Sentry Turret's heat buildup increases to {{color|skillpd3|50%}}.
+
+| skill5      = Sentry Squad
+| skill5icon  = Sentry Squad Icon | link=Sentry Squad
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = You can now deploy {{color|skillpd3|1}} additional Sentry Turret.
+| skill5ace   = You can deploy a total of {{color|skillpd3|3}} Sentry Turrets, but all turrets build up {{color|skillpd3|100%}} more heat.
+
+| skill6      = Machine War
+| skill6icon  = Machine War Icon | link=Machine War
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = When a Sentry Turret kills an enemy, its damage increases by {{color|skillpd3|2.5%}}.<br>This bonus ends if your turret overheats or is removed from the field.
+| skill6ace   = The Sentry Turret's damage bonus increases to {{color|skillpd3|5%}} and applies to all other turrets in your network.<br>This group bonus no longer ends if you pick up a turret, and any case of overheating only reduces the bonus by {{color|skillpd3|20%}}.
+}}
+
+==Shotgunner==
+Gain proficiency with [[Shotguns]]
+
+{{SkillTree3.1
+
+| skill1      = Calling Shotgun
+| skill1icon  = Calling Shotgun Icon | link=Calling Shotgun
+| skill1basic = For every skill equipped in the Shotgunner branch, Shotgun pellets receive a {{color|skillpd3|2.5%}} reduction to damage falloff.
+| skill1ace   = For every skill equipped in the Shotgunner branch, the spread of Shotgun pellets reduces by {{color|skillpd3|3%}} while in ADS.
+
+| skill2      = Point Blank
+| skill2icon  = Point Blank Icon | link=Point Blank
+| cost2A   = 2
+| skill2basic = Shotguns deal {{color|skillpd3|20%}} additional damage to enemies within {{color|skillpd3|5}} metres.
+| skill2ace   = Raise your Shotgun’s close-range damage bonus to {{color|skillpd3|50%}}.
+
+| skill3      = Stockpile: Shotgun
+| skill3icon  = Stockpile Shotgun Icon | link=Stockpile: Shotgun 
+| cost3A   = 2
+| skill3basic = Carry {{color|skillpd3|30%}} more Shotgun reserve ammo.
+| skill3ace   = Raise your Shotgun ammo bonus to {{color|skillpd3|80%}}.
+
+| skill4      = Speedloader
+| skill4icon  = Speedloader Icon | link=Speedloader
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = For each Shotgun pellet that hits an enemy, your next Shotgun reload is {{color|skillpd3|1%}} faster, up to a maximum of {{color|skillpd3|70%}}.
+| skill4ace   = Increase your reload bonus from Shotgun hits to {{color|skillpd3|2.5%}}.
+
+| skill5      = Annihilation
+| skill5icon  = Annihilation Icon | link=Annihilation
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = Shotguns deal {{color|skillpd3|4%}} more damage for each pellet that hits the same target.
+| skill5ace   = Increase your Shotgun's damage bonus from repeated hits to {{color|skillpd3|10%}}.
+
+| skill6      = Berserker
+| skill6icon  = Berserker Icon | link=Berserker
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = While reloading a Shotgun, and for {{color|skillpd3|1}} second afterward, you take {{color|skillpd3|50%}} less damage from enemies within {{color|skillpd3|8}} metres.
+| skill6ace   = Reload and fire Shotguns while sprinting.<br>You now take {{color|skillpd3|50%}} less damage for {{color|skillpd3|2.5}} seconds after reloading a Shotgun.
+}}
+
+==Electrician==
+Have you heard the buzz about [[Shock Grenade|Shock Grenades]]?
+
+{{SkillTree3.1
+
+| skill1      = Shock Factor
+| skill1icon  = Shock Factor Icon | link=Shock Factor
+| skill1basic = For every skill equipped in the Electrician branch, the blast radius of Shock Grenades increases by {{color|skillpd3|4%}}.
+| skill1ace   = For every skill equipped in the Electrician branch, the electricity from Shock Grenades bounces {{color|skillpd3|1}} additional time.
+
+| skill2      = Stunned
+| skill2icon  = Stunned Icon | link=Stunned
+| cost2A   = 1
+| skill2basic = The stun duration from Shock Grenades increases by {{color|skillpd3|25%}}.
+| skill2ace   = Raise the duration of Shock Grenade stuns to {{color|skillpd3|60%}}.
+
+| skill3      = Stockpile: Shock Grenades
+| skill3icon  = Stockpile Shock Grenades Icon | link=Stockpile: Shock Grenades 
+| cost3A   = 1
+| skill3basic = If your starting loadout contains Shock Grenades, receive {{color|skillpd3|1}} additional Shock Grenade.
+| skill3ace   = You now gain {{color|skillpd3|3}} additional Shock Grenades
+
+| skill4      = Electric Tenderizer
+| skill4icon  = Electric Tenderizer Icon | link=Electric Tenderizer
+| cost4B   = 1
+| cost4A   = 1
+| skill4basic = For each time a Shock Grenade blast hits the same enemy, that enemy will take {{color|skillpd3|10%}} additional damage from all sources.
+| skill4ace   = The damage bonus Shock Grenades inflict on enemies increases to {{color|skillpd3|25%}}.
+
+| skill5      = Renewable Energy
+| skill5icon  = Renewable Energy Icon | link=Renewable Energy
+| cost5B   = 1
+| cost5A   = 1
+| skill5basic = Shock Grenades now detonate {{color|skillpd3|2}} additional times before expiring.
+| skill5ace   = Destroying a Zapper's battery or landmine restores {{color|skillpd3|1}} Shock Grenade.
+
+| skill6      = Highly Conductive
+| skill6icon  = Highly Conductive Icon | link=Highly Conductive
+| cost6B   = 2
+| cost6A   = 2
+| skill6basic = Each time a Shock Grenade blast hits an enemy, they lose {{color|skillpd3|1}} layer of armor for as long as they are stunned.<br>The enemy regains these layers once the stun wears off.
+| skill6ace   = Enemies killed while affected by your Shock Grenade will emit an electric blast.<br>This new blast benefits from all other Electrician skills, but only enemies impacted from an actual Shock Grenade will emit additional blasts
+}}
+
+|-| Hacker=
+
+==Black Hat==
+Turn their cybersecurity into a cyberthreat.
+
+{{SkillTree3.1
+
+| skill1      = Playback
+| skill1icon  = Playback Icon | link=Playback
+| skill1basic = Gain {{color|skillpd3|1}} Runtime to spend on Black Hat operations. Spend {{color|skillpd3|1}} to make a hacked security camera loop its footage for {{color|skillpd3|10}} seconds, stopping it from detecting your crew.<br/>Once a hack wears off, the runtime you spent will be refunded.<br/>For every two skills equipped in this branch beyond the first, receive {{color|skillpd3|1}} additional Runtime, to a maximum of {{color|skillpd3|4}}.
+| skill1ace   = Looping camera footage is now {{color|skillpd3|permanent}}.<br/>If a looped camera is destroyed, the Runtime you spent will be refunded.
+
+| skill2      = Security Expert
+| skill2icon  = Security Expert Icon | link=Security Expert
+| cost2A   = 2
+| skill2basic = Spend {{color|skillpd3|1}} Runtime to make a hacked camera automatically mark all guards or law enforcement.<br/>Targets stay marked for {{color|skillpd3|12}} seconds after leaving the camera's field of view.
+| skill2ace   = Hack drones for {{color|skillpd3|1}} Runtime. Once a hack wears off, the Runtime you spent will be refunded.<br/>Stealth drones stop moving and go blind for {{color|skillpd3|15}} seconds. Combat drones fight on your side for {{color|skillpd3|15}} seconds, then self-destruct.
+
+| skill3      = Pump The Jam
+| skill3icon  = Pump The Jam Icon | link=Pump The Jam 
+| cost3A   = 2
+| skill3basic = Active ECM Jammers mark cameras, FBI vans, and all Special-type enemies for your crew.
+| skill3ace   = If your starting loadout contains ECM Jammers, receive {{color|skillpd3|1}} additional ECM Jammer.
+
+| skill4      = Radio Star
+| skill4icon  = Radio Star Icon | link=Radio Star
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = Hack a guard’s radio to cause a distraction. The distracted guard will pause any action for {{color|skillpd3|5}} seconds.<br>When the disturbance passes, the guard will return to their normal routine. You must keep a line of sight on the guard to hack their radio. This ability has a cooldown of {{color|skillpd3|60}} seconds.
+| skill4ace   = Radio hacks will distract a guard for {{color|skillpd3|10}} seconds.<br>The cooldown reduces to {{color|skillpd3|20}} seconds.
+
+| skill5      = High Marks
+| skill5icon  = High Marks Icon | link=High Marks
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = Take {{color|skillpd3|4%}} less damage for each marked enemy within {{color|skillpd3|10}} metres, up to a cap of {{color|skillpd3|40%}}.
+| skill5ace   = Your damage reduction from marked enemies now extends to your entire crew.<br>Multiple instances of this skill do not stack.
+
+| skill6      = Electrical Interference
+| skill6icon  = Electrical Interference Icon | link=Electrical Interference
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = While your ECM Jammer is active, enemies become stunned for {{color|skillpd3|5}} seconds after anyone in your crew shoots them.
+| skill6ace   = When you destroy a Zapper’s battery, regain {{color|skillpd3|1}} ECM Jammer.
+}}
+
+==Hitman==
+Gain proficiency with [[Handguns]].
+
+{{SkillTree3.1
+
+| skill1      = Bull's Eye
+| skill1icon  = Bull's Eye Icon | link=Bull's Eye
+| skill1basic = For every skill equipped in the Hitman branch, Handguns deal {{color|skillpd3|4.5%}} more damage to unmarked targets, or {{color|skillpd3|12%}} more damage to marked targets.
+| skill1ace   = For every skill equipped in the Hitman branch, Handguns receive an accuracy bonus of {{color|skillpd3|5%}}.
+
+| skill2      = Quick Draw
+| skill2icon  = Quick Draw Icon | link=Quick Draw
+| cost2A   = 2
+| skill2basic = While swapping to and from a Handgun, your weapon swap speed increases by {{color|skillpd3|25%}}. Your ADS speed with Handguns increases by {{color|skillpd3|25%}}.
+| skill2ace   = Your weapon swapping and ADS bonuses with Handguns increase to {{color|skillpd3|70%}}.
+
+| skill3      = Stockpile: Handgun
+| skill3icon  = Stockpile Handgun Icon | link=Stockpile: Handgun 
+| cost3A   = 2
+| skill3basic = Carry {{color|skillpd3|30%}} more Handgun reserve ammo.
+| skill3ace   = Raise your Handgun ammo bonus to {{color|skillpd3|80%}}.
+
+| skill4      = Spatial Awareness
+| skill4icon  = Spatial Awareness Icon | link=Spatial Awareness
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = Killing a marked enemy with a Handgun will ping the nearest unmarked target within {{color|skillpd3|10}} metres.
+| skill4ace   = If you have one armor plate or less, killing a marked enemy with a Handgun will heal you for {{color|skillpd3|5}} points, or {{color|skillpd3|30}} points if you are below {{color|skillpd3|75%}} of your maximum health.<br>If you are already at max health, you will receive Adrenaline.
+
+| skill5      = Cheap Trick
+| skill5icon  = Cheap Trick Icon | link=Cheap Trick
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = While you are holding a human shield and wielding a Handgun, take {{color|skillpd3|40%}} less damage.
+| skill5ace   = Shooting stunned enemies with a Handgun deals double damage.
+
+| skill6      = Bounty Hunter
+| skill6icon  = Bounty Hunter Icon | link=Bounty Hunter
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = Whenever you kill these marked special enemies with a Handgun, receive a bounty.
+* Zappers restore {{color|skillpd3|1}} tool.
+* Naders restore {{color|skillpd3|1}} throwable.
+* Techies restore {{color|skillpd3|1}} broken armor layer.
+| skill6ace   = Add these marked special enemies to your bounty list.
+* Cloakers restore {{color|skillpd3|20%}} of your maximum health.
+* Dozers restore {{color|skillpd3|1}} down.
+}}
+
+==Flashpoint==
+Razzle dazzle 'em with your [[Flashbang Grenade|Flashbang Grenades]].
+
+{{SkillTree3.1
+
+| skill1      = Shine On
+| skill1icon  = Shine On Icon | link=Shine On
+| skill1basic = For every skill equipped in the Flashpoint branch, the stun duration of Flashbang Grenades increases by {{color|skillpd3|7.5%}}.
+| skill1ace   = The range of Flashbang Grenades increases by {{color|skillpd3|4%}} for every skill equipped in the Flashpoint branch.
+
+| skill2      = Flash Mob
+| skill2icon  = Flash Mob Icon | link=Flash Mob
+| cost2A   = 1
+| skill2basic = Flashbang Grenades are silent, making them undetectable to anyone outside the flash radius.
+| skill2ace   = Civilians caught by your Flashbang Grenades cannot flee or receive help from Hostage Rescue for {{color|skillpd3|120}} seconds.
+
+| skill3      = Stockpile: Flashbang Grenades
+| skill3icon  = Stockpile Flashbang Grenades Icon | link=Stockpile: Flashbang Grenades 
+| cost3A   = 1
+| skill3basic = If your starting loadout contains Flashbang Grenades, receive {{color|skillpd3|1}} additional Flashbang Grenade.
+| skill3ace   = You now gain {{color|skillpd3|3}} additional Flashbang Grenades.
+
+| skill4      = Spotlight
+| skill4icon  = Spotlight Icon | link=Spotlight
+| cost4B   = 1
+| cost4A   = 1
+| skill4basic = Enemies caught by your Flashbang Grenades are marked for the entire crew.
+| skill4ace   = If you kill a marked enemy while they are stunned by your Flashbang Grenade, they will drop an additional ammo box.
+
+| skill5      = Hypersensitive
+| skill5icon  = Hypersensitive Icon | link=Hypersensitive
+| cost5B   = 1
+| cost5A   = 1
+| skill5basic =  your Flashbang Grenade hits an enemy before colliding with an object or surface, it will detonate on impact.
+| skill5ace   = If your Flashbang Grenade detonates on impact with an enemy, the Flashbang's stun duration will last twice as long.
+
+| skill6      = Sunburn
+| skill6icon  = Sunburn Icon | link=Sunburn
+| cost6B   = 2
+| cost6A   = 2
+| skill6basic = Enemies affected by your Flashbang Grenades take {{color|skillpd3|10%}} more damage for every skill equipped in the Flashpoint branch.<br>If multiple heisters apply this skill to a single enemy, only the highest value will count.
+| skill6ace   = Enemies affected by your Flashbang Grenades will lose half their armor layers.<br>This effect can only happen once per enemy.
+}}
+
+|-| Conman=
+
+==Imposter==
+Be the last person anyone would suspect.
+
+{{SkillTree3.1
+
+| skill1      = Adrenaline Junkie
+| skill1icon  = Adrenaline Junkie Icon | link=Adrenaline Junkie
+| skill1basic = For every skill equipped in the Imposter branch, all Adrenaline you gain increases by {{color|skillpd3|5%}}.
+| skill1ace   = If you have no Adrenaline while at full health, walking unmasked within {{color|skillpd3|1}} metre of a civilian will give you {{color|skillpd3|20}} Adrenaline.
+
+| skill2      = Thrill Seeker
+| skill2icon  = Thrill Seeker Icon | link=Thrill Seeker
+| cost2A   = 2
+| skill2basic = While you are unmasked, your Adrenaline no longer decreases.
+| skill2ace   = If you are unmasked and have Adrenaline, you will move faster.
+
+| skill3      = Plain Sight
+| skill3icon  = Plain Sight Icon | link=Plain Sight 
+| cost3A   = 2
+| skill3basic = Cameras detect you {{color|skillpd3|35%}} slower in Private areas while unmasked.
+| skill3ace   = Employees detect you {{color|skillpd3|35%}} slower in Secure areas while unmasked.
+
+| skill4      = Strong-Armed
+| skill4icon  = Strong-Armed Icon | link=Strong-Armed
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = You can use throwables while unmasked.<br>This is considered an illegal action.
+| skill4ace   = Reduce the movement penalty from carrying heavy bags and items.
+
+| skill5      = Hall Pass
+| skill5icon  = Hall Pass Icon | link=Hall Pass
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = While you are unmasked, cameras will not detect you performing illegal actions.
+| skill5ace   = Employees will not detect you performing illegal actions while you are unmasked.
+
+| skill6      = Seeing Red
+| skill6icon  = Seeing Red Icon | link=Seeing Red
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = While you have Adrenaline, gain a {{color|skillpd3|2%}} damage bonus for every skill equipped in the Imposter branch.
+| skill6ace   = Your Adrenaline damage bonus increases by {{color|skillpd3|5%}}.
+}}
+
+==Pill Pusher==
+A healthy crew is a happy crew.
+
+{{SkillTree3.1
+| skill1      = Doctor's Orders
+| skill1icon  = Doctor's Orders Icon | link=Doctor's Orders
+| skill1basic = For every skill equipped in the Pill Pusher branch, revive crewmates {{color|skillpd3|5%}} faster.
+| skill1ace   = Immediately after you revive a crewmate, both of you are immune to damage for a finite period: {{color|skillpd3|0.5}} seconds for every skill equipped in the Pill Pusher branch.
+
+| skill2      = Field Medic I
+| skill2icon  = Field Medic I Icon | link=Field Medic I
+| cost2A   = 1
+| skill2basic = Your Medic Bag comes with {{color|skillpd3|1}} additional charge.
+| skill2ace   = Your Medic Bag gains {{color|skillpd3|2}} more charges.
+
+| skill3      = Field Medic II
+| skill3icon  = Field Medic II Icon | link=Field Medic II 
+| cost3A   = 1
+| skill3basic = Your Medic Bag comes with {{color|skillpd3|1}} additional charge.
+| skill3ace   = If your starting loadout contains a Medic Bag, receive {{color|skillpd3|1}} additional Medic Bag.
+
+| skill4      = Pain Tolerance
+| skill4icon  = Pain Tolerance Icon | link=Pain Tolerance
+| cost4B   = 1
+| cost4A   = 1
+| skill4basic = Any damage inflicted on your Adrenaline is reduced by {{color|skillpd3|10%}}.
+| skill4ace   = While at full health, you gain {{color|skillpd3|25}} Adrenaline when you steal loose cash, perform a takedown, kill an enemy with a Throwing Knife, revive a crewmate, or when a crewmate uses your Medic Bag.
+
+| skill5      = Scar Tissue
+| skill5icon  = Scar Tissue Icon | link=Scar Tissue
+| cost5B   = 1
+| cost5A   = 1
+| skill5basic = Your maximum health increases by {{color|skillpd3|20}} for each down you still have left.
+| skill5ace   = Increase your maximum health bonus for each down to {{color|skillpd3|40}}.
+
+| skill6      = Health Guru
+| skill6icon  = Health Guru Icon | link=Health Guru
+| cost6B   = 2
+| cost6A   = 2
+| skill6basic = Your Medic Bags now heal {{color|skillpd3|100%}} of a heister's maximum health.
+| skill6ace   = Whenever you deploy a Medic Bag, you and all crewmates within {{color|skillpd3|10}} metres of the bag return to full health.<br>This effect will revive any downed heisters within range.
+}}
+
+==Cutthroat==
+Guns are cool, but [[Throwing Knife (Payday 3)|Throwing Knives]] are cooler.
+
+{{SkillTree3.1
+| skill1      = Knife Expert
+| skill1icon  = Knife Expert Icon | link=Knife Expert
+| skill1basic = If your starting loadout contains Throwing Knives, receive {{color|skillpd3|1}} additional knife for every skill equipped in the Cutthroat branch.
+| skill1ace   = For every skill equipped in the Cutthroat branch, Throwing Knives will penetrate {{color|skillpd3|1}} enemy and hit whatever is behind them.
+
+| skill2      = Laceration
+| skill2icon  = Laceration Icon | link=Laceration
+| cost2A   = 2
+| skill2basic = Throwing Knives cause Bleeding on targets. This does not apply to Dozers.
+
+Over a duration of {{color|skillpd3|8}} seconds, Bleeding enemies will suffer twice the damage of a Throwing Knife hit directly to their health.
+| skill2ace   = The time it takes for an enemy to suffer their full Bleeding damage shortens to {{color|skillpd3|3}} seconds.
+
+| skill3      = Deep Wounds
+| skill3icon  = Deep Wounds Icon | link=Deep Wounds 
+| cost3A   = 2
+| skill3basic = Throwing Knives deal {{color|skillpd3|20%}} more damage.
+| skill3ace   = Increase your Throwing Knife damage bonus to {{color|skillpd3|50%}}.
+
+| skill4      = Prison Shiv
+| skill4icon  = Prison Shiv Icon | link=Prison Shiv
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = Every {{color|skillpd3|5}} ammo boxes you pick up will restore {{color|skillpd3|1}} Throwing Knife, but you can no longer get knives from Ammo Bags.
+| skill4ace   = It only takes {{color|skillpd3|3}} ammo boxes to build a Throwing Knife.
+
+| skill5      = Fan Throw
+| skill5icon  = Fan Throw Icon | link=Fan Throw
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = Hurl {{color|skillpd3|2}} Throwing Knives at once in a deadly arc. This maneuver costs {{color|skillpd3|2}} Throwing Knives.
+
+Ace
+1
+The number of Throwing Knives you can toss at once increases to {{color|skillpd3|3}}.<br>This will only cost {{color|skillpd3|2}} knives.
+| skill5ace   = 
+
+| skill6      = Hidden Blade
+| skill6icon  = Hidden Blade Icon | link=Hidden Blade
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = If you have at least {{color|skillpd3|1}} Throwing Knife, performing a quick melee on any enemy will spend the knife to instantly kill your target.<br>This does not apply to Dozers. Throwing Knives used this way cannot be retrieved.
+| skill6ace   = If you are out of Throwing Knives, you may still quick-kill enemies after a {{color|skillpd3|30}} second cooldown.
+}}
+
+|-| Professional=
+
+==Puppet Master==
+Manipulate the masses.
+
+{{SkillTree3.1
+| skill1      = Trade Broker
+| skill1icon  = Trade Broker Icon | link=Trade Broker
+| skill1basic = Each hostage you trade counts as {{color|skillpd3|1}} additional hostage. For every two skill points equipped in the Puppet Master branch beyond the first, that count increases by {{color|skillpd3|1}}.<br>Trading hostages can delay a police assault, provide consumables, and free crewmates from custody.
+| skill1ace   = For every skill equipped in the Puppet Master branch, tie and trade hostages {{color|skillpd3|7.5%}} faster.
+
+| skill2      = Magnetic Charm
+| skill2icon  = Magnetic Charm Icon | link=Magnetic Charm
+| cost2A   = 2
+| skill2basic = Every guard, employee or law enforcement you trade counts as {{color|skillpd3|1}} additional hostage.
+| skill2ace   = Command up to {{color|skillpd3|5}} hostages to follow you at once.
+
+| skill3      = Consumerism
+| skill3icon  = Consumerism Icon | link=Consumerism 
+| cost3A   = 2
+| skill3basic = Increase your consumable capacity by {{color|skillpd3|1}}.
+| skill3ace   = Raise your consumable capacity bonus to {{color|skillpd3|3}}.
+
+| skill4      = Human Resources
+| skill4icon  = Human Resources Icon | link=Human Resources
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = Your throwables do not affect hostages.
+| skill4ace   = Your throwables do not affect any civilians.
+
+| skill5      = Scare Tactics
+| skill5icon  = Scare Tactics Icon | link=Scare Tactics
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = Shout at nearby guards, SWAT or Heavy SWAT and force them to surrender.<br>If the enemy stays in your sights, they will go down on their knees and drop their weapon. Dealing damage or looking away will cancel their surrender.<br>Once taken hostage, the SWAT obeys all the rules of a civilian. You cannot have more than one SWAT hostage at a time.
+| skill5ace   = You can now command up to {{color|skillpd3|3}} SWAT hostages at a time.
+
+| skill6      = Insurance Plan
+| skill6icon  = Insurance Plan Icon | link=Insurance Plan
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = Your crew gains a {{color|skillpd3|3%}} damage reduction for every tied hostage within {{color|skillpd3|15}} metres, capping at {{color|skillpd3|25%}}.<br>Multiple instances of this skill will not stack.
+| skill6ace   = Your damage reduction from tied hostages increases to {{color|skillpd3|5%}}. The cap raises to {{color|skillpd3|50%}}.
+}}
+
+==Longshot==
+Gain proficiency with [[Marksman Rifles]].
+
+{{SkillTree3.1
+| skill1      = Head Games
+| skill1icon  = Head Games Icon | link=Head Games
+| skill1basic = For every skill equipped in the Longshot branch, your headshot multiplier with Sniper and Marksman rifles increases by {{color|skillpd3|0.1}}.
+| skill1ace   = For each headshot you land with a Marksman rifle, your next shot will deal {{color|skillpd3|10%}} more damage.<br>Missing a shot reduces the total bonus by {{color|skillpd3|10%}}.
+
+| skill2      = Skull Trauma
+| skill2icon  = Skull Trauma Icon | link=Skull Trauma
+| cost2A   = 2
+| skill2basic = Headshots with Marksman rifles deal {{color|skillpd3|15%}} more damage.
+| skill2ace   = Increase the reload speed of Marksman rifles by {{color|skillpd3|20%}}.
+
+| skill3      = Stockpile: Marksman
+| skill3icon  = Stockpile Marksman Icon | link=Stockpile: Marksman 
+| cost3A   = 2
+| skill3basic = Carry {{color|skillpd3|30%}} more Marksman reserve ammo.
+| skill3ace   = Raise your Marksman ammo bonus to {{color|skillpd3|80%}}.
+
+| skill4      = Armor-Piercing
+| skill4icon  = Armor-Piercing Icon | link=Armor-Piercing
+| cost4B   = 2
+| cost4A   = 3
+| skill4basic = If you land a headshot with a Marksman rifle that breaks an enemy's armor layer, it will remove {{color|skillpd3|1}} additional layer.
+| skill4ace   = While aiming down sights with a Marksman rifle, your shots will penetrate through {{color|skillpd3|1}} additional target.
+
+| skill5      = Return Policy
+| skill5icon  = Return Policy Icon | link=Return Policy
+| cost5B   = 2
+| cost5A   = 3
+| skill5basic = When you land a headshot with a Marksman rifle, {{color|skillpd3|1}} bullet will return to your magazine.<br>This ability has a {{color|skillpd3|4}} second cooldown.
+| skill5ace   = The cooldown for regaining a bullet reduces to {{color|skillpd3|2}} seconds.
+
+| skill6      = Ricochet
+| skill6icon  = Ricochet Icon | link=Ricochet
+| cost6B   = 3
+| cost6A   = 4
+| skill6basic = When you land a headshot with a Marksman rifle, all enemies within {{color|skillpd3|1.5}} metre of the target take {{color|skillpd3|25%}} of the original shot's damage.<br>This effect will not penetrate armor.
+| skill6ace   = Enemies within range of the ricochet now take {{color|skillpd3|80%}} of the original shot's damage.
+}}
+
+==Ammo Specialist==
+You can never have too many bullets.
+
+{{SkillTree3.1
+| skill1      = Munitions Expert
+| skill1icon  = Munitions Expert Icon | link=Munitions Expert
+| skill1basic = For every skill equipped in the Ammo Specialist branch, your Ammo Bags restore {{color|skillpd3|5%}} additional ammo to all heisters.
+| skill1ace   = Your Ammo Bags restore {{color|skillpd3|1}} additional throwable for every two skill points equipped in the Ammo Specialist branch.<br>Throwables can only be restored up to your maximum carrying capacity, which you may increase through other skills.
+
+| skill2      = Ammo Up I
+| skill2icon  = Ammo Up I Icon | link=Ammo Up I
+| cost2A   = 1
+| skill2basic = Ammo Bags come with {{color|skillpd3|1}} additional charge.
+| skill2ace   = Ammo Bags gain {{color|skillpd3|2}} more charges.
+
+| skill3      = Ammo Up II
+| skill3icon  = Ammo Up II Icon | link=Ammo Up II
+| cost3A   = 1
+| skill3basic = The Ammo Bag comes with {{color|skillpd3|1}} additional charge.
+| skill3ace   = If your starting loadout contains an Ammo Bag, receive {{color|skillpd3|1}} additional Ammo Bag.
+
+| skill4      = Utility Belt
+| skill4icon  = Utility Belt Icon | link=Utility Belt
+| cost4B   = 1
+| cost4A   = 1
+| skill4basic = Increase the total number of throwables you can carry by {{color|skillpd3|2}}.
+| skill4ace   = The number of extra throwables you can carry raises to {{color|skillpd3|5}}.
+
+| skill5      = Bullet Frenzy
+| skill5icon  = Bullet Frenzy Icon | link=Bullet Frenzy
+| cost5B   = 1
+| cost5A   = 1
+| skill5basic = Once a heister interacts with your Ammo Bag, they deal {{color|skillpd3|20%}} more damage with primary and secondary weapons, as well as their next throwable.
+| skill5ace   = Raise the damage bonus from your Ammo Bags to {{color|skillpd3|50%}}.
+
+| skill6      = Premium Bag
+| skill6icon  = Premium Bag Icon | link=Premium Bag
+| cost6B   = 2
+| cost6A   = 2
+| skill6basic = When you deploy an Ammo Bag, all heisters within 5 meters regain {{color|skillpd3|2}} throwables.
+| skill6ace   = Once a heister interacts with your Ammo Bag, they gain {{color|skillpd3|2}} Armor Penetration on the next magazine of their primary and secondary weapons.
+}}
+
+</tabber>
+
+
+
+
+
+<onlyinclude>
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC;"
+|-
+!style="text-align:center;background-color: #0a561a; padding:2px;"|<div class="navbox-header-pd3">
+    <div style="float: left">{{Navbar|Payday 3 skills}}</div>
+    ''[[PAYDAY 3|{{color|white|PAYDAY 3}}]]''</div>
+|-
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC"|}
+|-
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle; margin-top: -15px; " colspan="5"|[[:Template:Navbox PAYDAY 3|Gameplay]]{{•}} [[:Template:Navbox PD3 Heists|Heists]]{{•}} [[:Template:Payday 3 skills|Skills]]{{•}} [[:Template:Navbox PD3 Weapons|Weapons & Equipment]]{{•}} [[:Template:Payday 3 DLC|DLC]]{{•}} [[:Template:Navbox PD3 Skills|Legacy Skills]] {{•}} [[:Template:Payday 3 skills|Legacy Skills 2.0]]
+|-
+! <center>''Main: [[Skills (Payday 3)]]''</center>
+{| align="center" style="width:100%; color:white"
+! style="font-size:110%; text-align: center; background-color:hsla(133, 75%, 50%, 0.3)" colspan="5" | Soldier
+|- style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)"
+! width="10%" | Subtree
+! width="22.5%" | Tier 1
+! width="22.5%" | Tier 2
+! width="22.5%" | Tier 3
+! width="22.5%" | Tier 4
+
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Juggernaut
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Extra Protection Icon.png|16px|link=Extra Protection]] [[Extra Protection]]
+
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Head Guard Icon.png|16px|link=Head Guard]] [[Head Guard]]<br/>[[File:Armored Up I Icon.png|16px|link=Armored Up I]] [[Armored Up I]]
+
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Beast Of Burden Icon.png|16px|link=Beast Of Burden]] [[Beast Of Burden]]<br/>[[File:Armored Up II Icon.png|16px|link=Armored Up II]] [[Armored Up II]]
+
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Bastion Icon.png|16px|link=Bastion]] [[Bastion]]
+
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Commando
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Rifleman Icon.png|16px|link=Rifleman (Payday 3)]] [[Rifleman (Payday 3)|Rifleman]]
+
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Focus Fire Icon.png|16px|link=Focus Fire]] [[Focus Fire]]<br/>[[File:Stockpile Assault Icon.png|16px|link=Stockpile: Assault]] [[Stockpile: Assault]]
+
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Breaking Point Icon.png|16px|link=Breaking Point]] [[Breaking Point]]<br/>[[File:Hollow-Point Rounds Icon.png|16px|link=Hollow-Point Rounds]] [[Hollow-Point Rounds]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Ammo Funnel Icon.png|16px|link=Ammo Funnel]] [[Ammo Funnel]]
+
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Grenadier
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Bombs Away Icon.png|16px|link=Bombs Away]] [[Bombs Away]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Burn Damage Icon.png|16px|Burn Damage]] [[Burn Damage]]<br/>[[File:Stockpile Frag Grenades Icon.png|16px|link=Stockpile: Frag Grenades]] [[Stockpile: Frag Grenades]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Scavenger Icon.png|16px|link=Scavenger (Payday 3)]] [[Scavenger (Payday 3)|Scavenger]]<br/>[[File:Sudden Impact Icon.png|16px|link=Sudden Impact]] [[Sudden Impact]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Mad Bomber Icon.png|16px|link=Mad Bomber]] [[Mad Bomber]]
+
+|-
+! style="font-size:110%; text-align: center; background-color:hsla(133, 75%, 50%, 0.3)" colspan="5" | Ninja
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Ghost
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Dodge This Icon.png|16px|link=Dodge This]] [[Dodge This]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Judo Chop Icon.png|16px|link=Judo Chop]] [[Judo Chop]]<br/>[[File:Flow State Icon.png|16px|link=Flow State]] [[Flow State]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Locksmith Icon.png|16px|link=Locksmith]] [[Locksmith]]<br/>[[File:Under Pressure Icon.png|16px|link=Under Pressure]] [[Under Pressure]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:On The Run Icon.png|16px|link=On The Run]] [[On The Run]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)"| Special Ops
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:SMG Adept Icon.png|16px|link=SMG Adept]] [[SMG Adept]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Multitasker Icon.png|16px|link=Multitasker]] [[Multitasker]]<br/>[[File:Stockpile SMG Icon.png|16px|link=Stockpile: SMG]] [[Stockpile: SMG]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Cracked Icon.png|16px|link=Cracked]] [[Cracked]]<br/>[[File:Steady Hands Icon.png|16px|link=Steady Hands]] [[Steady Hands]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:SMGenius Icon.png|16px|link=SMGenius]] [[SMGenius]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)"| Fog Machine
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Heavy Smoker Icon.png|16px|link=Heavy Smoker]] [[Heavy Smoker]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Brain Fog Icon.png|16px|link=Brain Fog]] [[Brain Fog]]<br/>[[File:Stockpile Smoke Grenades Icon.png|16px|link=Stockpile: Smoke Grenades]] [[Stockpile: Smoke Grenades]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Poisonous Gas Icon.png|16px|link=Poisonous Gas]] [[Poisonous Gas]]<br/>[[File:Smokescreen Icon.png|16px|Smokescreen]] [[Smokescreen]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Escape Artist Icon.png|16px|link=Escape Artist]] [[Escape Artist]]
+|-
+! style="font-size:110%; text-align: center; background-color:hsla(133, 75%, 50%, 0.3)" colspan="5" | Mechanic
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Engineer
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Sentry Operator Icon.png|16px|link=Sentry Operator]] [[Sentry Operator]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Artificial Ally Icon.png|16px|link=Artificial Ally]] [[Artificial Ally]]<br/>[[File:Repair Job Icon.png|16px|link=Repair Job]] [[Repair Job]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Shields Up Icon.png|16px|link=Shields Up]] [[Shields Up]]<br/>[[File:Sentry Squad Icon.png|16px|link=Sentry Squad]] [[Sentry Squad]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Machine War Icon.png|16px|link=Machine War]] [[Machine War]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Shotgunner
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Calling Shotgun Icon.png|16px|link=Calling Shotgun]] [[Calling Shotgun]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Point Blank Icon.png|16px|link=Point Blank]] [[Point Blank]]<br/>[[File:Stockpile Shotgun Icon.png|16px|link=Stockpile: Shotgun]] [[Stockpile: Shotgun]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Speedloader Icon.png|16px|link=Speedloader]] [[Speedloader]]<br/>[[File:Annihilation Icon.png|16px|link=Annihilation]] [[Annihilation]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Berserker Icon.png|16px|link=Berserker (Payday 3)|Berserker]] [[Berserker (Payday 3)|Berserker]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Electrician
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Shock Factor Icon.png|16px|link=Shock Factor]] [[Shock Factor]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Stunned Icon.png|16px|link=Stunned]] [[Stunned]]<br/>[[File:Stockpile Shock Grenades Icon.png|16px|link=Stockpile: Shock Grenades]] [[Stockpile: Shock Grenades]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Electric Tenderizer Icon.png|16px|link=Electric Tenderizer]] [[Electric Tenderizer]]<br/>[[File:Renewable Energy Icon.png|16px|link=Renewable Energy]] [[Renewable Energy]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Highly Conductive Icon.png|16px|link=Highly Conductive]] [[Highly Conductive]]
+|-
+! style="font-size:110%; text-align: center; background-color:hsla(133, 75%, 50%, 0.3)" colspan="5" | Hacker
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Black Hat
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Playback Icon.png|16px|link=Playback]] [[Playback]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Security Expert Icon.png|16px|link=Security Expert]] [[Security Expert]]<br/>[[File:Pump The Jam Icon.png|16px|link=Pump The Jam]] [[Pump The Jam]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Radio Star Icon.png|16px|link=Radio Star]] [[Radio Star]]<br/>[[File:High Marks Icon.png|16px|link=High Marks]] [[High Marks]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Electrical Interference Icon.png|16px|link=Electrical Interference]] [[Electrical Interference]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Hitman
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Bullseye Icon.png|16px|link=Bullseye]] [[Bullseye (Payday 3)|Bullseye]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Quick Draw Icon.png|16px|link=Quick Draw]] [[Quick Draw]]<br/>[[File:Stockpile Handgun Icon.png|16px|link=Stockpile: Handgun]] [[Stockpile: Handgun]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Spatial Awareness Icon.png|16px|link=Spatial Awareness]] [[Spatial Awareness]]<br/>[[File:Cheap Trick Icon.png|16px|link=Cheap Trick]] [[Cheap Trick]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Bounty Hunter Icon.png|16px|link=Bounty Hunter]] [[Bounty Hunter]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)"| Flashpoint
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Shine On Icon.png|16px|link=Shine On]] [[Shine On]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Flash Mob Icon.png|16px|link=Flash Mob]] [[Flash Mob]]<br/>[[File:Stockpile Flashbang Grenades Icon.png|16px|link=Stockpile: Flashbang Grenades]] [[Stockpile: Flashbang Grenades]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Spotlight Icon.png|16px|link=Spotlight]] [[Spotlight]]<br/>[[File:Hypersensitive Icon.png|16px|link=Hypersensitive]] [[Hypersensitive]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Sunburn Icon.png|16px|link=Sunburn]] [[Sunburn]]
+|-
+! style="font-size:110%; text-align: center; background-color:hsla(133, 75%, 50%, 0.3)" colspan="5" | Conman
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Imposter
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Adrenaline Junkie Icon.png|16px|link=Adrenaline Junkie]] [[Adrenaline Junkie]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Thrill Seeker Icon.png|16px|link=Thrill Seeker]] [[Thrill Seeker]]<br/>[[File:Plain Sight Icon.png|16px|link=Plain Sight]] [[Plain Sight]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Strong-Armed Icon.png|16px|link=Strong-Armed]] [[Strong-Armed]]<br/>[[File:Hall Pass Icon.png|16px|link=Hall Pass]] [[Hall Pass]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Seeing Red Icon.png|16px|link=Seeing Red]] [[Seeing Red]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Pill Pusher
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Doctor's Orders Icon.png|16px|link=Doctor's Orders]] [[Doctor's Orders]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Field Medic I Icon.png|16px|link=Field Medic I]] [[Field Medic I]]<br/>[[File:Field Medic II Icon.png|16px|link=Field Medic II]] [[Field Medic II]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Pain Tolerance Icon.png|16px|link=Pain Tolerance]] [[Pain Tolerance]]<br/>[[File:Scar Tissue Icon.png|16px|link=Scar Tissue]] [[Scar Tissue]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Health Guru Icon.png|16px|link=Health Guru]] [[Health Guru]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Cutthroat
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Knife Expert Icon.png|16px|link=Knife Expert]] [[Knife Expert]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Laceration Icon.png|16px|link=Laceration]] [[Laceration]]<br/>[[File:Deep Wounds Icon.png|16px|link=Deep Wounds]] [[Deep Wounds]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Prison Shiv Icon.png|16px|link=Prison Shiv]] [[Prison Shiv]]<br/>[[File:Fan Throw Icon.png|16px|link=Fan Throw]] [[Fan Throw]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Hidden Blade Icon.png|16px|link=Hidden Blade (Payday 3)|Hidden Blade]] [[Hidden Blade (Payday 3)|Hidden Blade]]
+|-
+! style="font-size:110%; text-align: center; background-color:hsla(133, 75%, 50%, 0.3)"colspan="5" | Professional
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Puppet Master
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Trade Broker Icon.png|16px|link=Trade Broker]] [[Trade Broker]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Magnetic Charm Icon.png|16px|link=Magnetic Charm]] [[Magnetic Charm]]<br/>[[File:Consumerism Icon.png|16px|link=Consumerism]] [[Consumerism]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Human Resources Icon.png|16px|link=Human Resources]] [[Human Resources]]<br/>[[File:Scare Tactics Icon.png|16px|link=Scare Tactics]] [[Scare Tactics]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Insurance Plan Icon.png|16px|link=Insurance Plan]] [[Insurance Plan]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Longshot
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Head Games Icon.png|16px|link=Head Games]] [[Head Games]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Stockpile Marksman Icon.png|16px|link=Stockpile: Marksman]] [[Stockpile: Marksman]]<br/>[[File:Skull Trauma Icon.png|16px|link=Skull Trauma]] [[Skull Trauma]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Armor-Piercing Icon.png|16px|link=Armor-Piercing]] [[Armor-Piercing]]<br/>[[File:Return Policy Icon.png|16px|link=Return Policy]] [[Return Policy]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Ricochet Icon.png|16px|link=Ricochet]] [[Ricochet]]
+|-
+! style="text-align: center; background-color:hsla(133, 75%, 50%, 0.2)" | Ammo Specialist
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Munitions Expert Icon.png|16px|link=Munitions Expert]] [[Munitions Expert]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Ammo Up I Icon.png|16px|link=Ammo Up I]] [[Ammo Up I]]<br/>[[File:Ammo Up II Icon.png|16px|link=Ammo Up II]] [[Ammo Up II]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Utility Belt Icon.png|16px|link=Utility Belt]] [[Utility Belt]]<br/>[[File:Bullet Frenzy Icon.png|16px|link=Bullet Frenzy]] [[Bullet Frenzy]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" | [[File:Premium Bag Icon.png|16px|link={Premium Bag}]] [[Premium Bag]]
+|-
+! style="text-align: center; background-color:hsla(0,0%,40%,.10)" colspan="5" | [[Legacy Skills (Payday 3)]]{{•}} [[Legacy Skills 2.0]]
+|}
+|}
+</onlyinclude>
+<noinclude>
+[[Category:Navigational templates]]
+</noinclude>
+<!-- Thanks to Superb Soap for helping on this! -->

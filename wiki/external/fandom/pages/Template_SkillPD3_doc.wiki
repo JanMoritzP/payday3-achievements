@@ -1,0 +1,18 @@
+== Parameters ==
+:<b>name</b> - Name of the skill.
+:<b>image</b> - Name of skill's icon image. Example: Steady_Hands.png
+::* Can be left blank if <b>name</b> is the same as <b>image</b>.
+::* Can be left blank if the <b>pagename</b> is the same as <b>image</b>.
+:<b>link</b> - Name of skill's page. Example: Medic (Skill)
+::* Can be left blank if <b>name</b> is the same as <b>link</b>.
+:<b>tree</b> - Tree that the skill is in.
+::* Can be left blank if <b>tree</b> is the same as <b>name</b>.
+:<b>tier</b> - Tier of the skill in said tree.
+::* Can be left blank if it is the base skill, or tier {{color|yellow|1}}.
+:<b>exp</b> - Amount of exp required to unlock. Use <i>#</i> only.
+::* Can be left blank if the skill is unlocked via skill points.
+:<b>basic</b> - Basic description of the skill.
+:<b>ace</b> - Aced description of the skill.
+::* Can be left blank if the skill has no aced version.
+:<b>note</b> - Any important notes on the skill.
+::* Can be left blank if no notes are needed.

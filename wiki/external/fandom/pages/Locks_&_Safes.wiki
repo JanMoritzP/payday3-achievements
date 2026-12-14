@@ -1,0 +1,20 @@
+{{Game-Tabs|pd2=Safe (Payday 2)|pd3=Locks & Safes}}
+'''Locks & Safes''' are a form of gameplay mechanic and mini-game in ''[[PAYDAY 3]]''.
+
+Found in neraly every heist, both are forms of unlocking various items, and as their name suggests, typcially locks and safes.
+
+==Lockpicking==
+
+The pick will spin in a circle, with the middle progressing, once completed it unlocks.
+
+If interacted with when not above any bar, the pick will stop momentarily before continuing spinning. There are two main types of colored sections, green or red. If the pick lands on the red, the all progress gained will be reset. If a green section is selected then the bar will progress. There are two green sections, one darker and larger that progresses {{color|skillpd3|25%}} and the other being smaller and lighter that progresses {{color|skillpd3|50%}}.
+
+[[Locksmith]] greatly increased the amount of progress filled from each picked green section.
+
+==Safe Cracking==
+{{color|skillpd3|3}} stages of safe-cracking must be completed before opening the safe. The interface will indicate an arrow, which is the direction needed to turn the dial. Upon turning the dial, it will eventually reach a point where it vibrates, and when the dial is highlighted in green, it will proceed to the next stage. The dial can be spun in any direction.
+
+==Trivia==
+*The safes in ''PAYDAY 3'' resembles the [[Companies#Titan|Titan]] safes that were present in ''[[PAYDAY 2]]''.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

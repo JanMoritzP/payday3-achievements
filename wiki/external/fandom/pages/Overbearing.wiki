@@ -1,0 +1,17 @@
+{{SkillPD3
+|name = Overbearing
+|tree = Manipulator 
+|tier = 2
+|exp  = 500
+|basic=  
+Your shout range for intimidating civilians is increased by 20%.
+Civilians stay down 50% longer after being shouted down.
+You can now order up to three tied hostages to follow you.
+}}
+==Mechanics==
+Three buffs are given. The range of civilians affected by intimidated shouting is increased by {{color|positive|20}}%. Civilians will stay on the ground for {{color|positive|50}}% longer. And the {{color|positive|3}} tied hostages will follow.
+
+== Strategy ==
+There are many buffs given that make either crowd control or moving hostages even easier. Overall, all the buffs that the skill grants can be generally useful in crowd control and large hostage movement.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,193 @@
+{{Infobox weapon pd3
+|name           = SP Model 11
+|image          = SP Model 11 Icon.png
+|caption        = The world hits hard, but the Model 11 hits harder. Bigger cartridge means greater firepower.
+|purchase       = 75,000
+|variant        = 75,000
+|unlock         = 38
+|slot           = 2
+|wtype          = 3
+|type           = 2
+|damage         = 116.1
+|armor_pen      = 2.1
+|rpm            = 350
+|mag            = 10
+|max_ammo       = 100
+|ammo_b_min     = 3
+|ammo_b_max     = 4
+|reload_min     = 1.667
+|reload_max     = 2.167
+|equip_time     = 0.400
+|unequip_time   = 0.567
+|falloff_1_dam  = 116.1
+|falloff_1_dist = 1500
+|falloff_2_dam  = 80
+|falloff_2_dist = 2000
+|falloff_3_dam  = 60
+|falloff_3_dist = 2500
+|crit_mult_1    = 5.00
+|crit_dist_1    = 1500
+|crit_mult_2    = 4.00
+|crit_dist_2    = 2000
+|crit_mult_3    = 3.00
+|crit_dist_3    = 2500
+|recoil         = 21
+|stability      = 41
+|accuracy       = 67
+|handling       = 49
+|int_name   = SPM11}}
+The '''SP Model 11''' is a pistol in ''[[PAYDAY 3]]'', and found within the [[Crimebonds#Stealth_Collection|Sharpshooter Crimebond]].
+
+==Overview==
+The SP Model 11 is an extremely powerful pistol, and out of the base roster of pistols, it deals the most damage and has the highest armor penetration.
+
+While its strength of very high damage and armor penetration can make it stand out amongst other pistols, these high-damage stats come at the cost of poorer stats all around. A much smaller ammo pool and pickup make gathering ammo for the SP Model 11 difficult, although typically not too much ammo is spent when using the SP Model 11 effectively. The other major pitfall is the recoil and gunkick, while its accuracy does remain high, the gunkick and recoil can stunt usage of the weapon firing, leading to shots becoming inaccurate.  
+
+Like other pistols, the SP Model 11 does only slightly fall short at longer ranges. While other pistols have a more stark difference at longer ranges with accuracy and damage, the SP Model 11 is still able to perform well under these circumstances.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage 
+*High armor penetration
+*Accurate
+|cons=
+*Smaller ammo pool and magazine size
+*High gunkick
+}}
+
+==Available Modifications==
+<tabber>
+Barrel Extensions=
+{{UniExtPis}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Tac Grip
+|image        = SPM11 Tac Grip.png
+|source       = Base Game
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         =
+<small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]{{•}}[[SP Model 11|{{color|crimebond|SP Model 11}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]<br><small>'''Revolvers:'''</small><br>[[J&M Castigo 44|{{color|crimebond|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|crimebond|Sforza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]<br><small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = Tac Grip is based on the Extreme Shooters DVC Grip.
+|int_name     = Grip_SPM11_Tac
+|}}
+{{Infobox weapon mod pd3
+|name         = Checkered Grip
+|image        = SPM11 Checkered Grip.png
+|source       = Base Game
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Targeting Speed
+|stat_2_value = 5
+|stat_3       = Vertical Recoil
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[SP Model 11|{{color|crimebond|SP Model 11}}]]
+|trivia       = *The Checkered Grip is based on the Guncrafter Industries Hellcat X2 Government 2011 Grip.
+|int_name     = Grip_SPM11_Checkered
+|}}
+{{Infobox weapon mod pd3
+|name         = Embossed Grip
+|image        = SPM11 Embossed Grip.png
+|source       = Base Game
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Targeting Speed
+|stat_2_value = -5
+|comp         =
+<small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[SP Model 11|{{color|crimebond|SP Model 11}}]]
+|trivia       = *Embossed Grip is based on the Guncrafter Industries Hellcat X2 Government.
+|int_name     = Grip_SPM11_Embossed
+|}}
+
+
+|-|Magazine=
+{{UniMagPis|SPM11|SPM11|the Staccato 18 round magazine for the STI Perfect 10|the Magpul 10x45mm Speedplate for the STI Perfect 10|10|100|18|108|Base Game||Quick-Pull Mag|15|{{color|positive|increases}} from {{color|skillpd3|100}} to {{color|skillpd3|108}}}}
+
+|-|Sight=
+{{UniSigPis}}
+
+|-|Perk=
+{{UniPerPis}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapons=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+SPM11 Hard Cough Icon.png|{{color|white|'''{{Tooltip|Hard Cough|A big boy pistol designed for style. It's a classic that has been fine-tuned to near perfection. All that heft and power in a highly stylized package. Clean and practical.}}'''}}<br>[[File:PD3 Cash Icon color.png|18px]]10,000,000<br><br>[[File:Icon Barrel Ext Mod.png|24px]]Snub Silencer<br>[[File:Icon Sight Mod.png|24px]]Slate RDS<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Bleeding Edge|When you kill an enemy with a critical hit, you gain EDGE: deal 10% extra damage for 20 seconds.}}
+SPM11 Freedom's Fortune Icon.png|{{color|white|'''{{Tooltip|Freedom's Fortune|Houston began his criminal career as a swindler, but he racked up too much debt and far too many enemies. To turn things around, he joined his brother and became a heister in one of the greatest gangs ever known. Now, recently sprung out of captivity, Houston ordered a bespoke pistol attuned to his shooting tactics to celebrate his newfound freedom.}}'''}}<br>Available In Houston Character Pack<br><br>[[File:Icon Barrel Ext Mod.png|24px]]Obelisk Silencer<br>[[File:Icon Magazine Mod.png|24px]]Extended Mag<br>[[File:Icon Sight Mod.png|24px]]Slate RDS<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Target Practice|When you kill an enemy with a critical hit, this weapon deals 25% extra damage for 5 seconds.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Hard Cough
+|damage_base=116.1 / 2.1
+|ammo_base=10 / 100
+|accuracy_base=67
+|handling_base=49
+|recoil_base=21
+|stability_base=41
+|damage_preset=116.1 / 2.1
+|ammo_preset=10 / 100
+|accuracy_preset=67
+|handling_preset=48
+|recoil_preset=21
+|stability_preset=40
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|gray|0}}
+|handling_diff={{color|negative|-1}}
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|negative|-1}}
+|positive_stats={{color|positive|+5}} Targeting Speed 
+|negative_stats={{color|negative|-5}} Overall Gunkick<br>{{color|negative|-5}} Overall Swap Speed
+|notes=
+*{{color|skillpd3|Silenced Weapon}}
+*{{color|skillpd3|1.1x}} sight magnification
+}}
+
+{{Pd3presets
+|name=Freedom's Fortune
+|damage_base=116.1 / 2.1
+|ammo_base=10 / 100
+|accuracy_base=67
+|handling_base=49
+|recoil_base=21
+|stability_base=41
+|damage_preset=116.1 / 2.1
+|ammo_preset=18 / 108
+|accuracy_preset=69
+|handling_preset=44
+|recoil_preset=21
+|stability_preset=41
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|positive|+8}} / {{color|positive|+8}} 
+|accuracy_diff={{color|positive|+2}}
+|handling_diff={{color|negative|-5}}
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|gray|0}}
+|positive_stats={{color|positive|+5}} Overall Spread<br>{{color|positive|+5}} Targeting Speed<br> 
+|negative_stats={{color|negative|-10}} Reload Speed<br>{{color|negative|-5}} Damage Distance<br>{{color|negative|-5}} Overall Swap Speed
+|notes=
+*{{color|skillpd3|Silenced Weapon}}
+*{{color|skillpd3|1.1x}} sight magnification
+*Damage falloff ranges {{color|negative|decreased}} by {{color|skillpd3|0.92m}}
+}}
+</tabber>
+
+==Gallery==
+<gallery>
+File:SP Model 11 Preview.jpg|Inventory preview of the SP Model 11.
+File:SPM11 Hard Cough Preview.jpg|Inventory preview of the Hard Cough Iconic.
+File:SPM11 Freedom's Fortune Preview.jpg|Inventory preview of Houston's Freedom's Fortune Iconic.
+</gallery>
+
+==Trivia==
+*The SP Model 11 is based on the STI Perfect 10.
+**The "Freedom's Fortune" Iconic appears to be a custom configuration of a Staccato 2011 competition gun. 
+{{Navbox PD3 Weapons}}

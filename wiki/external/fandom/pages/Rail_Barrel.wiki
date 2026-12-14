@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Rail Barrel
+|image        = KU59 Rail Barrel.png
+|source       = Base Game
+|cost         = 50
+|stat_1       = Damage Distance
+|stat_1_value = 10
+|stat_2       = Overall Spread
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Overall Gunkick
+|stat_4_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|white|KU-59}}]]
+|trivia       = *The Rail Barrel is based on the Zenitco B-19 AK Gas Tube Cover and B-10M Rail.
+|int_name     = Barrel_KU59_Rail
+|}}

@@ -1,0 +1,15 @@
+{{Infobox weapon mod pd3
+|name         = Biofit Fore-End
+|image        = R880 Biofit Fore-End.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Vertical Recoil
+|stat_1_value = 5
+|stat_2       = Cycle Speed
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]
+|trivia       = *The Biofit Fore-End is based on the ATI Shotforce Pistol Grip Forend.
+|int_name     = Foregrip_R880_Biofit
+|}}

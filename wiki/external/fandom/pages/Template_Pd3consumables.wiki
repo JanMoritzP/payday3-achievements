@@ -1,0 +1,27 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em"
+! colspan=3 style="background-color:hsla(133, 79%, 19%, 0.5); text-align:center; font-size:120%; padding:0.4em;" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan=3 style="padding:0;" | [[File:{{{image|Placeholder.jpg}}}|256px|center]]<div style="line-height:1.4em; text-align:center;"><small>{{{caption|}}}</small></div>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Gameplay
+|-
+| style="width:35%;" | '''Refill Type'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{type|0}}}
+|-
+| '''Refill Amount'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{amount|0}}}
+|-
+| '''Inventory Slot'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{slot|0}}}
+|-
+| '''Carryable'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{carry|0}}}
+|-
+| '''Tradeable'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{trade|0}}}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Other
+|-
+| '''Internal Name'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{int|N/A}}}
+|}

@@ -1,0 +1,16 @@
+{{SkillPD3
+|name = Health Siphon
+|image = HealthSiphon
+|tree = Fortitude 
+|tier = 2
+|exp  = 500
+|basic=  
+When a crewmate heals using one of your Medic Bags, you heal for 40% of the amount they healed. Any amount of healing gained this way that exceeds your total health is gained as Adrenaline instead.
+}}
+==Mechanics==
+When a teammate uses a [[Medic Bag]] placed by you, {{color|positive|40}}% of the amount your teammate healed is applied to your health. 
+
+== Strategy ==
+This skill can work great for teams, but it more acts as only another way of gaining health or adrenaline while also benefiting your teammates. Additionally if your teammate has Medic or Fortitude skills, then the amount gained by the both of you can be increased.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

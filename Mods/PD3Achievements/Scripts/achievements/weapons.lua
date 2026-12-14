@@ -52,7 +52,6 @@ local WEAPONS = {
     { id = "jackknife_se5",     name = "Jackknife SE5", cat = "pistol" },
     { id = "picchio_duro5",     name = "Picchio Duro 5", cat = "pistol" },
     -- class BP_RangedWeapon_Pistol_Yates (2026-12-14 class list); not on the wiki list: rename in tools/text_editor.html
-    { id = "yates",             name = "Yates", cat = "pistol" },
     -- SECONDARY: Revolvers
     { id = "castigo44",         name = "J&M Castigo 44", cat = "revolver" },
     { id = "sforza_bison",      name = "Sforza Bison", cat = "revolver" },
@@ -62,17 +61,15 @@ local WEAPONS = {
     { id = "locomotive12g",     name = "Locomotive 12G", cat = "shotgun" },
     { id = "russell_jb9",       name = "Russell JB-9", cat = "smg" },
     -- SPECIAL: class BP_RangedWeapon_Special_Bessy (DLC "DEMA" = Shopping Spree); not on the wiki list
-    { id = "bessy",             name = "Bessy", cat = "special" },
+    { id = "bessy",             name = "Bessy", cat = "overkill" },   -- Shopping Spree only (Corvo Gunshop)
     -- OVERKILL
     { id = "marcom_mamba",      name = "Marcom Mamba MGL", cat = "overkill" },
     { id = "karl_alfred_m606",  name = "Karl Alfred M606", cat = "overkill" },
     { id = "het5_red_fox",      name = "HET-5 Red Fox", cat = "overkill" },
     { id = "m135_arges",        name = "M135 Arges", cat = "overkill" },
-    { id = "interceptor",       name = "Interceptor", cat = "overkill" },
     { id = "ove9050",           name = "OVE9050", cat = "overkill" },
     { id = "sociopath",         name = "Sociopath", cat = "overkill" },
     -- melee Overkill weapon: class BP_MeleeWeapon_OVK_ThePunch (2026-12-14 class list)
-    { id = "the_punch",         name = "The Punch", cat = "overkill" },
 }
 
 local function define(R)

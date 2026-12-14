@@ -1,0 +1,155 @@
+{{Weapon-Tabs|pd2=Chimano 88|akimbo=Akimbo Chimano 88|pd3=Stryk 7}}
+{{Infobox weapon pd3
+|name           = Stryk 7
+|image          = Stryk 7 Icon.png
+|purchase       = 75,000
+|variant        = 75,000
+|unlock         = 25
+|slot           = 2
+|wtype          = 3
+|type           = 2
+|damage         = 60.6
+|armor_pen      = 1.8
+|rpm            = 450
+|mag            = 17
+|max_ammo       = 170
+|ammo_b_min     = 5
+|ammo_b_max     = 7
+|reload_min     = 1.333
+|reload_max     = 1.533
+|equip_time     = 0.167
+|unequip_time   = 0.300
+|falloff_1_dam  = 60.6
+|falloff_1_dist = 1000
+|falloff_2_dam  = 30
+|falloff_2_dist = 2500
+|falloff_3_dam  = 22
+|falloff_3_dist = 2000
+|crit_mult_1    = 3.00
+|crit_dist_1    = 1000
+|crit_mult_2    = 2.10
+|crit_dist_2    = 1500
+|crit_mult_3    = 1.40
+|crit_dist_3    = 2000
+|recoil         = 60
+|stability      = 34
+|accuracy       = 55
+|handling       = 66
+|int_name    = Stryk7}}{{Description|This bestselling pistol has a stellar rate of fire. Only friend you'll ever need.}}
+
+The '''Stryk 7''' is a pistol in ''[[PAYDAY 3]]'', that can be purchased from the [[Crimebonds#Loud_Collection|Enforcer Crimebond]].
+
+==Overview==
+The Stryk 7 boasts a much larger ammo pool, ammo pickup, fire rate, and reload speed compared to other pistols. While these stats increase the strength of the Stryk 7, it does fall short on damage.
+
+The lower damage of the weapon is somewhat alleviated by the slightly increased armor penetration. It's recommended to invest [[Skills (Payday 3)|Skill Points]] into various Skills within the Hitman tree to get the Stryk 7 to be on par with other similar weapons in its category. [[Bullseye]] focuses heavily on increasing the damage of pistols, which additionally deals a greater amount of damage against marked enemies. This synergizes extremely well with [[Spotlight]], also within the Hacker tree, allowing for [[Flashbang Grenade|Flashbang Grenades]] to mark enemies, including Standard or Heavy SWAT.
+
+Like other pistols, the Stryk 7 does fall short at longer ranges, both due to increased inaccuracy and damage falloff.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*Large magazine size
+*Large ammo pool
+*Low recoil
+|cons=
+*Low damage
+}}
+
+==Available Modifications==
+<tabber>
+Barrel Extensions=
+{{UniExtPis}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Friction Grip
+|image        = S7 Friction Grip.png
+|source       = Base Game
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]
+|trivia       = *The Friction Grip is based on the Hogue HandALL Universal Full Size Grip Sleeve.
+|int_name     = Grip_Stryk7_Friction
+|}}
+{{Infobox weapon mod pd3
+|name         = Ribbed Grip
+|image        = S7 Ribbed Grip.png
+|source       = Base Game
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]
+|trivia       = *The Ribbed Grip is based on the HWZ 2019 Glock 17 Beavertail Adapter.
+|int_name     = Grip_Stryk7_Friction
+|}}
+{{Infobox weapon mod pd3
+|name         = Grained Grip
+|image        = S7 Grained Grip.png
+|source       = Base Game
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]
+|trivia       = *The Grained Grip is based on the Handleitgrips Glock 17 Tape Wrap Grip.
+|int_name     = Grip_Stryk7_Grained
+|}}
+
+|-|Magazine=
+{{UniMagPis|S7|S7|a SIG-Sauer 31 round magazine for the Glock 17|a Magpul 9x19mm Speedplate attached onto the default Stryk 7 magazine|17|170|31|186|Base Game||Quick-Pull Mag|15|{{color|positive|increases}} from {{color|skillpd3|170}} to {{color|skillpd3|186}}}}
+
+|-|Sight=
+{{UniSigPis}}
+
+|-|Perk=
+{{UniPerPis}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+S7 Hard Liquid Icon.png|{{color|white|'''{{Tooltip|Hard Liquid| know, at times, you need to blow off some steam and go all in. And when you're in that kind of mood, this one is for you. Perfectly balanced and effective, this stylish piece will have you shooting in style, baby!}}'''}}<br>[[File:PD3 Cash Icon color.png|18px]]10,000,000<br><br>[[File:Icon Barrel Ext Mod.png|24px]]Compact Compensator<br>[[File:Icon Magazine Mod.png|24px]]Extended Mag<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Bleed|When you do health damage to an enemy you have a 25% chance to affect them with bleed, causing them to take 50 damage every 2 seconds for 6 seconds.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Hard Liquid
+|damage_base=60.6 / 1.8
+|ammo_base=17 / 170
+|accuracy_base=55
+|handling_base=66
+|recoil_base=60
+|stability_base=34
+|damage_preset=60.6 / 1.8
+|ammo_preset=31 / 186
+|accuracy_preset=55
+|handling_preset=63
+|recoil_preset=63
+|stability_preset=34
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|positive|+14}} / {{color|positive|+16}} 
+|accuracy_diff={{color|gray|0}}
+|handling_diff={{color|negative|-3}}
+|recoil_diff={{color|positive|+3}}
+|stability_diff={{color|gray|0}}
+|positive_stats={{color|positive|+10}} Vertical Recoil<br>{{color|positive|+5}} Vertical Gunkick
+|negative_stats={{color|negative|-10}} Horizontal Recoil<br>{{color|negative|-10}} Overall Reload Speed
+}}
+</tabber>
+==Gallery==
+<gallery>
+File:Stryk 7 Preview.jpg|Inventory preview of the Stryk 7.
+File:S7 Hard Liquid Preview.jpg|Inventory preview of the Hard Liquid Iconic.
+</gallery>
+==Trivia==
+*The Stryk 7 is based on the Glock 17 Gen5.
+*The in-game name could be a reference to an infamous scene from ''Die Hard 2'', in which a Glock 17 is misidentified as a "Glock 7".
+{{Navbox PD3 Weapons}}

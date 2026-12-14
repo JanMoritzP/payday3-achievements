@@ -1,0 +1,133 @@
+{{Game-Tabs|pd2=Armors|pd3=Armor Frames}}
+This is the list of all available '''Armor Frames''' that players can equip and customize in [[PAYDAY 3|''PAYDAY 3'']].
+
+== Armor Frames ==
+<tabber>
+Medtech Frame=
+{{Armor 2.0 payday3|Medtech Frame Icon|1|4|None|-20%|4|First Aid Kits replenish an additional 40 health points.|Not the toughest, but the lightest of the bunch—perfect for a field medic. If you want to be quick on your feet and run support for your crew, this is the one for you.|name=MedTech Frame}}
+|-|Specialist Frame=
+{{Armor 2.0 payday3|Specialist Frame Icon|2|4|Light|+0%|3|If you have a tool in your loadout, you start the heist with 1 additional tool of that type.|If you love gadgets, this will give you an edge. Well-adapted and perfectly balanced for the discerning professional.|name=Specialist Frame}}
+|-|Vanguard Frame=
+{{Armor 2.0 payday3|Vanguard Frame Icon|2|3|None|+20%|2|Whenever you kill an enemy, restore 1 point of trauma to your armor plate.|Trading downs in favor of more ammo, this armor rewards aggression. It lets you harness the momentum of combat to replenish your armor plate trauma.|name=Vanguard Frame}}
+|-|Saboteur Frame=
+{{Armor 2.0 payday3|saboteur Frame Icon|3|4|Medium|+20%|3|If you have no throwables for 15 seconds, replenish 1 throwables.|Getting on the heavier side, but your pockets are deep enough for all those throwables and some extra ammo. This armor frame is well adapted for those full-on guns blazing moments.|name=Saboteur Frame}}
+|-|Survivalist Frame=
+{{Armor 2.0 payday3|Survivalist Frame Icon|3|5|Medium|+0%|3|First Aid Kits replenish an additional 40 health points.|More downs and armor chunks at the cost of some added weight. It helps you recover and stay standing under pressure.|name=Survivalist Frame}}
+|-|Mercenary Frame=
+{{Armor 2.0 payday3|Mercenary Frame Icon|4|4|Heavy|+40%|2|When one of your armor plates breaks, you gain damage immunity for 2 seconds.<br>{{Color|negative|UNLISTED: Using an Armor Repair Kit or Armor Bag prevents all armor damage for 3 seconds.}}|Built to carry plenty of ammo and endure the harshest punishment, but it's heavy and slow. However, the amount of armor and ammunition it holds is second to none.|name=Mercenary Frame}}
+</tabber>{{Color|negative|Note: as of current, the description for the Mercenary Frame erroneously does not include the detail of a passive buff that grants full damage immunity upon using an Armor Repair Kit<ref>https://www.reddit.com/r/paydaytheheist/comments/1kzjm9j/hey_quick_question_what_is_this_third_buff/</ref>.}}
+
+== Armor Plate Types ==
+<tabber>
+Resistant Plate=
+{{Armor plate types payday3|NormalArmorIcon|40%|0|1.2s|% of damage taken is applied as permanent trauma damage|name=Resistant Plate|Interwoven with ultra-high-molecular-weight-polyethylene, this plate offers good ballistic protection.}}
+|-|Adaptive Plate=
+{{Armor plate types payday3|AdaptiveArmorIcon|25%|-1|1.8s|Fully regenerates as long as the armor plate doesn't break|name=Adaptive Plate|Using a blend of lab-grown liquid Pantheon Silk, this armor utilizes non-Newtonian mechanics to stop and disperse kinetic energy.}}
+|-|Impact Plate=
+{{Armor plate types payday3|ShieldArmorIcon|0%|-1|3s|Fully regenerates even if the armor plate breaks|name=Impact Plate|Utilizing lattices of smart metal that feed off kinetic energy, these plates are capable of fully repairing themselves.}}
+</tabber>
+
+== Mechanics (Armor 2.0) ==
+Armor value is the amount of damage that can be sustained without draining health. Each armor type has a certain amount of available 'chunks' that serves as individual armor 'health' segments. It blocks direct health damage and, depending on the armor type, provides damage reduction and "trauma damage".
+
+=== Chunks ===
+Armor functions via a "chunk" system. Essentially, armor have segmented health bars that blocks and absorbs a certain amount of damage and trauma damage before it is broken (applies mostly to Resistant and Adaptive Plates).
+
+A chunk is not consumed until it takes complete trauma damage, which then the chunk will be completely lost and cannot be repaired with a repair kit, requiring the use of armor bags. Trauma damage does not affect Adaptive Plates until the chunk's segment has been fully consumed, and Impact Plates are not affected by trauma damage at all.
+
+=== Damage Reduction & Trauma damage ===
+'''Damage reduction''' is the damage reduced by armor chunks. For resistant plate types, damage reduction is applied before trauma damage and can be regenerated.
+
+'''Trauma damage''' on Resistant Plates chunks is the amount and ''(ambiguous)'' percentage of damage the armor type will take as 'permanent' damage, being unable to fully regenerate unless repaired by a repair kit or fully replaced with an armor bag.
+
+Once armor is depleted, health will be drained instead. The armor value does not impact the regeneration speed of the armor, and instead is affected by the plate type and armor frame type.
+
+Law enforcers must break players' armor before they are able to damage their health. Similarly to ''[[PAYDAY 2]]''<nowiki/>'s armor system, this leads to a technique called armor-gating where regenerating any value of armor would nullify the full damage. However, such techniques may only apply to Adaptive Plates due to their ability to regenerate fully as long as the chunk is not lost, while Resistant Plates will be unable to nullify the damage entirely due to trauma damage and Impact Plates not being affected by certain skills.
+
+=== Speed ===
+Speed is the speed at which the player moves. Depending on the movement penalty incurred by the amount of an armor frame's chunks, the penalty can range from None, Light, Medium, and Heavy.
+
+The player's speed can be further penalized or increased depending on circumstances or skills used, such as carrying two bags with [[Beast Of Burden|Beast of Burden]] basic, which ordinarily would incur a movement penalty, unless it is aced.
+
+=== Dodge ===
+A returning feature from ''PAYDAY 2''<nowiki/>'s iteration introduced in the Skills 2.0 update, Dodge is the probability a hit from a ranged or melee source will deal no damage. Dodge can only be activated if the Ghost tree is active. The value of dodge is determined by a player's armor plate.
+
+=== Customization ===
+Armor 2.0 allows players to customize their armor 'frames' and 'chunks'. Armor frames provide or subtract the amount of available ammo, grants certain passives and allocates available plate slots (chunks) depending on the frame selected. As such, customization will give players a certain amount of subtracted 'downs' (how many times a player can go down before going into custody; minimum 1 down) and how long their armor will take to regenerate.
+
+==Armors (Pre-2.0)==
+Prior to the May 26th 2025 update, ''PAYDAY 3'' provided the following available armors.<tabber>
+Light Ballistic Lining=
+{{Armor payday3
+|1=BallisticVest
+|name=Light Ballistic Lining
+|2=2
+|3=6s
+|4=3
+|5=25%
+|6=Light
+|7=35%
+|8=Unlocked by default
+|9=Kevlar, combined with ultra-high-molecular-weight polyethylene, gives the wearer some ballistic protection while maintaining a lower overall weight for increased mobility.}}
+|-|Medium Ballistic Lining=
+{{Armor payday3
+|1=CombatVest
+|name=Medium Ballistic Lining
+|2=3
+|3=8s
+|4=3
+|5=25%
+|6=Medium
+|7=35%
+|8=Level 8
+|9=Flexible ceramic lattice Inserts, interwoven with ultra-high-molecular-weight polyethylene. More weight gives the wearer greater ballistic protection but lowers movement speed.
+}}
+|-|Standard Lining=
+{{Armor payday3
+|1=Suitonly
+|name=Standard Lining
+|2=1
+|3=3s
+|4=4
+|5=25%
+|6=None
+|7=35%
+|8=Level 18
+|9=Polyethylene suit lining for a slick, lightweight option. Provides limited ballistic protection, but its low weight enables fastest possible movement speed.}}
+|-|Adaptive Armor=
+{{Armor payday3
+|1=adapt
+|name=Adaptive Armor
+|2=2
+|3=4.5s
+|4=2
+|5=5%
+|6=Light
+|7=0%
+|8=Level 26
+|9=By incorporating a proprietary blend of lab-grown liquid Pantheon Silk, this armor utilizes non-Newtonian mechanics to stop and disperse kinetic energy. This enables the armor to minimize any physical damage it might sustain.
+}}
+|-|Heavy Ballistic Lining=
+{{Armor payday3
+|1=HeavyBallisticVest
+|name=Heavy Ballistic Lining
+|2=4
+|3=10s
+|4=2
+|5=25%
+|6=Heavy
+|7=35%
+|8=Level 34
+|9=Custom steel and ceramic fused with ultra-high-molecular-weight polyethylene. This heavy armor sacrifices movement speed in exchange for maximum protection while maintaining a sharp look.
+}}
+</tabber>
+
+== Trivia ==
+* In the September 2024 Operation Medic Bag development blog announcing Armor 2.0, Impact Plates were originally called Shield Plates<ref>https://www.paydaythegame.com/news/payday3/2024/09/medicbag-update29/</ref>.
+* Prior<nowiki/> to the announcement and release of Armor 2.0, ''PAYDAY 3''<nowiki/>'s armor system was a major controversy among the ''PAYDAY'' community due to it<nowiki/>s extreme departure from ''PAYDAY: The Heist'' and ''PAYDAY 2''<nowiki/>'s original armor mechanics. <nowiki/>On release and during the Beta Technical Test, ''PAYDAY 3''<nowiki/>'s armor system exclusively used what is now the Resistant Plate type across all of its available armor types, which proved unpopular as it forced players to rely on armor bags for survival and causing other types of equipment (such as Sentries, Medic Bags and Ammo Bags) to become secondary and borderline obsolete on tougher difficulties due to the importance of armor.
+
+== References ==
+<references />
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]
+[[Category:Gameplay (Payday 3)]]

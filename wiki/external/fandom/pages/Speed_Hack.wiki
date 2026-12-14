@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Speed Hack
+|image = SpeedHack
+|tree = Scrambler 
+|tier = 2
+|exp  = 500
+|basic=  As long as you have {{color|rush|RUSH}} and an [[ECM Jammer (Payday 3)|ECM Jammer]] is active, your hacking attempts, phone searches and QR code interactions are {{color|positive|50}}% faster and radios of guards you kill are answered instantly.
+}}
+==Mechanics==
+While {{color|rush|RUSH}} and an ECM Jammer are active the time it takes for, hacking attempts, phone searches, QR lock interactions is {{color|positive|50}}%. Additionally, all guards radios are instantly answered upon death.
+
+== Strategy ==
+This skill both needs a lot to activate, and the benefits it grants aren't too great. While decreased interaction time for some lengthy interactions can be useful and being able to instantly answer radios, it's ultimately not a noteworthy skill.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

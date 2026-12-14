@@ -1,0 +1,65 @@
+{{Game-Tabs|pd2=Frag Grenade|pd3=Frag Grenade (Payday 3)}}
+The '''Frag Grenade''' is a lethal explosive throwable in ''[[PAYDAY 3]]''.
+{{Pd3throwable
+|name = Frag Grenade
+|image = Frag Grenade Icon.png
+|image hud = Frag Grenade HUD.png
+|caption = Throw the grenade, grenade goes boom. Hold it longer, it'll go boom faster. Tale as old as time.
+|slot = Throwable
+|damage = 150
+|arm pen = 2
+|capacity = 3
+|radius = 8m
+|time = 3s
+|int = FragGrenade
+}}
+== Overview ==
+The Frag Grenade is an explosive device that begins a {{color|skillpd3|3}}-second fuse as soon as it is held. Upon detonation, it deals damage in an {{color|skillpd3|8}}-meter radius. Once thrown, the Frag Grenade can bounce off surfaces. By default, players can carry up to {{color|skillpd3|3}} Frag Grenades.
+
+Against enemies, the Frag Grenade will deal {{color|skillpd3|150}} damage to health with an armor penetration of {{color|skillpd3|2}}. When thrown at [[Shield (Payday 3)|Shields]], they will face the direction of the Frag Grenade in an attempt to block the blast. The [[Bulldozer (Payday 3)|Bulldozer]] will take little to no damage from the Frag Grenade.
+
+The [[Skills (Payday 3)|Grenadier Subtree in the Soldier Tree]] offers upgrades to the Frag Grenade.
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Lethal throwable
+* Effective area denial
+* Distracts Shields
+* Staggers enemies not initially killed
+* Enemies not killed will lose most or all armor
+|cons=
+* Collateral risk against civilians
+* Possible self-inflicted damage
+* Ineffective against Bulldozers
+* Not suited for stealth
+* Detonation time starts while held
+}}
+
+== Strategies ==
+Against Shields, since the Frag Grenade causes them to face away from the player and focus on containing the blast, this allows the player to shoot and kill the Shield more easily. Additionally, if [[Sudden Impact]] is equipped, throwing the grenade will cause it to detonate instantly, preventing the Shield from blocking the blast as well as staggering them. This can be achieved by either throwing the Frag Grenade on the floor behind the riot shield, or a wall near the Shield.
+
+== Skill Upgrades ==
+{{SkillPD3New
+|Bombs Away|image=Bombs Away Icon.png|Soldier|Grenadier|1|1|1|For every skill equipped in this branch, Frag Grenades deal {{color|skillpd3|7.5%}} more damage.|The explosion radius of Frag Grenades increases by {{color|skillpd3|0.25}} meters for every skill equipped in this branch.
+}}
+{{SkillPD3New
+|Burn Damage|image=Burn Damage Icon.png|Soldier|Grenadier|2|1|1|Enemies injured by your Frag Grenades suffer an additional {{color|skillpd3|15%}} damage from all sources.|Raise your Frag Grenade damage bonus to {{color|skillpd3|30%}}.
+}}
+{{SkillPD3New
+|Stockpile: Frag Grenades|image=Stockpile Frag Grenades Icon.png|Soldier|Grenadier|2|1|1|If your loadout contains Frag Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Frag Grenade.|You now gain {{color|skillpd3|3}} additional Frag Grenades at the start of a heist.
+}}
+{{SkillPD3New
+|Scavenger|image=Scavenger Icon.png|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.|The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+}}
+{{SkillPD3New
+|Sudden Impact|image=Sudden Impact Icon.png|Soldier|Grenadier|3|1|1|Frag Grenades now explode on impact.|If a Frag Grenade explodes by colliding with an enemy, it deals an additional {{color|skillpd3|40%}} damage.
+}}
+{{SkillPD3New
+|Mad Bomber|image=Mad Bomber Icon.png|Soldier|Grenadier|4|2|2|When your Frag Grenade explodes, it grants a {{color|skillpd3|25%}} chance to restore {{color|skillpd3|1}} Frag Grenade.|After exploding, your Frag Grenade will break into {{color|skillpd3|2}} smaller grenades that each deal {{color|skillpd3|30%}} of the original grenade's damage. Smaller grenades have a {{color|skillpd3|10%}} chance to restore {{color|skillpd3|1}} Frag Grenade.
+}}
+== Trivia ==
+* The Frag Grenade is based on the M67 Hand Grenade.
+* The Steam trading art card for the [[Nader]] shows that their bandoleer initially held Frag Grenades.
+{{Navbox PD3 Weapons}}
+[[Category:Throwable weapons]]

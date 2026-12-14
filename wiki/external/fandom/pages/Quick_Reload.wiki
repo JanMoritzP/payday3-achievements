@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Quick Reload
+|tree = Enforcer
+|tier = 2
+|exp  = 500
+|basic=  As long as you have both {{color|grit|GRIT}} and {{color|edge|EDGE}}, you have increased reload speed.}}
+==Mechanics==
+When both {{color|grit|GRIT}} and {{color|edge|EDGE}}, the amount of time it takes to reload is decreased by 13%.
+
+== Strategy ==
+There is not much inherent skill; it's a great quality of life skill to speed up reloads that may feel lengthy.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,49 @@
+{{Infobox heister
+|title=Corazón
+|image PD3=Corazón%27s_face.png
+|hair=Black
+|voiced=N/A
+|room=N/A
+|portrayed=N/A
+|class=N/A
+|affiliations=[[Dallas]]<br>[[Payday Gang]]
+|build=Muscular
+|language=English, Spanish
+|ethnicity=Hispanic
+|series=[[PAYDAY 3]]
+|gear_ranged=[[Luz y Sombra]]
+|int_name=N/A}}{{Quote|Nathan! Dios mío, 30 years. You could've called!|Corazón greeting [[Dallas]].}}
+Corazón is an upcoming heister for ''[[PAYDAY 3]]'' and will be the tenth playable character in the game.
+== Background ==
+At some point, Corazón was familiar with Dallas, referring to him by his alias Nathan Steele, and was apparently shot in the head by him thirty years prior. It is likely this near-fatal gunshot resulted in Corazón being blind in his left eye, as evident by his scar. Corazón dismisses Dallas' prior attempt on his life either way and treats it as a past inconvenience.
+
+Corazón was at the scene of an apparent transport ambush set up by Dallas, but by then had already killed the SWAT escort team that were guarding him. The truck was then blown up by Corazón.
+
+== Trivia ==
+
+* Corazón is the second paid heister to be added to ''PAYDAY 3'', after [[Jacket]].
+** Technically, Corazón would be the first ''unique'' paid heister added to ''PAYDAY 3'', as Jacket is a crossover character from the Hotline Miami series.
+* Corazón is the third Hispanic heister in the series after [[Sangres]].  
+* "Corazón" means "heart" in Spanish.
+* Corazón is the very first (and technically, the second) heister not to wear some form of dress shoes after [[Sydney]], instead using the slippers (or chanclas, as it's called in some parts of Latin America). 
+** This is unusual for a heister like him to wear slippers, as it leaves his bare foot exposed that would affect him when the temperature is low, especially since it's taking place in New York City, which the climate is rather cold.
+** However, there's an alternate outfit that does make use of dress shoes named '''Guaperas Aftermath'''. It's essentially the same outfit as what Corazón is wearing, but without the slippers.
+* Unlike Sydney & Sangres, who wore fingerless gloves (& to some extent, Jacket, that wrapped the bandages around his hands), Corazón does not wear either gloves, latex or fingerless ones, as most of the Payday gang wears. His hands are fully bare that would leave his entire palm and his fingerprints uncovered. This is extremely counterproductive, considering his profession, as the law would find his fingerprints he left on the crime scenes.
+** This leads to a point of contention of why he does not wear gloves to cover his hands: It could be because he deliberately chose not to or he did not care to because he does not follow the Payday gang's rules. Either way, it is plausible to believe that he would go his own way by not doing so. <!-- Need a better writing in order to have some bearings and cohesiveness that the readers would understand-->
+*** This could make him the first heister that he could potentially betray the Payday gang should he choose to sell them out in exchange for ''Lady Death'' or any organization. <!-- Don't delete this part, but the wording must be better written in order to be more cohesive. Not yet determined if he'll betray the gang.-->
+* Corazón has a noticeable scar on his face (particularly his eye that is missing) the injury he sustained, even his fingers and palms that are burnt. It is not specified which area Dallas shot the area of his face to "blow his brains out", but it could be implied that he shot the right part of his face, and possibly his eye that is now missing. 
+** It leaves ambiguous as to how he could have survived after 30 years of such a severe injury that should've killed him; however, it was "barely an inconvenience" to him. Whether it was by Dallas that shot his brains out or through unexplained assault is unclear.
+*** This leads to further speculation whether Corazón had brain damage after he got shot from Dallas that altered his personality and behaviour. It's not medically (& probably psychologically) clear as to how his personality could alter, or it remains the same as how he once had after the gunshot. It's possible that his psyche may have been keeping him alive after 3 decades from the event, though how he managed it is yet to be proven and explored.
+* Corazón's name was initially leaked in unused voicelines added during Update 3.1.1<ref>https://www.reddit.com/r/paydaytheheist/comments/1y498nn/dallas_callout_for_the_next_heister/</ref>, where he was referred to by Dallas through various insults related to his age, physical appearance, and drug habits.
+* It is implied that Dallas does not like Corazón due to the event that took place 3 decades ago, and this grudge is carried on to the present, but the reason behind that isn't confirmed.
+* Initially in his reveal trailer, Corazón used his [[Atlantis S90|Luz y Sombra]] as a singular version. However, when the High-Tech Crimebond trailer is revealed, he dual wields '''Luz y Sombra''' - the very same one he used in his initial trailer.
+** Strangely, in [https://www.youtube.com/watch?v=EPc0zQx81gw&t=870s behind the scenes] section during the development for Corazón that was not yet named or announced, he dual wields Atlantis S90, but without his iconic '''Luz y Sombra'''. This is because the iconic wasn't implemented yet at the time it was developed. <!-- This last section of the trivia: Credit goes to Niritulm for pointing the part out to me on my blog post. https://payday.fandom.com/wiki/User_blog:Kanodoom/Brand_new_heister_coming_up_in_just_5_days-->
+* During the character design development, there's [https://youtu.be/Cyei5YfpG2o?t=186 several] [https://youtu.be/Cyei5YfpG2o?t=216 concept] [https://youtu.be/Cyei5YfpG2o?t=357 art] on Corazón of which gender would work during the experimentation process, both female and male version. '''Bob''' and other devs have eventually decided to settle on male design. <!-- Something to look into. But there should be an image gallery for the concept art of each.-->
+
+== Videos ==
+<gallery widths="300" spacing="small" position="center" captionalign="center">
+PAYDAY 3- Corazón Reveal Trailer
+</gallery>
+== References ==
+<references />
+{{Navbox PAYDAY 3}}

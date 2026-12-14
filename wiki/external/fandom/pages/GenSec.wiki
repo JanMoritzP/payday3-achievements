@@ -1,0 +1,96 @@
+[[File:Gensec.png|300px|right|thumb]]'''GenSec Industries''', or '''GenSec''' for short, is a private security [[Companies|company]] in the ''PAYDAY'' universe. They provide security of all types throughout the United States, have armored transports for moving goods, and even have their own combat teams.
+
+==Background and Affiliations==
+GenSec Industries was founded in presumably Boston, Massachusetts, sometime before 2011. With [[Captain Winters]], who signed on into GenSec, their combat units, and the help of the Boston PD under the leadership of [[Solomon Garrett]], they purged Boston of its Irish and Italian mafias, completely eradicating them.
+
+=== PAYDAY: The Heist ===
+In 2011 and 2012, they updated their Global Accountable Achievement Standard and Code of Conduct in response to a [[PAYDAY: The Heist|sudden rise in criminal activity]].
+
+=== PAYDAY 2 ===
+In 2013, they started working in "the new frontier"; Washington D.C. GenSec became so prominent in D.C. that by the time [[the Payday Gang]] had [[PAYDAY 2|set base]] in the city, almost every business and government building in D.C. was provided with GenSec's security guards and systems.
+
+It's possible they have connections with [[Murkywater]], as not only does Murkywater use GenSec security systems and guards in facilities [[Shadow Raid|containing items]] of [[Murky Station|extreme secrecy]], they also escort a GenSec armored transport in [[Slaughterhouse]] and its [[Slaughterhouse (Payday 2)|''PAYDAY 2'' remake]]. Given how Murkywater (and GenSec) refused to disclose the contents of the safe from said heist to the [[FBI]], it may seem likely GenSec is not above in doing "dirty practices."
+
+GenSec has strong connections with [[Companies#Titan|Titan]] and [[Companies#White Mesa|White Mesa]]. Titan clearly does, with almost every building using GenSec security systems having [[Stealth#Titan cameras|Titan camera shells]] on the Mayhem difficulty and above, and while the only in-game indication of White Mesa having ties with the company is that the original [[Diamond Heist]] has security boxes with GenSec logos on it similar in design to White Mesa's, their security system is included in GenSec's Premium "Home Security Plan."
+
+GenSec owns a stadium in D.C. named "GenSec Arena." In said arena, GenSec showed off their "Investment Safes" which they claimed to be impenetrable (which the crew [[The Alesso Heist|proved wrong]]), and a DJ named {{w|Alesso}} performed at the arena the same day.
+
+GenSec is apparently spreading their operations, as noted by [[Bain]] when a GenSec truck spawns in [[Reservoir Dogs Heist]] Day 1, taking place in Los Angeles.
+
+According to their website, the company's current Vice President is Jacob Fallere.
+
+In the “Bad for Business” Lost Tape, it is revealed that GenSec is pulling out of the D.C. market. Because of the Payday Gang's successful mass crime spree, their clients are terminating their contracts with them including the Metropolitan Police.
+
+=== PAYDAY 3 ===
+By the events of [[PAYDAY 3]], GenSec appears to be recovering from losses caused by the Payday gang's prior crime spree, as their security guards are used by various corporations and facilities (such as [[No Rest For The Wicked|SCB Bank]], an [[Under The Surphaze|art gallery]], the [[Houston Breakout|New York Supreme Judicial Court]], the [[Diamond District]] and even a [[Boys In Blue|police station]]) and GenSec's armored transport trucks are still used, albeit now escorted by SWAT vans according to [[Shade]]. However, services such as their White Mesa security system and room sensors appear to be no longer in use and are apparently no longer affiliated with Titan, the company specializing in unbreakable cameras and safes.
+
+GenSec's troubles resurfaced after the Payday gang re-emerged in New York. An article in [[The Gateway Report]] briefly alludes to GenSec's troubles from ''PAYDAY 2'' after the events of [[Fear & Greed]]<ref>https://www.thegatewayreport.com/crime/2024/09/stock-market-in-shambles/</ref>, which itself caused GenSec's stocks to plummet (alongside most other companies affected by the Payday gang shorting [[John Concord|Concord's]] stocks). The actual status of GenSec's financial situation is not made clear, but more articles from The Gateway Report detail that GenSec's operating expenses have increased and, despite significant investments and attempts at recovery<ref>https://www.thegatewayreport.com/finance/2025/08/gensec-secures-lifeline/</ref>, the Payday gang's schemes have left GenSec with lawsuits from former GenSec security guards who note the company's poor treatment of its security guards, a far cry from their prestigious Washington D.C. days<ref>https://www.thegatewayreport.com/crime/2025/08/ex-gensec-officer-files-suit/</ref>.
+
+==Services==
+{{Quote|Lowest prices, best quality – all the time, everywhere.|GenSec company motto.}}
+
+=== General ===
+GenSec's primary service is security, indeed providing [[Stealth#Cameras|security cameras]] and guards. To keep areas secure, they provide security panels disabled with [[keycard]]s. They also have other features, including panic buttons, backup generators, and metal shutter systems, seen in various heists.
+
+GenSec also has [[Transport|armored transport vehicles]], used to transport all kinds of valuables, seen and assaulted in various heists.
+
+Security and transportation aren't GenSec's only services. They also have their own combat units, in the form of their [[Enemies (Payday 2)#Private Security Teams|"FTSU" Elite SWAT Teams]], [[Bulldozer (Payday 2)#Skulldozer|Skulldozers]], and [[Captain Winters]].
+
+They also apparently designed and produce custom [[Armors#Flak Jacket|Flak Jackets]] and their special Vivinite alloy.
+
+It's implied they also produce television sets, as the plasma screen on the Death Wish [http://www.overkillsoftware.com/deathwish/ Death Wish announcement site] is labeled "SecScreen."
+
+The [[Vehicles#Falcogini|Falcoginis]] in the [[Car Shop]] heist have "GenSec Grenade Proof Paintjob" stickers on their doors, showing they apparently also manufacture shock-and-shrapnel resistant paint.
+
+Indeed, true to their company slogan, the packages offered by GenSec are marketed at relatively affordable prices, at least compared to the property value and economic income of the establishments and homes known to employ their services.
+
+Although brief, inside the Prospect 3 folder in the [[Dragan Files]], the newspaper clipping detailing [[Jacket|Jacket's]] recent spree does mention a consulting service related to organized crime.
+
+<gallery type="slideshow" position="center" widths="500" crop="true">
+Plans_Home.png|The GenSec Home Security Plan packages.
+Plans_Corporate.png|The GenSec Corporate Security Plan packages.
+</gallery>
+
+=== ''PAYDAY 3'' ===
+While GenSec's current services are unknown due to the losses suffered during the Payday gang's exploits in ''PAYDAY 2'', their security guards are still present and, according to unused dialogue from [[Houston/Quotes (Payday 3)#Cuffed|Houston]], their handcuffs are also issued to guards. Stickers advertising GenSec security are also no longer present, symbolizing GenSec's dwindling presence in the security sector, in addition to their combat units no longer appearing. However, The Gateway Report website's GenSec ad still leads to their website, implying that GenSec's security plan packages may still exist.
+
+GenSec's armored transport vehicles are present and appears to have been further modified, now transporting more valuables and - according to Shade - much more difficult to break in, necessitating the lock of the transport be opened from underneath the car than the Payday gang's prior method of simply drilling or blowing the back door open. However, GenSec's armoured transports are more susceptible to remote hacking, with Shade being able to remotely control armoured trucks once breached and - in the [[Bank Withdrawal]] heist - the trunk being easily breached through a simple hacking tool.
+
+==Personnel==
+[[File:Newpolice.png|250px|right|thumb|A poster advertising the [[Death Wish]] GenSec units.]]
+
+=== ''PAYDAY: The Heist'' & ''PAYDAY 2'' ===
+Their most commonly seen personnel are their security guards, seen in [[Enemies#Security guard|the first game]] and [[Enemies (Payday 2)#Security Guards and First Responders|second game]]. They're weak and usually only have pistols. They sometimes have SMGs and kevlar vests but the latter is cosmetic.
+
+Driving the company's transports, their "GenSec Redshirts" are armed with [[Chimano 88]] pistols and [[Compact-5 (Payday 2)|Compact-5]] sub-machine guns. They are slightly more durable than the normal guard but are still known for being cut down quickly. They are named after and easily identifiable by their red shirts and berets.
+
+On the flipside of durability, the company has its [[Enemies (Payday 2)#Gensec|GenSec Fast Tactical Special Unit Task Force]], better known as "GenSec Elite SWAT Team." They wield [[JP36]] rifles, [[M1014]] shotguns, and [[Jackal]] sub-machine guns, and are equipped with GenSec's [[Armors#Flak Jacket|Flak Jackets]], providing resistance to explosive weaponry.
+
+Their most feared unit is the [[Bulldozer (Payday 2)#Skulldozer|Skulldozer]], outfitted with an EOD suit made out of GenSec's Vivinite alloy and equipped with the [[KSP]] LMG, capable of shredding through criminals in seconds.
+
+Another one of their valued assets is [[Captain Winters]] and his shield squadron, all equipped with [[CMP]] sub-machine guns and Vivinite shields with explosive-reflecting plates. Captain Winters' very presence inspires and invigorates all law enforcers in the field.
+
+=== ''PAYDAY 3'' ===
+The only GenSec personnel currently present in ''PAYDAY 3'' are security guards. All guards have a fixed amount of health, and are equipped with the [[Signature 403]] pistol. [[Modifiers (Payday 3)|Some are equipped with a special vest and radio indicating their important position as the lead guard]] of the location. Although GenSec guards are mostly replaced by cops in the [[Boys In Blue]] heist, one can still be found in the security room. An article from [[The Gateway Report]] states that GenSec's job listing entails a $60 hourly salary, hazard pay, and a yearly survival bonus<ref>https://www.thegatewayreport.com/finance/2024/09/gensec-hirings-and-stock-soares/</ref>.
+
+==Trivia==
+*Given GenSec's name, logo, and main functions, it's possible the company is based on the {{w|G4S}} security services company. G4S, like GenSec, provides security cameras, security systems, and armored transports. However, much like many other security companies in reality, G4S doesn't have SWAT teams or create armors, alloys, TV's, or paint.
+*GenSec was originally called "Generic Security" in early development before being shortened to "GenSec."
+*On their website, GenSec mentions one of their standards being: ''"Respect the right to bear arms, even though that individual looks suspicious and is carrying bags of ammunition and medic supplies whilst trying to hide a mask."'' Despite their antagonism towards the player crew.
+*Despite offering very high-tech, advanced and otherwise top-notch protection measures, GenSec's research into these subjects are of rather dodgy reliability, as evident by the small text on the bottom of their private page (''"Based on research completed by scientists with doubtful resumes"'').
+*According to [[Solomon Garrett]]'s speculations, Bain might have had a mole inside GenSec, since some of his given heists are based on [[Transport|highly confidential]] [[Transport: Train Heist|company information]].
+*GenSec presumably has their own line of merchandise and toys as well, as seen in the [[Counterfeit (Payday 2)|Counterfeit]] heist, where breaking into one of the children's bedrooms shows toy cars with the GenSec logo on it.
+
+=== ''PAYDAY 3'' ===
+*The design of the GenSec guards in ''PAYDAY 3'' changed in-between the Technical Beta and the full release.
+
+==External Links==
+*[http://gensec.biz/ GenSec's Official Website]
+
+== References ==
+<references />
+{{Navbox PAYDAY 1}}
+{{Navbox PAYDAY 2}}
+[[Category:PAYDAY 1]]
+[[Category:PAYDAY 2]]
+[[Category:PAYDAY 3]]

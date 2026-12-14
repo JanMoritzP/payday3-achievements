@@ -1,0 +1,38 @@
+{{Infobox character|Box title=Blaine Keegan|image=File:Keegan pd3.png|name=Keegan|language=English|hair=White|caption=Blaine Keegan on the mission prompt for [[Touch The Sky]] in [[PAYDAY 3]].|class=Contractor|voiced=Nathan Osgood|portrayed=Unknown}}{{Quote|I got a heist in Dallas. You got a guy named [[Dallas]]. It just makes sense!|Blaine Keegan ([[Hostile Takeover]])}}
+'''Blaine Keegan''' is the employer of [[Gemma McShay]] in ''[[PAYDAY 2]]'' and a contractor in ''[[PAYDAY 3]]''.
+
+== Background ==
+
+=== ''PAYDAY 2'' ===
+Alluded to several times, he makes his first appearance in the [[Hostile Takeover]] heist, where he contacts the gang to ruin the research of his rival Alice Rainey's company, SERA Inc., so that he can transition into the Texas Oil trade. He successfully achieves his goal after the Payday gang destroys the rival's oil rig and assassinates the chief of security.
+
+=== ''PAYDAY 3'' ===
+In ''PAYDAY 3'', he makes contact with the Payday gang once again, offering information on Mason Laurent, an ex-Murkywater mercenary working with John Concord in orchestrating the conspiracy that almost killed the retired Payday gang members.
+
+== Contracts ==
+
+=== '''''PAYDAY 2''''' ===
+*[[Hostile Takeover]]
+*[[Crude Awakening]]
+
+=== '''''PAYDAY 3''''' ===
+
+*[[Touch The Sky]]
+
+== Trivia ==
+
+* Blaine Keegan serves as the contractor for the final heists of both ''PAYDAY 2'' and ''PAYDAY 3'', though in the latter game's case, it was the final heist of the base game before the release of The Bad Apple DLCs.
+* Blaine Keegan was originally going to be the contractor for [[99 Boxes]] until Starbreeze got Ice-T to voice a new contractor named Mac.
+
+*
+
+== Gallery ==
+
+{{Navbox PAYDAY 3}}
+
+
+{{Navbox PAYDAY 2}}
+[[Category:Characters]]
+[[Category:Characters (Payday 2)]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]

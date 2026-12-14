@@ -1,0 +1,15 @@
+{{SkillPD3New
+||image=Thrill Seeker Icon.png|Conman|Imposter|1|1|2|While you are unmasked, your Adrenaline no longer decreases.
+|If you are unmasked and have Adrenaline, you will move faster.
+}}
+
+== Mechanics ==
+The Basic version allow players to retain their current level of adrenaline as long as they are unmasked.
+
+The Aced version makes you move faster when unmasked.
+
+== Strategy ==
+This skill in both forms is only ever useful when unmasked, being completely useless once the heist goes loud. As such, this is only fit for stealth-oriented builds, but even then, it is only useful on heists that allows for unmolested movement, as jumping is not allowed in [[Social Stealth#Casing Mode|Casing Mode]].
+{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

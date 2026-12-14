@@ -1,0 +1,48 @@
+{{For|DLC in [[PAYDAY 3]]|the character included|Jacket}}
+{{Game-Tabs|pd2=Jacket Character Pack|pd3=Jacket Character Pack (Payday 3)}}
+{{Pd3dlc
+|name       = Jacket Character Pack
+|image      = File:Jacket Character Pack Art.png
+|caption    = Jacket Character Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Deep Silver 
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X<br>Xbox Series S
+|release    = February 3, 2025
+|price      = $4.99 USD
+|type       = 3
+|store      = Steam Store<br>Epic Games Store<br>PlayStation Store<br>Xbox Store
+}}
+The '''Jacket Character Pack''' is [[Downloadable content (Payday 3)|DLC]] for ''[[PAYDAY 3]]''. It is the second character pack and the first collaborative DLC for purchase. Unlike its predecessor, ownership of any of the ''Hotline Miami'' games is '''not''' required.
+
+Purchasable items for the '''Jacket Character Pack''' can be found under '''Jacket Contraband''' in the Vendors menu.
+==Characters==
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="portrait" bordercolor="transparent" bordersize="none">
+File:JacketHDportrait.webp|link=Jacket|'''[[Jacket|{{color|white|Jacket}}]]'''
+</gallery>
+==Cosmetics==
+<tabber>Mask=
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="portrait" bordercolor="transparent" bordersize="none">
+File:Richard Rising Icon.png|link=Masks (Payday 3)|'''[[Masks (Payday 3)#Jacket_Contraband|{{color|white|Richard Rising}}]]'''
+</gallery>
+|-|Charms=
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="portrait" bordercolor="transparent" bordersize="none">
+Letterman Charm.png|link=Charms (Payday 3)|'''[[Charms (Payday 3)#DLC|{{color|white|Letterman}}]]'''
+</gallery>
+|-|Stickers=
+<gallery columns="4" captionalign="center" captionsize="large" hideaddbutton="true" widths="128" orientation="portrait" bordercolor="transparent" bordersize="none">
+Richard 1989 Sticker.png|link=Stickers|'''[[Stickers#DLC|{{color|white|Richard 1989}}]]'''
+</gallery>
+</tabber>
+
+==Weapons==
+<tabber>Preset=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Miami Decadence Icon.png|link=Tribune 32|'''[[Tribune 32#Preset|{{color|white|Miami Decadence}}]]'''
+</gallery>
+|-|Overkill=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Sociopath Icon.png|link=Sociopath|'''[[Sociopath|{{color|white|Sociopath}}]]'''
+</gallery>
+</tabber>
+[[Category:PAYDAY 3]]
+{{Payday 3 DLC}}

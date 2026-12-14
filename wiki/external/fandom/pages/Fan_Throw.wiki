@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Cutthroat|3|1|1|Hurl {{color|skillpd3|2}} Throwing Knives at once in a deadly arc. This manuever costs {{color|skillpd3|2}} Throwing Knives.|The number of Throwing Knives you can toss at once increases to {{color|skillpd3|3}}. This will only cost {{color|skillpd3|2}} knives.|image=Fan Throw Icon.png}}
+
+== Mechanics ==
+The Basic version allows the heister to throw 2 knives instead of just one. However, this action costs 2 knives as well.
+
+The Aced version boosts the throwing effect to let rip 3 knives now, as well as the fact that this action still only costs just 2.
+
+== Strategy ==
+Playtesting needed.{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

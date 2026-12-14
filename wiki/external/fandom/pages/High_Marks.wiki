@@ -1,0 +1,14 @@
+{{SkillPD3New||Hacker|Black Hat|3|2|3|Take {{color|skillpd3|4%}} less damage for each marked enemy within {{color|skillpd3|10}} meters, up to a cap of {{color|skillpd3|40%}}.|Your damage reduction from marked enemies now extends to your entire crew. Multiple interactions of this skill do not stack.|image=High Marks Icon.png}}
+
+== Mechanics ==
+The Basic version grants the heister a 4% damage reduction for every marked enemy within 10 meters up to a total of 40% damage reduction at max.
+
+The Aced version grants this bonus to the entire crew. However, if more than one player has this skill, they don't not add to one another. Only one, presumably the highest bonus, is applied.
+
+== Strategy ==
+The Basic version of this skill grants a heister turned Hacker a sizeable damage reduction, potentially up to the same amount of damage reduction Resistant Plates provide. It should be graciously noted that the heister in question must be with a relatively close range of the marked enemies to acquire such a large bonus, so working with tools that mark enemies, CCTV cameras, and Flashbangs are a must to accomplish this. 
+
+The Aced version spreads the damage bonus in the given moment to all other crewmates, presumably regardless of distance to the heister or the targets (playtesting needed.) As mentioned before, this skill does not stack (or add together) with other heisters also actively applying this skill.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

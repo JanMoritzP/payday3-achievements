@@ -8,7 +8,7 @@
 `/Script/Starbreeze.SBZMeleeComponent:Multicast_ReplicateExplosion`
 
 - Calls: 43 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (20), Rock the Cradle (11), Party Powder (6), Road Rage (6)
+- Where: Turbid Station (20), Rock the Cradle (11), Road Rage (6), Party Powder (6)
 - Samples:
   - `[Road Rage t=33s] self=SBZPlayerMeleeComponent SBZMeleeComponent  Result=ScriptStruct SBZExplosionResult`
   - `[Road Rage t=37s] self=SBZPlayerMeleeComponent SBZMeleeComponent  Result=ScriptStruct SBZExplosionResult`

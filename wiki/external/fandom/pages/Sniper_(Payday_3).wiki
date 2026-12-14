@@ -1,0 +1,51 @@
+{{Game-Tabs|pdth=Sniper (PAYDAY: The Heist)|pd2=Sniper (Payday 2)|pd3=Sniper (Payday 3)}}
+{{Infobox enemy pd3
+|name=Sniper
+|type=Sniper Unit
+|image=PD3 Sniper New.png
+|hb_nom=80
+|hb_har=88
+|hb_ver=100
+|hb_ovk=112
+|ma_nom=0
+|ma_har=0
+|ma_ver=0
+|ma_ovk=0
+|ap_nom=0
+|ap_har=0
+|ap_ver=0
+|ap_ovk=0
+|int_name=sniper
+|va=N/A
+}}
+
+The '''Sniper''' is a special enemy in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''.
+
+== Overview ==
+
+Snipers spawn outside of the accessible areas of the map, training powerful rifles on players from afar, occasionally repositioning to get a better shot on heisters. They can be found by the prominent red laser they emit from their gun that tracks a heister, training on them until they are prepared to take a shot. Sniper shots are loud, and can be heard by every player on the map.
+
+Once a Sniper's laser has tracked a player for a long enough time, they are set to take a shot, and will do so within quick succession. Being hit by a Sniper's shot will remove entire plates of armor from the heister who was hit, with the amount of lost plates depending on the [[Risk Level|difficulty]]. After firing, they will return to targeting, beginning the cycle all over again until they have no targets to shoot.
+
+== Strategy ==
+After Update 2.1.2, Snipers are a far bigger threat than they were ever before. As they fire much faster and spawn in larger groups on Overkill difficulty, up to three Snipers can simultaneously target a heister at once, taking heisters down extremely quickly if they aren't dispatched quickly enough. As such, Snipers are immediate threats to players' existence, and must be prioritised before they can wipe out a crew.
+
+If a heister breaks line of sight with a Sniper after their laser finishes calibrating but before they have taken a shot, the Sniper will shoot anyway. Baiting Sniper shots can be a good method of reducing their impact, not to mention that they will have difficulty targeting covered or indoor targets to begin with. However, their increased firerate makes it difficult to bait snipers, unless you're peaking from behind cover.
+
+Furthermore, Snipers do not have a lot of health, and can easily be dispatched with an accurate weapon and careful aim. Most secondaries are capable of this.
+
+Occasionally, a sniper may strangely behave by leaving their sniping post, pulling out their pistol to engage heisters. This happens rarely on [[Cook Off (Payday 3)|Cook Off]]. In this case, the sniper is completely helpless and deal laughable damage, enabling heisters to just kill these snipers on the spot.
+
+== Trivia ==
+* On some heists (such as [[Cook Off (Payday 3)|Cook Off]]), snipers may leave their usual sniping area and roam the area.
+* Snipers use a modified [[Reinfeld 900S]].
+** While roaming, snipers will pull out a pistol. This pistol is an uniquely textured [[Signature 403]].
+*The Sniper and the Cloaker are the only two units in the game without armor.
+** The sniper also has the least amount of health out of all the special units, only having 40 while all the other units (including non-specials) have around 150 or more health.
+
+== Gallery ==
+<gallery>
+File:Sniper PD3.png|A Sniper's red laser.
+File:He's on his way.png|A Sniper on the field after leaving his usual sniping position, likely to deal with the Payday Gang for once and for all.
+</gallery>{{Navbox PAYDAY 3}}
+[[Category:Special enemies (Payday 3)]]

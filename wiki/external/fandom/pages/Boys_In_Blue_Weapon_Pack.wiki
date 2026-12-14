@@ -1,0 +1,93 @@
+{{Quote|The Boys in Blue Weapon Pack contains three weapons with plenty of mods, as well as a charm and a sticker.|The Shop Description}}
+{{Pd3dlc
+|name       = Boys In Blue Weapon Pack
+|image      = File:Boys in Blue Weapon Pack DLC.jpg
+|caption    = Boys In Blue Weapon Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = {{tooltip|Deepsilver|Originally published by Deepsilver - now published by Starbreeze Entertainment}}
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X/S
+|release    = June 27, 2024
+|price      = $3.99 USD
+|type       = 2
+|store      = [https://store.steampowered.com/app/2450694/PAYDAY_3_Boys_in_Blue_Weapon_Pack/?gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Steam Store]<br>[https://store.epicgames.com/p/payday-3--boys-in-blue-weapon-pack?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=boysinblue&utm_term=epic-store-weapon-pack&utm_content=website&gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PD3WEAPONCHAP2US?gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 PlayStation Store]<br>[https://www.xbox.com/en-us/games/store/payday-3-boys-in-blue-weapon-pack/9nz2vpwf4vzm Xbox Store]
+}}
+The '''Boys In Blue Weapon Pack''' is the third paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]'', released on June 27, 2024, alongside the [[Boys In Blue Tailor Pack]] and [[Boys In Blue|Boys In Blue heist]].
+
+Once purchased, {{color|skillpd3|1}} blank variant of each weapon with its exclusive mods, along with cosmetics, will be added to the player's inventory for free, with further weapon variants available for purchase. Universal mods will become available for purchase with in-game money from [[Gage]] in the Vendors menu.
+==[[Weapons (Payday 3)|Weapons]]==
+<tabber>Primary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Adelig RG5 Icon.png|link=Adelig RG5|'''[[Adelig RG5|{{color|dlc|Adelig RG5}}]]'''
+ATK-7 Icon.png|link=ATK-7|'''[[ATK-7|{{color|dlc|ATK-7}}]]'''
+</gallery>
+|-|Secondary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bullkick 500 Icon.png|link=Bullkick 500|'''[[Bullkick 500|{{color|dlc|Bullkick 500}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>
+Universal=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Whisper Wrap Silencer.png|link=Whisper Wrap Silencer|'''{{color|dlc|Whisper Wrap Silencer}}'''
+Snapshot Clear-Tag.png|link=Snapshot Clear-Tag|'''{{color|dlc|Snapshot Clear-Tag}}'''
+Rigger Handstop.png|link=Rigger Handstop|'''{{color|dlc|Rigger Handstop}}'''
+</gallery>
+|-|Adelig RG5=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+ARG5 CQC Barrel.png|link=CQC Barrel|'''{{color|dlc|CQC Barrel}}'''
+ARG5 Ranged Barrel.png|link=Ranged Barrel|'''{{color|dlc|Ranged Barrel}}'''
+Contoured Grip.png|link=Contoured Grip|'''{{color|dlc|Contoured Grip}}'''
+Cut-Tac Grip.png|link=Cut-Tac Grip|'''{{color|dlc|Cut-Tac Grip}}'''
+Smooth Fluted Grip.png|link=Smooth Fluted Grip|'''{{color|dlc|Smooth Fluted Grip}}'''
+ARG5 Compact Mag.png|link=Compact Mag|'''{{color|dlc|Compact Mag}}'''
+ARG5 Extended Mag.png|link=Extended Mag (Payday 3)|'''{{color|dlc|Extended Mag}}'''
+ARG5 Quick-Pull Mag.png|link=Quick-Pull Mag|'''{{color|dlc|Quick-Pull Mag}}'''
+ARG5 HQ.png|link=HQ|'''{{color|dlc|HQ}}'''
+ARG5 Light Frame.png|link=Light Frame|'''{{color|dlc|Light Frame}}'''
+ARG5 TQ.png|link=TQ|'''{{color|dlc|TQ}}'''
+</gallery>
+|-|ATK-7=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Contoured Grip.png|link=Contoured Grip|'''{{color|dlc|Contoured Grip}}'''
+Cut-Tac Grip.png|link=Cut-Tac Grip|'''{{color|dlc|Cut-Tac Grip}}'''
+Smooth Fluted Grip.png|link=Smooth Fluted Grip|'''{{color|dlc|Smooth Fluted Grip}}'''
+ATK7 Compact Mag.png|link=Compact Mag|'''{{color|dlc|Compact Mag}}'''
+ATK7 Extended Mag.png|link=Extended Mag (Payday 3)|'''{{color|dlc|Extended Mag}}'''
+ATK7 Quick-Pull Mag.png|link=Quick-Pull Mag|'''{{color|dlc|Quick-Pull Mag}}'''
+ATK7 Hollow Frame.png|link=ATK-7|'''{{color|dlc|Hollow Frame}}'''
+ATK7 Rubber Framed Stock.png|link=ATK-7|'''{{color|dlc|Rubber Framed Stock}}'''
+</gallery>
+|-|Bullkick 500=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+B500 CQC Barrel.png|link=CQC Barrel|'''{{color|dlc|CQC Barrel}}'''
+B500 Ranged Barrel.png|link=Ranged Barrel|'''{{color|dlc|Ranged Barrel}}'''
+B500 Tactical Barrel.png|link=Tac Barrel|'''{{color|dlc|Tactical Barrel}}'''
+B500 Hardwood Grip.png|link=Hardwood Grip|'''{{color|dlc|Hardwood Grip}}'''
+B500 Tactical Grip.png|link=Tac Grip|'''{{color|dlc|Tactical Grip}}'''
+B500 Unfluted Cylinder.png|link=Unfluted Cylinder|'''{{color|dlc|Unfluted Cylinder}}'''
+</gallery>
+</tabber>
+
+==Cosmetics==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bullion Bar Icon.png|link=Charms (Payday 3)#DLC|'''[[Charms (Payday 3)#DLC|{{color|dlc|Bullion Bar}}]]'''
+Copnut Icon.png|link=Stickers#DLC|'''[[Stickers#DLC|{{color|dlc|Copnut}}]]'''
+</gallery>
+
+==Gallery==
+<gallery>
+File:BIB WP All.jpg|Render of all the weapons from the store page.
+File:BIB WP Adelig RG5.jpg|Render of the Adelig RG5 from the store page.
+File:BIB WP ATK-7.jpg|Render of the ATK-7 from the store page.
+File:BIB WP Bullkick 500.jpg|Render of the Bullkick 500 from the store page.
+</gallery>
+==Trivia==
+*The theme of the selected weapons centers broadly around the concept of global law enforcement agencies.
+**The ATK-7 - based on the Heckler & Koch MP5A2 - saw frequent use by American SWAT teams and law enforcement agencies around the world from the 1980s to the 2000s. Meanwhile, the Adelig RG5 - based on the Heckler & Koch G3A3 - was used in West Germany by the Bundesgrenzschutz and later adapted to fit various German sniper units.
+**However, the Bullkick 500 - based on the Smith & Wesson Model 500 - is not used by any law enforcement agency.
+***Its inclusion could be a reference to the famous movie quote, "the most powerful handgun in the world," said by the character Dirty Harry in the film of the same name, ''Dirty Harry'', a movie featuring a rogue detective played by Clint Eastwood. At the time, the movie was referencing the Smith & Wesson Model 29's .44 Magnum, which in 1971 was considered the most powerful handgun. Today, the Model 500 is often attributed with that title.
+==External Links==
+*[https://www.paydaythegame.com/payday3/updates/boysinblue/?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=boysinblue&utm_term=webpage-boys-in-blue&utm_content=website&gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Boys In Blue DLC]]

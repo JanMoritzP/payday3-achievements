@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = Widened Breach Stock
+|image        = TAS12 Widened Breach Stock.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 15
+|stat_2       = Overall Spread
+|stat_2_value = 10
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Sprint To Fire Speed
+|stat_4_value = -10
+|comp         = <small>'''Shotguns:'''</small><br>[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The Widened Breach Stock is based on the Franchi SPAS-12 Fixed Stock.
+|int_name     = Stock_TAS12_Stock1
+|}}

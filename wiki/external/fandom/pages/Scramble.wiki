@@ -1,0 +1,12 @@
+{{SkillPD3
+|name= Scramble
+|tree= Tactician
+|tier= 7
+|exp= 8000
+|basic= Any stun effects you apply last {{color|positive|20}}% longer.}}
+== Strategy ==
+Despite the vague wording of the skill, '''only [[Flashbang Grenade]] and [[Shock Grenade]]''' will be affected by this skill, gaining an extra {{color|positive|1}} second of stun duration. This skill '''does not''' effect [[Infrasonic Mine|Infrasonic Mines]] or the stun caused by camera overloads from [[Hacker|Hacker (Basic)]].
+
+As this skill only works with flashbangs, it serves no use to players not using the throwable. It can be useful for players using the [[Expose]] skill to ignore the armor of enemies, or provide {{color|positive|1}} extra second of breathing room when swarmed by enemies.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

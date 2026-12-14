@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Appliance Breach
+|tree = Hacker
+|tier = 3
+|exp  = 1000
+|basic=  You can activate lures from a distance, as long as you have a clear line of sight.}}
+==Mechanics==
+Lures can be activated from distance if there a clear line of sight. 
+
+== Strategy ==
+While lures do have some use, overall, having to be so close to them to activate them can make their use questionable. Having the ability to use them at a greater distance does finally give them the chance to actually be used as lures to distract guards. Heists like [[Turbid Station]] that feature a lot of lures can benefit from this.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

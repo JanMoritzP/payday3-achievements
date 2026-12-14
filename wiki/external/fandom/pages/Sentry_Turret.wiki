@@ -1,0 +1,56 @@
+{{Game-Tabs|pdth=Sentry gun|pd2=Sentry gun (Payday 2)|pd3=Sentry Turret}}
+The '''Sentry Turret''' is a deployable in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''.
+{{Pd3sentry
+|name = Sentry Turret
+|image = Sentry Turret Icon.png
+|image hud = Sentry Turret HUD.png
+|caption = An automated ally for shootouts. The singularity's coming, so enjoy friendly robots while you can!
+|unlock = ''N/A (always available, research Engineer skill line)''
+|slot = Deployable
+|capacity = 1
+|health = 250
+|damage = 15
+|arm pen = 0.5
+|rate = 400
+|ammo = 126
+|accuracy = 100%
+|range = 12m
+|angle = 140°
+|int = SentryGun
+}}
+
+==Overview==
+The Sentry Turret is a deployable; once placed, it will lock onto and shoot any enemies that come within its range. Unlike the previous Sentry's previous incarnation, ammo is not needed to deploy the Sentry. Instead, each time the Sentry fires, heat will build naturally; additionally, enemies can speed up the heat build-up by shooting the Sentry. As the Sentry heats up, more and more smoke, along with sparks, will show the Sentry's current built-up heat. Additionally, the [[Techie|Techie's]] [[Enemies (Payday 3)#Drones|Tactical Drone]] will target the Sentry.
+
+The [[Skills (Payday 3)|Engineer Subtree in the Mechanic Tree]] skill line focuses on upgrading the '''Sentry Turret'''.
+== Skill Upgrades ==
+{{SkillPD3New
+|Sentry Operator|image=Sentry Operator Icon.png|Engineer|Mechanic|1|1|1|Gain access to the Sentry Turret. Turrets build up heat during combat, and will shut down if overheated. Pick up your turret to cool it off. The Sentry Turret's heat limit increases by {{color|skillpd3|10%}} for each point in this skill line.|The Sentry Turret's Armor Penetration raises by {{color|skillpd3|0.1}} for each point in this skill line.
+}}
+{{SkillPD3New
+|Artificial Ally|image=Artificial Ally Icon.png|Engineer|Mechanic|2|1|2|Your crew receives {{color|skillpd3|10}}% more ammo from ammo pickups while standing within {{color|skillpd3|2}} meters of your Sentry Turret.|Sentry Turrets can now rotate a full {{color|skillpd3|360}} degrees.
+}}
+{{SkillPD3New
+|Repair Job|image=Repair Job Icon.png|Engineer|Mechanic|2|1|2|Perform a quick melee on your Sentry Turret to reduce its heat buildup by {{color|skillpd3|5%}}.|Your quick melee now reduces the Sentry Turret's heat buildup by {{color|skillpd3|25%}}. Zap your turret with a Shock Grenade to cool it down completely.
+}}
+{{SkillPD3New
+|Shields Up|image=Shields Up Icon.png|Engineer|Mechanic|3|2|3|Sentry Turrets suffer {{color|skillpd3|20}}% less heat buildup from enemy attacks and interference.|The reduction to your Sentry Turret's heat buildup increases to {{color|skillpd3|50%}}.
+}}
+{{SkillPD3New
+|Sentry Squad|image=Sentry Squad Icon.png|Engineer|Mechanic|3|2|3|You can now deploy {{color|skillpd3|1}} additional Sentry Turret.|You can deploy {{color|skillpd3|2}} additional Sentry Turrets, but all turrets build up heat {{color|skillpd3|100%}} faster.
+}}
+{{SkillPD3New
+|Machine War|image=Machine War Icon.png|Engineer|Mechanic|4|3|4|When a Sentry Turret kills an enemy, its damage increases by {{color|skillpd3|3%}}. This bonus ends if your turret overheats or is removed from the field.|The Sentry Turret's damage bonus increases to {{color|skillpd3|5%}} and applies to all other turrets in your network. This group bonus no longer ends if you pick up a turret, and any case of overheating only reduces the bonus by {{color|skillpd3|20%}}.
+}}
+
+== Tips ==
+Sentries have {{color|skillpd3|250}} health, which is lowered by {{color|skillpd3|2}} each time it fires. Sentries will fire in {{color|skillpd3|2}} second bursts, each with roughly {{color|skillpd3|14}} bullets. After {{color|skillpd3|9}} complete bursts, the '''Sentry''' will overheat.
+
+Sentries have a range of {{color|skillpd3|12}}-meters, and will disengage with a target if it moves beyond {{color|skillpd3|13}} meters away. Normal sentries can find any unit horizontally within {{color|skillpd3|140°}} of the front of the sentry and {{color|skillpd3|180°}} vertically.
+
+Sentries are best when placed in areas with clear lines of sight over the area, as enemies might run for cover before the sentry has a chance to lock on. Unlike ''[[PAYDAY 2]]'', sentries can be placed on moving surfaces and remain attached. If a heist has a moving objective, such as the armored truck on [[Road Rage]], Sentries can be placed on top and remain attached as the truck moves.
+== Trivia ==
+* Instead of incorporating a real weapon into the Sentry Turret, such as how the ''PAYDAY 2'' Sentry uses the [[Kobus 90]]. The Sentry Turret featured in ''PAYDAY 3'' is an original design.
+** The new incarnation is chambered in 9x19mm, with its firing system manufactured by the in-universe company Kuznetzov.
+{{Navbox PD3 Weapons}}
+[[Category:Deployables (Payday 3)]]

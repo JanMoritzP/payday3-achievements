@@ -8,7 +8,7 @@
 `/Script/Starbreeze.SBZPhoneTool:Multicast_ToggleScreenMode`
 
 - Calls: 15 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (6), Rock the Cradle (5), Party Powder (2), Road Rage (2)
+- Where: Turbid Station (6), Rock the Cradle (5), Road Rage (2), Party Powder (2)
 - Samples:
   - `[Road Rage t=221s] self=BP_PhoneToolClickable_C BP_PhoneToolClickable_C_2147468575  NewScreenState=2`
   - `[Road Rage t=248s] self=BP_PhoneToolClickable_C BP_PhoneToolClickable_C_2147468586  NewScreenState=2`

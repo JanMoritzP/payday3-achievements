@@ -1,0 +1,18 @@
+{{Infobox weapon mod pd3
+|name         = Skeleton Folding Stock
+|image        = TAS12 Skeleton Folding Stock.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Sprint To Fire Speed
+|stat_1_value = 15
+|stat_2       = Overall Swap Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -10
+|stat_4       = Overall Gunkick
+|stat_4_value = -10
+|comp         = <small>'''Shotguns:'''</small><br>[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The Skelton Folding Stock is based on the Franchi SPAS-12 Folding Stock.
+|int_name     = Stock_TAS12_Stock2
+|}}

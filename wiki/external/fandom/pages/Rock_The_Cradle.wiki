@@ -1,0 +1,292 @@
+{{Infobox Heist PD3
+|image=RTC SELECT.png
+|contract=1
+|loud or stealth=3
+|loot=Crypto Wallet<br>Cocaine<br>Small Money Pile<br>Painting
+|bag=18 (Normal And Hard)<br>21 (Very Hard And Overkill)
+|llt=0
+
+|mic_nom=50
+|mic_har=63
+|mic_ver=125
+|mic_ovk=150
+|mac_nom=226
+|mac_har=283
+|mac_ver=653
+|mac_ovk=783
+|alb_nom=400
+|alb_har=400
+|alb_ver=650
+|alb_ovk=900
+|llp_nom=0
+|llp_har=0
+|llp_ver=0
+|llp_ovk=0
+
+|sc_nom=150
+|sc_har=150
+|sc_ver=250
+|sc_ovk=300
+|smip_nom=250,000
+|smip_har=300,000
+|smip_ver=375,000
+|smip_ovk=425,000
+|smap_nom=400,100
+|smap_har=481,200
+|smap_ver=627,000
+|smap_ovk=708,100
+
+|lc_nom=200
+|lc_har=250
+|lc_ver=500
+|lc_ovk=600
+|lmip_nom=90,000
+|lmip_har=132,000
+|lmip_ver=150,000
+|lmip_ovk=238,000
+|lmap_nom=400,000
+|lmap_har=480,000
+|lmap_ver=660,000
+|lmap_ovk=784,000
+
+|time=12:30 AM
+|place=Pier 17
+|int=Nightclub<br>lvl03
+|achievement=[[File:Afterparty.jpg|Complete Rock The Cradle after surviving 4 full assaults on Very Hard or above.|22px]][[File:Party Crasher.jpg|Complete Rock The Cradle without having the VIP invitation in stealth on Hard or above.|22px]]
+}}
+'''Rock The Cradle''' is the first heist within Act 2 of ''[[PAYDAY 3]]'', contracted by Shade.
+
+After interrogating [[Minor characters (Payday 3)#Luca_Romano|Luca Romano]], the gang finds out [[Mason Laurent]] was the one to orchestra the kidnapping of [[Houston]]. In order to coerce Mason into making contact, they rob the nightclub he owns. 
+
+==Objectives==
+<tabber>Stealth=
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Stealth'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+# Case the jewelry store
+#Enter the Neon Cradle
+#Access the VIP Area
+#*Search Cassandra Rifkin's office
+#* Hack Rifkin's phone  
+#** Stay close to Rifkin to download the digital key
+#*Authenticate the VIP invitations
+#*Show invitation to the bouncer
+
+'''ALTERNATIVE ROUTE'''
+#Access the VIP Area
+#*Search Cassandra Rifkin's office
+#*Reconfigure the speakers
+#*Mess with the music
+
+'''VIP AREA'''
+#Steal the crypto wallet  
+#*Enter the IT-room
+#*Steal the crypto wallet
+#** Get to the crypto wallet
+#**Cut power to the IT-room
+#**Reset the biometric scanner
+{{#if:{{IsDesktop}}||</div></div>}}
+'''VIP AREA - ALTERNATIVE ROUTE (REQUIRES HACKING RIFKIN'S COMPUTER)'''
+#Steal the crypto wallet  
+#*Enter the IT-room
+#**Find the accountant
+#**Lure the accountant
+#*Secure the crypto wallet
+#Escape
+|-|Loud= 
+{{#if:{{IsDesktop}}||<div class="mw-collapsible">}}
+<div class="mobileonly"><hr/><big>'''Stealth'''</big></div>
+{{#if:{{IsDesktop}}||<div class="mw-collapsible-content">}}
+#Enter the Neon Cradle
+#Access the VIP Area
+#Assemble the cage
+#*Hold out for the van
+#Steal from the VIP Areas 
+#*Re-enable the vault keypad
+#*Find the vault code
+#Hold until the getaway arrives
+#* Break the skylight
+#*Optional: Protect the loot from the cops
+#Escape
+{{#if:{{IsDesktop}}||</div></div>}}
+</tabber>
+==Favors==
+{{Pd3favorsstart}}
+{{Pd3favorsheader|1}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Ammo Bag
+|desc=An Ammo Bag will be placed and marked.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Armor Bag
+|desc=An Armor Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Medic Bag
+|desc=A Medic Bag will be placed and marked in the heist.
+|price=1
+}}
+{{Pd3favorsrows
+|heist=GEN
+|name=Zipline Bag
+|desc=A Zipline Bag will be placed and marked in the heist.
+|price=3
+}}
+{{Pd3favorsheader|2}}
+{{Pd3favorsrows
+|heist=RTC
+|name=Additional Keycard 
+|desc=An insider will mark a Red Keycard.
+|price=7
+}}
+{{Pd3favorsrows
+|heist=RTC
+|name=Additional Secure Point 
+|desc=Loot can be secured within the kitchen.
+|price=9
+}}
+{{Pd3favorsrows
+|heist=RTC
+|name=Crypto Wallet 
+|desc=The crypto wallet will have an additional 10 seconds before its wiped.
+|price=5
+}}
+{{Pd3favorsrows
+|heist=RTC
+|name=Vault Code Access 
+|desc=The vault code will be written inside the bathroom stalls.
+|price=3
+}}
+|}
+{{clr}}
+==Walkthrough==
+<tabber>
+Stealth=
+If not on Overkill, players can enter through the nightclub’s front entrance. On Overkill, however, the only front entrance will be locked, requiring the player to enter through the kitchen entrance on the right. Additionally, on Overkill, the entire nightclub is considered a Private Area.
+
+Once inside, the next objective is to reach the VIP area. There are three main methods of gaining entry, with the third being the less practical option available:
+
+'''Method 1 – Forged Invitation'''<br>
+A forged VIP invitation can be created by first obtaining a blank invitation from Cassandra Rifkin’s office on the second floor. The stairs leading up are located near the club’s bar. The invitation is locked behind a QR code, which can only be obtained from Rifkin herself. After entering her office, she will be marked, and her phone must be hacked while staying within the hack zone. Once the QR code is acquired, the invitation becomes accessible. It must then be authenticated before it can be shown to the bouncers guarding the VIP entrance. (On Overkill, the entire nightclub is treated as a Public Area during this process.)
+
+'''Method 2 – Speaker Distraction'''<br>
+By tampering with the speakers, the wrong music will play, causing the bouncers to abandon their post. While they are distracted, the Blue Keycard can be taken from one of them and used to access the VIP area.
+
+'''Method 3 – Direct Confrontation'''<br>
+The least practical approach is to walk up to the bouncer and openly take the Blue Keycard. This results in being detained and triggering Search. However, if the [[Slippery]] skill is equipped, players can break free from the cuffs, additionally there is enough time to slip into the VIP area undetected.
+
+Once inside the VIP area, there are two methods of accessing the crypto wallet, favoring either masked or unmasked stealth:
+
+'''Option 1 – Cutting Power'''<br>
+First is cutting the power and disabling the biometric lock.  The electrical room is locked behind the Blue Keycard (if it hasn’t already been taken, it can be swiped from behind). Each circuit box is labeled and contains four colored switches (red, white, blue, green). Flipping the wrong switch will trigger Search. Determine which circuit box controls the server room. To do this, the correct box is labeled on the whiteboard inside the server room. After cutting power, hack the computer in the accounting office. When the hack completes, the crypto wallet lock will shut off, allowing it to be secured.
+
+'''Option 2 – Threatening The Accountant'''<br>
+While unmasked, locate the accountant, who will hand over his business card. [[Shade]] will then call him directly and threaten him into unlocking the biometric lock on the crypto wallet. Once he complies, the wallet can be taken and secured.
+
+While not required, the nightclub contains a large vault. The correct code can be found inside the accounting office. The correct code corresponds with the location of the vault, if the vault is near the accounting room, then the code will be on the chair. If the code is across, on the other side of the VIP area, then it will be inside the safe.
+|-|Loud=
+When the alarm is triggered, the crypto wallet is wiped and becomes worthless. At the same time, the door to the VIP area locks shut and must be drilled open. Due to the large civilian presence, Negotiations can be used extensively without hostage skills. During this period, Twitch will circle back and deliver the parts for the skyhook loot cage, which serves as the primary extraction method. Once assembled, and after the VIP room is breached, any type of loot can be secured to compensate for the lost crypto wallet.
+
+While not strictly required on any difficulty—since enough loot is available elsewhere—the vault contains a significant sum of money. However, once the alarm is raised, the keypad is disabled and must be reactivated before it can be used. The correct vault code is located in the accounting office and depends on the vault’s position. If the vault is near the accounting office, the code will be written on a chair. If the vault is on the far side of the VIP area, the code will be found inside the safe.
+
+Once loot has been secured, it must be deposited into the skyhook loot cage. After the required quota is reached, Bile will be dispatched to the nightclub. During this time, enemies may attempt to steal bags directly from the cage, requiring players to defend the loot until extraction. Once the helicopter arrives, the skylight must be broken to allow the pickup, after which the escape will be enabled.
+
+|-|All Loot=
+It is not possible to secure all loot in loud, as the crypto wallet is required for the bonus to activate.
+
+Depending on difficulty, there will be a total of 18 bags on Normal and Hard, or 21 bags on Very Hard and Overkill. Loot spawn locations always remain the same regardless of difficulty.
+
+1 Crypto Wallet<br>
+4 (Normal/Hard) or 6 (Very Hard/Overkill) bags of cocaine<br>
+8 (Normal/Hard) or 9 (Very Hard/Overkill) bags of money<br>
+5 pieces of artwork<br>
+
+Obtaining the crypto wallet is straightforward. Four artwork pieces are located in Private Booths 1 and 2 on the second floor, with the final piece being behind the same QR lock as the blank VIP invitation. In the VIP area, six bags of money are inside the vault, one bag is found in a private gambling room, and the last bag is secured in the accounting office safe. The six cocaine bags are spread throughout the VIP area, mostly in crates inside designated maintenance areas, with additional crates located near the elevator, behind the train car, and in the accounting office storage closet. On Normal and Hard, some of these loot spawns will not appear, with the locations remaining the same.
+</tabber>
+==Variations==
+
+*The location of the vault and the crypto wallet in the VIP area are randomized.
+*The location of the computer needed to verify the blank VIP invitation will change, either being located across from Rifkin's office, in the office nearest to the VIP area doors, or in the private area second floor closest to the entrance.
+*The location of the Red Keycard inside the accounting office.
+*Which private room the accountant will be.
+*The location of the vault
+*The location of the server room
+*Which power box must be shut off
+*The location of the circuit box to reenable the keypad
+*The correct key combination
+*The location of the stealth secure point
+
+==Difficulty Changes]==
+
+===Hard===
+*A guard will patrol behind the DJ booth.
+
+===Very Hard===
+*The second floor area will become a Secure Area.
+*The total amount of bags will increase by 3.
+
+===Overkill===
+*The main lounge will become a Private Area.
+*The front entrance will be locked, with two additional bouncers.
+
+==[[Achievements (Payday 3)|Achievements]]==
+{{Achievement|Afterparty|jpg|Complete Rock The Cradle after surviving 4 full assaults on Very Hard or above.}}
+{{Achievement|Party Crasher|jpg|Complete Rock The Cradle without having the VIP invitation in stealth on Hard or above.}}
+
+==[[Challenges (Payday 3)|Challenges]]==
+{{Pd3challenges
+|desc  = Complete Rock The Cradle on Normal or higher in Loud.
+|image = RTC Additional Secure Point
+|name  = Additional Secure Point
+}}
+{{Pd3challenges
+|desc  = Complete Rock The Cradle on Hard or higher in Stealth.
+|image = RTC Vault Code Access
+|name  = Vault Code Access
+}}
+{{Pd3challenges
+|desc  = Complete Rock The Cradle on Very Hard or higher in Loud.
+|image = RTC Crypto Wallet
+|name  = Crypto Wallet
+}}
+{{Pd3challenges
+|desc  = Complete Rock The Cradle on Overkill or higher in Stealth.
+|image = RTC Additional Keycard
+|name  = Additional Keycard
+}}
+===Daily===
+{{Pd3challengesdaily
+|desc = Complete Rock The Cradle after securing the crypto wallet.
+}}
+==Gallery==
+<gallery>
+Rock The Cradle.png|Exterior view of the Neon Cradle.
+</gallery>
+==Video==
+<gallery widths="200" captionalign="center">
+File:PAYDAY 3- Launch Trailer|thumb|PAYDAY 3 Launch Trailer
+File:PAYDAY 3 -- CRYPTOSHOT -Rock The Cradle- Music
+File:PAYDAY 3 -- NightClub Music
+File:PAYDAY 3 -- NightClub Basement Music
+File:PAYDAY 3 -- NightClub Sabotaged Bad Remix Music
+</gallery>
+==Trivia==
+*The Neon Cradle nightclub is based on the Rooftop located at Pier 17.
+*Prior to the rewrite and addition of the [[Campaign]], Rock the Cradle was originally contracted by [[Vlad]], who held a grudge against the club's owner.
+*Rock The Cradle is the only heist in ''PAYDAY 3'' to play no global music during stealth. Instead, it has the ambient music of the nightclub, which is different depending on if the player is in the lounge or the VIP area, as well as if the lounge's music has been sabotaged.
+**Accordingly, the heist's associated song does not have stealth sections, making it the shortest track in the entire game if the (very different) lure music is not counted.
+*The Neon Cradle can be seen from SURPHAZE Art Gallery in [[Under The Surphaze]].
+*The Neon Cradle nightclub is based on The Rooftop at Pier 17.
+==Bugs==
+*Because of the lack of stealth soundtracks as outlined in the Trivia section, if a player joins a game on this heist in the middle of a loud portion, music will never play.
+*If the accountant is approached in casing mode, his dialogue will not play but he will still give his business card.
+*The '''Crypto Wallet''' favor, after the timer has run out, will still allow players to grab the crypto wallet on loud as long as they have access to the VIP pass before the heist has gone loud. '''''This is not an intended feature, as Shade and the objective reader will clearly state that the opportunity to grab the wallet has passed and the game will declare it a failed objective.'''''
+
+==References==
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3 heists]]

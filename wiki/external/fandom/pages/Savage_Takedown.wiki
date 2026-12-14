@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Savage Takedown
+|tree = CQC Specialist 
+|tier = 5
+|exp  = 5000
+|basic=  Whenever you grab a human shield, any civilian within 5 meters will immediately become intimidated.}}
+==Mechanics==
+Having a human shield will result in all civilians in a five meter radius to become intimidated. 
+
+== Strategy ==
+This method of crowd control does have some purpose in both stealth and loud. For example, getting an executive on [[No Rest For The Wicked]], grabbing them as a human shield, and intimidating the rest of the civilians can be decent crowd control in a stealth situation. 
+
+While it is possible to just shout out at a crowd of civilians, this does at least have some use. Especially since shouting is still possible when having any type of human shield. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

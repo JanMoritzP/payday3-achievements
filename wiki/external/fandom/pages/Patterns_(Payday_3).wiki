@@ -1,0 +1,129 @@
+{{Game-Tabs|pd2=Patterns|pd3=Patterns (Payday 3)}}
+'''Patterns''' return in ''[[PAYDAY 3]]'' as customization options for masks. They can be acquired through in-game purchases, completing [[Contracts]], purchased from [[Crimebonds]], or progression.
+
+When equipped, a Pattern determines the area of the [[Colors (Payday 3)|color]] that will be applied to the mask. The affected areas will override the item's base color along with any colors applied to just the item's base. Some patterns can be combined with different colors and materials to create unique visual combinations. Once purchased, any pattern can be used an unlimited number of times.
+
+==Blackmarket==
+===Paint Vendor===
+<tabber>Patterns=
+''These patterns are bought from [[Pedro Vicario]] for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Butterfly Effect Pattern.png|{{Pd3infotip|Bufferfly Effect|color=#ffffff||Chaos theory...smart stuff. Does the flap of a butterfly's wings in Japan set off a bank robbery in New York? Eh, why the fuck not?}}
+Clawed Pattern.png|{{Pd3infotip|Clawed|color=#ffffff||So what, I got scratched up? You should see the other guy. On second thought, no, you shouldn't.}}
+Cry Me A River Pattern.png|{{Pd3infotip|Cry Me A River|color=#ffffff||I guess you already have an idea of what teardrops like these can represent. Oh, sure, they can be symbols of solidarity. But in this case...that ain't if, chief.}}
+Down To Clown Pattern.png|{{Pd3infotip|Down To Clown|color=#ffffff||C'mon, no one can be scared or unhappy when a bona fide happy clown shows up, right? After all, it's a clown! There has to be a fun party going on.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Facepalm Pattern.png|{{Pd3infotip|Facepalm|color=#ffffff||Do you remember the last time one of your heisting buddies did a dumb move? One that made you facepalm? If so, this hopefully reminds them not to do it again.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Full Harlequin Pattern.png|{{Pd3infotip|Full Harlequin|color=#ffffff||Aight. You're off the reservation, you're marching to your own beat. The full Harlequin paint job goes really well with your crazy.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Half-And-Half Pattern.png|{{Pd3infotip|Half-And-Half|color=#ffffff||At times, we spread ourselves too thin. Keep it simple; keep it binary. Get the loot and escape. This color scheme is like a "note to self".<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Just Say No Pattern.png|{{Pd3infotip|Just Say No|color=#ffffff||When you're out there, you will get a lot of demands. "Let the hostages go, drop your weapons, freeze, hands up", and yada, yada. Slap this on, and you don't have to waste your words.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Odd Skeptic Pattern.png|{{Pd3infotip|Odd Skeptic|color=#ffffff||When a bank teller stammers out that they're calling the cops, just turn to them. You won't even have to utter the word "Really?"<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Part Harlequin Pattern.png|{{Pd3infotip|Part Harlequin|color=#ffffff||Hey, you don't need to fully commit all the time. You're just dipping your toe in the crazy with this one.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Pique Stripe Pattern.png|{{Pd3infotip|Pique Stripe|color=#ffffff||At a first glance, it's a bit amazing. But after a while, it becomes unsettling. A simple yet befuddling look.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Sinister Vibe Pattern.png|{{Pd3infotip|Sisnter Vibe|color=#ffffff||If you're in the business of spreading coulrophobia, this is for you. Just slap it on, get out there, and let the horrorshow begin.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+Thunderstruck Pattern.png|{{Pd3infotip|Thunderstruck|color=#ffffff||Do you feel energized, upbeat, or even thunderous? This little paint job is perfect if you do. But if you don't, it might just serve as the pick-me-up you need.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+X-ed Out Pattern.png|{{Pd3infotip|X-ed Out|color=#ffffff||Often, X marks the spot. But finding you won't yield a treasure. If anything, you'll steal whatever treasure is around.<br>[[File:PD3 Cash Icon color.png|16px]]200,000}}
+</gallery>
+|-|Trivia=
+*The description of '''Cry Me A River''' references the tradition of the wearer getting a teardrop tattoo to signify spending time in prison.
+</tabber>
+===Renown Vendor===
+<tabber>Patterns=
+''These patterns are bought from [[Sergeant Johnson]] for [[Renown|Renown Levels]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Crackhead Pattern.png|{{Pd3infotip|Crackhead|color=#ffffff||I'm not saying you're doing drugs. I'm just saying you've got a literal crack in your head. Though, if you're gonna keep acting like a post-apocalyptic raccoon n' meth, I'm gonna have to rethink that whole "you not doing drugs" thing.}}
+Mr. Frost Pattern.png|{{Pd3infotip|Mr. Frost|color=#ffffff||I'm telling you, this would go well with a full-on white outfit. Imagine ambushing those cops while hiding in a pile of snow. The last they'll see will be this terrifying grin. Glorious!}}
+Murders & Executions Pattern.png|{{Pd3infotip|Murder & Executions|color=#ffffff||The financial world is a cutthroat business. And the way you approach it is even more so. The pattern shows your true inner self, someone who will do anything to reach the top, maintain that proper exterior, and cut down anyone who puts a dent in your well-maintained facade.}}
+No Reservations Pattern.png|{{Pd3infotip|No Reservations|color=#ffffff||You're no the hesitant type. If someone disrespects you, they'll soon learn what you're capable of. Your reactions can be...unforgiving. More often than not, they end up messy. That's something your "friend" Paul got to experience firsthand.}}
+Piggy Double X Pattern.png|{{Pd3infotip|Piggy Double X|color=#ffffff||I'm not sure if you're clowning on the cops or yourself with this one. Not that important. People are gonna freak the fuck out either way.}}
+The Recidivist Pattern.png|{{Pd3infotip|The Recidivist|color=#ffffff||Jailhouse tattoos have meaning to them. And for some reason, you wear that symbolism right on your face for all to see as a badge of honor. It's striking and terrifying in equal parts.}}
+Xo Pattern.png|{{Pd3infotip|Xo|color=#ffffff||If you have a girlfriend and find this on a note at home, it's all good. If not, you probably have a stalker and need to get the hell out of there.'}}
+</gallery>
+|-|Trivia=
+*The '''Murders & Executions''' and '''No Reservations''' patterns are direct references to the movie ''American Psycho'', with the latter referencing the murder of the character Paul Allen.
+**The name of '''Murders & Executions''' is a direct reference to when Bateman is asked what he does for work, where he states he does "murders and executions," which gets misheard as "mergers and acquisitions."
+**The name of '''No Reservations''' is a reference to the mentions of the difficulty of getting dinner reservations at Dorsia.
+</tabber>
+==Renown Rewards==
+<tabber>Patterns=
+''These patterns are earned via reaching a new [[Renown|Renown Level]].'' 
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Angel Wings Pattern.png|{{Pd3infotip|Angel Wings|color=#00a9ff||I know what you're thinking: You're not angel material. Guess again. Some of those winged freaks caused all kinds of havoc. And to me, it looks like you fit the bill, at least in that department. Even if your motivations are, let's say, different.}}
+Bloodsplat Pattern.png|{{Pd3infotip|Bloodsplat|color=#00a9ff||You're off to paint the town red. Starting with yourself.}}
+Bobo Pattern.png|{{Pd3infotip|Bobo|color=#00a9ff||You're all about making people laugh until they cry. Though, it can be hard to tell sometimes if they're laughing or shrieking in panic. But when you think about it, it doesn't really in the long run. You're having fun, right?}}
+Bones Of The Red Pattern.png|{{Pd3infotip|Bones Of The Red|color=#00a9ff||I have no problem with you being fascinated by catacombs. But do you really have to bring your hobby to work?}}
+Boop Pattern.png|{{Pd3infotip|Boop|color=#00a9ff||Okay, sure. There's some stuff going on with color around the eyes here. But that dot on the nose inspired the name! BOOP!}}
+Buffoon Pattern.png|{{Pd3infotip|Buffoon|color=#00a9ff||Clowning around in the circus isn't your thing. That being said, you do like to be the center of attention, and you tend to keep your audience captivated.}}
+Dead Is Better Pattern.png|{{Pd3infotip|Dead Is Better|color=#00a9ff||Back in the day, I had this cat-a cuddly one. He disappeared a while. When he came back, he smelled rancid, had a tempter, and looked at me with those damn freaky eyes.}}
+Double X Pattern.png|{{Pd3infotip|Double X|color=#00a9ff||Take it easy! This doesn't mean you're embracing some cartoonish demise. It's more about sending a message that you'll 'X out' anyone who tries to mess with you.}}
+Exsanguinator Pattern.png|{{Pd3infotip|Exsanguinator|color=#00a9ff||Is anyone in the mood for the rave? I'm looking for a wild one where you can listen to a fat bass and get the blood pumping.}}
+Future Shock Pattern.png|{{Pd3infotip|Future Shock|color=#00a9ff||Time to party like it's 2099.}}
+Ghoulish Pattern.png|{{Pd3infotip|Ghoulish|color=#00a9ff||Something tells me this dude does not have our best interests at heart.}}
+GSR Pattern.png|{{Pd3infotip|GSR|color=#00a9ff||Each time you fire a weapon, it leaves a distinct gunshot residue pattern. Mostly invisible to the naked eye, you decided to commemorate your gunfights by turning that blowback into art. Wear that GSR pattern in plain sight, and wear it proudly.}}
+Inkblot Pattern.png|{{Pd3infotip|Inkblot|color=#00a9ff||You're not stuck in here with them. They're stuck in here with you!}}
+Jolly Yorick Pattern.png|{{Pd3infotip|Jolly Yorick|color=#00a9ff||I don't feel the need to jazz this up. It's a skull. A classic motif. If you're the broody type, it's all about death and decay, but given your profession, I'd go with the pirate angle.}}
+Leopardo Pattern.png|{{Pd3infotip|Leopardo|color=#00a9ff||If you're close enough to count the spots, you're already dead.}}
+Mustachio Pattern.png|{{Pd3infotip|Mustachio|color=#00a9ff||Rule number one: No touching of the hair or face. And that's it! Now, let's do this!}}
+Phantasm Pattern.png|{{Pd3infotip|Phantasm|color=#00a9ff||You're like a ghost on these heists. As soon as the cops catch a glimpse, you disappear.}}
+Road Rash Pattern.png|{{Pd3infotip|Road Rash|color=#00a9ff||We all get dragged down sometimes, and then we have to pick ourselves up. The trick is to wear those and bruises with pride. It's a hard-learned lesson written all over your face.}}
+Samhain Mayhem Pattern.png|{{Pd3infotip|Samhain Mayhem|color=#00a9ff||A butcher knife. I don't know what it is, but when the season rolls in and the mask slips on, there's this urge to grab a big old knife...}}
+Spatter Pattern Pattern.png|{{Pd3infotip|Spatter Pattern|color=#00a9ff||I got this print from an old friend of mine. What was his name? He was from Florida...I think his last name was Morgan.}}
+The Stash Pattern.png|{{Pd3infotip|The Stash|color=#00a9ff||Say whatever you will about Guy Fawkes, but the man rocked that signature mustache. Why not bring some of that flair and panache to a robbery? I would!}}
+Tiger Pattern.png|{{Pd3infotip|Tiger|color=#00a9ff||A tiger could kick a lion's ass any day of the week. Just saying.}}
+Tough Guy Pattern.png|{{Pd3infotip|Tough Guy|color=#00a9ff||Show 'em who's boss!}}
+Trinity Pattern.png|{{Pd3infotip|Trinity|color=#00a9ff||Omne trium perfectum - isn't that how the old saying goes? Three is the magic number, after all. I don't know if you're superstitious, but slapping some lucky symbolism on your face never hurts.}}
+UwU Pattern.png|{{Pd3infotip|UwU|color=#00a9ff||When a super aggressive thief comes sprinting at you, you might totally freak out. But seriously, with a blush like this? Who's gonna be scared? It's just too darn cute!}}
+Yakuza Friend Pattern.png|{{Pd3infotip|Yakuza Friend|color=#00a9ff||We had a Yakuza member in the gang once. Damn, that guy was cool! Wonder what happened to him.}}
+</gallery>
+|-|Trivia=
+*The name of '''Dead Is Better''' is a reference to ''Pet Sematary'', with the description additionally referencing the return of the cat Winston Churchill, and the iconic shot of its eyes. 
+*The description of '''Inkblot''' references the ''Watchmen'' film, which features the character Rorschach, whose mask is an inkblot.
+*The description of '''Leopardo''' may be a reference to the ''Holes'' film, in which the character Zero states "If you've ever been close enough to see the yellow spots, you are probably dead" when referring to the film's Yellow-Spotted Lizards.
+*The description of '''Mustachio''' is a reference to ''Anchorman: The Legend of Ron Burgundy''.
+*The description of '''Samhain Mayhem''' is a reference to Michael Myers from the ''Halloween'' franchise.
+**Samhain is an ancient Gaelic holiday celebrated from October 31st to November 1st and distinct from Halloween, with the two sharing the same date of its celebration.
+*The description of '''Spatter Pattern''' references the series ''Dexter''.
+*The description of '''Trinity''' references the Latin phrase "Omne trium perfectum", translating to "everything that comes in threes is perfect".
+*The description of '''Yakuza Friend''' references [[Jiro]] from ''[[PAYDAY 2]]''.
+</tabber>
+
+==Contracts==
+<tabber>Patterns=
+''These patterns are earned via completing their assigned [[Contracts|Contract]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Cloud Physics Icon.png|{{Pd3infotip|Cloud Physics|color=#3e684e||These are not grandfather nature's crystals, but why not take a moment to breathe it in all the same.<br><br>'''{{color|contract|COMPLETE CLOAK & BAGGER!}}'''}}
+Trucker Tan Icon.png|{{Pd3infotip|Trucker Tan|color=#3e684e||Sports games, military shows, and robberies are just some of the events where you might want to paint a flag over your face. Don’t see any sports or military around.<br><br>'''{{color|contract|COMPLETE TRUCKSTOP GEAR!}}'''}}
+</gallery>
+|-|Trivia=
+*The name of the '''Trucker Tan''' comes from a specific type of tan that is usually only visible on one arm, usually gotten from resting the arm on the driver's side door while operating a vehicle, matching how the pattern takes up only half of the mask.
+</tabber>
+==Crimebonds==
+===Brute Force===
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each pattern can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+In Half Icon.png|{{Pd3infotip|In Half|color=#fd6800||Not as much of a warning as it is a promise.<br><br>'''{{color|crimebond|THIS IS A BRUTE FORCE CRIMEBOND ITEM!}}'''}}
+Maniac Icon.png|{{Pd3infotip|Maniac|color=#fd6800||Splattered.<br><br>'''{{color|crimebond|THIS IS A BRUTE FORCE CRIMEBOND ITEM!}}'''}}
+</gallery>
+
+===Guns Blazin'===
+<tabber>Patterns=
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each pattern can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Azúcar Skull Icon.png|{{Pd3infotip|Azúcar Skull|color=#fd6800||Even if but a veil, death comes not bitter, but sweet. And all shall celebrate. An old friend of ours was kind enough to teach me the ways of the sicario.<br><br>'''{{color|crimebond|THIS IS A DESPERADO CRIMEBOND ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The description of the '''Azúcar Skull''' references [[Sangres]].
+</tabber>
+
+===Tom Clancy's Ghost Recon===
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each pattern can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Spartan Pattern Icon.png|{{Pd3infotip|Spartan Pattern|color=#fd6800||The few can stand against the many. It's a matter of will and grit.<br><br>'''{{color|crimebond|THIS IS A KOZAK CRIMEBOND ITEM!}}'''}}
+</gallery>
+
+==Community Rewards==
+''This pattern was given out as a reward for reaching a milestone with the community creating Nebula accounts prior to the release of PAYDAY 3. The item will be automatically added to your inventory when you create a unique Nebula account. 
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+I Own NY Pattern.png|{{Pd3infotip|I Own NY|color=#0a561a||Ok, maybe not yet. But soon. And this can be your humble brag.}}
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

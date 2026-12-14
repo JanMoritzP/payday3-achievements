@@ -1,0 +1,109 @@
+{{Infobox weapon pd3
+|name         = Sforza Bison
+|image=Sforza Bison Icon.png
+|caption      = Cutting edge barrel design limits muzzle rise, improves shock absorption. Less kick for more damage.
+|price         = 250
+|unlock        = 70
+|slot        = 2
+|wtype       = 7
+|type        = 2
+|damage        = 155.6
+|armor_pen     = 4
+|ap            = 4
+|rpm           = 400
+|mag         = 6
+|max_ammo    = 60
+|ammo_b_min    = 2
+|ammo_b_max    = 4
+|reload_min  = 3.167
+|reload_max  = 3.167
+|equip_time    = 0.500
+|unequip_time  = 0.667
+|falloff_1_dam       = 155.6
+|falloff_1_dist      = 1000
+|falloff_2_dam     = 81
+|falloff_2_dist    = 1500
+|falloff_3_dam   = 58
+|falloff_3_dist  = 2000
+|crit_mult_1         = 6.00
+|crit_dist_1         = 1000
+|crit_mult_2       = 4.20
+|crit_dist_2       = 1500
+|crit_mult_3     = 3.00
+|crit_dist_3     = 2000
+|recoil        = 32
+|stability     = 33
+|accuracy      = 60
+|handling      = 24
+|int_name    = Bison}}
+
+The '''Sforza Bison''' is a revolver in ''[[PAYDAY 3]]'', and can be purchased from the [[Crimebonds#Loud_Collection|Enforcer Crimebond]].
+
+==Overview==
+The Sforza Bison, compared to other revolvers, functions very similarly to them - boasting a smaller ammo pool and cylinder size in favor of higher damage output. What sets the Sforza Bison is the focus on much less recoil and gunkick, in exchange for a slightly smaller damage output. This decrease in total damage, though, goes mostly unnoticed when against most lightly armored enemies. At close to mid ranges, the Sforza Bison can still kill most lighter enemies, like standard SWAT and special enemies like [[Zapper|Zappers]] and [[Nader|Naders]].
+
+Though the Sforza Bison does suffer slightly lower accuracy and trouble at longer ranges. A mix of a less direct path of the bullet at longer ranges and damage falloff makes the Sforza Bison ill-advised to deal with longer-range enemies. 
+
+While the recoil and gunkick is considerably more controllable when compared to its counterparts, the Sforza Bison does suffer lower from lower accuracy. This is further seen at longer ranges as well. Another defining trait of revolvers is a smaller magazine and ammo pool; this is less prevalent for the Sforza Bison, which is further increased by [[Stockpile: Handgun]].
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{:CQC Barrel|100,000|SB CQC Barrel|Base Game||Bison|Chiappa Rhino 40DS barrel}}
+{{:Ranged Barrel|100,000|SB Ranged Barrel|Base Game||Bison|Chiappa Rhino 60DS barrel}}
+|-|Barrel Extension=
+{{:Compact Compensator}}
+{{:Skeletonized Compensator}}
+{{:Parted Compensator|50}}
+|-|Grip=
+{{:Biofit Grip|100,00|SB Biofit Grip|a custom rubbed rounded butt grip for the Chiappa Rhino|Bison}}
+{{:Hardwood Grip|100,000|SB Hardwood Grip|Wirthwein Guns Walnut Grip for the Chiappa Rhink|Bison}}
+{{:Tac Grip|100,000|SB Tac Grip|Hogue Micarta Monogrip for the Chiappa Rhink|Bison}}
+|-|Sight=
+{{:LED RDS|10,000}}
+{{:Slate RDS}}
+{{:Box RDS|50}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+SB Long Rager Icon.png|{{color|white|'''{{Tooltip|Long Rager|Stoic, obsidian black with gold detailing. It has a long barrel, a tactical grip, and a high-quality sight for those ranged engagements. This revolver is the go-to for the modern gunslinger. Even those you point it at will be impressed by your impeccable taste.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]150<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File:Icon Grip Mod.png|24px]]Tac Grip<br>[[File:Icon Sight Mod.png|24px]]Box RDS<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Sharpshooter|Each critical hit increases the damage of the next shot by 15%. This effect stacks up to a maximum of 200%. If you miss a shot or hit a body part, the effect ends.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Long Rager
+|damage_base=155.6 / 4
+|ammo_base=6 / 60
+|accuracy_base=60
+|handling_base=24
+|recoil_base=32
+|stability_base=33
+|damage_preset=160.1 / 2
+|ammo_preset=6 / 60
+|accuracy_preset=60
+|handling_preset=16
+|recoil_preset=38
+|stability_preset=33
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|gray|0}}
+|handling_diff={{color|negative|-8}}
+|recoil_diff={{color|positive|+6}}
+|stability_diff={{color|gray|0}}
+|positive_stats=
+{{color|positive|+10}} Damage Distance<br>
+{{color|positive|+10}} Overall Recoil 
+{{color|positive|+5}} Overall Swap Speed
+{{color|positive|+5}} Vertical Recoil
+|negative_stats=
+{{color|negative|-15}} Targeting Speed
+{{color|negative|-5}} Hipfire Spread
+}}
+</tabber>
+== Trivia ==
+*The Sforza Bison is based on the Chiappa Rhino 50DS.
+*Equipping either of the barrel modifications changes the weapon model.
+**Equipping the '''CQC Barrel''' makes the weapon resemble the 40DS.
+**Equipping the '''Ranged Barrel''' makes the weapon resemble the 60DS.
+{{Navbox PD3 Weapons}}

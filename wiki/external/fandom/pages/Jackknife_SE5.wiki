@@ -1,0 +1,136 @@
+{{stub}}{{Infobox weapon pd3
+|name           = Jackknife SE5
+|image          = Jackknife SE5 Icon.png
+|caption        = '''{{color|dlc|THIS IS A FEAR & GREED WEAPON PACK ITEM!}}'''
+|variant        = 75,000
+|slot           = 2
+|wtype          = 3
+|type           = 2
+|damage         = 100.6
+|armor_pen      = 1.4
+|rpm            = 400
+|mag            = 10
+|max_ammo       = 100
+|ammo_b_min     = 2
+|ammo_b_max     = 4
+|reload_min     = 1.400
+|reload_max     = 1.700
+|equip_time     = 0.333
+|unequip_time   = 0.467
+|falloff_1_dam  = 100.6
+|falloff_1_dist = 1000
+|falloff_2_dam  = 52
+|falloff_2_dist = 1500
+|falloff_3_dam  = 37
+|falloff_3_dist = 2000
+|crit_mult_1    = 3.00
+|crit_dist_1    = 1000
+|crit_mult_2    = 2.10
+|crit_dist_2    = 1500
+|crit_mult_3    = 1.50
+|crit_dist_3    = 2000
+|recoil         = 45
+|stability      = 38
+|accuracy       = 67
+|handling       = 63
+|int_name    = SE5}}{{Description|A sleek and old-school classic that never goes out of style. Home defense, military operations, or a good old street shootout, this pistol's got what it takes. It's reliable and sturdy, with a nimble profile.}}
+The '''Jackknife SE5''' is a secondary pistol in ''[[PAYDAY 3]]'', added as part of the [[Fear & Greed Weapon Pack]] DLC.
+
+== Summary ==
+{{Pros&Cons
+|pros= 
+* TBA
+|cons= 
+* TBA
+}}
+
+== Available Modifications ==
+<tabber>
+Grip=
+{{Infobox weapon mod pd3
+|name         = Sigma Pane
+|image        = JSE5 Sigma Pane.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]
+|trivia       = *The Sigma Pane is based on the Pachmayr Signature Checkered Hi-Power Wraparound Rubber Grip.
+|int_name     = SE5_Grip_Ergonomic<br>Grip_SE5_Grip1
+|}}
+{{Infobox weapon mod pd3
+|name         = Strafed Handle
+|image        = JSE5 Strafed Handle.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]
+|trivia       = *The Strafed Handle is based on the VZ Grips Hi-Power Pro Slim Grip.
+|int_name     = SE5_Grip_Simple<br>Grip_SE5_Grip2
+|}}
+{{Infobox weapon mod pd3
+|name         = Shock Panel
+|image        = JSE5 Shock Panel.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]
+|trivia       = *The Shock Panel is based on the Recover Tactical HPC-02 Grip & Rail System.
+|int_name     = SE5_Grip_Tactical<br>Grip_SE5_Grip3
+|}}
+
+|-|Magazine=
+{{UniMagPis|JSE5|SE5|the 10 round magazine for the Hi-Power|the 21 round Mec-Gar magazine and basepad|10|100|20|120|Fear & Greed Weapon Pack|Y|Quick-Pull Mag|15|{{color|positive|increases}} from {{color|skillpd3|100}} to {{color|skillpd3|120}}}}
+
+|-|Barrel Extension=
+{{UniExtPis}}
+
+|-|Sight=
+{{Infobox weapon mod pd3
+|name         = Trench Iron
+|image        = JSE5 Trench Iron.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Overall Swap Speed
+|stat_2_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]
+|trivia       = *The Trench Iron is based on the LPA TPU Adjustable Rear Sight & Redhawk Extra-Height Front Sight.
+|int_name     = SE5_Sight_Custom<br>Sight_SE5_Sight1
+|}}
+{{UniSigPis}}
+
+|-|Perk=
+{{UniPerPis}}
+</tabber>
+
+== Trivia ==
+* The Jackknife SE5 is based on the competition variant of the Browning Hi-Power Practical.
+
+== Gallery ==
+<tabber>
+In-Game=
+<gallery>
+File:Jackknife SE5 Preview.jpg|Inventory preview of the Jackknife SE5.
+</gallery>
+|-|Render=
+<gallery>
+File:F&G WP Jackknife SE5.jpg|Render of the Jackknife SE5 from the Fear & Greed Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

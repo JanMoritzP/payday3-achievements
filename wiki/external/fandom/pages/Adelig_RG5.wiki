@@ -1,0 +1,190 @@
+{{Game-Tabs|pd2=Gewehr 3|pd3=Adelig RG5}}
+{{Infobox weapon pd3
+|name           = Adelig RG5
+|image          = Adelig RG5 Icon.png
+|caption        = '''{{color|dlc|THIS IS A BOYS IN BLUE WEAPON PACK ITEM!}}'''
+|variant        = 225,000
+|slot           = 1
+|wtype          = 1
+|type           = 1
+|damage         = 105
+|armor_pen      = 2.0
+|rpm            = 600
+|mag            = 20
+|max_ammo       = 200
+|ammo_b_min     = 3
+|ammo_b_max     = 4
+|reload_min     = 2.667
+|reload_max     = 2.833
+|equip_time     = 0.467
+|unequip_time   = 0.667
+|falloff_1_dam  = 105
+|falloff_1_dist = 2000
+|falloff_2_dam  = 100
+|falloff_2_dist = 5000
+|falloff_3_dam  = 95
+|falloff_3_dist = 10000
+|crit_mult_1    = 4.20
+|crit_dist_1    = 2500
+|crit_mult_2    = 4.00
+|crit_dist_2    = 3500
+|crit_mult_3    = 3.80
+|crit_dist_3    = 4500
+|recoil         = 69 
+|stability      = 51 
+|accuracy       = 75 
+|handling       = 49 
+|int_name    = RG5}}{{Description|Good old German engineering always works! The Adelig RG5 is a highly efficient and trustworthy assault rifle. Utilitarian and finely crafted, this is a faithful companion in the heat of battle. You can't blame the weapon if you lose a shootout with this one.}}
+The '''Adelig RG5''' is a primary assault rifle in ''[[PAYDAY 3]]'', added as part of the [[Boys In Blue Weapon Pack]] DLC.
+
+==Overview==
+The Adelig RG5 is very similar to the [[VF-7S]], being a high damage assault rifle. While weaker in both damage and armor penetration to its free alternative, the Adelig RG5 has significantly better handling, accuracy and recoil stats, as well as a slightly faster rate of fire and shorter reload time.
+
+Similarly to the VF-7S, the Adelig RG5's main weakness is its low magazine capacity. In addition to this, the weapon has a lower pickup rate than other assault rifles, which makes going for headshots all the more crucial.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros= 
+* High damage 
+* Fast reload
+* Great handling (fast swapping, reload, and aiming)
+* Great recoil
+|cons=
+* Low ammo pickup rate
+* Low magazine capacity}}
+
+== Available Modifications ==
+<tabber>
+Sight=
+{{UniSigAR}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Barrel=
+{{UniBarWpn|ARG5|ARG5|the 12 inch barrel for the G3A3|the 16 inch barrel for the G3A3|Boys In Blue Weapon Pack|Y}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Smooth Fluted Grip
+|image        = Smooth Fluted Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Smooth Fluted Grip is based on the HK G3 Steel SEF Navy Style Trigger Housing.
+|int_name     = Grip_RG5_SmoothFluted
+|}}
+{{Infobox weapon mod pd3
+|name         = Contoured Grip
+|image        = Contoured Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Vertical Grip
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 10
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Contoured Grip is based on the HK G3 Steel SEF Lower Housing.
+|int_name     = Grip_RG5_Contoured
+|}}
+{{Infobox weapon mod pd3
+|name         = Cut-Tac Grip
+|image        = Cut-Tac Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Cut-Tac Grip is based on the Magpul SL HK MP5 Binary Trigger Group.
+|int_name     = Grip_RG5_Tac
+|}}
+
+|-|Magazine=
+{{UniMagWpn|ARG5|ARG5|the 15-round magazine for the G3A3|the Thermold HK91 45-round magazine|the Magpul Mag Assist for magazines chambered in 7.62 attached onto the default G3A3 magazine|20|200|15|300|35|210|Boys In Blue Weapon Pack|Y|Quick-Pull Mag|15|This attachment does not affect the ammo pick-up rate}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Light Frame
+|image        = ARG5 Light Frame.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 10
+|stat_3       = Hipfire Spread
+|stat_3_value = -10
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[SG Compact-7|{{color|crimebond|SG Compact-7}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The Light Frame is based on the HK 91 A3 Retractable Buttpad.
+|int_name     = Stock_LightFrame
+|}}
+{{Infobox weapon mod pd3
+|name         = TQ
+|image        = ARG5 TQ.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -10
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[SG Compact-7|{{color|crimebond|SG Compact-7}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The TQ is based on the Magpul PRS2 Precision-Adjustable G3 Stock.
+|int_name     = Stock_TQ
+|}}
+{{Infobox weapon mod pd3
+|name         = HQ
+|image        = ARG5 HQ.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Gunkick
+|stat_2_value = 5
+|stat_3       = Overall Spread
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[SG Compact-7|{{color|crimebond|SG Compact-7}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = *The HQ is based on the HK G3 OD Buttstock.
+|int_name     = Stock_TQ
+|}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerAR}}
+</tabber>
+
+== Trivia ==
+*The '''Adelig RG5''' is based on the Heckler & Koch G3A3.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Adelig RG5 Preview.jpg|Inventory preview of the Adelig RG5.
+</gallery>
+|-|Render=
+<gallery>
+File:BIB WP Adelig RG5.jpg|Render of the Adelig RG5 from the Boys In Blue Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

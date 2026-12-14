@@ -1,0 +1,105 @@
+{{Infobox weapon pd3
+|name           = HET-5 Red Fox
+|image          = HET-5 Red Fox Icon.png
+|unlock         = 40
+|purchase       = 300,000
+|variant        = 300,000
+|slot           = 3
+|wtype          = 0
+|type           = 2
+|mag            = 5
+|max_ammo       = 15
+|damage         = 2850
+|armor_pen      = 10.5
+|rpm            = 150
+|recoil         = N/A
+|stability      = N/A
+|accuracy       = N/A
+|handling       = N/A
+|ammo_b_min     = 0
+|ammo_b_max     = 0
+|reload_min     = 3.1666667
+|reload_max     = 3.5000002
+|equip_time     = 1.1449335
+|unequip_time   = 0.8
+|falloff_1_dam  = 2850.0
+|falloff_1_dist = 1000000.0
+|crit_mult_1    = 2.0
+|crit_dist_1    = 1000000.0
+|int_name = HET5}}{{Description|All the range of a sniper, all the Fuck You of an anti-material rifle. End the war before it starts.}}
+The '''HET-5 Red Fox''' is an [[OVERKILL Weapons|OVERKILL Weapon]] in ''[[PAYDAY 3]]''. 
+
+==Overview==
+The HET-5 Red Fox is a powerful anti-materiel sniper rifle, capable of killing most enemies in one shot. Its thermal scope can scan enemies through walls (but not differentiate whether they're common or special enemies), allowing players to know when an enemy is nearby or not. Additionally, it can penetrate multiple enemies.
+
+However, the HET-5 Red Fox only has 5 bullets per magazine and has a reserve magazine of 10. Due to it being an Overkill weapon, it cannot pick up ammo either, thus selective targeting, positioning and timing is needed to use this effectively. Bulldozers are the only enemies capable of surviving several shots from the HET-5 Red Fox. However, they die easily in two bodyshots, but die in five headshots from this rifle with Edge (six without Edge).
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros= 
+*Extremely powerful rifle capable of one-shotting most enemies
+*Has bullet penetration
+*Long range
+*High magnification for long-range sniping
+|cons= 
+*Limited magazine capacity and low reserve ammo
+*Non-existent ammo pickup due to it being an Overkill weapon
+*Slow reload
+*Bulldozers can survive the '''HET-5 Red Fox''', but are particularly immune to headshots
+**Circumvented by simply bodyshotting Bulldozers, as they die from two '''HET-5''' bodyshots
+}}
+
+==Customization==
+<tabber>
+Perk 1=
+{{Pd3weaponperks
+|name=Hard Collateral
+|image=HET-5 Perk 1
+|description=Performing a body shot with the HET deals {{color|skillpd3|20%}} of the original shot’s damage and performing a headshot deals {{color|skillpd3|60%}} of the original shot’s damage to all enemies within {{color|skillpd3|3}} meters of your target. This additional damage does not bypass enemy armor.
+}}
+
+{{Pd3weaponperks
+|name=Spotter
+|image=HET-5 Perk 1
+|description=All targets currently viewed through your HET scope are marked for your crew. When they are no longer in your line of sight, the marking ends. Other marking effects, such as manual marking from other players, will still be in effect.
+}}
+|-|Perk 2=
+{{Pd3weaponperks
+|name=Dead Set
+|image=HET-5 Perk 2
+|description=Marked targets in your view take {{color|skillpd3|30%}} extra damage from all damage sources. (This includes marked targets no matter how they were marked)
+}}
+
+{{Pd3weaponperks
+|name=Tungsten Core
+|image=HET-5 Perk 2
+|description=You can penetrate {{color|skillpd3|5}} additional surfaces.
+}}
+|-|Perk 3=
+{{Pd3weaponperks
+|name=Revved Up
+|image=HET-5 Perk 3
+|description=Perks given from the HET-5 have an additional {{color|skillpd3|15%}} increase in damage.
+}}
+
+{{Pd3weaponperks
+|name=DU Core
+|image=HET-5 Perk 3
+|description=You can penetrate {{color|skillpd3|5}} additional surfaces.
+}}
+</tabber>
+
+==Skin==
+<!-- Replace the image filename with something like "HET-5 Operator Icon.png", when the High-Tech Crimebond is released. ~Niritulm -->
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+Placeholder.jpg|{{color|white|'''{{Tooltip|HET Operator|No image, description or price is available for this item yet, as it has not been added to PAYDAY 3.}}'''}}<br>'''[[Crimebonds#High-Tech_Collection|{{color|crimebond|High-Tech Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]Not available
+</gallery>
+
+==Trivia==
+*The '''HET-5 Red Fox''' is based off the Hungarian Gepárd anti-materiel rifle manufactured by Sero International Kit, specifically the GM6 Lynx model.
+**The scope used is based on the Elcan SpecterDR 1-4x, with a Andres TILO-6Z+ Thermal Imager. 
+*The description incorrectly refers to the anti-materiel class of rifles as "anti-'''material'''".
+*Various weapon perks are named after different variations of bullets focused on piercing armor.
+**"Tungsten Core" references the tungsten core commonly used in armor-piercing rounds.
+**"DU Core" is named after and referencing rounds that use depleted uranium in their core.
+{{Navbox PD3 Weapons}}

@@ -1,0 +1,48 @@
+<onlyinclude>
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC;"
+|-
+!style="text-align:center;background-color: #0a561a; padding:2px;"|<div class="navbox-header-pd3">
+    <div style="float: left">{{Navbar|Navbox PAYDAY 3}}</div>
+    ''[[PAYDAY 3|{{color|white|PAYDAY 3 DLC}}]]''</div>
+|-
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC"|}
+|-
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle; margin-top: -15px; " colspan="5"|[[:Template:Navbox PAYDAY 3|Gameplay]]{{•}} [[:Template:Navbox PD3 Heists|Heists]]{{•}} [[Template:Payday 3 skills|Skills]]{{•}} [[:Template:Navbox PD3 Weapons|Weapons & Equipment]]{{•}} [[Downloadable Content (Payday 3)|DLC]]
+|-
+|}
+<tabber>Paid DLC & Bundles=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; background-color:rgba(38, 38, 38, 0.3); margin:-1px 0px; border: 2.5px solid #CCCCCC"
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Pre-Order'''
+| colspan=2 align="left" | Pre-Order Bonus{{•}}Silver Edition{{•}}Gold Edition{{•}}Collector's Edition
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Characters'''
+| colspan=2 align="left" | [[Jacket Character Pack (Payday 3)|Jacket Character Pack]]
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Crimebonds'''
+| colspan=2 align="left" | [[Brute Force Crimebond]]{{•}}[[Guns Blazin' Crimebond]]{{•}}[[Tom Clancy's Ghost Recon Crimebond]]
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Weapons'''
+| colspan=2 align="left" | [[Syntax Error Weapon Pack]]{{•}}[[Boys In Blue Weapon Pack]]{{•}}[[Houston Breakout Weapon Pack]]{{•}}[[Fear & Greed Weapon Pack]]{{•}}[[Swedish Weapon Pack]]
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Tailor'''
+| colspan=2 align="left" | [[Trifecta Lootbag]]{{•}}[[Syntax Error Tailor Pack]]{{•}}[[Boys In Blue Tailor Pack]]{{•}}[[Houston Breakout Tailor Pack]]{{•}}[[Fear & Greed Tailor Pack]]
+|}
+|-|Free DLC=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; background-color:rgba(38, 38, 38, 0.3); margin:-1px 0px; border: 2.5px solid #CCCCCC"
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Characters'''
+| colspan=2 align="left" | [[Houston Character Pack]]
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Cosmetics'''
+| colspan=2 align="left" | [[First Responder Tailor Pack]]
+
+|}
+|-|Twitch Drops=
+{| class="{{#if:{{IsDesktop}}|navbox|article-table}}" style="width:100%; background-color:rgba(38, 38, 38, 0.3); margin:-1px 0px; border: 2.5px solid #CCCCCC"
+|-
+| class="navboxgroup" style="background-color:hsla(133, 79%, 19%, 0.5);"| '''Twitch Drops'''
+| colspan=2 align="left" | [[Twitch Drops (Payday 3)#Boys_In_Blue_Drop|Boys In Blue Drop]]{{•}}[[Twitch Drops (Payday 3)#Almir_Mask_Drop|Alimr Mask Drop]]{{•}}[[Twitch Drops (Payday 3)#Elisabeth#_Mask_Drop|Elisabeth Mask Drop]]{{•}}[[Twitch Drops (Payday 3)#Summer_Drop|Summer Drop]]{{•}}[[Twitch Drops (Payday 3)#Fear_%26_Greed_Drop|Fear & Greed Drop]]{{•}}[[Twitch Drops (Payday 3)#Legacy_Drop|Legacy Drop]]{{•}}[[Twitch Drops (Payday 3)#Christmas_Drop|Christmas Drop]]{{•}}[[Twitch Drops (Payday 3)#Valentines Drop|Valentines Drop]]{{•}}[[Twitch Drops (Payday 3)#Apocalypse_Drop|Apocalypse Drop]]{{•}}[[Twitch Drop (Payday 3)#90s_Drop|90s Drop]]
+|}
+</tabber></onlyinclude>
+<noinclude>[[Category:Navigational templates]]</noinclude>

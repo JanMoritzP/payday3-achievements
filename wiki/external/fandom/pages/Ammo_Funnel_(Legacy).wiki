@@ -1,0 +1,15 @@
+{{For|old version of the skill that was removed from PAYDAY 3|the current version of this skill|Ammo Funnel}}{{SkillPD3
+|name = Ammo Funnel
+|tree = Mower
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have {{color|edge|EDGE}}, ammo you pick up is directly added to your equipped weapon's magazine. If your magazine is full, it's added to your reserves instead.}}
+==Mechanics==
+All ammo picked up will be added into the equipped weapon's magazine, with ammo being adding to reserve if the magazine is full.
+
+== Strategy ==
+With how extremely accessible {{color|edge|EDGE}} is, this allows for less reloading of weapons and for magazines to increase. This skill pairs extremely well with the [[Replenish]] skill. With these two skills allowing for ammo dropped by an enemy with both these skills to be instantly picked up and added to a weapon's magazine.
+
+However, some weapons, like the [[Mosconi 12 Classic]] and [[Justicar]], have lower ammo pickup, so while this gives only a single additional shot to these weapons, it's generally not as effective with those two weapons.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

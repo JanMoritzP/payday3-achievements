@@ -1,0 +1,13 @@
+{{SkillPD3New
+||image=Judo Chop Icon.png|Ninja|Ghost|2|1|2|Quick melee an unalerted guard to kill them instantly.|Guards must examine your Judo Chop victims closely before they realize a murder has taken place.}}
+==Mechanics==
+The Basic version allows the heister to instantly kill a guard with a quick melee attack '''so long as the guard has not been alerted to the heister's presence.'''
+
+The Aced version changes the Judo Chop's effect so that any guard coming across an incapacitated guard must take extra time to examine the scene before raising suspicion.
+==Strategy==
+The Basic and Aced versions of this skill are a bit of a gimmick, if not completely useless outside of benefitting [[Dodge This]]. In any stealth scenario (excluding a "pacifist" or fully unmasked playthrough), it's much more than likely a heister has a suppressed weapon. Getting within melee range of a guard is already a large risk, so taking advantage of this skill's Basic version is risky in many cases. 
+
+The Aced version doesn't move far out of this territory, as a proficient heister will move a body somewhere the patrolling guards shouldn't notice. This skill's Aced variant is more helpful if the heister/crew is particularly sloppy or rushing their way through, forcing guards to properly examine bodies before raising the alarm. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

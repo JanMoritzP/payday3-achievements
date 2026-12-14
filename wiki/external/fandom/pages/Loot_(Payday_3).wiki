@@ -1,0 +1,311 @@
+{{Weapon-Tabs|pd2=Loot|pd3=Loot (Payday 3)}}
+'''Loot''' is an in-game system that primary rewards the player with in-game money in ''[[PAYDAY 3]]''.
+
+==Overview==
+Typically being bagged, '''Loot''' is the primary method of earning in-game money, along with Infamy Points (IP). Different '''Loot''' types will reward different amounts, additionally some '''Loot''' variations can either increase or decrease their total value. Loose '''Loot''' functions similarly with a much quicker pick-up, however only increasing the monetary payout.
+
+Higher difficulties will increase this value of all '''Loot''' types.
+
+Because of how IP is given out in heists, '''Loot''' values will fluctuate depending on the heist.
+
+Some loot can have it's value fluctuate and changed. These can be done by putting it through a scanner or cleaner to increase the value, or a time based objective that can increase but also decrease the value.
+
+===Loot Value===
+Based on the tactic and heist itself, the exact value of '''Loot''' is not universal. On most heists, the value changes based on the tactic, usually based on a percentage difference.
+
+Between [[Difficulty (Payday 3)|Difficulties]], the value of '''Loot''' also increased based on a percent.
+
+The exact differences between '''Loot''' value can be found here:
+{{Main|Loot (Payday 3)/Values}}
+==Bag Loot==
+===Stealth===
+{{Pd3lootheader}}
+{{Pd3loot|Money Pile (Wrapped)|No Rest For The Wicked|33,000|39,600|49,500|56,100}}
+{{Pd3loot|Money Pile (Dyed)|No Rest For The Wicked|16,500|19,800|24,750|28,050}}
+{{Pd3loot|Money Pile (Large)|No Rest For The Wicked|33,000|39,600|49,500|56,100}}
+{{Pd3loot|Money Pile (Medium)|No Rest For The Wicked|16,500|19,800|24,750|28,050}}
+{{Pd3loot|Money Pile (Small)|No Rest For The Wicked|1,000|1,200|1,500|1,700}}
+{{Pd3loot|Gold|No Rest For The Wicked|47,300|56,700|70,900|80,400}}
+{{Pd3loot|Jewelry (Low)|Dirty Ice|7,000|8,400|10,500|11,900}}
+{{Pd3loot|Jewelry (Low, Cleaned)|Dirty Ice|15,000|18,000|22,500|25,500}}
+{{Pd3loot|Jewelry (High)|Dirty Ice|13,000|15,600|19,500|22,100}}
+{{Pd3loot|Jewelry (High, Cleaned)|Dirty Ice|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Opal|Dirty Ice|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Crypto Wallet|Rock The Cradle|250,000|300,000|375,000|425,000}}
+{{Pd3loot|Cocaine (Bag)|Rock The Cradle|5,000|6,000|7,500|8,500}}
+{{Pd3loot|Money Pile (Small)|Rock The Cradle|7,000|8,400|10,500|11,900}}
+{{Pd3loot|Painting (Generic)|Rock The Cradle|15,000|18,000|22,500|25,500}}
+{{Pd3loot|Painting (Jud)|Under The Surphaze|200,000|240,000|300,000|340,000}}
+{{Pd3loot|Painting (Vicario)|Under The Surphaze|100,000|120,000|150,000|170,000}}
+{{Pd3loot|Painting (Ladette, True)|Under The Surphaze|200,000|240,000|300,000|340,000}}
+{{Pd3loot|Painting (Ladette, Fake)|Under The Surphaze|150,000|180,000|225,000|255,000}}
+{{Pd3loot|Painting (Latrell)|Under The Surphaze|10,000|12,000|15,000|17,000}}
+{{Pd3loot|Painting (Generic)|Under The Surphaze|15,500|18,600|23,250|26,350}}
+{{Pd3loot|Statue|Under The Surphaze|15,500|18,600|23,250|26,350}}
+{{Pd3loot|Server (Sharke)|Gold & Sharke|55,000|66,000|82,500|93,500}}
+{{Pd3loot|Money Pile (Small)|Gold & Sharke|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Money Pile (Large)|Gold & Sharke|70,000|84,000|105,000|119,000}}
+{{Pd3loot|Component (Maximum)|99 Boxes|295,000|354,000|442,500|501,500}}
+{{Pd3loot|Component (Partial)|99 Boxes|250,000|300,000|375,000|425,000}}
+{{Pd3loot|Component (Minimum)|99 Boxes|200,000|240,000|300,000|340,000}}
+{{Pd3loot|Money Pile (Small)|99 Boxes|15,000|18,000|22,500|25,500}}
+{{Pd3loot|SSD|Touch The Sky|350,000|420,000|525,000|595,000}}
+{{Pd3loot|Cocaine (Bag)|Touch The Sky|30,000|36,000|45,000|51,000}}
+{{Pd3loot|Jewelry (Regular)|Touch The Sky|22,000|26,400|33,000|37,400}}
+{{Pd3loot|Money Pile (Small)|Touch The Sky|60,000|72,000|90,000|102,000}}
+{{Pd3loot|Money Pile (Large)|Touch The Sky|100,000|120,000|150,000|170,000}}
+{{Pd3loot|Satellite Prototype|Turbid Station|112,000|134,400|168,000|190,400}}
+{{Pd3loot|Orbit Stabilizer|Turbid Station|30,000|36,000|45,000|51,000}}
+{{Pd3loot|Solar Panel|Turbid Station|45,000|54,000|67,500|76,500}}
+{{Pd3loot|Jewelry (Low)|Diamond District|6,000|7,200|9,000|10,200}}
+{{Pd3loot|Jewelry (Low, Cleaned)|Diamond District |30,000|36,000|45,000|51,000}}
+{{Pd3loot|Jewelry (High)|Diamond District|12,000|14,400|18,000|20,400}}
+{{Pd3loot|Jewelry (High, Cleaned)|Diamond District |30,000|36,000|45,000|51,000}}
+{{Pd3loot|Rare Stone|Diamond District|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Money Pile (Small)|First World Bank|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Money Pile (Large)|First World Bank|70,000|84,000|105,000|119,000}}
+{{Pd3loot|Cocaine (Triad)|Party Powder|42,500|51,000|63,750|72,250}}
+{{Pd3loot|Meth (Standard)|Party Powder|42,500|51,000|63,750|72,250}}
+{{Pd3loot|Meth (Pure)|Party Powder|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Meth (Burnt)|Party Powder|7,500|9,000|11,250|12,750}}
+{{Pd3loot|Money Pile (Small)|Party Powder|30,000|36,000|45,000|51,000}}
+{{Pd3loot|Money Pile (Small)|Delivery Charge|20,000|24,000|30,000|34,000}}
+{{Pd3loot|Money Pile (Large)|Delivery Charge|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Money Pile (Wrapped)|Delivery Charge|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Money Pile (Dyed)|Delivery Charge|7,000|8,400|10,500|11,900}}
+{{Pd3loot|Painting (Rare)|Delivery Charge|27,000|32,400|40,500|45,900}}
+{{Pd3loot|Component (Maximum)|Delivery Charge|125,000|150,000|187,500|212,500}}
+{{Pd3loot|Component (Partial)|Delivery Charge|70,000|84,000|105,000|119,000}}
+{{Pd3loot|Component (Minimum)|Delivery Charge|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Cocaine (Bag)|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Cocaine (Triad)|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Meth (Pure)|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Rifles|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Golden Moo|Shopping Spree|125,000|150,000|187,500|212,500}}
+{{Pd3loot|Drone Data|Syntax Error |300,000|360,000|450,000|510,000}}
+{{Pd3loot|Server (Unscanned)|Syntax Error|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Server (Scanned)|Syntax Error|55,000|66,000|82,500|93,500}}
+{{Pd3loot|AI Core|Syntax Error|100,000|120,000|150,000|170,000}}
+{{Pd3loot|Gold|Boys In Blue|52,000|62,400|78,000|88,400}}
+{{Pd3loot|Cocaine (Bag)|Boys In Blue|18,000|21,600|27,000|30,600}}
+{{Pd3loot|Money Pile (Small)|Boys In Blue|18,000|21,600|27,000|30,600}}
+{{Pd3loot|Rare Materials|Boys In Blue|60,000|72,000|90,000|102,000}}
+{{Pd3loot|Houston's Evidence|Houston Breakout|80,000|96,000|120,000|136,000}}
+{{Pd3loot|Evidence|Houston Breakout |20,000|24,000|30,000|34,000}}
+{{Pd3loot|Evidence (Scanned)|Houston Breakout|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Server|Houston Breakout |25,000|30,000|37,500|42,500}}
+{{Pd3loot|Server (Scanned)|Houston Breakout|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Money Pile (Small)|Bank Withdrawal|5,000|6,000|15,000|25,500}}
+{{Pd3loot|Money Pile (Large)|Bank Withdrawal|10,000|12,000|30,000|51,000}}
+{{Pd3loot|Cocaine (Bag)|Search And Seizure|6,500|7,800|16,575|33,150}}
+|}
+===Loud===
+{{Pd3lootheader}}
+{{Pd3loot|Money Pile (Wrapped)|No Rest For The Wicked|36,000|43,200|54,000|61,200}}
+{{Pd3loot|Money Pile (Dyed)|No Rest For The Wicked|18,000|21,600|27,000|30,600}}
+{{Pd3loot|Money Pile (Large)|No Rest For The Wicked|36,000|43,200|54,000|61,200}}
+{{Pd3loot|Money Pile (Medium)|No Rest For The Wicked|18,000|21,600|27,000|30,600}}
+{{Pd3loot|Money Pile (Small)|No Rest For The Wicked|1,000|1,200|1,500|1,700}}
+{{Pd3loot|Gold|No Rest For The Wicked|52,000|62,400|78,000|88,400}}
+{{Pd3loot|Rare Materials|Road Rage|80,000|96,000|120,000|136,000}}
+{{Pd3loot|Money Pile (Small)|Road Rage|26,500|31,800|39,750|45,050}}
+{{Pd3loot|Jewelry (Low)|Dirty Ice|6,000|7,200|9,000|10,200}}
+{{Pd3loot|Jewelry (Low, Cleaned)|Dirty Ice|12,000|14,400|18,000|20,400}}
+{{Pd3loot|Jewelry (High)|Dirty Ice|12,000|14,400|18,000|20,400}}
+{{Pd3loot|Jewelry (High, Cleaned)|Dirty Ice|20,000|24,000|30,000|34,000}}
+{{Pd3loot|Opal|Dirty Ice|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Crypto Wallet|Rock The Cradle|200,000|240,000|300,000|340,000}}
+{{Pd3loot|Cocaine (Bag)|Rock The Cradle|10,000|12,000|15,000|17,000}}
+{{Pd3loot|Money Pile (Small)|Rock The Cradle|20,000|24,000|30,000|34,000}}
+{{Pd3loot|Painting (Generic)|Rock The Cradle|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Painting (Jud)|Under The Surphaze|150,000|180,000|225,000|255,000}}
+{{Pd3loot|Painting (Vicario)|Under The Surphaze|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Painting (Ladette, True)|Under The Surphaze|150,000|180,000|225,000|255,000}}
+{{Pd3loot|Painting (Ladette, Fake)|Under The Surphaze|100,000|120,000|150,000|170,000}}
+{{Pd3loot|Painting (Latrell)|Under The Surphaze|10,000|12,000|5,000|17,000}}
+{{Pd3loot|Painting (Generic)|Under The Surphaze|15,500|18,600|23,250|26,350}}
+{{Pd3loot|Statue|Under The Surphaze|15,500|18,600|23,250|26,350}}
+{{Pd3loot|Server (Sharke)|Gold & Sharke|60,000|72,000|90,000|102,000}}
+{{Pd3loot|Money Pile (Small)|Gold & Sharke|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Money Pile (Large)|Gold & Sharke|75,000|90,000|112,500|127,500}}
+{{Pd3loot|Component (Maximum)|99 Boxes|245,000|294,000|367,500|416,500}}
+{{Pd3loot|Component (Partial)|99 Boxes|200,000|240,000|300,000|340,000}}
+{{Pd3loot|Component (Minimum)|99 Boxes|150,000|180,000|225,000|255,000}}
+{{Pd3loot|Money Pile (Small)|99 Boxes|15,000|18,000|22,500|25,500}}
+{{Pd3loot|SSD|Touch The Sky|250,000|300,000|375,000|425,000}}
+{{Pd3loot|Cocaine (Bag)|Touch The Sky|20,000|24,000|30,000|34,000}}
+{{Pd3loot|Jewelry (Regular)|Touch The Sky|15,000|18,000|22,500|25,500}}
+{{Pd3loot|Money Pile (Small)|Touch The Sky|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Money Pile (Large)|Touch The Sky|75,000|90,000|112,500|127,500}}
+{{Pd3loot|Meth (Standard)|Cook Off|55,000|66,000|82,500|93,500}}
+{{Pd3loot|Meth (Pure)|Cook Off|68,750|82,500|103,125|116,875}}
+{{Pd3loot|Meth (Burnt)|Cook Off|41,250|49,500|61,875|70,125}}
+{{Pd3loot|Jewelry (Low)|Diamond District|6,000|7,200|9,000|10,200}}
+{{Pd3loot|Jewelry (Low, Cleaned)|Diamond District |30,000|36,000|45,000|51,000}}
+{{Pd3loot|Jewelry (High)|Diamond District|12,000|14,400|18,000|20,400}}
+{{Pd3loot|Jewelry (High, Cleaned)|Diamond District |30,000|36,000|45,000|51,000}}
+{{Pd3loot|Rare Stone|Diamond District|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Money Pile (Small)|First World Bank|35,000|42,000|52,500|59,500}}
+{{Pd3loot|Money Pile (Large)|First World Bank|65,000|78,000|97,500|110,500}}
+{{Pd3loot|Cocaine (Triad)|Party Powder|42,500|51,000|63,750|72,250}}
+{{Pd3loot|Meth (Standard)|Party Powder|42,500|51,000|63,750|72,250}}
+{{Pd3loot|Meth (Pure)|Party Powder|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Meth (Burnt)|Party Powder|7,500|9,000|11,250|12,750}}
+{{Pd3loot|Money Pile (Small)|Party Powder|30,000|36,000|45,000|51,000}}
+{{Pd3loot|Money Pile (Small)|Delivery Charge|20,000|24,000|30,000|34,000}}
+{{Pd3loot|Money Pile (Large)|Delivery Charge|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Money Pile (Wrapped)|Delivery Charge|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Money Pile (Dyed)|Delivery Charge|7,000|8,400|10,500|11,900}}
+{{Pd3loot|Painting (Rare)|Delivery Charge|27,000|32,400|40,500|45,900}}
+{{Pd3loot|Component (Maximum)|Delivery Charge|125,000|150,000|187,500|212,500}}
+{{Pd3loot|Component (Partial)|Delivery Charge|70,000|84,000|105,000|119,000}}
+{{Pd3loot|Component (Minimum)|Delivery Charge|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Cocaine (Bag)|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Cocaine (Triad)|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Meth (Pure)|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Rifles|Shopping Spree|25,000|30,000|37,500|42,500}}
+{{Pd3loot|Golden Moo|Shopping Spree|125,000|150,000|187,500|212,500}}
+{{Pd3loot|Drone Data|Syntax Error |320,000|384,000|480,000|544,000}}
+{{Pd3loot|Server|Syntax Error|35,000|42,000|52,500|59,500}}
+{{Pd3loot|Server (Scanned)|Syntax Error|65,000|78,000|97,500|110,500}}
+{{Pd3loot|AI Core|Syntax Error|100,000|120,000|150,000|170,000}}
+{{Pd3loot|Gold|Boys In Blue|48,000|57,600|72,000|81,600}}
+{{Pd3loot|Cocaine (Bag)|Boys In Blue|18,000|21,600|27,000|30,600}}
+{{Pd3loot|Money Pile (Small)|Boys In Blue|18,000|21,600|27,000|30,600}}
+{{Pd3loot|Rare Materials|Boys In Blue|60,000|72,000|90,000|102,000}}
+{{Pd3loot|Houston's Evidence|Houston Breakout|80,000|96,000|120,000|136,000}}
+{{Pd3loot|Evidence|Houston Breakout |20,000|24,000|30,000|34,000}}
+{{Pd3loot|Evidence (Scanned)|Houston Breakout|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Server|Houston Breakout |25,000|30,000|37,500|42,050}}
+{{Pd3loot|Server (Scanned)|Houston Breakout|50,000|60,000|75,000|85,000}}
+{{Pd3loot|Money Pile (Small)|Bank Withdrawal|5,000|6,000|15,000|25,500}}
+{{Pd3loot|Money Pile (Large)|Bank Withdrawal|10,000|12,000|30,000|51,000}}
+{{Pd3loot|Cocaine (Bag)|Search And Seizure|6,500|7,800|16,575|33,150}}
+|}
+==Loose Loot==
+{{Pd3lootheader}}
+{{Pd3loot|ATM (SCB)|No Rest For The Wicked|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|No Rest For The Wicked|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|No Rest For The Wicked|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|No Rest For The Wicked|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|No Rest For The Wicked|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|No Rest For The Wicked|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Road Rage|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Road Rage|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Road Rage|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Dirty Ice|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Dirty Ice|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Dirty Ice|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Dirty Ice|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Dirty Ice|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Box (Large)|Dirty Ice|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Box (Long)|Dirty Ice|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Rock The Cradle|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Rock The Cradle|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Rock The Cradle|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Under The Surphaze|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Under The Surphaze|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Under The Surphaze|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Gold & Sharke|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Gold & Sharke|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Gold & Sharke|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Gold & Sharke|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Gold & Sharke|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|99 Boxes|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|99 Boxes|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|99 Boxes|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Touch The Sky|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Touch The Sky|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Touch The Sky|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Touch The Sky|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Touch The Sky|TBA|TBA|TBA|TBA}}
+{{Pd3loot|ATM (Generic)|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Box (Large)|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Box (Long)|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Diamonds|Diamond District|TBA|TBA|TBA|TBA}}
+{{Pd3loot|ATM (FWB)|First World Bank|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|First World Bank|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|First World Bank|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|First World Bank|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|First World Bank|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|First World Bank|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Party Powder|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Party Powder|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Party Powder|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Party Powder|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Party Powder|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Cocaine (Brick)|Party Powder|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Cocaine (Packet)|Party Powder|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Delivery Charge|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Delivery Charge|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Delivery Charge|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Pistol (Damascus)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Pistol (Extended)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Pistol (Scrollwork)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Cocaine (Brick)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|ATM (SCB)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Box (Large)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Box (Long)|Shopping Spree|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Syntax Error|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Syntax Error|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Syntax Error|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Syntax Error|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Syntax Error|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Boys In Blue|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Boys In Blue|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Boys In Blue|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Boys In Blue|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Boys In Blue|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Fear & Greed|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Fear & Greed|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Fear & Greed|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Hockey Statue|Fear & Greed|0|0|0|0}}
+{{Pd3loot|ATM (SCB)|Bank Withdrawal|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Large)|Bank Withdrawal|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Small)|Bank Withdrawal|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Money Stack (Roll)|Bank Withdrawal|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Necklace|Bank Withdrawal|TBA|TBA|TBA|TBA}}
+{{Pd3loot|Ring|Bank Withdrawal|TBA|TBA|TBA|TBA}}
+|}<!--{{Pd3loot|TBA|TBA|TBA|TBA|TBA|TBA}}-->
+==Other==
+{{Pd3lootheader}}
+{{Pd3loot|Armored Transport|Delivery Charge|40,000|48,000|60,000|68,000}}
+{{Pd3loot|Pietro Palatucci|Shopping Spree|180,000|216,000|270,000|306,000}}
+{{Pd3loot|Police Intel|Boys In Blue|18,000|21,600|27,000|30,600}}
+{{Pd3loot|Houston|Houston Breakout|20,000|40,000|60,000|80,000}}
+{{Pd3loot|Stocks (Max Value)|Fear & Greed|50,000|75,000|100,000|1,200,000}}
+|}
+==Other Bags==
+{{Pd3bagheader}}
+{{Pd3bag|Body|1|N/A|All Stealthable Heists}}
+{{Pd3bag|Zipline (Favor)|1|N/A|All Heists, Exlucidng: Dirty Ice - 99 Boxes - Diamond District - First World Bank - Bank Withdrawal - Search And Seizure}}
+{{Pd3bag|Thermite (Rig)|1|TBA|No Rest For The Wicked - First World Bank}}
+{{Pd3bag|Thermite (Fuel)|1|TBA|No Rest For The Wicked - First World Bank}}
+{{Pd3bag|Thermal Lance|3|TBA|No Rest For The Wicked - Gold & Sharke - First World Bank - Shopping Spree - Houston Breakout}}
+{{Pd3bag|EMP|1|TBA|Road Rage - Houston Breakout - Fear & Greed}}
+{{Pd3bag|Remote Steering Device|1|N/A|Road Rage - Delivery Charge}}
+{{Pd3bag|Hacking Device|1|TBA|Road Rage - Fear & Greed}}
+{{Pd3bag|Cage Parts|3|N/A|Rock The Cradle - Diamond District - Delivery Charge - Shopping Spree - Houston Breakout}}
+{{Pd3bag|Spectrophotometer|1|TBA|Under The Surphaze}}
+{{Pd3bag|Thermite (Mounted)|1|TBA|99 Boxes - Touch The Sky - Diamond District - Party Powder - Shopping Spree}}
+{{Pd3bag|Zipline (Objective)|1|N/A|99 Boxes - First World Bank}}
+{{Pd3bag|Drone|1|N/A|Turbid Station - Delivery Charge - Syntax Error}}
+{{Pd3bag|Ingredients|1|N/A|Cook Off}}
+{{Pd3bag|Plasma Cutter|3|TBA|Shopping Spree}}
+{{Pd3bag|Satellite|1|TBA|Fear & Greed}}
+|}
+==Trivia==
+*The idea of the Multi-Tag scanner is based on how synthetic diamonds are engraved on a microscopic level to indicate they're lab-grown, making them considerably less valuable than diamonds sourced from the earth when traded within the market.
+*The gold bars seen in [[Boys In Blue]] have 12.5 kg engraved on them, making a single bar worth around 2 million dollars USD currently.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

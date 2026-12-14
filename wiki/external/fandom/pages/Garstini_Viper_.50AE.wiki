@@ -1,0 +1,341 @@
+{{Weapon-Tabs|pd2=Deagle|akimbo=Akimbo Deagle|pd3=Garstini Viper .50AE}}
+{{Infobox weapon pd3
+|name           = Garstini Viper .50AE
+|image          = Garstini Viper .50AE Icon.png
+|caption        = '''{{color|dlc|THIS IS A FEAR & GREED WEAPON PACK ITEM!}}'''
+|variant        = 75,000
+|slot           = 2
+|wtype          = 3
+|type           = 2
+|damage         = 137
+|armor_pen      = 5
+|rpm            = 275
+|mag            = 7
+|max_ammo       = 70
+|ammo_b_min     = 1
+|ammo_b_max     = 2
+|reload_min     = 2.100
+|reload_max     = 2.500
+|equip_time     = 0.500
+|unequip_time   = 0.667
+|falloff_1_dam  = 137
+|falloff_1_dist = 1500
+|falloff_2_dam  = 119
+|falloff_2_dist = 2000
+|falloff_3_dam  = 80
+|falloff_3_dist = 2600
+|crit_mult_1    = 7.00
+|crit_dist_1    = 1000
+|crit_mult_2    = 5.00
+|crit_dist_2    = 2000
+|crit_mult_3    = 2.50
+|crit_dist_3    = 2600
+|recoil         = 30
+|stability      = 5
+|accuracy       = 87
+|handling       = 44
+|int_name    = GarstiniViper<br>GV50}}{{Description|ITI and John & Mason came together to design a high-caliber military pistol that would ideal for desert warfare. However, it ended up way too heavy for that purpose. Lucky for you, this semi-auto hand cannon has found its way to the streets. Whoever you aim this at will need a change of shorts.}}
+The '''Garstini Viper .50AE''' is a secondary pistol in ''[[PAYDAY 3]]'', added as part of the [[Fear & Greed Weapon Pack]] DLC.
+
+==Overview==
+The '''Garstini Viper .50AE''' is a semi-automatic pistol chambered in .50AE.
+
+With high armor penetration, damage and a decent ammo pickup rate, the pistol is capable of penetrating the window of a [[Shield (Payday 3)|Shield]] unit easily, resulting in one-shot kills to the head for most police units. With attachments and skills from the Hacker's [[Bullseye (Payday 3)|Hitman]] [[Cheap Trick|subtree]], the Garstini Viper can prove to be an immensely powerful pistol capable of even killing enemies with 1-2 shots to the chest. Its range is also impressive, being able to take out snipers in 1-2 shots depending on how far the sniper is, making this a reliable secondary if using a shotgun primary.
+
+Despite the powerful nature of the Garstini Viper, it suffers from a low magazine capacity. slow firerate and low reload speed, necessitating careful aiming and ammo preservation. And even with the pistol's damage and armor penetration, going after [[Bulldozer (Payday 3)|Bulldozers]] is extremely risky due to their health and armor, which on higher difficulties can leave the Garstini Viper almost or completely dry (and/or leave its wielder going down). Every shot counts - one miss could be fatal.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros= 
+*Decent ammo pool
+*Immensely high damage
+*Good armor penetration
+*Okay ammo pickup rate
+*Can kill specialist units quickly, especially Shields
+*Strong enough to one-shot cops with the appropriate skills
+*Long range
+|cons= 
+*Slow fire rate
+*Low ammo capacity
+**Can be upgraded with attachments
+*Slow reload
+}}
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{Infobox weapon mod pd3
+|name         = Lead Reach
+|image        = GV50AE Lead Reach.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Damage Distance
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Overall Gunkick
+|stat_4_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Lead Reach is based on the 10 Inch Barrel for the Desert Eagle Mark XIX.
+|int_name     = Barrel_GV50_Barrel1
+|}}
+{{Infobox weapon mod pd3
+|name         = Whittled Fit
+|image        = GV50AE Whittled Fit.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Whittled Fortified is based on the 50AE IMB Cerakoted Fluted Barrel.
+|int_name     = Barrel_GV50_Barrel2
+|}}
+{{Infobox weapon mod pd3
+|name         = Force Vent Cut
+|image        = GV50AE Force Vent Cut.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Overall Spread
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -10
+|comp         = <small>'''Pistols:'''</small>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Force Vent Cut is based on the Integral Muzzle Brake for the Desert Eagle Mark XIX.
+|int_name     = Barrel_GV50_Barrel3
+|}}
+{{Infobox weapon mod pd3
+|name         = S-Ballers
+|image        = GV50AE S-Ballers.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Spread
+|stat_1_value = 5
+|stat_2       = Damage Distance
+|stat_2_value = -5
+|special      = S
+|comp         = <small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The S-Ballers is based on the Bowers VERS 50 Suppressor.
+|int_name     = Barrel_GV50_Barrel4
+|}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Coarse Ergo
+|image        = GV50AE Coarse Ergo.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Coarse Ergo is based on the Hogue Magnum Research Rubber Grip.
+|int_name     = Grip_GV50_Grip1
+|}}
+{{Infobox weapon mod pd3
+|name         = Redwood Classic
+|image        = GV50AE Redwood Classic.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Targeting Speed
+|stat_2_value = 5
+|stat_3       = Vertical Recoil
+|stat_3_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Redwood Classic is based on a custom wood grip for the Desert Eagle Mark XIX.
+|int_name     = Grip_GV50_Grip2
+|}}
+
+
+|-|Magazine=
+{{Infobox weapon mod pd3
+|name         = Extended Mag
+|image        = GV50AE Extended Mag.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = -10
+|comp         = <small>'''Assault Rifle:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<small><br>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Tribune 32|{{color|white|Tribune 32}}]]{{•}}[[Signature 403|{{color|crimebond|Signature 403}}]]{{•}}[[SP Model 11|{{color|crimebond|SP Model 11}}]]{{•}}[[Stryk 7|{{color|crimebond|Stryk 7}}]]{{•}}[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]{{•}}[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]<br><small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[Ziv Commando|{{color|white|Ziv Commando}}]]{{•}}[[SG Compact-7|{{color|crimebond|SG Compact-7}}]]{{•}}[[ATK-7|{{color|dlc|ATK-7}}]]{{•}}[[Russell JB-9|{{color|dlc|Russell JB-9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|note         = The Extended Mag {{color|positive|increases}} the amount of ammo inside a magazine from {{color|skillpd3|7}} to {{color|skillpd3|10}}, while the maximum amount of reserve ammo {{color|negative|decreases}} from {{color|skillpd3|70}} to {{color|skillpd3|60}}. This attachment does not affect the ammo pick-up rate.
+|trivia       = *The Extended Mag is based on a custom 8 round magazine.
+|int_name     = Mag_GarstiniViper_Extended
+|}}
+
+|-|Sight=
+{{UniSigPis}}
+{{Infobox weapon mod pd3
+|name         = Lined Sight
+|image        = Lined Sight.png
+|source       = Base Game
+|cost         = 300,000
+|stat_1       = Screen Shake Amplitude
+|stat_1_value = 5
+|stat_2       = Overall Recoil
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|special      = 1.8
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Lined Sight is based on the Vortex Optics Spitfire 3X Prism Scope.
+*In reality, the magnification of the Spitfire is 3x.
+|int_name     = Sight_Lined
+|}}
+{{Infobox weapon mod pd3
+|name         = Viewpoint Sight
+|image        = Viewpoint Sight.png
+|source       = Base Game
+|cost         = 300,000
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Screen Shake Amplitude
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Overall Swap Speed
+|stat_4_value = -5
+|special      = 1.3
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Viewpoint Sight is based on the Bushnell Enrage Red Dot Sight.
+*In reality, the magnification of the Enrage does not exceed 1x.
+|int_name     = Sight_Viewpoint
+|}}
+{{Infobox weapon mod pd3
+|name         = Tactical Sight
+|image        = Tactical Sight.png
+|source       = Base Game
+|cost         = 300,000
+|stat_1       = Screen Shake Amplitude
+|stat_1_value = 5
+|stat_2       = Overall Recoil
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -10
+|stat_4       = Sprint to Fire Speed
+|stat_4_value = -5
+|special      = 2
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]<br><small>'''Revolvers:'''</small><br>[[Bullkick 500|{{color|dlc|Bullkick 500}}]]
+|trivia       = *The '''Tactical Sight''' is based on the Vector Optics Condor 2x42 Scope.
+|int_name     = Sight_Tactical
+|}}
+{{Infobox weapon mod pd3
+|name         = Voyeur Scope
+|image        = Voyeur Scope.png
+|source       = Fear & Greed Weapon Pack
+|dlcsource    = Y
+|cost         = 300,000
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Targeting Speed
+|stat_2_value = -10
+|stat_3       = Sprint to Fire Speed
+|stat_3_value = -5
+|special      = 1.5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Voyeur Scope is based on the Trijicon ACOG 4x32 USMC Combat Scope.
+|int_name     = Sight_Voyeur
+|}}
+{{Infobox weapon mod pd3
+|name         = Targeter Optic
+|image        = Targeter Optic.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Overall Recoil
+|stat_1_value = 30
+|stat_2       = Initial Recoil
+|stat_2_value = 15
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -30
+|special      = 1.2
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Targeter Optic is based on the Aimpoint CS Red Dot Sight.
+*The internal name of the attachment, Riktpunkt, is the Swedish word for "aiming point".
+|int_name     = Sight_RiktPunkt
+|}}
+{{Infobox weapon mod pd3
+|name         = Magi Sight
+|image        = Magi Sight.png
+|source       = Base Game
+|cost         = 300,000
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = -10
+|stat_3       = Overall Recoil
+|stat_3_value = -15
+|special      = 2.0
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Magi Sight is based on the EOTech Vudu 1-6x24mm Scope.
+|int_name     = Sight_Magi
+|}}
+{{Infobox weapon mod pd3
+|name         = Wayward Optic
+|image        = Wayward Optic.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|cost         = 840,000
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Screen Shake Amplitude
+|stat_2_value = 10
+|stat_3       = Sprint to Fire Speed
+|stat_3_value = -5
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|special      = 2.0
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Wayward Optic is based on the Vortex XM157.
+|int_name     = Sight_WaywardOptic
+|}}
+{{Infobox weapon mod pd3
+|name         = Slim Wayward Optic
+|image        = Slim Wayward Optic.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|cost         = 630,000
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Targeting Speed
+|stat_2_value = -5
+|special      = 1.5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[KU-59|{{color|crimebond|KU-59}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]{{•}}[[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]{{•}}[[Blyspruta MX63|{{color|crimebond|Blyspruta MX63|}}]]<br><small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[SA A144|{{color|crimebond|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]
+|trivia       = *The Slim Wayward Optic is based on the Vortex XM157.
+|int_name     = Sight_SlimWaywardOptic
+|}}
+
+|-|Perk=
+{{UniPerPis}}
+</tabber>
+
+==Trivia==
+*The Garstini Viper .50AE is based on the Desert Eagle, chambered in .50 Action Express, designed and produced by Magnum Research and Israel Military Industries.
+*The Garstini Viper .50AE's description references two companies - ITI and John & Mason - does not exist, but likely references the Desert Eagle's development.
+*The description of the weapon references the Desert Eagle's popular appearance in various movies and video games.
+*The muzzle flash seen when firing The Garstini Viper .50AE is accurately depicted. Showing up as the ring of fire (Toroidal vortex), this has no effect on gameplay however.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Garstini Viper .50AE Preview.jpg|Inventory preview of the Garstini Viper .50AE.
+</gallery>
+|-|Render=
+<gallery>
+File:F&G WP Garstini Viper .50AE.jpg|Render of the Garstini Viper .50AE from the Fear & Greed Weapon Pack store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Pistols (Payday 3)]]
+[[Category:Secondary weapons (Payday 3)]]

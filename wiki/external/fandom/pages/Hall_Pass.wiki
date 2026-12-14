@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Imposter|3|2|3|While you are unmasked, cameras will not detect you performing illegal actions.|Employees will not detect you performing illegal actions while you are unmasked.|image=Hall Pass Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill allows the heister to perform illegal actions in front of cameras while unmasked.
+
+The Aced version is the same as the Basic in concept, but now also affects employees as well.
+
+== Strategy ==
+Extra care should be taken in knowing this skill '''does not''' give the heister total amnesty to walk around wherever. Cameras and employees will still detect and raise Search/alarm if the heister in in a Private or Secure area. Typically, if one is seen doing an illegal action, this would immediately set an entity to 'fully alert.' This skill simply removes that, making heists such as [[Diamond District]] much easier to perform quietly, though one should still be wary of guards, as they are unaffected by this skill. {{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

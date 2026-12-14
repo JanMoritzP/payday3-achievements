@@ -1,0 +1,158 @@
+{{Weapon-Tabs|pd2=R700|pd3=Reinfeld 900S}}
+{{Infobox weapon pd3
+|name          = Reinfeld 900S
+|image         = Reinfeld 900S Icon.png
+|caption       = A bolt-action beauty designed to make heads explode from across great distances.
+|price         = 500
+|unlock        = 53
+|slot        = 1
+|wtype       = 6
+|type        = 4
+|damage        = 280
+|armor_pen     = 7
+|ap            = 7
+|rpm           = 50
+|mag         = 5
+|max_ammo    = 50
+|ammo_b_min    = 1
+|ammo_b_max    = 2
+|reload_min  = 2.500
+|reload_max  = 3.000
+|equip_time    = 0.417
+|unequip_time  = 0.667
+|falloff_1_dam       = 280
+|falloff_1_dist      = 3000
+|falloff_2_dam     = 270
+|falloff_2_dist    = 4000
+|crit_mult_1         = 2.00
+|crit_dist_1         = 2500
+|crit_mult_2       = 2.00
+|crit_dist_2       = 3000
+|crit_mult_3     = 2.00
+|crit_dist_3     = 4000
+|recoil        = 65
+|stability     = 59
+|accuracy      = 85
+|handling      = 27
+|int_name    = R900S}}
+
+The '''Reinfeld 900S''' is a  marksman rifle in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''.
+
+==Overview==
+The Reinfeld 900S is the classic bolt-action rifle archetype. Extremely high damage and accuracy, with a single headshot guaranteed to kill nearly everenemy, besides [[Techie|Techies]] and [[Bulldozer (Payday 3)|Bulldozers]]. The Reinfeld 900S can additionally penetrate through multiple enemies, allowing for the ability to kill or damage enemies near the targeted one. While boasting a small magazine size, this is made up for by the fact that each bullet can dispatch almost any enemy.
+
+While excelling at long ranges, the Reinfeld 900S falls short when in more close-quarters combat or tighter areas. As well, due to the Reinfeld 900S being a bolt-action rifle, the weapon must be cycled between every round, and while this can be done while sprinting and when aiming down sights, it still gives the weapon an incredibly sluggish feel. The reload is similarly slow. 
+
+Given how slow shots are between each other, this makes killing crowds of enemies very difficult. This can be alleviated by [[Skills (Payday 3)#Longshot|Skills within the Longshot tree]]. Specifically, the Reinfeld 900S benefits most from [[Return Policy]] and [[Ricochet]]. 
+
+==Summary==
+{{Pros&Cons
+|pros= 
+*Extremely high damage
+*High accuracy
+*High stability
+*Can cycle while sprinting and aiming down sights
+*Benefits greatly from Longshot skills
+|cons= 
+*Lengthy cycling and reload speed
+*Slow reload speed
+*Low ammo capacity
+}}
+
+==Available Modifications==
+<tabber>Barrel=
+{{:CQC Barrel|100,000|R900S CQC Barrel|Base Game||R900S|Remington 16 inch barre for the Remington 700 PSS}}
+{{:Ranged Barrel|100,000|R900S Ranged Barrel|Base Game||R900S|Remington 24 inch barrel for the Remington 700 PSS}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+{{:Torque Silencer}}
+{{:Edge Ridged Silencer|50}}
+
+|-|Magazine=
+{{:Extended Mag (Payday 3)|50|R900S Extended Mag|Legacy Sports Remington 700 10-round magazine|R900S|5 / 50|10 / 60}}
+
+|-|Sight=
+{{UniSigMR}}
+
+|-|Stock=
+{{:Lightweight}}
+{{:Hardwood}}
+
+|-|Perk=
+{{UniPerMR}}
+</tabber>
+==Iconic==
+<tabber>
+Weapons=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+R900S Thunder Scythe Icon.png|{{color|white|'''{{Tooltip|Thunder Scythe|One shot, multiple kills. In the right hands, this death machine can best multiple enemies in one fell swoop. You just need to have them all lined up. It's short, light, and hits like a truck. This rifle makes it personal.}}'''}}<br>[[File:PD3 Cash Icon.png|18px]]20,000,000<br><br>[[File:Icon Barrel Mod.png|24px]]CQC Barrel<br>[[File:Icon Sight Mod.png|24px]]Viewpoint Sight<br>[[File:Icon Stock Mod.png|24px]]Lightweight<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Quickshot|When you kill an enemy with a critical hit, you don't have to cycle the weapon to fire the next shot in the magazine. Reloading cancels the free cycle.}}
+R900S The Lance Icon.png|{{color|dlc|'''{{Tooltip|The Lance|When you need a well-rounded and streamlined long-range rifle, look no further. It comes with a high-end scope, silencer, and sturdy, beautifully handcrafted wooden stock. With this, you’ll be able to counter-snipe with ease.}}'''}}<br>{{color|dlc|'''{{Tooltip|THIS IS AN ASSASSIN PACK ITEM!|Available in Year One Pass}}'''}}<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File:Icon Barrel Ext Mod.png|24px]]Edge Ridged Silencer<br>[[File:Icon Sight Mod.png|24px]]Primed Marksman Scope<br>[[File:Icon Stock Mod.png|24px]]Hardwood<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Hard Cast|15% of damage dealt to armor is dealt directly to the enemy's HP.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Thunder Scythe
+|ammo_base=5 / 50
+|accuracy_base=85
+|handling_base=27
+|recoil_base=65
+|stability_base=59
+|ammo_preset=5 / 50
+|accuracy_preset=83
+|handling_preset=32
+|recoil_preset=62
+|stability_preset=59
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|negative|-2}}
+|handling_diff={{color|positive|+5}}
+|recoil_diff={{color|negative|-3}}
+|stability_diff={{color|gray|0}}
+|positive_stats={{color|positive|+20}} Overall Gunkick<br>{{color|positive|+10}} Sprint To Fire Speed<br>{{color|positive|+5}} Screen Shake Amplitude<br>{{color|positive|+5}} Targeting Speed
+|negative_stats={{color|negative|-10}} Hipfire Spread<br>{{color|negative|-10}} Overall Recoil<br>{{color|negative|-5}} Damage Distance<br>{{color|negative|-5}} Overall Swap Speed
+|notes=
+*{{color|skillpd3|1.3x}} sight magnification.
+*Damage falloff ranges {{color|negative|decreased}} by {{color|skillpd3|1.92m}}.
+}}
+{{Pd3presets
+|name=The Lance
+|ammo_base=5 / 50
+|accuracy_base=85
+|handling_base=27
+|recoil_base=65
+|stability_base=59
+|ammo_preset=5 / 50
+|accuracy_preset=89
+|handling_preset=25
+|recoil_preset=75
+|stability_preset=59
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|positive|+4}}
+|handling_diff={{color|positive|+2}}
+|recoil_diff={{color|negative|-2}}
+|stability_diff={{color|gray|0}}
+|positive_stats={{color|positive|+25}} Overall Recoil<br>{{color|positive|+10}} Damage Distance<br>{{color|positive|+10}} Overall Spread
+
+|negative_stats={{color|negative|-20}} Targeting Speed<br>{{color|negative|-10}} Sprint To Fire Speed<br>{{color|negative|-5}} Overall Gunkick<br>{{color|negative|-5}} Overall Swap Speed
+|notes=
+*Silenced weapon.
+*{{color|skillpd3|6x}} sight magnification.
+*Damage falloff ranges {{color|positive|increased}} by {{color|skillpd3|1.5m}}.
+*Overall Gunkick canceled out by mods, resulting in no net change.
+}}
+</tabber>
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Reinfeld 900S Preview.jpg|Inventory preview of the Reinfeld 900S.
+File:R900S Thunder Scythe Preview.jpg|Inventory preview of the Thunder Scythe Iconic.
+</gallery>
+|-|Render=
+<gallery>
+
+</gallery>
+</tabber>
+==Trivia==
+*The Reinfeld 900S is based on the Remington Model 700 Precision Sniper System (PSS).
+*[[Sniper (Payday 3)|Snipers]] use an exclusive variant of the Remington Model 700 PSS with a Tanker Style .308 muzzle brake with 5/8x24 pitch, CVLIFE 7.5-10.6 inches carbon fiber bipod, Firesight Charge laser, and ATI Akita padded stock for the Remington 700.
+{{Navbox PD3 Weapons}}

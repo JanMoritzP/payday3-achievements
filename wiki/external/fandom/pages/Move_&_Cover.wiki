@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = Move & Cover
+|tree = Escapist 
+|tier = 3
+|exp  = 1000
+|basic = If you have {{color|edge|EDGE}} available and vault or mantle, it's consumed, and you gain or refresh {{color|grit|GRIT}}.
+}}
+==Mechanics==
+When {{color|edge|EDGE}} is active, vaulting or mantling over an obstacle with consume the {{color|edge|EDGE}} and either gain or fresh {{color|grit|GRIT}}. 
+
+== Strategy ==
+With both how accessible {{color|edge|EDGE}} is, along with many objects being able to vaulted or mantled over. This can be a reliable method to gaining or refreshing {{color|grit|GRIT}}. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

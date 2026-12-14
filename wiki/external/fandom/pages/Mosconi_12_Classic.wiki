@@ -1,0 +1,156 @@
+{{Game-Tabs|pd2=Mosconi 12G|pd3=Mosconi 12 Classic}}
+{{Infobox weapon pd3
+|name         = Mosconi 12 Classic
+|caption      = This double-barreled bastard packs one hell of a punch. You can't beat the classics.
+|price         = 500
+|unlock        = 2
+|slot        = 1
+|wtype       = 2
+|type        = 2
+|damage        = 67.13
+|pellets       = 10
+|armor_pen     = 0
+|ap            = 0
+|rpm           = 400
+|mag         = 2
+|max_ammo    = 40
+|ammo_b_min    = 1
+|ammo_b_max    = 2
+|reload_min  = 1.333
+|reload_max  = 2.000
+|equip_time    = 0.417
+|unequip_time  = 0.667
+|falloff_1_dam       = 67.13
+|falloff_1_dist      = 1500
+|falloff_2_dam     = 42
+|falloff_2_dist    = 2000
+|falloff_3_dam   = 30
+|falloff_3_dist  = 3000
+|crit_mult_1         = 3.00
+|crit_dist_1         = 1500
+|crit_mult_2       = 2.10
+|crit_dist_2       = 2000
+|crit_mult_3     = 1.10
+|crit_dist_3     = 3000
+|recoil        = 79
+|stability     = 17
+|accuracy      = 19
+|handling      = 44
+|image       = Mosconi 12 Classic Icon.png
+|int_name    = Mosconi12C}}
+The '''Mosconi 12 Classic''' is a primary shotgun in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]'', and can be purchased from the [[Crimebonds#Loud_Collection|Technician Crimebond]].
+
+==Overview==
+The Mosconi 12 Classic deals the highest amount of damage amongst all primary shotguns, though, like most shotguns, it lacks any armor penetration. While only holding {{color|skillpd3|2}} rounds in its two barrels, each shot can take out nearly every enemy and most specials even with up-close body shots, excluding the [[Bulldozer (Payday 3)|Bulldozer]]. Although the Mosconi 12 Classic is semi-automatic, giving it an advantage against other shotguns that are required to have their action pumped between shots like the [[Reinfeld 880 (Payday 3)|Reinfeld]], its very low load capacity requires very frequent reloads. The time spent reloading can be decreased when using [[Speedloader]], although the Mosconi 12 Classic's reload is already fairly quick.
+
+An issue with almost every shotgun is that they suffer a massive decrease in their effectiveness at longer ranges, sometimes even at medium ranges. Because of its higher damage, this decrease is still present, but the Mosconi 12 Classic can work moderately better than other shotguns when used against enemies at slightly further ranges. A smaller pitfall is the smaller ammo pool and ammo pickup; it's still possible to remain ammo positive when used effectively. 
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage
+**Effective against Shields and Bulldozers
+*Extremely effective at close-range
+*Fairly quick reload
+|cons=
+*No armor penetration
+*Low ammo capacity
+**Frequent reloading required
+*Ineffective at longer ranges
+*Cannot be suppressed
+*Limited weapon mod selection
+}}
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{:CQC Barrel|100,000|M12C CQC Barrel|Base Game||Mosconi12C|16 inch sawed off barrel of the Stoger Coach Gun|Recoil Recovery Speed|10|Reload Speed|5|Overall Spread|-5||}}
+{{:Ranged Barrel|50|M12C Ranged Barrel|Base Game||Mosconi12|28 inch barrel for the Stoeger Coach|Damage Distance|5|Overall Spread|5|Overall Gunkick|-10||}}
+|-|Sight=
+{{:Classic RDS|10,000}}
+{{:Compact RDS}}
+{{:Tagged Iron Sight}}
+|-|Stock=
+{{:CQC Stock|100,000|M12C CQC Stock|a sawed-off version of the standard stock for the Stoeger Coach Gun|Mosconi12C}}
+{{:Padded Stock|100,00|M12C Padded Stock|a version of the Stoeger Coach Gun's stock with an adjusted comb|Mosconi12C}}
+{{:Fortified Stock|100,000|M12C Fortified Stock|a custom-designed ammo pouch attached onto the standard stock of the Stoeger Coach Gun|Mosconi12C}}
+|-|Vertical Grip=
+{{:Cylinder Grip|10,000}}
+{{:Angled Ghost Grip}}
+{{:Stub Grip}}
+{{:Quick Hold Grip|50}}
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+==Presets==
+<tabber>
+Presets=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+M12C The Poacher Icon.png|{{color|white|'''{{Tooltip|The Poacher|This one is rugged. With a long barrel and a perfectly balanced stock, this is a must for any self-respecting shotgun enthusiast. And after a long hard day of heisting, this is perfect for some relaxing skeet shooting.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]200<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File:Icon Stock Mod.png|24px]]Padded Stock<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Final Tap|The last shot in the mag deals 300% additional damage.}}
+M12C Maniacal Moonshiner Icon.png|{{color|dlc|'''{{Tooltip|Maniacal Moonshiner|&quot;You goddamn young'uns, get the hell off my lawn, or I'll shoot some sense into y'all with this here shotgun!&quot; Yeah, grandpa never could take a joke.}}'''}}<br>{{color|dlc|'''{{Tooltip|THIS IS A DRIFTER PACK ITEM!|Available in Year One Pass}}'''}}<br><br>[[File:Icon Barrel Mod.png|24px]]CQC Barrel<br>[[File:Icon Sight Mod.png|24px]]Tagged Iron Sight<br>[[File:Icon Stock Mod.png|24px]]CQC Stock<br>[[File:Icon Vertical Grip Mod.png|24px]]Cylinder Grip<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Glass Cannon|You deal 15% additional base damage but take 10% increased incoming damage to your armor.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=The Poacher
+|ammo_base=2 / 40
+|accuracy_base=19
+|handling_base=44
+|recoil_base=79
+|stability_base=17
+|ammo_preset=2 / 40
+|accuracy_preset=25
+|handling_preset=42
+|recoil_preset=81
+|stability_preset=17
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|positive|+6}}
+|handling_diff={{color|negative|-2}}
+|recoil_diff={{color|positive|+2}}
+|stability_diff={{color|gray|0}}
+|positive_stats={{color|positive|+5}} Damage Distance<br>{{color|positive|+5}} Overall Recoil<br>{{color|positive|+5}} Overall Spread<br>
+|negative_stats={{color|negative|-5}} Recoil Recovery Speed<br>{{color|negative|-5}} Targeting Speed<br>
+|notes=
+*Damage falloff ranges {{color|positive|increased}} by {{color|skillpd3|1.22m}}.
+*Overall Gunkick canceled out by mods, resulting in no net change.
+}}
+{{Pd3presets
+|name=Maniacal Moonshiner 
+|ammo_base=2 / 40
+|accuracy_base=19
+|handling_base=44
+|recoil_base=79
+|stability_base=17
+|ammo_preset=2 / 40
+|accuracy_preset=27
+|handling_preset=42
+|recoil_preset=78
+|stability_preset=15
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|positive|+8}}
+|handling_diff={{color|negative|-2}}
+|recoil_diff={{color|negative|-1}}
+|stability_diff={{color|negative|-2}}
+|positive_stats={{color|positive|+20}} Overall Swap Speed<br>{{color|positive|+15}} Sprint To Fire Speed<br>{{color|positive|+10}} Hipfire Spread<br>{{color|positive|+10}} Recoil Recovery Speed<br>{{color|positive|+10}} Targeting Speed<br>{{color|positive|+5}} Reload Speed<br>
+|negative_stats={{color|negative|-20}} Overall Gunkick<br>{{color|negative|-20}} Overall Recoil<br>{{color|negative|-5}} Overall Spread<br>
+|notes=
+*{{color|skillpd3|1.15x}} sight magnification.
+}}
+</tabber>
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Mosconi 12 Classic Preview.jpg|Inventory preview of the Mosconi 12 Classic.
+File:M12C Maniacal Moonshiner Preview.jpg|Inventory preview of the Maniacal Moonshiner preset.
+File:M12C The Poacher Preview.jpg|Inventory preview of The Poacher preset.
+</gallery>
+|-|Render=
+<gallery>
+</gallery>
+</tabber>
+==Trivia==
+*The Mosconi 12 Classic is based on the Stoeger Coach Gun.
+**It appears that the in-game company Mosconi takes both the role of foreign manufacturer E.R. Amantino and distributor in the U.S., Stoeger.
+**Internally, the audio files for the Mosconi 12 Classic only refer to it as "DB12" as opposed to a real weapon model name.
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

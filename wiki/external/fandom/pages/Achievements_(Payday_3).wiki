@@ -1,0 +1,31 @@
+{{Game-Tabs|pdth=Achievements|pd2=Achievements (Payday 2)|pd3=Achievements (Payday 3)|raid=Achievements (RAID: World War II)}}
+'''Achievements''' are optional goals introduced to reward skillful play, encourage varied play-styles, or simply track progress through the game.
+
+New players should be aware that most achievements are purely superficial, only serving as proof of one achieving certain impressive feats. 
+==Retail Achievements==
+{{Achievement|No One Cared Who I Was...|image=No One Cared Who I Was... PD3.jpg|3=Until I put on the mask.}}
+{{Achievement|Arts and Crafts|jpg|Customize a mask.}}
+{{Achievement|Unlimited Power|jpg|Have the {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}} buffs active at the same time.<br>''{{color|negative|Eating a donut is the only way to gain these buffs.}}''}}
+{{Achievement|Danger, High Voltage|jpg|Stun 4 law enforcers by destroying a [[Zapper|Zapper's]] battery pack on Hard or above.}}
+{{Achievement|Guns Don't Kill People...|jpg|Complete a heist after getting at least {{color|skillpd3|50}} [[Sentry Turret |turret]] kills on Hard or above.}}
+{{Achievement|Kitted Out|jpg|Unlock all mods to a primary weapon.}}
+{{Achievement|Color Me Surprised|jpg|Complete [[No Rest For The Wicked]] without letting a dye pack explode on Very Hard or above.}}
+{{Achievement|Just... One... More...|jpg|Complete [[No Rest For The Wicked]] having opened all deposit boxes.}}
+{{Achievement|Crowd Control|image=Crowd Control PD3.jpg|3=Complete [[Road Rage]] without letting a single civilian flee, die or be traded on Hard or above.}}
+{{Achievement|Traffic Control|jpg|Complete [[Road Rage]] without the truck having stopped until the end on Overkill.}}
+{{Achievement|Cleanin' It Out|jpg|Complete [[Dirty Ice]] having secured all cleaned jewelry bags on Overkill.}}
+{{Achievement|Smash and Grab|jpg|Complete [[Dirty Ice]] within {{color|skillpd3|120}} seconds of spawning.}}
+{{Achievement|Afterparty|jpg|Complete [[Rock The Cradle]] after surviving {{color|skillpd3|4}} full assaults on Very Hard or above.}}
+{{Achievement|Party Crasher|jpg|Complete [[Rock The Cradle]] without having the VIP invitation in stealth on Hard or above.}}
+{{Achievement|Art Critic|jpg|Complete [[Under The Surphaze]] having stolen all art from the {{color|skillpd3|7}} exhibitions on Very Hard or above.}}
+{{Achievement|True Connoisseur|jpg|Steal the painting by Shanda Latrell in [[Under The Surphaze]] on Very Hard or above.}}
+{{Achievement|Closing the Account|jpg|On [[Gold & Sharke]] empty the vault of its valuables and secure all the loot on Hard or above.}}
+{{Achievement|The Hard Way|jpg|Complete [[Gold & Sharke]] in stealth without accessing the HR computer.}}
+{{Achievement|No Stone Unturned|jpg|Complete [[99 Boxes]] having secured the maximum amount of bags on Hard or above.}}
+{{Achievement|Tech Mogul|jpg|On [[99 Boxes]] secure both hi-tech devices at their maximum value on Very Hard or above.}}
+{{Achievement|Insurance Policy|jpg|Complete [[Touch The Sky]] with {{color|skillpd3|4}} active human shields on Hard or above.}}
+{{Achievement|Spec Ops|jpg|Complete [[Touch The Sky]] in stealth without killing a single guard on Overkill.}}
+==Trivia==
+*'''No One Cared Who I was...''' is both a reference to the achievement of the same name from ''[[PAYDAY 2]]'', as well as a partial reference to a quote said by Bane from ''The Dark Knight Rises'', with the requirements completing the full quote.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

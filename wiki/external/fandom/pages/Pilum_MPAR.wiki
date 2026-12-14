@@ -1,0 +1,157 @@
+{{Infobox weapon pd3
+|image          = Pilum MPAR Icon.png
+|caption        = '''[[Crimebonds#Tom Clancy's Ghost Recon|{{color|crimebond|THIS IS A KOZAK CRIMEBOND ITEM!}}]]'''
+|purchase       = 1,160,000<br>[[File:Renown Crimebond Icon.png|18px]]40
+|variant        = 225,000
+|slot           = 1
+|wtype          = 1
+|type           = 1
+|damage         = 94
+|armor_pen      = 2.5
+|rpm            = 700
+|mag            = 25
+|max_ammo       = 240
+|ammo_b_min     = 6
+|ammo_b_max     = 8
+|reload_min     = 2.8333333
+|reload_max     = 3.411479
+|equip_time     = 0.46666664
+|unequip_time   = 0.69998336
+|falloff_1_dam  = 94.0
+|falloff_1_dist = 2000
+|falloff_2_dam  = 88.0
+|falloff_2_dist = 5000
+|falloff_3_dam  = 80.0
+|falloff_3_dist = 10000
+|crit_mult_1    = 3.5
+|crit_dist_1    = 1500
+|crit_mult_2    = 3.25
+|crit_dist_2    = 3500
+|crit_mult_3    = 2.25
+|crit_dist_3    = 10000
+|recoil         = 57
+|stability      = 58
+|accuracy       = 72
+|handling       = 22
+|int_name = Pilum}}{{Description|Relatively compact and high reliable, the Pilum is ready to deal with just about anything you can throw at it. From hunting in the open battlefield to urban CQC, the Pilum gets the job done.}}
+The '''Pilum MPAR''' is an assault rifle in ''[[PAYDAY 3]]'', added as part of the Update 3.11 on November 24, 2026. It can either be purchased with [[Renown|Renown Levels]], or for in-game money if the [[Tom Clancy's Ghost Recon Crimebond]] is purchased.
+
+==Overview==
+The Pilum MPAR boasts an above average armor penetration compared to other assault rifles, only being outclassed by the [[CAR-4 (Payday 3)|CAR-4]] and [[Chanit S3]]. The main advantage the Pilum MPAR has over those two is a slightly higher damage stat and fire rate.
+
+The main disadvantage of the Pilum MPAR is its somewhat difficult to control gun kick and rather low magazine capacity. Although the Extended Mag attachment can be equipped, it only increases the magazine capacity to {{color|skillpd3|30}} rounds, the base amount of ammo for most other assault rifles.
+{{clr}}
+==Summary==
+{{Pros&Cons
+|pros=
+*Above average armor penetration
+*High damage
+|cons=
+*Hard to control
+*Low magazine capcity
+}}
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{Infobox weapon mod pd3
+|name         = CQC Barrel
+|image        = PMPAR CQC Barrel.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Targeting Speed
+|stat_2_value = {{{10|5}}}
+|stat_3       = Damage Distance
+|stat_3_value = -5
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|trivia       = *The CQC Barrel is based on the 10.5 inch barrel for the MCX-SPEAR.
+|int_name     = Barrel_Pilum_Short
+|}}
+{{Infobox weapon mod pd3
+|name         = Ranged Barrel
+|image        = PMPAR Ranged Barrel.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Damage Distance
+|stat_1_value = 10
+|stat_2       = Overall Recoil
+|stat_2_value = 5
+|stat_3       = Overall Recoil
+|stat_3_value = -5
+|stat_4       = Targeting Speed
+|stat_4_value = -5
+|trivia       = *The Ranged Barrel is based on the SIG-Sauer 13 inch barrel for the MCX-SPEAR.
+|int_name     = Barrel_Pilum_Long
+|}}
+
+|-|Barrel Extension=
+{{UniExtAR}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Magazine=
+{{Infobox weapon mod pd3
+|name         = Compact Mag
+|image        = PMPAR Compact Mag.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = 5
+|note         = The Compact Mag {{color|negative|decreases}} the amount of ammo inside a magazine from {{color|skillpd3|25}} to {{color|skillpd3|{20}}}, while the maximum amount of reserve ammo {{color|positive|increases}} from {{color|skillpd3|240}} to {{color|skillpd3|280}}. This attachment does not affect the ammo pick-up rate.
+|trivia       = *The Compact Mag is based on the SIG-Sauer 20 round magazine for the MCX-SPEAR.
+|int_name     = Mag_Pilum_Short
+|}}
+{{Infobox weapon mod pd3
+|name         = Extended Mag
+|image        = PMPAR Extended Mag.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = -10
+|note         = The Extended Mag {{color|positive|increases}} the amount of ammo inside a magazine from {{color|skillpd3|25}}} to {{color|skillpd3|30}}, while the maximum amount of reserve ammo remains {{color|gray|unchanged}}. This attachment does not affect the ammo pick-up rate.
+|trivia       = *The Extended Mag is based on the SIG-Sauer 30 round magazine for the MCX-SPEAR.
+|int_name     = Mag_Pilum_Extended
+|}}
+{{Infobox weapon mod pd3
+|name         = Quick-Pull Mag
+|image        = PMPAR Quick-PullMag.png
+|source       = Tom Clancy's Ghost Recon Crimebond
+|dlcsource    = Y
+|stat_1       = Reload Speed
+|stat_1_value = 15
+|trivia       = *The Quick-Pull Mag is based on a custom Magpul Original 6.8x51mm mag loop attached onto the default SIG-Sauer MCX-SPEAR magazine.
+|int_name     = Mag_Pilum_Quick
+|}}
+
+|-|Sight=
+{{UniSigAR}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perks=
+{{UniPerAR}}
+</tabber>
+==Trivia==
+*The Pilum MPAR is based on the SIG-Sauer M7 variant of the MCX-SPEAR.
+*The weapon is named after the Pilum javelin used during Ancient Rome.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Pilum MPAR Preview.jpg|Inventory preview of the Pilum MPAR.
+</gallery>
+|-|Render=
+<gallery>
+File:GR CB Pilum MPAR.jpg|Render of the Pilum MPAR from the Tom Clancy's Ghost Recon Crimebond store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

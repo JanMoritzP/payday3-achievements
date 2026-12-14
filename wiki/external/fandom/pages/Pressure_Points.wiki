@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Pressure Points
+|tree = CQC Specialist 
+|tier = 6
+|exp  = 10000
+|basic=  Corpses you've left after performing a takedown need to be examined in detail before civilians and guards realize they are dead.}}
+==Mechanics==
+Corpses killed via a takedown will not be detected and need additional time to be in view of NPCs for them to detect the dead body. 
+
+== Strategy ==
+This skill can come into use in cases in which a guard is taken out via a takedown, and their body is momentarily left to do something else that may require your focus. While this can be unlikely, it can have some use.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

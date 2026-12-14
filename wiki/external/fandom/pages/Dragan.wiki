@@ -1,0 +1,136 @@
+{{For|the character Dragan|the DLC pack|Dragan Character Pack}}
+{{Infobox heister
+|image      = File:mask-dragan.png
+|caption    = Dragan's clown mask
+|image fbi = Dragan FBI Files.png
+|image sketch = sketch-dragan-large.jpg
+|paper = Jpn-grelden-paperdragan.png
+|caption fbi = Dragan's profile image in the FBI Files
+|class      = [[Perk Decks#Infiltrator|Infiltrator]]<br>Interpol agent (former)
+|name       = Mr. Zubović
+|affiliations = [[The Payday Gang]]<br>Interpol (former)
+|gear_ranged = [[Lion's Roar]]
+|gear_melee = [[Dragan's Cleaver Knife]]
+|hair       = Brown
+|eyes       = Amber
+|age        = 45
+|height = 6' 0<nowiki>''</nowiki>
+|build = Stocky
+|language   = English, Croatian
+|ethnicity  = Slavic
+|country    = [[File:Flag of Croatia.svg|22px|Croatia]] Croatian
+|series     = [[PAYDAY 2]]<br>[[PAYDAY 3]] ([[Dragan Files]] ARG)
+|portrayed  = [[wikipedia:Dragomir Mrsic|Dragomir Mršić]]
+|voiced     = [[wikipedia:Dragomir Mrsic|Dragomir Mršić]]
+|room = Dragan's Gym
+|int_name   = dragan
+|image PD2=Bom dragan chair.png|image PD3=Movie poster 3 - handsome devil.jpg}}{{Description2|{{Color|Value|'''FBI Files:''' Judging by the emblem on the mask and the curses this man frequently utters, our conclusion is that he is Croatian. Our analysts indicate he has a good knowledge of police procedure, making it possible that he is a very experienced felon, but more likely a former undercover cop. Surveillance has captured him showing unnecessary violence to captive civilians, so we should maybe look into former Balkan cops with a history of violence.<br><br>It is likely that “Dragan” is connected to a Croatian weapon smuggler called Denisa Horvat, also known as “The Butcher”. This may indicate a growing relationship between the US based crew and the European crime networks.}}}}{{Quote|Stay down, don't show guts, or you WILL show guts.|Dragan controlling civilians.}}
+'''Dragan''', full alias '''Dragan Zubović''', is a heister working for [[The Butcher]] and a playable character in ''[[PAYDAY 2]]'' introduced in [[The Bomb Heists (DLC)|The Bomb DLC]] [https://www.youtube.com/watch?v=WJgGWwFvKyg trailer]. Like [[Clover]], he was released in his [[Dragan Character Pack|eponymous DLC]] on January 22, 2015 along with his [[Lion's Roar]] and [[Dragan's Cleaver Knife|cleaver]]. 
+
+Prior to Update 3.9's retcons, Dragan also returned in [[PAYDAY 3|''PAYDAY 3'']], albeit unavailable as a playable character and instead as a background character, contacting [[Shade]] while remaining underground, helping the Payday Gang to track down and account for their other missing crew members. Otherwise, due to retcons, Dragan's current status is unknown. 
+
+== Background==
+===Description===
+Life had been good to this corrupt Interpol agent. Everyone was on the take. He got to crack skulls, the money rolled in, and he lived like a king. On both sides of the law, he used his contacts to further his own agenda while playing them against each other. But that all ended when he betrayed his partner to the Butcher.
+
+His reward for this ultimate act of backstabbing? To act as her confidant on a mission to the U.S. He would be given a fresh identity, a place with the infamous PAYDAY gang as part of a deal with Bain.
+
+A new life in America, the land of golden criminal opportunities. Perhaps there, things would be different.
+
+{{Showhide|Retconned Material|
+===''In PAYDAY 3''===
+{{Color|negative|Due to Update 3.9 rewriting PAYDAY 3's story, the information below has been declared non-canon. Dragan's current status is now unknown.}}
+[[File:DraganFiles1.png|center|500x500px]]
+{{Quote|I will find you all…|Dragan promising to track down his missing friends.}}
+{{Main|Dragan Files}}
+
+Currently, Dragan is hiding underground in an unknown location. On May 5, 2024, Dragan connected back onto Crime.net, revealing to Shade and the rest of the PAYDAY Gang that he was in fact accounted for and survived the assassination attempt. On June 9, 2024, Dragan sent an email to Gage asking about a specific CAR-4. Gage responded two days later, saying that “we got a hit” on that custom CAR-4 and sent the location to Dragan. This helped Dragan to track down the location of Clover, whose status was unaccounted for. Dragan would then slip a note in one of the rifles telling Clover how to contact Vlad, exposing himself in the process. He called Shade and told her that “Lady Luck has smiled” and that he “knows it’s her” based on the information he was given. He is currently staying underground to make sure his secret location is not compromised and, in the meantime, is helping Shade and the active members of the PAYDAY Gang to track down some of their other missing friends.
+
+Though this does not necessarily mean Dragan won’t join his friends in the future, as he did get a new tailored suit, and the mask designer, Gleam, sent an email asking Dragan about possible new mask designs, saying that “[Shade] told him he was back on.”
+}}
+
+==Trivia==
+*The last line of his description may be a reference to the [https://www.youtube.com/watch?v=M80K51DosFo announcement trailer] for the game ''{{w|Grand_Theft_Auto_IV|Grand Theft Auto IV}}'', in which the main character, [[w:c:gta:Niko_Bellic #Post-war_life|Niko Bellic]], states that he has killed, smuggled, and sold people, and has come to America hoping things will be different. 
+** This is also reinforced by the fact that both Dragan and Niko come from ex-Yugoslavian countries, with Dragan being from Croatia and Niko from Serbia.
+**The motivation of a character being "looking for a new life in the land of opportunities" is fairly common in mainstream media, making this connection rather debatable.
+**Additionally, Niko went to America ''after'' the repercussions of his actions, running from his [[w:c:gta:Ray_Bulgarin|former criminal organization leader]], while Dragan was sent ''before'' things escalated shortly after backstabbing his Interpol partner, most likely as a mutual gain between [[The Butcher]] and Dragan.
+*''"[[wikipedia:Dragan|Dragan]]"'' (pronounced "dra-gan", like "dragon") is a common male Slavic first name, meaning ''"dear"'' or ''"precious"''. As the EFSA inspector refers to him by this name in The Bomb's teaser, it is highly likely that Dragan himself goes by this name in public. 
+**Bain occasionally mispronounces Dragan as "Dray-gan" instead.
+**In the same teaser, Dragan also refers to himself as "Mr. Zubović" (pronounced Zubovich.) Of course, seeing how Dallas, Hoxton and many other characters have used fake names to address themselves in public, it is fair to assume that "Zubović" is an alias.
+***If the above two are correct, then "Dragan Zubović" would be his full alias.
+*Dragan is a smoker, much like Dallas, [[John Wick]], [[Jacket]] and [[Hoxton]].
+*Some of Dragan's pager responses are well-known lyrical lines of songs. 
+**His response, ''"Hello? Is it me you're looking for?"'' is a lyrical excerpt of, and reference to the 1984 song [[wikipedia:Hello (Lionel Richie song)|Hello]] by Lionel Richie.
+**His response, ''"I just called... to say... I love you."'' is the title and chorus line of a [[Wikipedia:I Just Called to Say I Love You|Stevie Wonder song]].
+** Another response of his is a nod to [[wikipedia:Ylvis|Ylvis']] 2013 hit ''[[wikipedia:The Fox (What Does the Fox Say?)|The Fox]]'', better known as ''"What Does the Fox Say?"''.
+* Dragan's actor Dragomir Mršić was actually a former bank robber. He helped plan and implement the 1990 robbery of Gotabanken in Sweden, but was discovered, arrested and sentenced to 3 years and 6 months in prison. After serving his sentence, he became a sports consultant and actor.
+** Dragan's appearance was only based partly on his actor, as Dragomir Mršić had long, curly hair in real life and in the Bomb's teaser, while his character has a similar cut to Dallas's in the in-game render.
+**Possibly as an allusion to his actor's current profession as a sports consultant, Dragan has a noted passion for healthy food, fitness and exercise, as evident by the loading screen tips and a personal gym for a room in the [[Safe House]], where he can be seen constantly working out.
+[[File:2015-01-22 00002.jpg|thumb|134px|Dragan's mask. Note the 4 columns.]][[File:Flag of Croatia.png|thumb|176px|The flag, showing the Coat of Arms.]]
+*The checker on the forehead of his mask is an incorrect rendition of the Croatian Coat of Arms. His checkers are made of four columns, whereas the Croatian Coat of Arms has 5.
+*Dragan wears a burgundy suit with blue tie during heists, regardless of armor.
+*Dragan's relationship with the Butcher can be likened to the PAYDAY crew's acquaintance with Bain, though the crew have never seen their handler since the beginning of their operations while it can be implied that Dragan and The Butcher meet and discuss their contracts face to face.
+**Dragan is the only heister to be introduced by another contractor (being the Butcher) instead of Bain in one of his Contact Database lines.
+*Dragan is a former Interpol agent. To date, he is the only law enforcer-turned-heister protagonist of the series.
+*Dragan is the fourth heister not from the United States and the first Slavic heister so far. Being Slavic, Dragan refers to his teammates and other NPCs, events and so on in proper Eastern Europe fashion. 
+**Dragan refers to Wolf as "Wulf" when calling out to him. This is not unusual, however, as "wulf" is the early Germanic form of "wolf", and is still widely used as of today as a common pronunciation and popular surname in Central-Eastern Europe, where Dragan came from.
+**When calling out to [[Dallas]], Dragan may yell "HEY DALLA! COME WITH ME!" due to his accent.
+**Dragan will often curse in Croatian (e.g. ''"kurac"'', meaning ''"dick"'') when hurt, spotting an enemy or otherwise displeased with the current situation.
+**Occasionally, Dragan refers to a dish called '''[[wikipedia:Sarma (food)|sarma]]''', which originates from Turkey but can be found throughout the Balkans, including Croatia.
+**He would occasionally refer to thrown [[Frag Grenade]]s as ''"granata"'', literally meaning ''"grenade"''.
+*Similar to Wolf, Dragan will sometimes talk in his native language when in a tight spot.
+*He is the first heister introduced in ''PAYDAY 2'' to not be inducted into the crew by a current member.
+* After Clover, Dragan is the second purchasable heister.
+*According to Bain, Dragan was a pit fighter in his youth. He had a total of 72 fights, of which he's won 63.
+*At a random point, he will shout "I am invincible" as he was taunting the cops. This is a reference to the fellow heister [[Chains]], as he too considers himself indestructible and would often challenge his adversaries to take him down.
+*Due to a probable bug in the console versions, Dragan will sometimes use Jacket's [[Shield (Payday 2)|Shield]]-killing confirmation clips in the unupgraded Crimewave Edition of ''PAYDAY 2''. This error is fixed in the Big Score edition and upgraded Crimewave copies.
+*In an update, Dragan may appear outside of the [[Safe House]] to make a phone call which arouses suspicion from [[John Wick]]. Given the end of the PAYDAY 2 storyline (and Dragan having retired from his heisting days), it is unlikely the purpose of this phone call will ever be revealed. 
+**As demonstrated in the [[Safe House]] and in the E3 trailer teasing [[Rust]], Dragan has a strong distrust for bikers. As said to fellow heisters [[Chains]] and [[Dallas]], he considers them to be "gray, lazy, and fat". Ironically, the two men share some similarities as both committed acts of betrayal in order to join the PAYDAY gang. 
+
+=== ''PAYDAY 3'' ===
+
+* Dragomir Mršić revealed his return for ''PAYDAY 3'' on Instagram<ref>https://www.instagram.com/p/C7B-nrmMFN-/?hl=en</ref> and teased Dragan's ARG<ref>https://www.instagram.com/p/C8KHTGSMYMg/?hl=en</ref>.
+* Dragan's ARG, the [[Dragan Files]], are structured in a similar format to ''PAYDAY 2''<nowiki/>'s [[FBI Files]].
+** With most of ''PAYDAY 3''<nowiki/>'s lore now changed, the Dragan Files is in an awkward, u<nowiki/>nofficial limbo state as the website still exists and contains a significant amount of outdated lore.
+
+== Videos==
+<gallery position="center" widths="300">
+Dragan's vocal responses|Dragan's in-game responses Part 1.
+More Dragan voice lines|Dragan's in-game responses Part 2.
+</gallery>
+
+==Gallery==
+<tabber>
+PAYDAY 2=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" widths="200">
+Bom dragan portrait.jpg|Live-action Dragan as he appeared in [[The Bomb Heists (DLC)|The Bomb DLC]] trailer, as portrayed by actor Dragomir Mršić.
+File:Dragan FBI Files.png|Dragan's appearance in the FBI Files
+Bom dragan chair.png|Dragan in full detail.
+PD2 char Dragan unmasked.png|As depicted in-game without his mask.
+Dragan In-Game.jpg|Dragan in-game wielding his signature weapon
+Sketch-dragan-large.jpg|Dragan sketch from the FBI Files
+218620 screenshots 20170624163003 1.jpg|Dragan calling
+File:Hint heister dragan.png|Dragan's Hint Image
+</gallery>
+|-|
+PAYDAY 3=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" widths="200">
+File:DraganARGPD3.png|The Dragan ARG website for PD3
+File:Dragan Files Teaser PD3.png|The Dragan Files teaser for PAYDAY 3
+</gallery>
+|-|
+</tabber>
+==References==
+{{Reflist}}
+
+{{Navbox PAYDAY 3}}
+
+
+{{Navbox PAYDAY 2}}
+
+[[de:Dragan]]
+[[ru:Драган]]
+[[Category:Characters (Payday 3)]]
+[[Category:Characters (Payday 2)]]
+[[Category:Dragan Character Pack DLC]]
+[[Category:Characters]]

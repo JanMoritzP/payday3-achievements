@@ -1,0 +1,6 @@
+[[File:VO_Archives.png|thumb|250px|Page used for storage of audio files.]]
+Page used for the archival of the voice line files used by the character [[Enemies (Payday 3)]].<br />
+
+There are a total of {{color|skillpd3|4}} different voices to the standard enemies.
+[[Category:Enemies]]
+[[Category:Enemies (Payday 3)]]

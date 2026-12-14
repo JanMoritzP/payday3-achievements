@@ -1,0 +1,19 @@
+{{SkillPD3
+|name= Tank
+|basic= Increase the regeneration speed of your armor chunks by {{color|positive|20}}%. Armor bags you deploy have {{color|positive|2}} additional charges.
+<br/>
+|ace= Whenever one of your armor chunks breaks, gain or refresh  {{color|grit|GRIT}}|image=Tank}}
+
+==Mechanics==
+Using the base version of this skill increases the speed at which armor chunks regenerate. Along with increasing the amount of charges on [[Armor Bag (Payday 3)|Armor Bags]] by {{color|positive|2}}. 
+<br>
+
+Using the aced version of this skill, {{color|grit|GRIT}} can be gained or refreshed whenever a plate breaks, no matter the type.
+
+==Strategy== 
+
+The base version of this skill's increased regeneration time is great for playstyles that use [[Armor Lining##Resistant_Plate|Resistant Plates]]. Additionally, the increased amount of charges for [[Armor Bag (Payday 3)|Armor Bags]] also aids greatly aids these types of builds.
+
+While gaining or refreshing {{color|grit|GRIT}} can be good for [[Armor Lining##Resistant_Plate|Resistant Plate]] builds, plate types that are likely going to break, such as the [[Armor_Lining#Impact_Plate|Impact Plates]], can use this as a more passive way of maintaining {{color|grit|GRIT}}.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

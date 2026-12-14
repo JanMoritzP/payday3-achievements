@@ -1,0 +1,747 @@
+{{Game-Tabs|pd2=Legacy Skills|pd3=Legacy Skills (Payday 3)}}{{For|skills that have been removed from [[PAYDAY 3]]|skills that can still be used in the latest versions|Skills (Payday 3)}}
+The original '''Skill''' system of ''[[PAYDAY 3]]'' has been subject to great controversy, mainly due to the lack of variety and over-reliance on the {{color|edge|EDGE}}, {{color|grit|GRIT}}, and {{color|rush|RUSH}} buffs. With an updated skill system akin to ''[[PAYDAY 2]]''<nowiki>'</nowiki>s system released in response, the skills that were removed are preserved here.
+== Overview ==
+
+=== Skill Points ===
+Skill points were the currency used to buy skills in ''PAYDAY 3''. Skill points were earned as players progressed through infamy levels<ref>https://pd3.gg/database/infamy-levels</ref>, up to a maximum of 28. Each skill cost 1 skill point to unlock.
+
+=== Skill Line Structure ===
+Unlike [[Skills|''PAYDAY 2''<nowiki/>'s skill tree structure]], ''PAYDAY 3''<nowiki/>'s system was structured as individual skill lines serving a specific role without any subtrees or tiers. The first skill of each skill line could be Aced, which either drastically changed or buffed the skill's functionality, and had to be selected should a player wish to use a specific skill line. No other skill in the line could be aced. Otherwise, other skills could be freely chosen in the skill line.
+Unlocking a skill line required a player to Research the first skill, which was earned through playing the game or beating a heist. Any successive skill in the line had to be “researched” to be unlocked. The final skill of any skill line, when unlocked, could be used (costing 1 skill point as usual).
+
+=== Skill Buffs ===
+The most important aspect to understanding the mechanics of ''PAYDAY 3''<nowiki/>'s skill system was the three core stat boosts: {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}}. These three buffs were only temporary and, by themselves, provided the following boosts:
+# {{color|edge|EDGE}}: deal {{color|skillpd3|10%}} extra damage
+# {{color|grit|GRIT}}: take {{color|skillpd3|10%}} less damage
+# {{color|rush|RUSH}}: move {{color|skillpd3|10%}} faster
+Under certain skills, their respective buffs only activated if one of the {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}} buffs was active at the time. These buffs could be gained, refreshed, or removed by certain skills. Occasionally, some skills even required certain buffs to be active in order for another portion of the skill to activate, such as {{color|rush|RUSH}} being consumed (removed) and, in exchange for that buff, {{color|grit|GRIT}} becoming active or refreshed. Not all skills were reliant on these three buffs, and some worked independently.
+
+=== Skill Interactions ===
+Unless stated otherwise in a skill's respective description, certain party-beneficial skills had their effects buffed if more than one player during a match shared the same skill. Skills such as [[Steady Hands (Legacy)]] had their effects slightly increased if more than one player had the skill.
+
+== Skills ==<!-- Tried my best. -->
+At the time of their removal from ''PAYDAY 3'', 21 Skill Lines were available in game.<tabber>
+|-|Medic=
+''That you and your crewmates are gonna get shot is not even a question. This skill allows you to keep people on their feet, yourself included. Even under fire, you excel at bringing back fallen crewmates from the brink of death.''
+{{SkillPD3
+|name= Medic
+|basic= You revive teammates {{color|skillpd3|20%}} faster. Medic bags you deploy have {{color|skillpd3|2}} additional charges.
+<br/>
+|ace= When you start reviving a teammate, you gain {{color|grit|GRIT}}. As long as you have {{color|grit|GRIT}}, you take {{color|skillpd3|40%}} less damage when reviving a teammate.
+|image=Medic (Skill)}}
+{{SkillPD3
+|name = Steady Hands
+|tree = Medic
+|tier = 2
+|exp  = 500
+|basic= All placed Medic Bags heal you and your crewmates for an additional {{color|skillpd3|20%}} upon interaction. Every additional crew member equipped with this skill increases the bonus by another {{color|freepd3|5%}}.}}
+{{SkillPD3
+|name = Extra Charge
+|tree = Medic
+|tier = 3
+|exp  = 1000
+|basic= Medic Bags you deploy have {{color|skillpd3|2}} additional charges.}}
+{{SkillPD3
+|name = Combat Medic
+|tree = Medic
+|tier = 3
+|exp  = 3000
+|basic= If you have {{color|grit|GRIT}}, successfully reviving your teammate will give both you and that teammate damage immunity for {{color|skillpd3|5}} seconds.|image=Combat Medic (Payday 3)}}
+{{SkillPD3
+|name = Code Blue
+|tree = Medic
+|tier = 5
+|exp  = 5000
+|basic= Whenever a teammate is downed or disabled, you gain or refresh {{color|rush|RUSH}}. As long as you have {{color|rush|RUSH}}, you pick up teammates {{color|skillpd3|30%}} faster.}}
+{{SkillPD3
+|name = Triage
+|tree = Medic
+|tier = 6
+|exp  = 10000
+|basic= If you have {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}}, you will heal an additional {{color|skillpd3|15}} health for each buff that is active when you interact with a medic bag. You interact {{color|skillpd3|50%}} faster with Medic Bags and First Aid Kits.}}
+{{SkillPD3
+|name = Walking Pharmacy
+|tree = Medic
+|tier = 7
+|exp  = 10000
+|basic= Your consumable capacity is increased by {{color|skillpd3|2}}.|image=Field Surgery}}
+|-|Ammo Specialist=
+''You know enough to bring a shit-ton extra ammo. And you're extremely good at scrounging for bullets and shells in the field. Your crew can bring in all the big guns they want, but without ammo, you're screwed.''
+{{SkillPD3
+|name= Ammo Specialist
+|basic= Your reserve ammo capacity is increased by {{color|skillpd3|20%}}. Ammo Bags you deploy have {{color|skillpd3|2}} additional charges.
+|ace= Whenever you pick up ammo, if your current weapon's magazine is full, you gain {{color|edge|EDGE}} if you don’t have it.}}
+{{SkillPD3
+|name= Scrounger
+|tree= Ammo Specialist
+|tier= 2
+|exp= 500
+|basic= As long as you have {{color|edge|EDGE}}, ammo drops have a {{color|skillpd3|10%}} chance of replenishing one of your throwables.}}
+{{SkillPD3
+|name= Fully Loaded
+|image= Fully Loaded pd3
+|link= Fully Loaded (Payday 3)
+|tree= Ammo Specialist
+|tier= 3
+|exp= 1500
+|basic= Ammo Bags you deploy have {{color|skillpd3|2}} additional charges.}}
+{{SkillPD3
+|name= Plate Up
+|tree= Ammo Specialist
+|tier= 4
+|exp= 3000
+|basic= As long as you have {{color|grit|GRIT}}, ammo drops will instantly regenerate your current armor chunk.}}
+{{SkillPD3
+|name= High Grain
+|tree= Ammo Specialist
+|tier= 5
+|exp= 5000
+|basic= All placed Ammo Bags increase armor penetration by {{color|skillpd3|0.2}} for {{color|skillpd3|30}} seconds after interaction, for you and all your crewmates. Every additional crew member equipped with this skill increases weapon damage by {{color|skillpd3|5%}} on top of that.}}
+{{SkillPD3
+|name= Mag Throw
+|tree= Ammo Specialist
+|tier= 6
+|exp= 10000
+|basic= As long as you have {{color|rush|RUSH}}, any ammo drops you pick up are also given to crew members within {{color|skillpd3|10}}-meters. This won’t trigger the Mag Throw skill of other players.}}
+{{SkillPD3
+|name= Top Up
+|tree= Ammo Specialist
+|tier= 7
+|exp= 10000
+|basic= Interacting with any ammo bag will restore an additional {{color|skillpd3|20%}} ammo and fully restock your throwables.}}
+|-|Tank=
+''You know how to strap on armor for maximum efficiency and how to move in the field to get the most out of its resilience. Beyond that, you also make sure to fit some extra plates into those armor bags of yours. And at times, you can even shake off shit that would bring down your crewmates.''
+{{SkillPD3
+|name= Tank
+|basic= Increase the regeneration speed of your armor chunks by {{color|skillpd3|20}}%. Armor bags you deploy have {{color|skillpd3|2}} additional charges.
+<br/>
+|ace= Whenever one of your armor chunks breaks, gain or refresh  {{color|grit|GRIT}}}}
+{{SkillPD3
+|name = Hardy
+|tree = Tank
+|tier = 2
+|exp  = 500
+|basic=  When one of your armor chunks breaks, you gain damage immunity for {{color|skillpd3|2}} seconds.}}
+{{SkillPD3
+|name = Extra Plates
+|tree = Tank
+|tier = 3
+|exp  = 1000
+|basic= 
+Your armor bag has {{color|skillpd3|2}} additional charges.}}
+{{SkillPD3
+|name = Armor Up
+|tree = Tank
+|tier = 4
+|exp  = 3000
+|basic= Interacting with any armor bag will also repair your current armor chunk.}}
+{{SkillPD3
+|name = Last Man Standing
+|tree = Tank
+|tier = 5
+|exp  = 5000
+|basic= If damage would normally down you, you can instead consume available If you have {{color|grit|GRIT}} to stay on your feet and become immune to damage for {{color|skillpd3|4}} seconds, plus an additional {{color|skillpd3|2}} seconds for each crewmate that's downed or in custody. After this effect has been applied, you can't gain {{color|grit|GRIT}} until you heal using a Medic Bag or First Aid Kit, or until you're downed.}}
+{{SkillPD3|name=Clean Slate|basic=If you have no armor, you can interact with an Armor Repair Kit to restore {{color|skillpd3|1}} armor chunk.|image=Cleanslate|tier=7|exp=10000|tree=Tank}}
+|-|Engineer=
+''As an engineer, you will be able to operate Sentry Turrets. Not only that, you will, in the end, learn how to master them. Higher armor penetration, greater range of motion, and overall better turret operational standards will be at your disposal. When your crew is being overrun, you'll even out the odds.''
+{{SkillPD3
+|name = Engineer
+|tree = Engineer
+|tier = 1
+|exp  = Base Skill
+|basic= Equipping this skill increases the max heat build-up of your turret by {{color|skillpd3|20%}}.
+|aced = Increase the max heat build-up of your sentry turret by another {{color|skillpd3|20%}}.
+}}
+{{SkillPD3
+|name= AP Turret
+|tree= Engineer
+|tier= 2
+|exp= 500
+|basic= Increases armor penetration of sentry turrets you deploy by {{color|skillpd3|1}}.}}
+{{SkillPD3
+|name = Cooling System
+|tree = Engineer
+|tier = 3
+|exp  = 1500
+|basic= Reduce heat build-up from damage, electrical explosions or hack attempts by {{color|skillpd3|30%}} for all turrets.}}
+{{SkillPD3
+|name = Detonation
+|tree = Engineer
+|tier = 4
+|exp  = 3000
+|basic= Whenever your turret overheats, it will cause an explosion that damages NPCs in an area.}}
+{{SkillPD3
+|name = Spin Cycle
+|tree = Engineer 
+|tier = 5
+|exp  = 5000
+|basic= Your sentry turret can now rotate {{color|skillpd3|360°}} degrees to acquire its targets.}}
+{{SkillPD3
+|name = Dual Sentries
+|tree = Engineer 
+|tier = 6
+|exp  = 10000
+|basic=  
+You can now deploy a second sentry turret, but all your turrets build heat {{color|skillpd3|50%}} faster while shooting.}}
+{{SkillPD3
+|name = Targeted Fire
+|tree = Engineer 
+|tier = 7
+|exp  = 10000
+|basic=  
+Your turrets will switch targets to whichever enemy you mark manually, if it's within line of sight. If you mark multiple enemies, it will prioritize the last one you marked.}}
+|-|Fortitude=
+''Whatever you're on, it's clearly working. You can take one hell of a beating and keep going with all that adrenaline flowing.''
+{{SkillPD3
+|name=Fortitude
+|tree=Fortitude
+|tier=1
+|basic=Increase your base maximum health by {{color|skillpd3|50}}. If you have no Adrenaline and you heal to or above maximum health, you gain or refresh {{color|grit|GRIT}}.|ace=The maximum number of "downs" you can have is increased by {{color|skillpd3|1}}, and your bleedout time is extended by {{color|skillpd3|50%}}.
+|image=FortitudeBase}}
+{{SkillPD3
+|name = Health Siphon
+|image = HealthSiphon
+|tree = Fortitude 
+|tier = 2
+|exp  = 500
+|basic=  When a crewmate heals using one of your [[Medic Bag|Medic Bags]], you heal for {{color|skillpd3|40%}} of the amount they healed. Any amount of healing gained this way that exceeds your total health is gained as Adrenaline instead.
+}}
+{{SkillPD3
+|name = Unyielding
+|tree = Fortitude 
+|tier = 3
+|exp  = 1000
+|basic= Your maximum health is increased by {{color|skillpd3|15}} for each "down" you currently have.}}
+{{SkillPD3
+|name = Supraphysiological
+|tree = Fortitude 
+|tier = 4
+|exp  = 3000
+|basic = Whenever you gain Adrenaline, you gain {{color|skillpd3|10%}} additional Adrenaline for each "down" you currently have.}}
+{{SkillPD3
+|name = Walking Tall
+|image = WalkingTall
+|tree = Fortitude 
+|tier = 5
+|exp  = 5000
+|basic= Your Adrenaline degrades {{color|skillpd3|25%}} slower for each "down" you currently have. If you have any amount of Adrenaline, you can use First Aid Kits to pause its degradation for {{color|skillpd3|15}} seconds.}}
+{{SkillPD3
+|name = Pain Asymbolia
+|image = Supraphysiological
+|tree = Fortitude 
+|tier = 6
+|exp  = 10000
+|basic= As long as you have Adrenaline and either {{color|edge|EDGE}}, {{color|grit|GRIT}}, {{color|rushRUSH}}, the effects of these buffs are doubled, and you take {{color|skillpd3|10%}} less damage to your Adrenaline.}}
+{{SkillPD3
+|name = Stockpile
+|tree = Fortitude 
+|tier = 7
+|exp  = 10000
+|basic=  If you have a deployable bag in your loadout, it has {{color|positive|2}} additional charges.}}
+
+|-|Transporter=
+''When all is said and done, the crew needs to get the loot out. And you are an expert at just that. You can carry more, move faster with a heavy load, and throw bags further. The fact that you're equally good at carrying bodies as bags can come in handy.''
+{{SkillPD3
+|name = Transporter
+|image= transporter pd3
+|tree = Transporter
+|link = Transporter (Payday 3)
+|tier = 1
+|basic= Whenever you pick up a bag or body, gain or refresh {{color|rush|RUSH}}. Whenever you throw a bag or body, you lose {{color|rush|RUSH}}.
+|ace  = Whenever you pick up a bag or body, gain or refresh {{color|grit|GRIT}}. Whenever you throw a bag or body, you lose {{color|grit|GRIT}}.}}
+{{SkillPD3
+|name = Beast of Burden
+|image= Beast Of Burden
+|tree = Transporter
+|tier = 2
+|exp  = 500
+|basic= As long as you have {{color|rush|RUSH}}, carrying objects or bodies doesn't incur any movement penalties to you.}}
+{{SkillPD3
+|name = Brutal Carry
+|tree = Transporter
+|tier = 3
+|exp  = 2000
+|basic= As long as you have {{color|grit|GRIT}}, any civilian or employee who sees you carrying a body will immediately become intimidated.}}
+{{SkillPD3
+|name = Deep Pockets
+|tree = Transporter
+|tier = 4
+|exp  = 5000
+|basic= If you have a deployable bag in your loadout, you start the heist with {{color|skillpd3|1}} extra deployable of that type, but all your deployable bags have {{color|skillpd3|2}} less charges (minimum {{color|skillpd3|1}}).}}
+{{SkillPD3
+|name = Power Lifter
+|tree = Transporter
+|tier = 5
+|exp  = 5000
+|basic= You can carry up to two bags. This incurs a movement penalty.}}
+{{SkillPD3
+|name = Catapult
+|tree = Transporter
+|tier = 7
+|exp  = 10000
+|basic= You throw bags {{color|skillpd3|30%}} farther.}}
+
+|-|Escapist=
+''Movement is key. And you can move! You're able to move faster, unhindered, and with grace. Instead of stopping for some doors, you bash through them. While on the move, you can even ignore staggering hits at times.''
+{{SkillPD3
+|name= Escapist 
+|basic= Whenever you are masked-up and sprint for at least {{color|skillpd3|3}} seconds gain {{color|rush|RUSH}}.
+|ace= If you have {{color|rush|RUSH}} available and slide, it's consumed, and you gain or refresh {{color|edge|EDGE}}.|}}
+{{SkillPD3
+|name = Balanced 
+|tree = Escapist 
+|tier = 2
+|exp  = 500
+|basic = As long as you have {{color|rush|RUSH}} and an enemy or effect would stagger you, instead consume {{color|rush|RUSH}} and ignore the stagger.}}
+{{SkillPD3
+|name = Move & Cover
+|tree = Escapist 
+|tier = 3
+|exp  = 1000
+|basic = If you have {{color|edge|EDGE}} available and vault or mantle, it's consumed, and you gain or refresh {{color|grit|GRIT}}.
+}}
+{{SkillPD3
+|name = Slide Tackle
+|tree = Escapist 
+|tier = 4
+|exp  = 3000
+|basic=  If you have {{color|grit|GRIT}} and slide into one or more non-Special enemies, you consume {{color|grit|GRIT}} and stagger those enemies.}}
+{{SkillPD3
+|name= Battering Ram
+|tree= Escapist 
+|exp= 5000
+|tier=5
+|basic= As long as you have {{color|edge|EDGE}}, {{color|grit|GRIT}}, or {{color|rush|RUSH}}, you can sprint or slide through locked doors to breach them. Only effective on doors with locks that can be picked or shot.
+}}
+{{SkillPD3
+|name = Swift
+|tree = Escapist
+|tier = 6
+|exp  = 10000
+|basic= Your base sprinting speed is increased when masked on is increased by {{color|positive|10%}}.}}
+{{SkillPD3
+|name= Disengage
+|tree = Escapist
+|tier = 7
+|exp = 10000
+|basic= [[Nader]] gas grenades no longer prevent you from sprinting. Once per heist, you can free yourself from a [[Cloaker (Payday 3)|Cloaker]] or [[Zapper]], after which you can't be disabled by them again for 5 seconds.
+}}
+
+|-|Manipulator=
+''Often, crowd control can be everything. And when you bark orders at hostages, they listen. However, you're not all abut intimidation. You're also a master negotiator and know how to get what you want. With enough training, you can even get crewmates out of custody faster.''
+{{SkillPD3|name=Manipulator|basic=You tie and trade hostages {{color|skillpd3|50%}} faster.|ace=Whenever you trade a hostage, they count as {{color|skillpd3|1}} additional hostage.|image=Manipulator}}
+{{SkillPD3
+|name = Overbearing
+|tree = Manipulator 
+|tier = 2
+|exp  = 500
+|basic=  
+Your shout range for intimidating [[Civilians (Payday 3)|civilians]] is increased by {{color|skillpd3|20%}}. Civilians stay down {{color|skillpd3|50%}} longer after being shouted down. You can now order up to {{color|skillpd3|3}} tied hostages to follow you.
+}}
+{{SkillPD3
+|name = Silver Tongue
+|image = Silver Tongue (skill)
+|tree = Manipulator 
+|tier = 3
+|exp  = 1000
+|basic=  Trading Employees, Guards or Law Enforcement counts as trading an additional hostage.}}
+{{SkillPD3
+|name = Negotiator
+|tree = Manipulator
+|tier = 4
+|exp  = 3000
+|basic=  Trading hostages for resources now yields {{color|skillpd3|2}} additional [[Consumables]] of the type you're due to receive.}}
+{{SkillPD3
+|name = Menacing
+|tree = Manipulator 
+|tier = 5
+|exp  = 5000
+|basic=  You can shout at guards, [[Enemies (Payday 3)|SWAT or Heavy SWAT]] within {{color|skillpd3|5}} meters of you to force them to surrender. As long as you're aiming at them, they will go down on their knees and drop their weapon. Any damage dealt to them or taking your aim off of them interrupts this process. Once fully surrendered, the SWAT obeys all the rules of a [[Civilians (Payday 3)|civilian]], including any penalties of killing them. You can't have more than one SWAT as a hostage at any time.
+}}
+{{SkillPD3
+|name = Stockholm Syndrome
+|tree = Manipulator 
+|tier = 6
+|exp  = 10000
+|basic=  When you're downed, you can shout at a tied down or cowering [[Civilians (Payday 3)#Hostages|hostage]] within range to try and reach you and revive you.}}
+{{SkillPD3
+|name = Master Trader
+|tree = Manipulator 
+|tier = 7
+|exp  = 10000
+|basic=  Every hostage you trade between assault waves reduces the next player's time in custody by {{color|skillpd3|10}} seconds; the minimum time spent in custody is capped at {{color|skillpd3|10}} seconds. This time reduction resets after any player has been taken into custody.}}
+
+|-|Mower=
+''Subtlety isn't your thing. You are the architect of bullet storms. Your training centers around having your weapon continuously spit shots while simultaneously topping up your ammo. If the enemies keep coming, your bullets will keep flying. You smile when all hell breaks loose.''
+{{SkillPD3
+|name= Mower
+|basic= Every {{color|skillpd3|35}} bullets you shoot, gain {{color|edge|EDGE}}.
+|ace= Whenever you reload a weapon with an empty magazine, refresh {{color|edge|EDGE}}.}}
+{{SkillPD3
+|name= Recoil Handling
+|tree= Mower
+|tier= 2
+|exp= 500
+|basic= As long as you have {{color|edge|EDGE}}, your weapon recoil is reduced.}}
+{{SkillPD3
+|name = Suppressive Fire
+|tree = Mower
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have {{color|edge|EDGE}}, every shot from your weapon has a chance to inflict a heavy stagger.}}
+{{SkillPD3
+|name = Ammo Funnel
+|tree = Mower
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have {{color|edge|EDGE}}, ammo you pick up is directly added to your equipped weapon's magazine. If your magazine is full, it's added to your reserves instead.}}
+{{SkillPD3
+|name = Sprint Loaded
+|tree = Mower
+|tier = 7
+|exp  = 10000
+|basic=  You can reload while sprinting.}}
+
+|-|Sharpshooter=
+''As an expert at hitting your mark, you feed off your precision. You can home in on a target faster and inflict a greater amount of headshot damage at a distance. Under the right circumstances, your shots will even have higher armor penetration.''
+{{SkillPD3
+|name= Sharpshooter
+|image= Sharpshooter (skill)
+|basic= Stand still for {{color|skillpd3|1.5}} seconds while aiming down sights or scopes and gain {{color|edge|EDGE}}.
+|ace= Performing a headshot while aiming down sight will refresh your {{color|edge|EDGE}}.
+}}
+{{SkillPD3
+|name = Collateral Control
+|tree = Sharpshooter
+|tier = 2
+|exp  = 1000
+|basic=  If you destroy an environmental hazard or a Special enemy's weak point, like the [[Zapper]]'s battery or the [[Nader]]'s belt, the explosion will only affect enemies.}}
+{{SkillPD3
+|name = Long Shot
+|tree = Sharpshooter 
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have {{color|edge|EDGE}} and are aiming down sights, distance penalties do not apply to headshot multipliers.}}
+{{SkillPD3
+|name= Precision Shot
+|tree= Sharpshooter
+|tier= 4
+|exp= 4000
+|basic=When aiming down a scope, your shot will consume any {{color|edge|EDGE}} you have. When this happens, your shot will do extra damage based on your scope magnification.}}
+{{SkillPD3
+|name= Cutting Shot
+|tree= Sharpshooter
+|tier= 5
+|exp= 8000
+|basic= As long as you have {{color|edge|EDGE}}, your armor penetration is increased.}}
+{{SkillPD3
+|name = Headhunter
+|tree = Sharpshooter
+|tier = 6
+|exp  = 10000
+|basic=  As long as you have {{color|edge|EDGE}} and are aiming down sights, headshot kills with primary or secondary weapons will restore 1 ammo to your weapon's magazine. This ability has a cooldown of {{color|skillpd3|1.5}} seconds.}}
+{{SkillPD3
+|name = Speed Aim
+|tree = Sharpshooter
+|tier = 7
+|exp  = 10000
+|basic=  Increase your ADS and scope speed.}}
+
+|-|Enforcer=
+''Well, you're a badass in a fight. You have honed your combat presence. You're an expert in fighting up close and personal. You seldom lose your combat momentum, are quick to reload, and your shots can be so devastating that close-by enemies lose their poise.''
+{{SkillPD3
+|name= Enforcer
+|basic= Whenever you kill {{color|skillpd3|2}} enemies within {{color|skillpd3|4}} seconds that are within {{color|skillpd3|5}} meters of you, you gain {{color|grit|GRIT}}.
+|ace= Whenever you kill {{color|skillpd3|1}} enemy within {{color|skillpd3|5}} meters range, if you have {{color|grit|GRIT}}, gain {{color|edge|EDGE}}.
+}}
+{{SkillPD3
+|name = Quick Reload
+|tree = Enforcer
+|tier = 2
+|exp  = 500
+|basic=  As long as you have both {{color|grit|GRIT}} and {{color|edge|EDGE}}, you have increased reload speed.}}
+{{SkillPD3
+|name = Face to Face
+|image = Face To Face
+|tree = Enforcer
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have both {{color|edge|EDGE}} and {{color|grit|GRIT}}, you deal {{color|skillpd3|10%}} extra damage to targets within {{color|skillpd3|5}} meters of you.}}
+{{SkillPD3
+|name = Solid
+|image = Solid
+|tree = Enforcer
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have both {{color|edge|EDGE}} and {{color|grit|GRIT}}, you're immune to stagger effects.}}
+{{SkillPD3
+|name = Combat Reload
+|image = Combat Reload
+|tree = Enforcer
+|tier = 5
+|exp  = 5000
+|basic=  Whenever you reload a weapon while the magazine still has ammo, refresh {{color|edge|EDGE}} and {{color|grit|GRIT}}.}}
+{{SkillPD3
+|name = Shock & Awe
+|tree = Enforcer
+|tier = 7
+|exp  = 10000
+|basic=  Killing an enemy within 8 meters of you has a chance to stagger all non-Special enemies within {{color|skillpd3|5}} meters of you.}}
+|-|Gunslinger=
+''You know how quickly switch between your weapons, shoot from the hip, and overall shoot it out. This isn't about taking careful aim; this is about instinctively shooting from the hip with deadly effects. This makes you fast, adaptable, and lethal in close-range gunfights.''
+
+{{SkillPD3
+|name= Gunslinger
+|basic= Whenever you switch your weapon, you gain {{color|edge|EDGE}}. ADSing will end any {{color|edge|EDGE}} you have active
+|ace= Performing headshots with your weapon in hipfire will refresh any {{color|edge|EDGE}} you have.
+|image=Gunslinger pd3
+}}
+{{SkillPD3
+|name = From the Hip
+|image = From The Hip
+|tree = Gunslinger
+|tier = 2
+|exp  = 500
+|basic=  As long as you have {{color|edge|EDGE}}, your hipfire spread is decreased.}}
+{{SkillPD3
+|name = Heavy Hipfire
+|tree = Gunslinger
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have {{color|edge|EDGE}}, hipfire shots will cause heavy stagger.}}
+{{SkillPD3
+|name = Finisher
+|tree = Gunslinger
+|tier = 4
+|exp  = 3000
+|basic=  If you have {{color|edge|EDGE}}, the last shot of your magazine will consume it to deal {{color|postive|200%}} more damage.}}
+{{SkillPD3
+|name = Locked and Loaded
+|image = LockedandLoaded
+|tree = Gunslinger
+|tier = 5
+|exp  = 5000
+|basic=  As long as you have {{color|edge|EDGE}}, ammo pick-ups for your unequipped weapons are added directly to those weapons' magazines. If your magazine is full, it's added to your reserves instead.}}
+{{SkillPD3
+|name = Quick Draw
+|image = Quick Draw pd3
+|tree = Gunsinger
+|tier = 7
+|exp  = 10000
+|basic=  Increase your weapon swap speed.}}
+
+|-|Demolitionist=
+''As an expert with all things that go BOOM, you can carry more explosives. And the explosives you use tend to be way more effective. And since you've had the odd training accident, you're often quite resilient to explosions you set off.''
+
+{{SkillPD3
+|name= Demolitionist
+|basic= Explosions caused by your shot or throwables have their area of effect increased by {{color|skillpd3|20%}}.
+|ace= Whenever you cause an explosion, gain or refresh {{color|rush|RUSH}}.
+|image=Demolitionist}}
+{{SkillPD3
+|name = Cooker
+|tree = Demolitionist
+|tier = 2
+|exp  = 500
+|basic=  Whenever you hold a throwable for at least {{color|skillpd3|1}} second before throwing it, gain {{color|grit|GRIT}}.}}
+{{SkillPD3
+|name = Shell Shock
+|tree = Demolitionist
+|tier = 3
+|exp  = 1000
+|basic=  Any enemies damaged by your explosions get a permanent penalty of {{color|positive|20%}} to their accuracy. This effect does not stack.}}
+{{SkillPD3
+|name = Blowback 
+|tree = Demolitionist
+|tier = 4
+|exp  = 3000
+|basic=  As long as you have {{color|rush|RUSH}}, non-special enemies damaged by your explosions lose all armor.}}
+{{SkillPD3
+|name = Blast Shield
+|tree = Demolitionist 
+|tier = 5
+|exp  = 5000
+|basic=  Available {{color|grit|GRIT}} is consumed to negate any damage you would normally receive for explosions caused by you.}}
+{{SkillPD3
+|name = Overcooked
+|tree = Demolitionist
+|tier = 6
+|exp  = 10000
+|basic=  Any throwable or weapon you use that has an explosive component will no longer run on a timer but will immediately explode on impact with the environment or an NPC.}}
+{{SkillPD3
+|name= Extra Munitions
+|tree= Demolitionist
+|tier= 7
+|exp= 8000
+|basic= Your throwable capacity is increased by {{color|skillpd3|2}}.}}
+|-|Assassin=
+
+''Kill swiftly and without a sound. Silenced weapons are your bread and butter. Quick, quiet kills, ambushes, and fast movement is your thing.''
+
+Assassin
+*Basic: Whenever you kill an enemy with a suppressed weapon, gain {{color|rush|RUSH}}.
+
+*ACED: Whenever you manually mark a guard or law enforcement, refresh {{color|rush|RUSH}}.
+Skimming the Ground
+*As long as you are wielding a suppressed weapon, your crouching movement speed is increased by 20%. 
+*This can't let you move faster than your current armor speed penalty allows.
+Drop Cloth
+*Whenever you kill a guard with a suppressed weapon, their body can't be detected during the first 10 seconds. Any radios from guards you kill this way won't activate until the 10 seconds have passed
+Duck and Weave
+*As long as you have {{color|rush|RUSH}}, you deal 25% more damage to enemies from behind. This bonus is reduced by 5% for each armor chunk you currently have beyond the first.
+Killer Kinesthetics
+*Whenever you kill a marked enemy with a suppressed weapon, the nearest unmarked enemy within 10 meters of the target will become marked.
+Assassin's Mettle
+*If you have one armor chunk or less, killing a marked enemy with a suppressed weapon will heal you for 5 health, or 10 health if you are also below 50% of your max health. If you are already at max health, you will receive adrenaline.
+Death Knell
+*Any enemy affected by your throwables becomes marked.
+
+|-|Tactician=
+
+''In combat, the state of play is constantly changing. And you know how to adapt and expose the weaknesses of your opponent. You're an expert at using tactical tools to weaken and confuse enemies. You use the confusion to set the stage for devastating attacks or strategic repositionings.''
+
+Tactician
+*Basic: Whenever you stun or stagger an enemy, gain {{color|edge|EDGE}}.
+
+*ACED: Your flashbang, smoke grenade, and shock grenade area of effect is increased by 20%
+Crowd Control
+*Civilians affected by your flashbang will cower for a duration that is twice as long as if you had shouted them down. 
+*Civilians affected by your smoke grenade will stop moving unless you order them to follow you.
+Coup de Grâce
+*If you have {{color|edge|EDGE}}, you will deal 10% more damage when you shoot a staggered or stunned enemy.
+Discombobulate
+*Enemies affected by your flashbangs suffer a 40% debuff for the duration of the stun and for 5 seconds after it wears off. 
+*Enemies affected by your smoke grenade suffer a 40% damage debuff while in the smoke, and it has a duration of 5 seconds after they have escaped the smoke.
+Expose
+*Shots fired at enemies affected by your flashbang or shock grenade will ignore armor for as long as they are stunned.
+Scramble
+*Any stun effects you apply last 20% longer.
+
+|-|Strategist=
+
+''It doesn't matter crew is staying under the radar or is in a hectic gunfight. Information is key. You specialize in keeping track of enemies by revealing them to others. This combat sense and awareness allow you to deal more damage to enemies you're tracking. All the while, tracked enemies deal less damage to you.''
+
+Strategist
+*Basic: You can mark 1 additional target. Your marks last 20% longer.
+
+*ACED: You can mark 1 additional target. Your marks last 20% longer.
+Combat Marking
+*As long as you have {{color|edge|EDGE}}, you deal an extra 20% damage against any marked target.
+Threat Assessment
+*As long as you have {{color|grit|GRIT}}, you take 20% less damage from any marked target.
+Misdirect
+*As long as you have {{color|rush|RUSH}}, you have a 20% chance of avoiding taking damage from shots fired by marked enemies.
+Marked for Death
+* Whenever you are downed or disabled by an enemy, that enemy and up to 5 enemies within 5 meters of you are marked.
+
+|-|CQC Specialist=
+
+''Guns and explosives are all fine and well, but honing your aptitude in hand-to-hand combat will make you even deadlier. You can perform takedowns faster, can snatch ammo from enemy mid-combat, and can even pull the pin out a their tactical throwables when you've grabbed them. You, you don't fuck around.''
+
+CQC Specialist
+*Basic: Whenever you grab a human shield, gain or refresh {{color|rush|RUSH}}.
+
+*ACED: Whenever you perform a takedown, gain or refresh {{color|grit|GRIT}}.
+Soft Assets
+*If you have {{color|rush|RUSH}} and shove away a SWAT you held as a human shield, {{color|rush|RUSH}} is consumed, and you repair your current armor chunk if it's damaged. This ability only triggers once per enemy. 
+*You move 5% faster while holding a human shield.
+Groundskeeper
+*You perform takedowns 60% faster.
+Pin Puller
+*If you have {{color|grit|GRIT}} and shove away a SWAT you held as a human shield, {{color|grit|GRIT}} is consumed, and the SWAT's smoke grenade is triggered when they land. Only one grenade per SWAT can be triggered. 
+*You move 5% faster while holding a human shield.
+Savage Takedown
+*Whenever you grab a human shield, any civilian within 5 meters will immediately become intimidated.
+Pressure Points
+*Corpses you've left after performing a takedown need to be examined in detail before civilians and guards realize they are dead.
+Cover-Up
+*Taking down a guard will automatically answer their radio if it wasn't already answered.
+
+|-|Infiltrator=
+
+''It's not all about shooting your way in and out. Your training allows you to bypass locks faster, use throwing knives with deadly precision, and avoid detection. With the right approach, you can bag up loot faster.''
+
+Infiltrator
+*Basic: Whenever you successfully pick a lock, kill an enemy with a throwing knife, or pick up loose cash, gain or refresh {{color|rush|RUSH}}.
+
+*ACED: Whenever a guard begins to detect you, gain {{color|rush|RUSH}}.
+Quick Fingers
+*As long as you have {{color|rush|RUSH}}, a successful lockpick jiggle will immediately pick the lock.
+Retriever
+*Your throwing knives won't break on impact with the environment.
+Bagger
+*As long as you have {{color|rush|RUSH}}, you bag loot 50% faster.
+Blade Bouncer
+*Your throwing knives will ricochet off the environment up to two times. 
+*The throwing knife will do extra damage for each bounce.
+Frugal Thrower
+*Throwables you use have a 20% chance to be replenished after they are destroyed.
+
+|-|Grifter=
+
+''As a social chameleon, you can move in and out of places as if you belong. In fact, you can even fit in so well that sometimes people won't even take of you. When you're in the flow, you can even perform illegalities right in front of someone, and they won't notice. If you get caught, well, you know to get out of a pair of cuffs...''
+
+Grifter
+*Basic: As long as you are masked off, if you are within 1 meter of a civilian or employee, gain {{color|rush|RUSH}}.
+
+*ACED: When you mask on, any civilians and employees within 10 meters that can see you will become intimidated.
+Walk the Walk
+*As long as you're unmasked and have {{color|rush|RUSH}}, cameras can't detect you trespassing in private areas. (They will still detect you performing an illegal action.)
+Social Engineering
+*As long as you're unmasked and have {{color|rush|RUSH}}, employees will ignore you performing illegal actions.
+Open Mic
+*You answer radios 50% faster.
+Slippery
+*After getting cuffed by a guard, you can break free by lockpicking the cuffs.
+
+|-|Hacker=
+
+''Digital and electronic security can be very effective, but not always as effective as you. You are trained in the art of manipulating everything from camera systems to everyday electronics. Do you want to take over the CCTV, cause a distraction or stun someone with an overload?''
+
+Hacker
+*Basic: You can hack cameras to gain access to the area's CCTV system. This functions as though you had accessed the heist's security room. 
+*You gain one Runtime.
+
+*ACED: You can overload a device that already has an active Runtime. This will cause an electrical explosion that will stun anyone within range and destroy the device. 
+*You gain one additional Runtime.
+Secure Loop
+*You can use one Runtime to make the security camera you're controlling loop its footage. Cameras looping their footage cannot detect you or anything out of the ordinary. 
+*If the camera is destroyed, you regain your Runtime use. If you apply a new Runtime when you're at max Runtimes, your oldest active one is removed.
+Appliance Breach
+*You can activate lures from a distance, as long as you have a clear line of sight.
+Routed Ping
+*You can spend a Runtime to make the hacked camera automatically mark any guards or law enforcement within its range. 
+*Targets stay marked for 5 seconds after leaving the camera's view and do not count towards your maximum number of marked targets
+Glitch Protocol
+*You can hack a guard's radio to cause a disturbance, stopping and distracting them, pausing any action they are doing. You must have a line of sight to the guard to hack them. 
+*'The guard is distracted for 5 seconds, after which they will go back to their previous action. If the guard was escorting a player, the guard will go back to patrolling. If the guard was about to detain a player, the guard will go into Search mode instead. 
+*Using this ability has a cooldown of 60 seconds.
+Signal Catch
+* You can answer radios remotely if you have a line of sight to the guard's body.
+
+|-|Scrambler=
+
+''You're a master at taking over drones, carrying extra gadgets, and using the enemy comms to your advantage. The ECM jammer is your friend.''
+
+Scrambler
+*Basic: You can hack drones by spending one runtime. Stealth drones stop moving and are unable to detect you or your crewmates for 7 seconds, after which the stealth drone will continue working as normal and your runtime will be refunded to you. Combat drones will become indestructible for 6 seconds and fight on your side, after which they will self-destruct and your runtime will be refunded to you. 
+*You gain one runtime.
+
+*ACED: Whenever you place a tool, gain {{color|rush|RUSH}}.
+Speed Hack
+*As long as you have {{color|rush|RUSH}} and an ECM Jammer is active, your hacking attempts, phone searches and QR code interactions are 50% faster and radios of guards you kill are answered instantly.
+Signal Scan
+*As long as your ECM Jammer is active, all cameras, Snipers, Techies, and the FBI vehicle within the heist are marked for your crew.
+Extra Pockets
+*If you have a tool in your loadout, you start the heist with 50% more tools of that type, rounded up (minimum one additional tool).
+Kinetic Short-Circuit
+*As long as you have {{color|rush|RUSH}} and an ECM Jammer is active, Guards, First Responders, and SWAT will become stunned for 5 seconds whenever you shoot them. 
+*Whenever you destroy a Zapper's battery, you replenish one ECM Jammer (this effect does not require {{color|rush|RUSH}}).
+Cam Distortion
+*Cameras within 0.5 meters of ECM Jammers you own are disabled. This effect starts when the ECM Jammer is placed and lasts until the ECM Jammer is removed or used up. Disabled cameras can't be hacked and all active runtimes on them are refunded.
+Full Recall
+*You can interact with placed gadgets you own to put them back in your inventory. Consumable gadgets can only be picked back up if they haven't been used.
+
+</tabber>{{Navbox PD3 Skills}}
+[[Category:PAYDAY 3]]
+[[Category:Skills (Payday 3)]]

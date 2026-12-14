@@ -1,0 +1,17 @@
+{{SkillPD3
+|name = Kinetic Short-Circuit
+|image = KineticShortCircuit
+|tree = Scrambler
+|tier = 5
+|exp  = 5000
+|basic=  As long as you have {{color|rush|RUSH}} and an [[ECM Jammer (Payday 3)|ECM Jammer]] is active, Guards, First Responders, and SWAT will become stunned for {{color|positive|5}} seconds whenever you shoot them.
+Whenever you destroy a [[Zapper|Zapper's]] battery, you replenish one ECM Jammer (this effect does not require {{color|rush|RUSH}}).}}
+==Mechanics==
+While {{color|rush|RUSH}} and an ECM Jammer are active, shotting an enemy will stun them, this effect lasting as long as the ECM Jammer is active. Additionally, ECM Jammers can be replenished if a Zapper's external battery is destroyed. 
+
+== Strategy ==
+This is the most use that an ECM can get out of loud gameplay. The short stun given to non-special enemies can be useful for weapons with a high fire rate and low damage, such as the [[FIK PC9]] or [[Ziv Commando]]. 
+
+The way of replenishing ECMs is extremely accessible, as Zappers are extremely common early in a heist and are relativity easy to deal with. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

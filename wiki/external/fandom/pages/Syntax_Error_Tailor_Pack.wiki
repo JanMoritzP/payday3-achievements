@@ -1,0 +1,39 @@
+{{Quote|You've heard the saying "dress for the job you want, not the one you have". Nowhere else is that more true than when trying to pull off the perfect heist. Dress for success with the Syntax Error Tailor Pack.|Steam Store Description}}
+{{Pd3dlc
+|name       = Syntax Error Tailor Pack
+|image      = File:Syntax Error Tailor Pack.jpg
+|caption    = Syntax Error Tailor Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Deep Silver
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X<br>Xbox Series S
+|release    = December 12, 2023
+|price      = $2.99 USD
+|type       = 5
+|store      = Steam Store<br>Epic Games Store<br>PlayStation Store<br>Xbox Store
+}}
+The '''Syntax Error Tailor Pack''' is a paid [[Downloadable Content (Payday 3)|DLC]] for ''[[PAYDAY 3]]''. Released on December 12th, 2023, it is a part of the [[Downloadable Content (Payday 3)|Chapter 1 - Syntax Error]] bundle.
+
+Once purchased, one copy of each Cosmetic will be automatically added to the player's inventory.
+
+==[[Masks (Payday 3)|Masks]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Beta Test Icon.png|link=Masks (Payday 3)#Syntax Error Tailor Pack DLC|'''[[Masks (Payday 3)#Syntax Error Tailor Pack DLC|{{color|dlc|{{tooltip|Beta Test|The concept made sense at the time. They got AI-powered security? Time to build an AI-powered thief. It can sneak. It can shoot. That first field test at Gold & Sharke started off great, until we realized... We forgot to teach it how to take hostages. Whoops. At least it didn't leave any witnesses?}}}}]]'''
+Commander 53 Icon.png|link=Masks (Payday 3)#Syntax Error Tailor Pack DLC|'''[[Masks (Payday 3)#Syntax Error Tailor Pack DLC|{{color|dlc|{{tooltip|Commander 53|The other cybernetic soldiers mock C-53 for his outdated combat visor, but he knows they're just jealous. All their "modern" augmentations will look tacky when the next big upgrade comes out. But the retro aesthetic? Never goes out of style.}}}}]]'''
+Overlord Icon.png|link=Masks (Payday 3)#Syntax Error Tailor Pack DLC|'''[[Masks (Payday 3)#Syntax Error Tailor Pack DLC|{{color|dlc|{{tooltip|Overlord|Don't be alarmed. We're not here to harm you. We just want to improve every facet of your lives by eliminating that tedious free will of yours. You won't even notice that it's gone. Now, be good humans and step into the neural-scrambler. There you go. This will only hurt for a moment.}}}}]]'''
+Poindexter Icon.png|link=Masks (Payday 3)#Syntax Error Tailor Pack DLC|'''[[Masks (Payday 3)#Syntax Error Tailor Pack DLC|{{color|dlc|{{tooltip|Poindexter|Whenever bullies picked on you in school, your mother always said: "Remember. You'll grow up to be a smart, successful criminal mastermind, and they'll just be the deadbeats you take hostage during a bank heist." Wait, your mom said that? Damn, okay. That explains a lot about you.}}}}]]'''
+</gallery>
+==[[Outfits|Outfits]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Digital Ops Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Digital Ops|You're all business; no one is gonna stand in your way. If they do, they will go down hard and fast. This is the outfit for someone who has their eyes on the target, no matter what. Sleek, deadly, and efficient.}}}}]]'''
+Disgruntled Worker Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Disgruntled Worker|Low pay, hard work. This is the outfit of someone who is stuck in life. They'll never suspect what you're capable of. Sometimes, it pays to be a wolf in sheep's clothing.}}}}]]'''
+Mr. IT Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Mr. IT|When a computer, network or other vital technological organ at the office breaks down, you're the one who can heal it. You appear unassuming, but they forget that you have ALL their account information, passwords and dirty digital secrets. If they only knew that their lives were in your hands...}}}}]]'''
+Urban Runner Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Urban Runner|Practical and low key, this outfit will help you blend right in among IT workers. But then, when it's time to mask up and rob the place, the utilitarian design makes for a great fit on the run.}}}}]]'''
+</gallery>
+==[[Gloves|Gloves]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Hard Knuckle Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Hard Knuckle|Tonight’s special is a knuckle sandwich, and you’re serving it with extra pain. First one’s on the house. Order up!}}}}]]'''
+Make History Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Make History|When John & Mason released their groundbreaking revolver design back in the 1800s, they changed the landscape of weapon development forever. Today, J&M is merging the classic with the modern, evolving their brand without losing that old-school reliability. These tactical gloves are the best way to handle J&M’s iconic selection of sidearms. Don’t be caught dead without them!}}}}]]'''
+Pulse Check Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Pulse Check|If you want to make it in the heisting game, you can’t afford to fall behind the times. What was valuable last week could be worthless today. Security’s always getting tighter. A good thief needs to keep their finger on the pulse. Can’t do that? You’re history.}}}}]]'''
+Stryk Force Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Stryk Force|Stryk hard. Stryk fast. Make every shot count with Stryk firearms and weapon accessories. Tactical shooting gloves now available!}}}}]]'''
+</gallery>
+{{Payday 3 DLC}}

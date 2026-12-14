@@ -1,0 +1,133 @@
+{{Game-Tabs|pdth=Reinbeck|pd2=Reinfeld 880|pd3=Reinfeld 880 (Payday 3)}}
+{{Infobox weapon pd3
+|name           = Reinfeld 880
+|image          = Reinfeld 880 Icon.png
+|price         = 200
+|unlock        = 2
+|slot        = 1
+|wtype       = 2
+|type        = 8
+|damage        = 48.0
+|pellets       = 10
+|ap            = 0
+|armor_pen     = 0
+|rpm           = 75
+|mag         = 7
+|max_ammo    = 70
+|ammo_b_min    = 2
+|ammo_b_max    = 4
+|reload_min  = 1.367
+|reload_max  = 1.833
+|equip_time    = 0.400
+|unequip_time  = 0.533
+|falloff_1_dam       = 48
+|falloff_1_dist      = 1000
+|falloff_2_dam     = 24
+|falloff_2_dist    = 2000
+|falloff_3_dam   = 20
+|falloff_3_dist  = 2500
+|crit_mult_1         = 2.20
+|crit_dist_1         = 1000
+|crit_mult_2       = 1.32
+|crit_dist_2       = 2000
+|crit_mult_3     = 1.10
+|crit_dist_3     = 2500
+|recoil        = 53
+|stability     = 59
+|accuracy      = 27
+|handling      = 52
+|int_name    = R880}}{{Description|Your old friend Reinfeld's back! Well rounded, pump-action fun awaits.}}
+The '''Reinfeld 880''' is a primary shotgun in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''.
+
+==Overview==
+The Reinfeld 880, when up close, can deal a very large amount of damage against enemies. Given it's a shotgun, the spread of pellets may also damage nearby enemies, making it effective crowd control as well. It typically can kill every enemy besides [[Techie|Techies]] and [[Bulldozer (Payday 3)|Bulldozers]] in a single headshot. While at a certain point, the Reinfeld 880's damage may become unnecessarily excessive against most enemies, it can still very effectively deal with Bulldozers. About {{color|skillpd3|8}} from a stock Reinfeld 880 within {{color|skillpd3|10}}-meters of a Bulldozer is enough to kill.
+
+The main drawback of the Reinfeld 880 is the massive drop-off of usefulness it will experience when moving from close range to even medium range. The increased spread of shells - resulting in dealing less damage - along with a general damage falloff causes the Reinfeld 880 to massively underperform. Along with this, the issue of a small magazine tube results in frequent reloads, which are further hindered by the Reinfeld 880 reloading a single shell at a time. While the speed of reloading can be increased using [[Speedloader]], the weapon will always require frequent reloads. The final minor setback of the Reinfeld 880 is the requirement of needing to pump the shotgun between each shot.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High damage
+*Accurate
+*Consistent ammo positive keep-up  
+*Somewhat quick reload
+|cons=
+*Low ammo capacity
+*Frequent reload
+*Poor at longer ranges
+}}
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{:CQC Barrel|100,000|R880 CQC Barrel|Base Game||R880|12 inch barrel for the Remington Model 870|Recoil Recovery Speed|10|Reload Speed|5|Overall Recoil|-5|Overall Spread|-5}}
+{{:Comp Barrel}}
+{{:Ranged Barrel|100,000|R880 Ranged Barrel|Base Game||R880|22 inch barrel for the Remington Model 870|Damage Distance|5|Overall Spread|5|Overall Gunkick|-10}}
+
+|-|Forend=
+{{:Biofit Fore-End|15|100,000}}
+{{:Tactical Fore-End|7|100,000}}
+
+|-|Stock=
+{{:CQC Stock|10,000}}
+{{:Fortified Stock}}
+{{:Padded Stock}}
+
+|-|Sight=
+{{UniSigSG}}
+
+|-|Barrel Extension=
+{{UniExtSG}}
+
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+R880 Porch King Icon.png|{{color|white|'''{{Tooltip|Porch King|Rack that sucker and let 'em come to you. Or, if need be, run right off that porch and come to them! Point is with this beautifully adorned pump action shotty does short work of anyone who is in your personal space. And the fire control... gives me goosebumps.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]200<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File:Icon Foregrip Mod.png|24px]]Biofit Fore-End<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Bulky|You carry and start the game with 25% less ammo for your primary and your secondary weapon, but have 10% increased armor damage resistance.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Porch King
+|ammo_base=7 / 70
+|accuracy_base=27
+|handling_base=52
+|recoil_base=53
+|stability_base=59
+|ammo_preset=7 / 70
+|accuracy_preset=33
+|handling_preset=50
+|recoil_preset=55
+|stability_preset=58
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|positive|+6}}
+|handling_diff={{color|negative|-2}}
+|recoil_diff={{color|positive|+2}}
+|stability_diff={{color|negative|-1}}
+|positive_stats={{color|positive|+5}} Cycle Speed<br>{{color|positive|+5}} Damage Distance<br>{{color|positive|+5}} Ovearll Spread<br>{{color|positive|+5}} Vertical Recoil<br>
+|negative_stats={{color|negative|-10}} Overall Gunkick<br>{{color|negative|-5}} Targeting Speed
+}}
+</tabber>
+==Trivia==
+[[File:R880 Doomsday Icon.png|256px|right|thumb|"It's coming, alright. For those on the receiving end of this beast, it'll come a bit sooner. It might not be the fastest of the bunch, but up close and personal, it's a force to be reckoned with. And don’t let the old-school aesthetics fool you; it has some tactical installs up its sleeve." The description and icon for the Doomsday Iconic.]]
+*The Reinfeld 880 is based on the Remington Model 870 Police Magnum.
+**Equipping the Ranged Barrel, Tactical Fore-End, and Fortified Stock has the weapon resemble the Remington 870 Express Tactical Magpul.
+**Equipping the Tactical Fore-End and CQC Stock has the weapon resemble the Remington TAC-14.
+*[[Enemies (Payday 3)|SWAT]] use a variant of the Reinfeld 880, closely resembling the Remington Model 870 Express Tactical.
+**The setup used by standard SWAT features a 6-round shell rack, a SureFire 870 fore-end with tactical light, the [[HQ]] (based on the Magpul CTR Mil-Spec carbine stock), and a Bushmaster A2 grip. Heavy SWAT use the exact same setup, only adding an EOTech XPS2 sight.
+*An additional Iconic for the Reinfeld 880 remains in the files named the Doomsday.
+**The Doomsday was likely set to have the 12G Sediment Choke, CQC Barrel, Tactical Fore-End, Projection Sight, and Padded Stock.
+**Additionally, while the description does state "It might not be the fastest of the bunch...", it has the Tactical Fore-End equipped, which gives the round cycling speed.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Reinfeld 880 Preview.jpg|Inventory preview of the Reinfeld 880.
+File:R880 Porch King Preview.jpg|Inventory preview of the Porch King Iconic.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

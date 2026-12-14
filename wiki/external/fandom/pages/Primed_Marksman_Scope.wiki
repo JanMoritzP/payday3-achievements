@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Primed Marksman Scope
+|image        = Primed Marksman Scope.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Gunkick
+|stat_1_value = 5
+|stat_2       = Overall Recoil
+|stat_2_value = 10
+|stat_3       = Targeting Speed
+|stat_3_value = -10
+|special      = 6.0
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|white|SA A144}}]]{{•}}[[Spearfish 1895|{{color|white|Spearfish 1895}}]]{{•}}[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]
+|trivia       = *The Primed Marksman Scope is based on the Nightforce Optics NX8 4-32x50mm F1 Scope.
+|int_name     = Sight_Primed
+|}}

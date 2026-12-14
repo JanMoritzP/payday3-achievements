@@ -1,0 +1,176 @@
+{{Weapon-Tabs|pdth=Compact-5|pd2=Compact-5 (Payday 2)|akimbo=Akimbo Compact-5|pd3=ATK-7}}
+{{Infobox weapon pd3
+|name           = ATK-7
+|image          = ATK-7 Icon.png
+|caption        = '''{{color|dlc|THIS IS A BOYS IN BLUE WEAPON PACK ITEM!}}'''
+|variant        = 225,000
+|slot           = 1
+|wtype          = 4
+|type           = 1
+|damage         = 79.2
+|armor_pen      = 1.15
+|rpm            = 800
+|mag            = 30
+|max_ammo       = 300
+|ammo_b_min     = 7
+|ammo_b_max     = 9
+|reload_min     = 2.167
+|reload_max     = 2.333
+|equip_time     = 0.400
+|unequip_time   = 0.533
+|falloff_1_dam  = 79.2
+|falloff_1_dist = 1500
+|falloff_2_dam  = 38
+|falloff_2_dist = 2500
+|falloff_3_dam  = 28
+|falloff_3_dist = 3000
+|crit_mult_1    = 1.25
+|crit_dist_1    = 1500
+|crit_mult_2    = 1.10
+|crit_dist_2    = 2500
+|crit_mult_3    = 1.00
+|crit_dist_3    = 3000
+|recoil         = 80
+|stability      = 56
+|accuracy       = 74
+|handling       = 44
+|int_name    = ATK7}}{{Description|As an SMG, this beaut comes ready for a fight out of the box. Hell, it's so easy to operate that you might consider using a blindfold to even out the odds. Low recoil, good accuracy, and an impressive fire rate make this a must-have for anyone in the heisting business!}}
+The '''ATK-7''' is a primary submachine gun in ''[[PAYDAY 3]]'', added as part of the [[Boys In Blue Weapon Pack]] DLC.
+
+== Overview ==
+TBA
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+*Fast reload
+*Decent armor penetration
+*Decent damage
+*Great recoil and stability control
+*Fast weapon swap time
+*Fast firing speed
+|cons= 
+*Non-empty and empty reload have minimal differences in reload time
+*Fast firing speed may mean more reloading without the extended magazine attachment
+}}
+
+==Available Modifications==
+<tabber>
+Barrel Extension=
+{{UniExtPis}}
+
+|-|Magazine=
+{{UniMagWpn|ATK7|ATK7|the 15-round magazine for the MP5|the 40-round magazine for the MP5|the Magpul Mag Assist for magazines chambered in 9x19 attached onto the default ATK-7 magazine|30|300|15|300|40|240|Boys In Blue Weapon Pack|Y|Quick-Pull Mag|15|This attachment does not affect the ammo pick-up rate|remains unchanged}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Hollow Frame
+|image        = ATK7 Hollow Frame.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 10
+|stat_3       = Hipfire Spread
+|stat_3_value = -10
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|comp         = <small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Hollow Frame is based on the HK MP5 Factory A3 Stock.
+|int_name     = Stock_ATK7_HollowFrame
+|}}
+{{Infobox weapon mod pd3
+|name         = Rubber Framed Stock
+|image        = ATK7 Rubber Framed Stock.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -10
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|comp         = <small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Rubber Framed Stock is based on the Dan Haga Bren 2 ACR Stock Adapter.
+|int_name     = Stock_ATK7_RubberFramed
+|}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Smooth Fluted Grip
+|image        = Smooth Fluted Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Smooth Fluted Grip is based on the HK G3 Steel SEF Navy Style Trigger Housing.
+|int_name     = Grip_ATK7_SmoothFluted
+|}}
+{{Infobox weapon mod pd3
+|name         = Contoured Grip
+|image        = Contoured Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Vertical Grip
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 10
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Contoured Grip is based on the HK G3 Steel SEF Lower Housing.
+|int_name     = Grip_ATK7_Contoured
+|}}
+{{Infobox weapon mod pd3
+|name         = Cut-Tac Grip
+|image        = Cut-Tac Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Cut-Tac Grip is based on the Magpul SL HK MP5 Binary Trigger Group.
+|int_name     = Grip_ATK7_Tac
+|}}
+
+|-|Sight=
+{{UniSigSMG}}
+
+|-|Perk=
+{{UniPerSMG}}
+</tabber>
+==Trivia==
+* The '''ATK-7''' is based on the Heckler & Koch '''MP5A2''' with an aftermarket picatinny rail handguard.
+** Equipping the Hollow Frame stock attachment turns the weapon into an '''MP5A3'''.
+*** The Dragan Files reveals that the MP5A3 is called the "APK-7."
+* Although the '''ATK-7''' appears on the Steam store page for ''PAYDAY 3'', in many promotional images, it is not available in the base game. This may lead one to believe it was intended for the base game but cut for later addition.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:ATK-7 Preview.jpg|Inventory preview of the ATK-7.
+</gallery>
+|-|Render=
+<gallery>
+File:BIB WP ATK-7.jpg|Render of the ATK-7 from the Boys In Blue Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]
+[[Category:SMGs (Payday 3)]]

@@ -1,0 +1,58 @@
+{{SkillPD3
+|name= Precision Shot
+|tree= Sharpshooter
+|tier= 4
+|exp= 4000
+|basic=When aiming down a scope, your shot will consume any {{color|edge|EDGE}} you have. When this happens, your shot will do extra damage based on your scope magnification.}}
+==Mechanics==
+This skill only triggers when using a scope-type sight. This includes the following three sights:
+*Fluted Marksman Scope
+*Primed Marksman Scope
+*Default [[Reinfeld 900S]] Scope
+
+When performing an attack, {{color|edge|EDGE}} is consumed and the damage dealt will be the following:
+<pre>(Damage * Zoom Level) + (Damage * Skill Bonuses†)  = Total Damage</pre>
+<sup><big>†</big></sup>Skill Bonuses include any skills that provide a damage bonus, and the {{color|positive|10}}% damage bonus from {{color|edge|EDGE}}.
+
+Example of a Reinfeld 900S with Precision Shot and [[Combat Marking]].
+<pre>(129.9 * 6) + (129.9 * 0.2)  = 805.38 Damage</pre>
+
+==Strategy==
+Precision shot has very limited use conditions, only being able to trigger with specific scopes on the [[SA A144]] and [[Reinfeld 900S]]. Any build not using these weapons and scopes should not equip the skill as it is a waste of a skill point. Precision shot is best used when trying to kill high-priority targets like [[Bulldozer (Payday 3)|Bulldozers]], as a proper shot can kill any target in just one or two shots.
+
+Damage for Precision Shot is as follows:
+{| class="wikitable"
+!Weapon
+!Zoom
+!Damage<sup>†</sup>
+!Headshot Damage<sup>†</sup>
+|-
+|SA A144
+|x5
+|255
+|1,275
+|-
+|SA A144
+|x6
+|305
+|1,525
+|-
+|Reinfeld 900S
+|x5
+|662.49
+|1,987.47
+|-
+|Reinfeld 900S
+|x6
+|792.39
+|2,377.17
+|-
+| colspan=4 | <sup><big>†</big></sup><small>Calculated at "Close Range" distance, includes {{color|edge|EDGE}} bonus.</small>
+|}
+While Precision Shot consumes {{color|edge|EDGE}}, any skill that requires {{color|edge|EDGE}} for a damage bonus will activate on the same shot as the Precision Shot. This includes [[Face to Face]], [[Combat Marking]], [[Finisher]], and [[Coup de Grâce]]. This can stack an extra {{color|positive|225}}% damage onto the shot. This is very useful for dealing with bulldozers, as a single shot to a Bulldozer's visor using the Reinfeld 900S with Precision Shot and Finisher will do enough damage to instantly shatter the visor ({{color|positive|1,052.19}} damage against a {{color|positive|850}} health visor).
+
+The obvious downside to the skill is the consumption of {{color|edge|EDGE}} any time a scoped shot is made. Scoring a headshot with a scoped shot '''will not''' trigger the {{color|edge|EDGE}} refresh of [[Sharpshooter (Payday 3)|Sharpshooter]] aced. As Precision Shot can only be used with scopes, players must hipfire their shots if they want to retain {{color|edge|EDGE}}. This can be annoying when used on the Reinfeld 900S, as it has ''one of the worst'' spreads in the game when fired from the hip.
+
+Unless the player is solely using Precision Shot to quickly kill Bulldozers, [[Cutting Shot]] should be used instead of Precision Shot. Cutting Shot does not consume {{color|edge|EDGE}}, works on all weapons, and provides a more consistent damage bonus. A Reinfeld 900S with either Precision Shot or Cutting Shot can kill all enemies excluding Bulldozers with a single headshot, however the Reinfeld with Cutting Shot does not need to have a scope or consume edge when doing so.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

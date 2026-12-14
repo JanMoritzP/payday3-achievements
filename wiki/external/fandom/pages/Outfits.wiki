@@ -1,0 +1,233 @@
+{{Game-Tabs|pd2=Armors/Outfits|pd3=Outfits|aces=Costumes}}
+'''Outfits''' are a cosmetic option for players in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''. Outfits will match a character's specific body type.
+
+==Default==
+<tabber>Outfits=
+The '''Default Outfit''' is the character's default and exclusive appearance in all heists. 
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Chains Outfit.png|{{Pd3infotip|Chains Outfit|color=#ffffff||Odds are that you’re gonna be running and gunning. No point in wearing a jacket. The color scheme serves as a pretty good camo in the concrete jungle, and those designer-looking shoes come with combat boot treads.}}
+Clover's Suit.png|{{Pd3infotip|Clover's Suit|color=#ffffff||The single-breasted modern cut and bullet-resistant topcoat is a heister's dream. Great for concealing gear and keeping pesky shots away from your vital organs. And the Irish merino wool in the coat and pants is unmistakable in its quality and appearance.}}
+Dallas Outfit.png|{{Pd3infotip|Dallas Outfit|color=#ffffff||This outfit is perfect for a day at the bank. Stylish and haute couture, it’s still subtle and allows you to blend in among the sheep that stand in line.}}
+Hoxton Outfit.png|{{Pd3infotip|Hoxton Outfit|color=#ffffff||Sleek, sharp, and all business. This outfit sports a designer pea coat, which not only keeps you dry but is perfect for concealed carry. Scouting out security on a stormy night or infiltrating a crowded office, you'll fit right in either way.}}
+Joy Outfit.png|{{Pd3infotip|Joy Outfit|color=#ffffff||Handmade designer merino wool coat with gold-plated buttons, cashmere pantsuit, and Egyptian cotton shirt. This ensemble isn't about pragmatism but about making a statement and looking like the million bucks you’re about to steal.}}
+Pearl Outfit.png|{{Pd3infotip|Pearl Outfit|color=#ffffff||Inner-city chic is the order of the day. Stark white bison leather jacket, white vicuna blend pants suits, and full-grain leather shoes. High on comfort and high on style. This is truly an outfit to die for.}}
+Wolf Outfit.png|{{Pd3infotip|Wolf Outfit|color=#ffffff||Black jeans with some stretch that doesn’t hinder movement and heavy combat boots are all part of the package. And a trenchcoat is just sensible for the business you’re in. Also, it’s always good to keep those sleeves up. Quicker on the draw.}}
+Grey & Steel.png|{{Pd3infotip|Grey & Steel|color=#96c98e||Two-button jacket, with a tasteful dark vertigris-colored lapel. Pants, soft stacked. This is one of Mr. Wright's masterpieces. It wouldn’t look out of place in an upscale club, but, like all of his suits, it’s designed for movement and fitted to slot in that lifesaving armor.<br><br>'''{{color|freepd3|THIS IS A HOUSTON CHARACTER PACK ITEM!}}'''}}
+The Full Letterman.png|{{Pd3infotip|The Full Letterman|color=dlc||You’re not iconic; you ARE an icon. Admittedly, getting blood out of that fit might be a bit hard. But, truth be told, some blood spatter completes the look. Killing is your business, and business is good. Now, grab that bat and give it the old college try.<br><br>'''{{color|dlc|THIS IS A JACKET CHARACTER PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*Every heister added after ''PAYDAY 3'''s launch has a unique name for their outfit.
+**The name of '''Grey & Steel''' is a reference to the surname of the alias Houston uses.
+*The description for '''The Full Letterman''' references the 1985 album ''Killing Is My Business... and Business Is Good!'' by American thrash metal band Megadeth.
+</tabber>
+==Blackmarket==
+<tabber>Outfits=
+''These outfits can be purchased from the tailor [[Mr. Wright]] in the Blackmarket for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Barfly 1 Outfit.png|{{Pd3infotip|Barfly 1|color=#ffffff||Slamming back shots, getting freaky on the dance floor, or pistol-whipping the piss out of some damn fool? Whatever you're up to, this fit will make you look good. It's timeless, and no one can really tell if you're here to party or out to give them hell.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Barfly 2 Outfit.png|{{Pd3infotip|Barfly 2|color=#ffffff||Slamming back shots, getting freaky on the dance floor, or pistol-whipping the piss out of some damn fool? Whatever you're up to, this fit will make you look good. It's timeless, and no one can really tell if you're here to party or out to give them hell.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Barfly 3 Outfit.png|{{Pd3infotip|Barfly 3|color=#ffffff||Slamming back shots, getting freaky on the dance floor, or pistol-whipping the piss out of some damn fool? Whatever you're up to, this fit will make you look good. It's timeless, and no one can really tell if you're here to party or out to give them hell.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Barfly 4 Outfit.png|{{Pd3infotip|Barfly 4|color=#ffffff||Slamming back shots, getting freaky on the dance floor, or pistol-whipping the piss out of some damn fool? Whatever you're up to, this fit will make you look good. It's timeless, and no one can really tell if you're here to party or out to give them hell.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Barfly 5 Outfit.png|{{Pd3infotip|Barfly 5|color=#ffffff||Slamming back shots, getting freaky on the dance floor, or pistol-whipping the piss out of some damn fool? Whatever you're up to, this fit will make you look good. It's timeless, and no one can really tell if you're here to party or out to give them hell.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Classic Cut 1 Outfit.png|{{Pd3infotip|Classic Cut 1|color=#ffffff||I mean, you can't go wrong. Classic, refined, and sleek. These are typical threads worn by high-powered business professionals. But don't worry, most of them are greedy psychopaths, so you'll fit right in.<br>[[File:PD3 Cash Icon.png|16px]]500,000}}
+Classic Cut 2 Outfit.png|{{Pd3infotip|Classic Cut 2|color=#ffffff||I mean, you can't go wrong. Classic, refined, and sleek. These are typical threads worn by high-powered business professionals. But don't worry, most of them are greedy psychopaths, so you'll fit right in.<br>[[File:PD3 Cash Icon.png|16px]]500,000}}
+Classic Cut 3 Outfit.png|{{Pd3infotip|Classic Cut 3|color=#ffffff||I mean, you can't go wrong. Classic, refined, and sleek. These are typical threads worn by high-powered business professionals. But don't worry, most of them are greedy psychopaths, so you'll fit right in.<br>[[File:PD3 Cash Icon.png|16px]]500,000}}
+Classic Cut 4 Outfit.png|{{Pd3infotip|Classic Cut 4|color=#ffffff||I mean, you can't go wrong. Classic, refined, and sleek. These are typical threads worn by high-powered business professionals. But don't worry, most of them are greedy psychopaths, so you'll fit right in.<br>[[File:PD3 Cash Icon.png|16px]]500,000}}
+Classic Cut 5 Outfit.png|{{Pd3infotip|Classic Cut 5|color=#ffffff||I mean, you can't go wrong. Classic, refined, and sleek. These are typical threads worn by high-powered business professionals. But don't worry, most of them are greedy psychopaths, so you'll fit right in.<br>[[File:PD3 Cash Icon.png|16px]]500,000}}
+Making Mooves Outfit.png|{{Pd3infotip|Making Mooves|color=#ffffff||The cops aren’t ready for a heister dressed as Teddy Moo. Every time they pull the trigger, they'll feel a pang of guilt over shooting at their favorite childhood cartoon. Plus, no one wants to be caught executing Teddy Moo while the news cameras are rolling. That's a Public Relations nightmare waiting to happen. Nostalgia can make the best body armor!<br>[[File:PD3 Cash Icon.png|16px]]1,000,000}}
+OG Joy Fit 1 Outfit.png|{{Pd3infotip|OG Joy Fit 1|color=#ffffff||This one we all know and love. It's the classic Joy fit, the one she wore when she first signed up with the gang. There is some history there. This outfit has been part of an abundance of jobs.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+OG Joy Fit 2 Outfit.png|{{Pd3infotip|OG Joy Fit 2|color=#ffffff||This one we all know and love. It's the classic Joy fit, the one she wore when she first signed up with the gang. There is some history there. This outfit has been part of an abundance of jobs.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+OG Joy Fit 3 Outfit.png|{{Pd3infotip|OG Joy Fit 3|color=#ffffff||This one we all know and love. It's the classic Joy fit, the one she wore when she first signed up with the gang. There is some history there. This outfit has been part of an abundance of jobs.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+OG Joy Fit 4 Outfit.png|{{Pd3infotip|OG Joy Fit 4|color=#ffffff||This one we all know and love. It's the classic Joy fit, the one she wore when she first signed up with the gang. There is some history there. This outfit has been part of an abundance of jobs.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+OG Joy Fit 5 Outfit.png|{{Pd3infotip|OG Joy Fit 5|color=#ffffff||This one we all know and love. It's the classic Joy fit, the one she wore when she first signed up with the gang. There is some history there. This outfit has been part of an abundance of jobs.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Sharp Casual 1 Outfit.png|{{Pd3infotip|Sharp Casual 1|color=#ffffff||You care enough to put on a shirt and tie, but suit pants and a jacket? Nah. This getup is way more flexible. Dinner party. Lecture. Scoping out your next target? This is the Swiss Army knife of getups. It can't go wrong.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Sharp Casual 2 Outfit.png|{{Pd3infotip|Sharp Casual 2|color=#ffffff||You care enough to put on a shirt and tie, but suit pants and a jacket? Nah. This getup is way more flexible. Dinner party. Lecture. Scoping out your next target? This is the Swiss Army knife of getups. It can't go wrong.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Sharp Casual 3 Outfit.png|{{Pd3infotip|Sharp Casual 3|color=#ffffff||You care enough to put on a shirt and tie, but suit pants and a jacket? Nah. This getup is way more flexible. Dinner party. Lecture. Scoping out your next target? This is the Swiss Army knife of getups. It can't go wrong.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Sharp Casual 4 Outfit.png|{{Pd3infotip|Sharp Casual 4|color=#ffffff||You care enough to put on a shirt and tie, but suit pants and a jacket? Nah. This getup is way more flexible. Dinner party. Lecture. Scoping out your next target? This is the Swiss Army knife of getups. It can't go wrong.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Sharp Casual 5 Outfit.png|{{Pd3infotip|Sharp Casual 5|color=#ffffff||You care enough to put on a shirt and tie, but suit pants and a jacket? Nah. This getup is way more flexible. Dinner party. Lecture. Scoping out your next target? This is the Swiss Army knife of getups. It can't go wrong.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Striped Trainer 1 Outfit.png|{{Pd3infotip|Striped Trainer 1|color=#ffffff||It all comes down to the extra accessories with this one. Do you wanna sport the look of a healthy out-and-about jogger? Or do you want to come off as a member of an Eastern Bloc crime syndicate? Gun holstered or gun drawn?<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Striped Trainer 2 Outfit.png|{{Pd3infotip|Striped Trainer 2|color=#ffffff||It all comes down to the extra accessories with this one. Do you wanna sport the look of a healthy out-and-about jogger? Or do you want to come off as a member of an Eastern Bloc crime syndicate? Gun holstered or gun drawn?<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Striped Trainer 3 Outfit.png|{{Pd3infotip|Striped Trainer 3|color=#ffffff||It all comes down to the extra accessories with this one. Do you wanna sport the look of a healthy out-and-about jogger? Or do you want to come off as a member of an Eastern Bloc crime syndicate? Gun holstered or gun drawn?<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Striped Trainer 4 Outfit.png|{{Pd3infotip|Striped Trainer 4|color=#ffffff||It all comes down to the extra accessories with this one. Do you wanna sport the look of a healthy out-and-about jogger? Or do you want to come off as a member of an Eastern Bloc crime syndicate? Gun holstered or gun drawn?<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Striped Trainer 5 Outfit.png|{{Pd3infotip|Striped Trainer 5|color=#ffffff||It all comes down to the extra accessories with this one. Do you wanna sport the look of a healthy out-and-about jogger? Or do you want to come off as a member of an Eastern Bloc crime syndicate? Gun holstered or gun drawn?<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+</gallery>
+|-|Trivia=
+*The '''Classic Cut 2''' outfit resembles Chains’ classic appearance in PAYDAY: The Heist and PAYDAY 2.
+*The '''Classic Cut 3''' outfit resembles Hoxton’s classic appearance in PAYDAY: The Heist.
+*The '''Classic Cut 4''' outfit resembles Dallas’ classic appearance in PAYDAY: The Heist and PAYDAY 2.
+*The '''Making Mooves''' outfit is based on the appearance of the Teddy Moo who originally appeared as a drill in the No Mercy heist in PAYDAY:The Heist and PAYDAY 2, and returned as a heavy part of the Shopping Spree heist in PAYDAY 3.
+*The '''OG Joy Fit 1''' outfit resembles Joy’s original appearance in PAYDAY 2.
+**Ironically, the male version of the outfit bears a closer resemblance to the PAYDAY 2 outfit than the female version does.
+*The description for the '''Striped Trainer''' outfits references the usage of tracksuits within Eurasian organized crime networks after the fall of the Soviet Union.
+</tabber>
+===Renown===
+<tabber>Outfits=
+''These ouftits can be purchased from the [[Renown]] vendor, [[Sergeant Johnson]] in the Blackmarket for Renown Levels.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Dark Preacher Outfit.png|{{Pd3infotip|Dark Preacher|color=#ffffff||Now, who would suspect a holy servant of packing heat and planning a robbery? Not many, that's for damn sure. Beyond that, this suit looks wickedly good. For the morally ambiguous, these threads are a perfect fit.}}
+Genteel Cut Outfit.png|{{Pd3infotip|Genteel Cut|color=#ffffff||The inner city hedge fund entrepreneur, the stockbroker, and the banker would probably mistake you as their peer. In reality, you are a wolf in sheep's clothing, fitting right in among those you aim to rob blind.}}
+Heavy Hitter Outfit.png|{{Pd3infotip|Heavy Hitter|color=#ffffff||If you plan to go through a heist like an errand locomotive, you might as well look the part! It isn't a subtle getup, but damn, will you look like a force to be reckoned with!}}
+Island Slacker Outfit.png|{{Pd3infotip|Island Slacker|color=#ffffff||You know that your day will start and end at the beachfront bar. Heist a place or two, pay off that extensive bar tab, and then it's back to sipping Mai Tais. What's the point of changing clothes? Just chill, bro.'}}
+Wayward Drifter Outfit.png|{{Pd3infotip|Wayward Drifter|color=#ffffff||You're a survivor, one that lives by your own rules. The 1% patch isn't for you, as even that signals a sort of belonging and conformity. No, you like the open road less traveled. A gun in your belt and the wind in your face. That's freedom!}}
+</gallery>
+|-|Trivia=
+*The '''Dark Preacher''' greatly resembles the suit worn by Travis Baker in ''Crime Boss: Rockay City''.
+*All of these outfits were planned to be microtransactions originally. 
+**All of these outfits were given to players in order to compensate for Chapter 1 - Syntax Error bundle and Silver and Gold Editions of ''PAYDAY 3''.
+</tabber>
+==Contracts==
+<tabber>Outfits=
+''These outfits are rewarded through completing their associated [[Contracts|Contract]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Amateur Hour Icon.png|{{Pd3infotip|Amateur Hour|color=#3e684e||It's amazing what you can manage if you put on a hi-vis vest and walk around with a clipboard or stand next to a ladder. Whether you call it social engineering, authority bias, or the "somebody else's problem field", this simple trick has proven successful multiple times across the world.<br><br>'''{{color|contract|COMPLETE CROWNING ACHIEVEMENT!}}'''}}
+Battle Royale Icon.png|{{Pd3infotip|Battle Royale|color=#3e684e||Take no prisoners. Carry no regrets. In a fight to the death, there can be only one winner. The odds of victory are slim, but somebody always comes out on top. Make sure it's you, no matter the cost.<br><br>'''{{color|contract|COMPLETE FROM ERANGEL WITH LOVE!}}'''}}
+Highway Cowboy Icon.png|{{Pd3infotip|Highway Cowboy|color=#3e684e||Practical and warm enough to step in and out of a truck all day. Or you can just bring a piece and drive off with this year's pay after an hour's work. Easy choice.<br><br>'''{{color|contract|COMPLETE DIGITAL DAMAGE!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Amateur Hour''' is a reference to the 2025 robbery of the Louvre's Galerie d'Apollon in Paris, where the thieves disguised themselves as construction workers.
+*The '''Battle Royale''' references the genre of game ''PUBG: Battlegrounds''.
+*The '''Highway Cowboy''' is a retextured version of the '''OG Joy''' outfit.
+</tabber>
+==Crimebonds==
+===Brute Force Crimebond===
+<tabber>Gloves=
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each outfit can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Abattoir Icon.png|{{Pd3infotip|Abattoir|color=#fd6800||You always jump headfirst into the deep end of things. Is that your blood, or someone else's? You don't care as long as you get the job done. And why wear white? It makes all that red pop!<br><br>'''{{color|crimebond|THIS IS A KILLER COLLECTION ITEM!}}'''}}
+Killer Fit Icon.png|{{Pd3infotip|Killer Fit|color=#fd6800||When you indulge in your... extracurricular activity, there is no need to sacrifice your style. A perfect combo of the practical and suave. You have the straps to carry what you need, and your forearms will be protected when you take on your vict... eh, your willing participants.<br><br>'''{{color|crimebond|KILLER COLLECTION ITEM}}'''}}
+Maniac's Garb Icon.png|{{Pd3infotip|Maniac's Garb |color=#fd6800||Elegant, practical, and blood-resistant. This suit represents a dedicated professional. While some may call the extra ammunition strapped to the vest somewhat gauche, form must never take the place of function for the professional heister.<br><br>'''{{color|crimebond|THIS IS A MANIAC SET ITEM!}}'''}}
+Renegade Anarchist Icon.png|{{Pd3infotip|Renegade Anarchist|color=#fd6800||Dare to stand out in a world of conformists and posers. Make the ultimate mark by showing your utter disregard for institutions, society, and the ruling class’s warped views on "law".<br><br>'''{{color|crimebond|THIS IS AN ANARCHIST SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The name of the '''Abattoir''' comes from a synonym for slaughterhouse.
+*The '''Abattoir''' may be based on the ghost of Banquo in the movie ''Macbeth'' (2010).
+</tabber>
+===Guns Blazin' Crimebond===
+<tabber>Outfits=
+''Requires the [[Guns Blazin' Crimebond]] DLC. Once purchased, each outfit can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Desert Duster Icon.png|{{Pd3infotip|Desert Duster|color=#fd6800||You always jump headfirst into the deep end of things. Is that your blood, or someone else's? You don't care as long as you get the job done. And why wear white? It makes all that red pop!<br><br>'''{{color|crimebond|THIS IS A GUNSLINGER SET ITEM!}}'''}}
+Frontier Denim Icon.png|{{Pd3infotip|Frontier Denim|color=#fd6800||It got a bit of that old-time Western cut and look to it, but with some added pazzas. Classic and timeless. Doesn’t really matter if you’re having a drink at your local watering hole, out rustling cattle, or walking into a bank to take hold of your dreams; you’ll be doing it all with casual style.<br><br>'''{{color|crimebond|THIS IS A BOUNTY HUNTER SET ITEM!}}'''}}
+Día de los Muertos Mariachi Icon.png|{{Pd3infotip|Día de los Muertos Mariachi|color=#fd6800||One way or the other, you are here to perform. Hard to say if it’s a quiet dirge or a forceful piece with a booming crescendo. As a mariachi, one thing is certain: if you get the attention of the crowd, they’re gonna be captivated and pay up for your performance.<br><br>'''{{color|crimebond|THIS IS A DESPERADO SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+</tabber>
+===Tom Clancy's Ghost Recon Crimebond===
+<tabber>Outfits=
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each outfit can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Kozak Combat Rig Icon.png|{{Pd3infotip|Kozak Combat Rig|color=#fd6800||This set is designed to support high-tech gear and allows fast movements during combat. An integrated plate carrier, a protected battery, and an eletronic system make it ideal for the Ghost Recon Hunter teams. All of that put together also makes it the perfect fit for high-stakes heists.<br><br>'''{{color|crimebond|THIS IS A KOZAK SET ITEM!}}'''}}
+Nomad Combat Rig Icon.png|{{Pd3infotip|Nomad Combat Rig|color=#fd6800||Heisters have a tendency to get shot at and survive fierce urban combat. That's exactly what the Ghost Recon Nomad fatigues were made for. The gear is rugged and tough, but designed for switch action. It makes it easy to carry the tools of the trade, and you can fit just about any armor in its versatile plate carrier.<br><br>'''{{color|crimebond|THIS IS A BOUNTY HUNTER COLLECTION ITEM!}}'''}}
+Walker Combat Rig Icon.png|{{Pd3infotip|Walker Combat Rig|color=#fd6800||There is no ambiguity in the design of Walker's uniform. It's made in equal parts to instill respect and to withstand the harsh punishment of war.  In many wars, it's almost a statement. You are here to complete the mission, no matter what.<br><br>'''{{color|crimebond|THIS IS A DESPERADO SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+</tabber>
+==Tailor Packs==
+===First Responder Tailor Pack===
+<tabber>Outfits=
+''Requires the free [[First Responder Tailor Pack]] DLC. Once downloaded, {{color|skillpd3|1}} of each outfit will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Code Blue Icon.png|{{Pd3infotip|Code Blue|color=#96c98e||You don't fix emergencies. You start them.<br><br>'''{{color|freepd3|THIS IS A FIRST RESPONDER ITEM!}}'''}}
+Field Surgeon Icon.png|{{Pd3infotip|Field Surgeon|color=#96c98e||Whether you're cracking vaults or cracking skulls, you want nothing less than surgical precision.<br><br>'''{{color|freepd3|THIS IS A FIRST RESPONDER ITEM!}}'''}}
+Night Shift Icon.png|{{Pd3infotip|Night Shift|color=#96c98e||No time for sleep. You pull your best jobs under the cover of darkness.<br><br>'''{{color|freepd3|THIS IS A FIRST RESPONDER ITEM!}}'''}}
+The Paramedic Icon.png|{{Pd3infotip|The Paramedic|color=#96c98e||It’s okay, everyone! The ambulance just arrived. Here come the paramedics! The paramedics with...clown masks. And assault rifles. Shit. I, uh, don’t think these guys are medical professionals. At least they have medic bags!<br><br>'''{{color|freepd3|THIS IS A FIRST RESPONDER ITEM!}}'''}}
+Red Death Icon.png|{{Pd3infotip|Red Death|color=#96c98e||Hold illimitable dominion over all.<br><br>'''{{color|freepd3|THIS IS A FIRST RESPONDER ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*'''The Paramedic''' is a reference to the jumpsuits worn by Neil McCauley and his crew in the movie ''Heat''.
+*The '''Red Death''' is a reference to the short story ''The Masque of the Red Death'' by Edgar Allan Poe. The description also references the final line of the story: "And Darkness and Decay and the Red Death held illimitable dominion over all". 
+</tabber>
+===Trifecta Lootbag===
+<tabber>Outfits=
+''Requires the [[Trifecta Lootbag]] DLC. Once purchased, {{color|skillpd3|1}} of each outfit will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Obsidian Glitz Outfit.png|{{Pd3infotip|Obsidian Glitz|color=#ffd400||Now, this has panache! Dazzling fabric, ornate and laboriously crafted patterns, and the whole outfit comes together in a crescendo of urban sophistication. Are you doing a heist or hosting a gala? No, wait. You're robbing a gala.<br><br>'''{{color|dlc|THIS IS A TRIFECTA LOOTBAG ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*Originally the '''Obsidian Glitz''' and its other bundled items were a pre-order exclusive before releasing as purchasable DLC on December 12th, 2023.
+</tabber>
+===Syntax Error Tailor Pack===
+<tabber>Outfits=
+''Requires the [[Syntax Error Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} of each outfit will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Digital Ops Outfit.png|{{Pd3infotip|Digital Ops|color=#ffd400||You're all business; no one is gonna stand in your way. If they do, they will go down hard and fast. This is the outfit for someone who has their eyes on the target, no matter what. Sleek, deadly, and efficient.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Disgruntled Worker Outfit.png|{{Pd3infotip|Disgruntled Worker|color=#ffd400||Low pay, hard work. This is the outfit of someone who is stuck in life. They'll never suspect what you're capable of. Sometimes, it pays to be a wolf in sheep's clothing.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Mr. IT Outfit.png|{{Pd3infotip|Mr. IT|color=#ffd400||When a computer, network or other vital technological organ at the office breaks down, you're the one who can heal it. You appear unassuming, but they forget that you have ALL their account information, passwords and dirty digital secrets. If they only knew that their lives were in your hands...<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Urban Runner Outfit.png|{{Pd3infotip|Urban Runner|color=#ffd400||Practical and low key, this outfit will help you blend right in among IT workers. But then, when it's time to mask up and rob the place, the utilitarian design makes for a great fit on the run.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Urban Runner''' features the nametag for "Kevin Messer", a former employee of Scry Digital who is briefly mentioned in emails that can be found in [[Syntax Error]].
+</tabber>
+===Boys In Blue Tailor Pack===
+<tabber>Outfits=
+''Requires the [[Boys In Blue Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} copy of each outfit will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Flight Risk Outfit.png|{{Pd3infotip|Flight Risk|color=#ffd400||Off the chains, kneepads, and a chest bag? If you see a convict in this outfit, you know he's planning his escape. Or maybe he's planning ahead? All ready to break right out after the cops put him in prison.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Jailbird Outfit.png|{{Pd3infotip|Jailbird|color=#ffd400||Congrats, you're out of the slammer. Is it time to get on the straight and narrow? Check in with your parole officer, find a 9 to 5 where you can clock in and clock out? Nah, you have a gun, some motivation, and a good head on your shoulders. You know what to do.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Riot Con Outfit.png|{{Pd3infotip|Riot Con|color=#ffd400||Most guards are dead. This guy is wearing one of their flak jackets, for fuck's sake! If he didn't escape during the riot he started, you can bet your ass that he's the shot-caller right now. And good luck shanking him... You know, the flak jacket makes that kind of hard.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Supermax Outfit.png|{{Pd3infotip|Supermax|color=#ffd400||If you see someone wearing this, and he isn't a prison guard, you should run. If the person who is wearing it isn't employed by the DOC, it means he took it off a dead guard when he escaped a Supermax slam. He even spent time washing out the blood.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The vest for the '''Rion Con''' is based on the Atlas T5 Extended Coverage Tactical Vest.
+**The icon for the '''Rion Con''' additionally shows "ATLAS-T5" instead of TREATY.
+</tabber>
+===Houston Breakout Tailor Pack===
+<tabber>Outfits=
+''Requires the [[Houston Breakout Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} copy of each outfit will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Civil Suit Outfit.png|{{Pd3infotip|Civil Suit|color=#ffd400||Whether you’re standing trial or launching an armed rescue, it is important to dress your best when you appear in court. The jury needs to respect you in either scenario. They will be less likely to rule in your favor, or behave themselves as hostages, if you dress like a slob. Make the most of that first impression!<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Court Order Outfit.png|{{Pd3infotip|Court Order|color=#ffd400||Hm. That’s interesting. The next witness is wearing a combat vest. Weird. Okay, they’re approaching the bench, and... Wait. Is that a clown mask? Why would the witness wear a— Oh, and they’ve got a gun. A big gun. Shit. Oh shit. That’s not the witness. THAT’S NOT THE WITNESS!<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Dangerous Habits Outfit.png|{{Pd3infotip|Dangerous Habits|color=#ffd400||Nothing beats a good trench coat. It’s the uniform of choice for noir detectives and paranormal investigators the world over. A garment out of time, it always looks effortlessly cool on the right person. Today, that person is you. Pop your collar, say something witty, and disappear into the midnight fog.<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Judgement Day Outfit.png|{{Pd3infotip|Judgement Day|color=#ffd400||Sometimes, the courtroom just can’t get itself under control. You bang the gavel over and over, but the yelling won’t stop. The accused lunges at the witness. The crowd goes wild, like it’s all one big show. This is a mockery of the judicial system, and it will not stand. Time for you to remind these deviants what real authority looks like. You will have order. Damn it all, there will be order in the court!<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Civil Suit''' was based on a suit worn by Harvey Specter in the series ''Suits''.
+*The '''Court Order''' was based on the outfit and chest rig worn by [[Houston]] in the first two episodes of the ''PAYDAY: The Web Series''.
+*The name of the '''Dangerous Habits''' may be a reference to the trope of noir characters smoking.
+*The names of the '''Civil Suit''' and '''Court Order''' are derived from real court terminology.
+</tabber>
+===Fear & Greed Tailor Pack===
+<tabber>Outfits=
+''Requires the [[Fear & Greed Tailor Pack]] DLC. Once purchased, {{color|skillpd3|1}} copy of each outfit will be added to the player's inventory.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Floor Trader Outfit.png|{{Pd3infotip|Floor Trader|color=#ffd400||This suit will help you blend right in while you’re casing out the Exchange. When you think about it, there’s not much separating you from all these stock brokers. You’re both driven by greed. You’re both experts at profiting off others. The brokers’ main advantage is that they get permission. Your main advantage is that you have a gun.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Mad Dog Outfit.png|{{Pd3infotip|Mad Dog|color=#ffd400||Whether it’s an extension of his madness or a deliberate distraction, Wolf’s current wardrobe has thrown FBI profilers into a frenzy. What the hell is he doing with all those straps? Is their sole purpose to hold up his sleeves? Why doesn’t he just take off the jacket? Questions like these will have the Bureau chasing their tails for years.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Power Play Outfit.png|{{Pd3infotip|Power Play|color=#ffd400||When you’re the CEO, you don’t have to wear a tie. You’re too busy making billion-dollar deals. Too busy lining your expensive pockets with cash, then stuffing the rest in your offshore account for a rainy day. Let the grunts waste precious seconds tying their office-friendly nooses. You’re the one putting your neck on the line for this company, so you might as well let it breathe.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Reckoning Outfit.png|{{Pd3infotip|Reckoning|color=#ffd400||For too long, the oppressors have locked themselves in their ivory towers, separate from the cold world that we know and endure. You are their reckoning. You will rip them from their decadent nests, and you will turn their privileges into instruments of liberation. They think money is their ally? Their wealth will betray them, because it belongs to you.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Mad Dog''' is a combination of Wolf's default suit and the suit worn by Jordan Belfort in the 2013 movie ''The Wolf of Wall Street''.
+*The '''Power Play''' is based on an outfit worn by Massimo Ruggero from the series ''Devils''.
+*The '''Reckoning''' is a reference to the outfit worn by Bane when robbing the Gotham Stock Exchange in ''The Dark Knight Rises''.
+**The outfit includes references to numerous quotes and scenes from ''The Dark Knight Rises''.
+***The Reckoning itself is named after the quote "I am Gotham's '''reckoning'''". 
+***The description references quotes from three different scenes: "Behold, the '''instrument of your liberation!'''" at Gotham City Stadium, "The powerful will be '''ripped from their decadent nests''', and cast out into '''the cold world that we know and endure'''" at the Blackgate prison and "Ah, you think '''darkness is your ally'''? You merely adopted the dark. I was born in it, molded by it... The '''shadows betray you, because they belong to me'''" during Batman's confrontation with Bane, albeit slightly modified to fit the financial theme.
+</tabber>
+==Infamous Rewards==
+<tabber>Outfits=
+''This outfit is rewarded through completing their associated [[Infamous Rewards|Infamous Reward]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Echelon Outfit.png|{{Pd3infotip|Echelon|color=#006000||I once knew a guy who worked in the intelligence community. He told me they mostly made up their own missions. They usually amounted to getting their hands on untraceable cash to keep for themselves. And they dressed kind of cool.<br><br>'''[[Infamous Rewards|{{color|darkgreen|COMPLETE BECOMING MONSTROUS!}}]]'''}}
+</gallery>
+|-|Trivia=
+* The '''Echelon''' is based on the suit players don in [[Slaughterhouse]].
+</tabber>
+==Scraped/Unused==
+<tabber>Outfits=
+''These outfits were viewable in the game files; however, they have not been implemented into the game yet or have been scraped or even reworked, thus making them unobtainable.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Chains Suit Outfit.png|{{Pd3infotip|Chains Outfit|color=#f33||''NO DESCRIPTION''}}
+Dallas Suit Outfit.png|{{Pd3infotip|Dallas Outfit|color=#f33||''NO DESCRIPTION''}}
+Hoxton Suit Outfit.png|{{Pd3infotip|Hoxton Outfit|color=#f33||''NO DESCRIPTION''}}
+Joy Suit Outfit.png|{{Pd3infotip|Joy Outfit|color=#f33||''NO DESCRIPTION''}}
+Pearl Suit Outfit.png|{{Pd3infotip|Pearl Outfit|color=#f33||''NO DESCRIPTION''}}
+The Striker Outfit.png|{{Pd3infotip|The Striker|color=#f33||Listen up, soldier! Your mission is clear! Move in, secure the valuables, and engage any hostiles that get in your way! You were put on this Earth to kick ass, fill your coffers, and do whatever it takes to stay on top of the pile! Move! Move! Move!}}
+Wolf Suit Outfit.png|{{Pd3infotip|Wolf Outfit|color=#f33||''NO DESCRIPTION''}}
+</gallery>
+|-|Trivia=
+*The outfits tied to specific characters may have been planned to be purchasable and worn on different characters.
+*'''The Striker''' was reworked into the '''The Paramedic''' outfit released in the First Responder Tailor Pack.
+**Like the Compensation and Year 1 Edition items, '''The Striker''' was likely planned to be a microtransaction. 
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

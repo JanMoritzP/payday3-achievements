@@ -1,0 +1,25 @@
+{{SkillPD3
+|name= Tactician
+|tree= Tactician
+|tier= 1
+|basic=Whenever you stun or stagger an enemy, gain {{color|edge|EDGE}}.
+|ace=Your [[Flashbang Grenade|flashbang]] and [[Smoke Grenade|smoke grenade]] area of effect is increased by {{color|positive|20}}%.}}
+==Mechanics==
+As the basic version of the skill allows for activation to occur when staggering a target, there are numerous way to activate {{color|edge|EDGE}}.
+*Punching a target
+*Explosions from a [[Zapper]] battery
+*Explosions caused by the player
+*Shoving away hostile human shields
+*Staggers resulting from [[Shock & Awe]]
+*Cloakers and Zappers stunned by [[Misdirect]]
+*Weapon fire staggering (increased chance from [[Suppressive Fire]])
+*[[Flashbang Grenade|Flashbang grenade]] stuns
+The only "stun" '''not able to''' activate {{color|edge|EDGE}} from Tactician (Basic) are stuns caused by [[Infrasonic Mine|Infrasonic Mines]].
+
+Tactician aced raises the radius of flashbang explosions from {{color|value|8}} meters to {{color|value|9.6}} meters, and the radius of smoke grenades to approximately {{color|value|12}} meters.
+==Strategy==
+Tactician basic is a very useful skill to activate {{color|edge|EDGE}} with as both punching and stumbling a target via gunfire are incredibly easy to accomplish. This can often be easier to activate than {{color|edge|EDGE}} sources from other skill trees. For example, a player is ''more likely'' to activate {{color|edge|EDGE}} from staggering a target than they are from using [[Mower]] basic from firing {{color|positive|35}} bullets.
+
+Tactician aced can be useful on flashbangs to stun more targets at once. The increased radius of smoke grenades also helps with the [[Discombobulate]] skill, as enemies will be stuck inside the smoke for longer. The [[Crowd Control]] skill also benefits from both throwables having an increased radius, and can potentially effect more civilians than normal.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

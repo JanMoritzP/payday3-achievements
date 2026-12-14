@@ -1,0 +1,12 @@
+{{SkillPD3
+|name = Catapult
+|tree = Transporter
+|tier = 7
+|exp  = 10000
+|basic= You throw bags {{color|positive|30}}% farther.}}
+==Mechanics==
+The distance each bag is thrown is increased by {{color|positive|30}}%.
+==Strategy==
+There is not much inherit strategy with this skill; its simply a quality of life skill for bag throwing.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

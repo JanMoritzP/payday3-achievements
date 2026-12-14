@@ -1,0 +1,40 @@
+{{Quote|The outfits are themed around law enforcement, allowing you to pick a side and go all in. These outfits will make you the star on either side of the law.|Steam Store Description}}
+{{Pd3dlc
+|name       = Boys In Blue Tailor Pack
+|image      = File:Boys in Blue Tailor Pack DLC.jpg
+|caption    = Boys In Blue Tailor Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Deep Silver
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X<br>Xbox Series S
+|release    = June 27, 2024
+|price      = $2.99 USD
+|type       = 5
+|store      = Steam Store<br>Epic Games Store<br>PlayStation Store<br>Xbox Store
+}}
+The '''Boys In Blue Tailor Pack''' is a paid [[Downloadable Content (Payday 3)|DLC]] for ''[[PAYDAY 3]]''. Released on June 27th, 2024, it is a part of the [[Downloadable Content (Payday 3)|Chapter 2 - Boys In Blue]] bundle.
+
+Once purchased, one copy of each Cosmetic will be automatically added to the player's inventory.
+
+==[[Masks (Payday 3)|Masks]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Clowninator Icon.png|link=Masks (Payday 3)#Boys In Blue Tailor Pack DLC|'''[[Masks (Payday 3)#Boys In Blue Tailor Pack DLC|{{color|dlc|{{tooltip|Clowninator|Now, how serious can a clown get? Pretty fucking serious, it seems! The combination of a maniacal mind, bleeding-edge technology, and military efficiency is a terrifying one. And look at that, it fits you perfectly.}}}}]]'''
+Clownpunk Icon.png|link=Masks (Payday 3)#Boys In Blue Tailor Pack DLC|'''[[Masks (Payday 3)#Boys In Blue Tailor Pack DLC|{{color|dlc|{{tooltip|Clownpunk|With the fires of hell burning from within, wearing this will undoubtedly put an infernal pep in your step. As an added benefit, most people who cross your path will run the other way.}}}}]]'''
+Killer K9 Icon.png|link=Masks (Payday 3)#Boys In Blue Tailor Pack DLC|'''[[Masks (Payday 3)#Boys In Blue Tailor Pack DLC|{{color|dlc|{{tooltip|Killer K9|In a dog-eat-dog world, ferociousness and primal instincts are your friends. You can sniff out any threat and go for the jugular when you find them. And when you find loot that you want, well, you're like a dog with a bone.}}}}]]'''
+Mad Mask Raider Icon.png|link=Masks (Payday 3)#Boys In Blue Tailor Pack DLC|'''[[Masks (Payday 3)#Boys In Blue Tailor Pack DLC|{{color|dlc|{{tooltip|Mad Mask Raider|The urban sprawl can be just as dangerous as any post-apocalyptic wasteland. To you, it doesn't matter; you jump in headfirst and are ready for both. A heist or a roadside raid? This is a good fit for both. No matter what, you're here for the loot!}}}}]]'''
+</gallery>
+==[[Outfits|Outfits]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Flight Risk Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Flight Risk|Off the chains, kneepads, and a chest bag? If you see a convict in this outfit, you know he's planning his escape. Or maybe he's planning ahead? All ready to break right out after the cops put him in prison.}}}}]]'''
+Jailbird Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Jailbird|Congrats, you're out of the slammer. Is it time to get on the straight and narrow? Check in with your parole officer, find a 9 to 5 where you can clock in and clock out? Nah, you have a gun, some motivation, and a good head on your shoulders. You know what to do.}}}}]]'''
+Riot Con Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Riot Con|Most guards are dead. This guy is wearing one of their flak jackets, for fuck's sake! If he didn't escape during the riot he started, you can bet your ass that he's the shot-caller right now. And good luck shanking him... You know, the flak jacket makes that kind of hard.}}}}]]'''
+Supermax Outfit.png|link=Outfits#DLC|'''[[Outfits#DLC|{{color|dlc|{{tooltip|Supermax|If you see someone wearing this, and he isn't a prison guard, you should run. If the person who is wearing it isn't employed by the DOC, it means he took it off a dead guard when he escaped a Supermax slam. He even spent time washing out the blood.}}}}]]'''
+</gallery>
+==[[Gloves|Gloves]]==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Digi Swipe Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Digi Swipe|When you have one finger on the trigger and the other on the touchscreen while you hack into the bank’s security, you need to come prepared. As rugged and sleek as they come, these gloves incorporate those all-so-important touchscreen sensitive tips.}}}}]]'''
+Elmer's Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Elmer's|Part tactical, part recreational hunting attire. They're overall quite versatile. The kind of prey you come across on your outings, requires a bit of tactics to bring down. In other words, these are perfect for you!}}}}]]'''
+Star Cut Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Star Cut|Bouncing at the club entrance, riding a motorcycle, or robbing a bank, these little gems won’t disappoint you. Don’t be fooled by their rough and ridged exterior; putting them on will be like taking your hands to a spa weekend.}}}}]]'''
+Suave Grippers Gloves.png|link=Gloves#DLC|'''[[Gloves#DLC|{{color|dlc|{{tooltip|Suave Grippers|At a cocktail party, behind the wheel of a sports car, or bagging up piles of cash from a vault? These are perfect for all of those occasions and more. And when matched with a nicely cut suit, it’s a look too solid to beat.}}}}]]'''
+</gallery>
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]]

@@ -1,0 +1,13 @@
+{{Infobox weapon mod pd3
+|name         = Comp Barrel
+|image        = R880 Comp Barrel.png
+|source       = Base Game
+|cost         = 100,000
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Horizontal Recoil
+|stat_2_value = -5
+|comp         = <small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]
+|trivia       = *The Comp Barrel is based on the Vang Comp 870 Sentinel Barrel.
+|int_name     = Barrel_R880_Comp
+|}}

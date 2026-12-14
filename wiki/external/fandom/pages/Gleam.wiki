@@ -1,0 +1,29 @@
+{{Infobox character
+|Box title=Gleam
+|image=File:Gleam Portrait.png
+|imagewidth=250
+|caption=Gleam in the Vendors and Contracts menu.
+|class=Crime.NET Vendor and Contractor
+|name=Gleam
+|age=Unknown
+|country=[[File:Flag of the United States.svg|22px|USA]] American|voiced=N/A
+|portrayed=Unknown
+|hair=Red, Black|ethnicity=Caucasian|eyes=Green}}{{Quote|Looking for a platinum-clad diamond-encrusted ballistic custom mask with an integrated comm-system that is untraceable, with no questions asked? Gleam's your girl. A true artist of the underworld.|Crime.NET Vendor description of Gleam.}}
+'''Gleam''' is a Blackmarket Vendor and Contract assigner in ''[[PAYDAY 3]]'', specializing as the mask designer for the [[Payday Gang]] and [[The Aces]].
+
+==Background==
+As a vendor, Gleam offers various [[Masks (Payday 3)|Masks]], [[Colors (Payday 3)|Colors equippable for masks and weapons]], and [[Patterns (Payday 3)|mask patterns]].
+
+The contracts she assigns often pertain to her artistic profession. Currently, Gleam offers a total of {{color|skillpd3|4}} contracts.
+
+==Trivia==
+*Gleam was planned to be voiced by Harriet Hare.
+
+== Gallery ==
+<gallery>
+File:Gleam Portrait old.webp|Gleam's old contract portrait
+</gallery>
+[[Category:PAYDAY 3]]
+[[Category:Characters (Payday 3)]]
+[[Category:Contractors]]
+{{Navbox PAYDAY 3}}

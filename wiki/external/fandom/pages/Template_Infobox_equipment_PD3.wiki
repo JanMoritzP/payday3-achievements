@@ -1,0 +1,141 @@
+{| cellpadding=2 style="background-color:#131313; width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em; color:white"
+! class="noticebg" colspan=2 style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; font-size:120%; padding-top: 0.6em; padding-bottom: 0.4em; line-height:1.6em" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+! colspan="2" style="text-align:center;" | [[File:{{{image|placeholder.png}}}|{{{imagewidth|250}}}px]]<br/><small>{{{caption|}}}</small>
+|-
+! colspan=2 style="background-color:#0a561a; line-height:1.25em; text-align:left" | Gameplay
+|-
+| style="font-size:smallp; width:40%" | '''Inventory Slot'''
+| style="width:60%; background-color:#142319; color:white; padding-left: 4px; font-size:small" | {{#switch:{{lc:{{{type}}}}}
+|1
+|Equipment= [[:Category:Deployable (Payday 3)|Equipment]]
+|2
+|Tool
+|Tools= [[:Category:Tools (Payday 3)|Tools]]
+}}
+|-
+! colspan=2 style="background-color:#0a561a; line-height:1.25em; text-align:left" | Statistics
+|-<!--all-->
+| style="font-size:small" | '''Amount'''
+| style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small;" | {{{capacity}}} 
+|-<!--ammo, meds, armor-->
+{{#if: {{{charges<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Charges'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{charges}}} 
+{{!}}-
+}}
+|-<!--meds-->
+{{#if: {{{downs<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Downs Restored'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{downs}}}
+{{!}}-
+}}
+|-<!--meds, faks-->
+{{#if: {{{health<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Health Restored'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{health}}}
+{{!}}-
+}}
+|-<!--ammo-->
+{{#if: {{{refill<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Ammo Refilled'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{refill}}}
+{{!}}-
+}}
+|-<!--armor-->
+{{#if: {{{chunks<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Chunks Refilled'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{chunks}}}
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{durability<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Health'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{durability}}} 
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{damage<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Damage'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{damage}}} 
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{armor_pen<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Armor Penetration'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{armor_pen}}}% 
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{rate_of_fire<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Rate of Fire'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{rate_of_fire}}} 
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{ammo<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Capacity'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{ammo}}} 
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{accuracy<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Accuracy'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{accuracy}}}% 
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{range<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Range'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{range}}} meters
+{{!}}-
+}}
+|-<!--sentry gun-->
+{{#if: {{{rotation<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Rotation Angle'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{rotation}}}° 
+{{!}}-
+}}
+|-<!--ecm, sonic-->
+{{#if: {{{duration<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Duration'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{duration}}} 
+{{!}}-
+}}
+|-<!--ecm, sonic-->
+{{#if: {{{radius<includeonly>|</includeonly>}}}|
+{{!}} style="font-size:small" {{!}} '''Radius'''
+{{!}} style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" {{!}} {{{radius}}} 
+{{!}}-
+}}
+|-
+! colspan=2 style="background-color:#0a561a; line-height:1.25em; text-align:left" | Other
+|-
+| style="font-size:small" | '''Internal name'''
+| style="width:55%; background-color:#142319; color:white; padding-left: 4px; font-size:small" | <code>{{{int_name|N/A}}}</code>
+|-
+! colspan="2" style="border-bottom-left-radius: .25em; border-bottom-right-radius: .25em; line-height:1.5em; background-color:#091e0f" | <small>{{Navbar|Infobox equipment PD3}}</small>
+|}
+<noinclude>
+==Usage==
+<pre>
+{{Infobox equipment PD3
+|name       =
+|image      = 
+|imagewidth = 
+|caption    = 
+|type       =
+|capacity   =
+|charges    =
+|downs      =
+|health     =
+|refill     =
+|chunks     =
+|durability =
+|damage     =
+|ammo       =
+|duration   =
+|radius     =
+|int_name   =}}
+</pre>
+[[Category:Infobox templates]]</noinclude>

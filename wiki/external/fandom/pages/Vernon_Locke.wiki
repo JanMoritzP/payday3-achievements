@@ -1,0 +1,120 @@
+{{Infobox character
+|image =File:LockePD3.png 
+|imagewidth = 300
+|class = Crime.net Contractor<br>Murkywater Major
+|affiliations = Crime.net<br>[[Murkywater]] (formerly)<br>MI5 (formerly)
+|name = Locke
+|ethnicity = Caucasian
+|age = Unknown
+|country = [[File:Flag of South Africa.svg|22px|South Africa]] South African
+|portrayed = [https://www.british-voiceovers.com/ Ian Russell]<ref>https://www.linkedin.com/pulse/im-part-payday-2-ian-russell</ref>
+|voiced = [https://www.british-voiceovers.com/ Ian Russell]
+|hair = Black
+|quotes = 1|caption=Locke in PAYDAY 3}}{{Description2|{{Color|Value|'''FBI Files:''' Vernon Locke, of South-African nationality as evident by his accent, has long been an employee and operative with mercenary organization Murkywater. Even with the borderline grey-area reputation of that organization, surveillance and underground chatter has long been hailing Locke as something more than a soldier-for-hire. Perhaps he is some kind of double agent, aiming for something bigger.}}
+}}{{Quote|Think you can handle it, you chops? Hahahah! I know you can!|Locke debriefing the player on [[Turbid Station]].}}
+'''Vernon Locke''' is a supporting character, [[Contractor (gameplay)|contractor]], and mission coordinator in both [[PAYDAY 2|''PAYDAY 2'']] and ''[[PAYDAY 3]]'', debuting on December 3, 2015, with the release of [[The Point Break Heists (DLC)|the Point Break Heists]].
+
+When [[Bain]] goes missing, Locke takes on his role as the mission coordinator of the [[Payday Gang]] in ''PAYDAY 2.'' He returns in ''PAYDAY 3'' as the contractor for the Legacy heists.
+
+==Background==
+===Description===
+Born in South Africa, educated at Lincoln Laboratory, trained under MI5, and now employed by [[Murkywater]]. Vernon Locke heads their special cyberwarfare division, which has been tasked with infiltrating and destroying Crime.net. Locke has managed this. However, being a mercenary with no loyalties that extra money couldn't bend, Locke sees this as an opportunity. An opportunity to get rich, and cause a little chaos. He has reached out to [[Bain]] and [[The Payday Gang|the Payday gang]]. The deal? Work with him, or he brings Crime.net down forever. And he already has a couple of jobs for you...
+===The FBI Files===
+Vernon Locke, of South-African nationality as evident by his accent, has long been an employee and operative with mercenary organisation Murkywater. Even with the borderline grey-area reputation of that organization, surveillance and underground chatter has long been hailing Locke as something more than a soldier-for-hire. Perhaps he is some kind of double agent, aiming for something bigger.
+
+Most recently he has been sighted seemingly on his own, not working under the Murkywater umbrella, but perhaps involved with Bain and the Payday gang. Some intelligence operatives have also been following up on connections between Locke and “The Butcher”, though again- the exact nature of said connection remains a mystery at present.
+
+===''PAYDAY 3''===
+Upon [[John Concord]]'s conspiracy attacking Locke, the retired mercenary is forced into hiding with his bank account having been drained by his attackers. Although most of the Payday gang survived almost physically unscathed, Locke was severely injured, losing vision in one eye and leaving him unable to help the Payday gang after re-emerging beyond giving contracts that were reminiscent of the gang's [[Cook Off (Payday 3)|old]] [[Turbid Station|exploits]].
+
+At some point, Locke contacts [[Shade]] over his familiarity with drone technology found within the drone server stolen during the [[Syntax Error]] heist, it having once belonged to Murkywater and revealing John Concord's existence to the Payday gang. Later, Shade mentions Locke as having given the suggestion to upgrade the Payday gang's comms technology to be EMP-resistant during the [[Fear & Greed]] heist.
+
+==Contracts==
+Most of locke's contracts involve hits on his former employer murkywater either for profit or as retaliation for the actions against the gang and locke.
+
+=== ''PAYDAY 2'' ===
+* [[Beneath the Mountain]]
+*[[Birth of Sky]]
+*[[Alaskan Deal]]
+*[[Brooklyn Bank]]
+*[[Breakin' Feds]]
+*[[Henry's Rock]]
+*[[Shacklethorne Auction]]
+* [[Hell's Island]]
+*[[The White House]]
+*[[Border Crossing]]
+*[[Border Crystals]]
+*[[Breakfast in Tijuana]]
+
+Locke is also heavily involved in the [[Heat Street (Payday 2)|Heat Street ''PAYDAY 2'' remake]] and is the substitute contractor in Day 2 (first day of the heist, gameplay wise) in the [[Reservoir Dogs Heist]].
+
+=== ''PAYDAY 3'' ===
+* [[First World Bank (Payday 3)|First World Bank]]
+
+Locke is also involved in [[Cook Off (Payday 3)|Cook Off]], [[Turbid Station]], and [[Fear & Greed]], but only through passing mentions or minor dialogue in the [[Campaign]].
+
+==[[Achievements (Payday 2)]] ==
+{{showhide|Achievements|
+{{Achievement|Hacking Crime.net|jpg|Complete all of Locke's contracts on the Normal difficulty or above.}}
+{{Achievement|Hello To You, My New Friends|jpg|Complete all of Locke's contracts on the Hard difficulty or above.}}
+{{Achievement|Mercenary for Hire|jpg|Complete all of Locke's contracts on the Very Hard difficulty or above.}}
+{{Achievement|Locke & Load|jpg|Complete all of Locke's contracts on the Overkill difficulty or above.}}
+{{Achievement|Drain the Swamp|jpg|Complete all of Locke's contracts on the Mayhem difficulty or above.}}
+{{Achievement|FUBAR|jpg|Complete all of Locke's contracts on the Death Wish difficulty or above.}}
+{{Achievement|Vernon's Shenanigans|jpg|Complete all of Locke's contracts on the Death Sentence difficulty.}}
+{{Achievement|Completed, Fo' Sho'|jpg|Complete all of Locke's contracts on the Death Sentence difficulty with the One Down mechanic activated.}}
+}}
+
+==Trivia==  
+*Locke is one of the three contractors to directly assist the crew during a heist, the second and third being [[Jimmy]] and [[Jiu Feng]]. 
+**He is also the second of seven contractors to appear in a heist in person, the first being [[Hector]], the third being Jimmy, the fourth being [[Bain]], the fifth being [[The Dentist]], the sixth being [[Vlad]], and the seventh being Jiu Feng.
+**Additionally, he is the third contractor to instruct players directly throughout his heists, preceded by Bain and Vlad. Unlike Vlad, who simply gives instructions alongside Bain in every contract after and including [[Meltdown]], Locke instructs the crew alone throughout the entirety of the [[Beneath the Mountain]] heist, with Bain only coming in after the heist is finished.
+**While also on this note, Locke is the first contractor to outright "betray" the Payday gang in a mission contracted by his name, unlike Hector and The Dentist, whose treacherous intentions were only found out later on as part of another plotline.
+*In the [[Reservoir Dogs Heist]] Day 2, [[Brooklyn Bank]], [[Breakin' Feds]], [[Henry's Rock]], [[Hell's Island]], [[Shacklethorne Auction]], [[The White House]], and all heists released after support for ''PAYDAY 2'' returned in 2019 starting with [[Border Crossing]]/[[Border Crystals]], Locke is the one giving instructions, fully replacing Bain.
+*Vernon Locke for a long time lacked an entry in the [[FBI Files]]' Clown Case folder, possibly due to his affiliation with Murkywater. He has seemingly avoided suspicion by the authorities (and [[Murkywater]]) up until [[Alaskan Deal]], where police noticed him fleeing the scene. He has since received an entry and has been referenced in Garrett's internal memos. In [[Brooklyn Bank]], Locke reveals Murkywater has eventually obtained knowledge of his treachery and "closed all their communication channels" with him.
+*Locke can purportedly bring down Crime.net at the simple push of a button.
+**With his "betrayal" in Alaskan Deal, it remains uncertain if his threat to take down Crime.net is a bluff or not. However, with him being revealed to be on the Payday Gang's side in the Reservoir Dogs Heist, it's unlikely the button exists and even then he wouldn't have used it, especially since he appears to be working independently from Murkywater. This is supported in the FBI Files where Locke has been profiled by Solomon Garrett and is theorized by him to be working separately.
+**As [[Dallas]] mentioned in the Secret Ending video, Locke could have abandoned the crew especially when "things got rough with the Kataru" but stuck with them in the end, therefore proving his loyalty.
+**It is implied that [[Joy]] is actually responsible for the hacking of Crime.NET rather than Locke himself.
+*Like [[The Butcher]], Vernon Locke was introduced into ''PAYDAY 2'' with a pair of heists packed into a single DLC as a collaborative effort between [[Overkill Software]] and another company.
+*Locke appears to be skilled in the field of aviation, as he provides aerial support to lift the money pallets in [[Birth of Sky]], and pilots the escape helicopters in [[Beneath the Mountain]] and [[The White House]] heist. 
+*Despite Locke being South African, his accent is not that of a native African speaker owing to actor Ian Russel being British.
+*He tends to curse quite often, more than most of the other [[Contractor (gameplay)|contractors]].    
+**He also has the tendency to change how he speaks to the heisters during Birth of Sky, being friendly and calm in one moment, but getting more aggressive if they don't complete certain objectives.
+**Since the [[Reservoir Dogs Heist]], however, he is much more patient and swears less often at the crew, due to Bain being missing, the situation becoming more serious, and the fact that he seems to genuinely respect the Payday Gang.
+*It is hinted Locke has the same monitoring privileges as Bain, as Locke is able to recognize very specific details despite not being present with the crew. Some examples include him leaving remarks on the death of the logistics officer and the diner keycard in Birth of Sky.
+*Though not involved, Locke is mentioned in [[Murky Station]] of the Hardcore Henry heists, thus Beneath the Mountain and Birth of Sky take place before [[Jimmy]] was introduced to the Payday gang. 
+**However, the official [[Story Line]] contradicts this, placing Jimmy's introduction before Locke's, making Bain's opening statement in said heist nonsensical.
+**In the [[Heat Street (Payday 2)|Heat Street]] remake, Locke is more directly involved for tipping off the Payday gang to Matt's intentions and assisting them in extracting him to safety away from the police.
+*Despite his origins in [https://payday.fandom.com/wiki/The_Point_Break_Heists_(DLC) the Point Break Heists DLC], he appears in [https://en.wikipedia.org/wiki/Point_Break neither Point] [https://en.wikipedia.org/wiki/Point_Break_(2015_film_ Break movie], and is instead an original character; both Point Break Heists involve [[Murkywater]] in some form, and since Locke used to work for them, it is now his job to help the [[Payday Gang]] fight back against them.
+*Locke has never been seen outside of his Murkywater fatigues even in relaxing times (and when the weather is uncomfortable), leading to some heisters joking that he wears his outfit 24/7.
+**Despite this, Locke's seems to have a new suit in ''PAYDAY 3. '' Although mostly obscured, this outfit is noticeably different compared to his normal fatigues that he wore throughout ''PAYDAY 2'', now lacking the distinctive camouflage and seemingly having swapped it out for a coat-like clothing.
+*Due to the delisting of the licensed heists. A plot hole was made.
+*Locke has a passion for golf as seen in the secret ending where he is seen playing the sport on some rocks. [[Hoxton]] shoots his golf ball with a silenced pistol just as he was about to swing making him shout “You chops! You come up here I’ll klop your fucking lights out!”  
+**Hilariously, he is soon clocked by [[The Butcher]] in the face with a suitcase of presumably gold as payback over what he did in [[Alaskan Deal|Alaska]].
+
+==Images==
+<gallery position="center" widths="300" hideaddbutton="true">
+Locke FBI.jpg
+File:Locke_Model.png
+File:Locke FBI Files.jpg|Locke's appearance in the FBI Files
+20181102124842_1.jpg|Locke's live portrayal in "The End" video  
+Locke Portrait.png|Locke as seen when offering a heist in ''PAYDAY 3''.
+</gallery>
+
+==Video==
+<gallery position="center" widths="300" hideaddbutton="true">
+Payday 2 - Birth of Sky Voice Lines (Locke)|Quotes of Locke during in Birth of Sky and Beneath the Mountain.
+Payday 2 - Crime net Hack Message (MurkyWater)
+</gallery>
+
+==References==
+<references />
+
+{{Navbox PAYDAY 3}}
+
+
+{{Navbox PAYDAY 2}}
+[[Category:Characters (Payday 2)]]
+[[Category:Contractors]]
+[[Category:Characters (Payday 3)]]

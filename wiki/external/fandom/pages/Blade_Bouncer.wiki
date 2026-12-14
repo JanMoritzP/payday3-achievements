@@ -1,0 +1,19 @@
+{{SkillPD3
+|name = Blade Bouncer
+|tree = Infiltrator
+|tier = 5
+|exp  = 8000
+|basic= Your [[Throwing Knife (Payday 3)|throwing knifes]] will ricochet off the environment up to {{color|positive|2}} times. The throwing knife will do extra damage for each bounce.}}
+==Mechanics==
+When impacting a surface, a throwing knife with blade bouncer will instead bounce off in the opposite direction. If a surface is breakable (such as a window), the knife will continue through the surface and ricochet off the next impacted surface. If the knife impacts a breakable prop, the knife will either ricochet off the prop or break the prop and continue on depending on the prop's toughness.
+
+[[Throwing Knife (Payday 3)|Throwing knifes]] deal a base {{color|positive|150}} damage with {{color|value|1.5}} armor penetration. Upon bouncing, an additional {{color|positive|150}} damage will be added to the knife ''per bounce''. Damage will be reduced if the knife's armor penetration does not fully penetrate the target's armor.
+
+== Strategy ==
+The ricochet properties of blade bouncer are rather limited, and often detrimental. Knives that miss their target will often bounce of to areas where they are unreachable. For targeting enemies, ricocheting knives are quite hard to aim and will often miss their intended target. In almost every case simply throwing the knife directly at the target is faster and more efficient. One could attempt to hit a marked guard from around a corner, but the knife's small hitbox will often cause it to miss.
+
+While the multiplied damage of the knife may appear valuable, throwing knifes with their '''base''' damage already kill all but [[Shield (Payday 3)|Shields]] and [[Bulldozer (Payday 3)|Bulldozers]] in a single throw. For Bulldozers, a player would need to ricochet three knifes into the visor to break it, or perform two '''double''' ricochets to also shatter the visor. This is incredibly hard to perform while in combat, and is almost always slower than simply using your primary weapon.
+
+With Shields, throwing knifes are weakened due to the tougher armor that shields wear. Throwing knifes deal a base {{color|positive|75}} health damage and {{color|value|150}} armor damage, increasing to {{color|positive|150}} and {{color|positive|225}} health damage with each ricochet. A Shield's armor will be fully removed after the first ricochet, leaving them armor-less with only {{color|positive|30}} health remaining. This is the '''best''' use of blade bouncer, as Shields will stumble forwards and drop their guard for an extended period, allowing the player to quickly finish them off with another attack. This does however require the Shield to be close enough to a wall to be hit by the ricocheted knife, and for there to be no other enemies between both the player and the wall '''and''' the impacted wall and the Shield.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

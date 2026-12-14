@@ -17,13 +17,14 @@ local WEAPON_TYPES = {
 }
 
 local ENEMY_TYPES = {
+    -- key = the class name fragment (CH_<key>), label = the in-game name (fandom wiki, internal names checked there)
     { key = "sniper", label = "Snipers" },
     { key = "shield", label = "Shields" },
-    { key = "taser",  label = "Tasers" },
+    { key = "taser",  label = "Zappers" },          -- internal name "taser"
     { key = "cloaker", label = "Cloakers" },
-    { key = "dozer",  label = "Dozers" },
-    { key = "grenadier", label = "Grenadiers" },   -- CH_Grenadier (seen 2026-12-14)
-    { key = "tower",  label = "Towers" },          -- CH_Tower, the refractor-shield unit (seen 2026-12-14)
+    { key = "dozer",  label = "Bulldozers" },
+    { key = "grenadier", label = "Naders" },        -- internal name "grenadier" (CH_Grenadier, seen 2026-12-14)
+    { key = "tower",  label = "Techies" },          -- internal name "tower" (CH_Tower, seen 2026-12-14)
 }
 
 local function define(R)
@@ -82,10 +83,20 @@ local function define(R)
             filter = function(p) return p.explosive == true and p.count >= n end }
     end
 
-    Lib.ladder(R, { prefix = "melee_kills", unit = "kills", category = "Combat", event = "enemy.killed", title = "Brawler",
-        thresholds = { 10, 100, 500 }, names = { "Knuckle Sandwich", "Bare Knuckles", "Heavyweight" },
-        filter = function(p) return p.melee == true end,
-        describe = function(g) return "Kill " .. Lib.fmt(g) .. " enemies with melee attacks." end })
+    -- No melee kill ladder: the melee attack (shove) does not kill in PAYDAY 3. Kills with the melee Overkill weapons
+    -- (OVE9050, Sociopath) count as Overkill and weapon kills.
+    local SPECIALS = {}
+    for _, t in ipairs(ENEMY_TYPES) do SPECIALS[t.key] = true end
+    -- official challenge "Realistic Experience": kill 250 special enemies
+    Lib.ladder(R, { prefix = "special_kills", unit = "kills", category = "Special Enemies", event = "enemy.killed", title = "Specialist",
+        thresholds = { 50, 250, 1000, 2500 }, names = { "Special Treatment", "Realistic Experience", "Special Forces", "Nothing Special" },
+        filter = function(p) return SPECIALS[p.enemyType] == true end,
+        describe = function(g) return "Kill " .. Lib.fmt(g) .. " special enemies." end })
+    -- daily challenge "Kill 10 Snipers with a marksman rifle"
+    Lib.ladder(R, { prefix = "counter_sniper", unit = "snipers", category = "Special Enemies", event = "enemy.killed", title = "Counter-Sniper",
+        thresholds = { 10, 50, 200 }, names = { "Counter-Sniper", "Scope Duel", "Last Sniper Standing" },
+        filter = function(p) return p.enemyType == "sniper" and p.weaponCat == "marksman" end,
+        describe = function(g) return "Kill " .. Lib.fmt(g) .. " snipers with a marksman rifle." end })
     Lib.ladder(R, { prefix = "throwable_kills", unit = "kills", category = "Weapon Types", event = "enemy.killed", title = "Pitcher",
         thresholds = { 10, 100, 1000 }, names = { "Good Arm", "Fastball", "Hall of Fame" },
         filter = function(p) return p.throwable == true end,

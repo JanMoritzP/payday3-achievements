@@ -1,0 +1,13 @@
+{{SkillPD3New||Professional|Consumerism|2|1|2|Increase your consumable capacity by {{color|skillpd3|1}}.|Raise your consumable capacity bonus to {{color|skillpd3|3}}.|image=Consumerism Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill increases your [[Consumables|consumable]] capacity by 1.
+
+The Aced version raises the bonus from only 1 to 3.
+
+== Strategy ==
+This skill, while not overly impressive, can allow a player to carry anywhere from 5 to 7 total consumables (First Aid Kits or Armor Repair Kits) depending on their Armor of choice. More armor plates means less consumables, but this skill still provides mentionable levels of self-sustainability or team support to store and use or share either type of Kit. Alternatively, this could give players a reliable supply of armor chunk and health, especially if one has invested sufficient points into the Puppet Master skill line.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

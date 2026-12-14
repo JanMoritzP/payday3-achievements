@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Power Lifter
+|tree = Transporter
+|tier = 5
+|exp  = 5000
+|basic= You can carry up to two bags. This incurs a movement penalty.}}
+==Mechanics==
+Two of any bag types can be carried at once, with a movement penalty with the ability to sprint removed.
+
+==Strategy==
+On its own this skill does have a slight drawback for something that greatly speeds up the process of moving loot, in both loud and stealth. Especially on heists that rely on a lot of bag movement, such as [[First World Bank (Payday 3)|First World Bank]] and [[Delivery Charge]]. And overall, it remains as a must-have quality-of-life skill.
+
+However, when paired with [[Beast of Burden (Legacy)|Beast of Burden]], the initial movement penalty can be easily mitigated.  
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

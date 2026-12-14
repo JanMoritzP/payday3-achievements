@@ -1,0 +1,37 @@
+{| cellpadding=2 style="background-color:#131313; width:375px; float:right; clear:right; margin-left:.5em; font-size:smaller; line-height:1.5em; color:white"
+! class="noticebg" colspan=2 style="background-color:hsla(133, 79%, 19%, 0.5); text-align: center; font-size:120%; padding-top: 0.4em; line-height:1.6em" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+{{#if:{{{image|}}}|
+{{!}} colspan=2 style="text-align:center" {{!}} [[{{{image}}}|368px]]<br><div style="line-height:1.4em; color:#d5d4d4">{{{caption|}}}</div>}}
+|-
+! colspan=2 style="background-color:hsla(133, 75%, 50%, 0.2); line-height:1.25em; text-align:left" | Downloadable Content Info
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Developer'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{devs}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Publisher'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{publish}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px" | '''Platforms'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{platform}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Release Date(s)'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{release}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px" | '''Price(s)'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px" | {{#if:{{{store|}}}|{{{price}}}|'''{{color|skillpd3|Free!}}}}'''
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Type'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{#switch:{{{type}}}|1=Heist Content Pack|2=Weapon Content Pack|3=Character Content Pack|4=Weapon Mod Content Pack|5=Cosmetic Content Pack|6=Crimebond Content Pack|{{{type}}}}}
+|-
+| style="background-color:hsla(0,0%,50%,.28); padding-left:4px; width:35%" | '''Available At'''
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{{store}}}
+|-
+! colspan="2" style="border-bottom-left-radius: .25em; border-bottom-right-radius: .25em; line-height:1.5em; background-color:hsla(133, 75%, 50%, 0.2)" | <small>{{Navbar|Infobox DLC}}</small>
+|}
+<noinclude>{{clr}}
+[[Category:Infobox templates]]</noinclude>
+
+<!--
+Include Epic Game Store
+| style="background-color:hsla(0,0%,50%,.15); padding-left:4px; width:65%" | {{#if:{{{store|}}}|[http://store.steampowered.com/app/{{{store}}} Steam Store]|Automatically included in game}}{{#if:{{{store2|}}}|<br/>{{{store2}}}|}}-->

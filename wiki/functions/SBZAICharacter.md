@@ -63,7 +63,7 @@
 `/Script/Starbreeze.SBZAICharacter:Multicast_SetVariationCategory`
 
 - Calls: 24 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (12), Rock the Cradle (6), Road Rage (6)
+- Where: Turbid Station (12), Road Rage (6), Rock the Cradle (6)
 - Samples:
   - `[Road Rage t=122s] self=CH_SWAT_AR_C CH_SWAT_AR_C_2147466648  Category=1`
   - `[Road Rage t=122s] self=CH_SWAT_AR_HEAVY_C CH_SWAT_AR_HEAVY_C_2147466643  Category=1`
@@ -170,7 +170,7 @@
 `/Script/Starbreeze.SBZAICharacter:OnRep_VariationCategory`
 
 - Calls: 4 (catalog) · first seen 2026-12-14, last 2026-12-14
-- Where: Turbid Station (2), Rock the Cradle (1), Road Rage (1)
+- Where: Turbid Station (2), Road Rage (1), Rock the Cradle (1)
 - Samples:
   - `[Road Rage t=122s] self=CH_SWAT_SMG_HEAVY_C CH_SWAT_SMG_HEAVY_C_2147466625`
   - `[Rock the Cradle t=228s] self=CH_SWAT_SHIELD_C CH_SWAT_SHIELD_C_2147429229`

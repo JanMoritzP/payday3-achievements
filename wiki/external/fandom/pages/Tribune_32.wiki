@@ -1,0 +1,144 @@
+{{Infobox weapon pd3
+|name           = Tribune 32
+|image          = Tribune 32.png
+|purchase       = 190,000
+|variant        = 75,000
+|unlock         = 80
+|slot           = 2
+|wtype          = 3
+|type           = 1
+|damage         = 49.3
+|armor_pen      = 1.3
+|rpm            = 900
+|mag            = 33
+|max_ammo       = 330
+|ammo_b_min     = 94
+|ammo_b_max     = 11
+|reload_min     = 1.467
+|reload_max     = 2.000
+|equip_time     = 0.167
+|unequip_time   = 0.3
+|falloff_1_dam  = 49.3
+|falloff_1_dist = 1000
+|falloff_2_dam  = 30
+|falloff_2_dist = 1500
+|falloff_3_dam  = 22
+|falloff_3_dist = 2000
+|crit_mult_1    = 2.50
+|crit_dist_1    = 1000
+|crit_mult_2    = 1.75
+|crit_dist_2    = 1500
+|crit_mult_3    = 1.25
+|crit_dist_3    = 2500
+|recoil         = 94
+|stability      = 40
+|accuracy       = 74
+|handling       = 84
+|int_name    = T32}}{{Description|This is the greatest and best machine pistol in the world... Tribune. With its advanced ergonomic grip design, this firearm handles like a dream. A comfortable gun is an accurate gun, and an accurate full-auto secondary weapon is a force to be reckoned with. Needless to say, your enemies will be stunned.}}
+The '''Tribune 32''' is a secondary pistol in ''[[PAYDAY 3]]'', added in Update 1.3.0. It can be purchased from [[Gage]] inside the Vendors menu.
+
+== Overview ==
+The Tribune 32 like the [[Russell JB-9]] is a fully-automatic secondary. While full-auto weapons are typically limited to just the primary weapon slot, this secondary offers the flexibility to equip a close-quarters crowd control option without sacrificing their primary slot, allowing for more weapon options.
+
+When paired with stagger effects, it can significantly cut down the drawn-out process of dealing with Heavy SWAT units and large crowds.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+*High ammo capacity and pickup
+*Low recoil
+*Good fire rate
+*Accurate at close range
+|cons= 
+*Low damage
+*Low armor penetration
+**Can be mitigated with certain skills/buffs
+*Poor range (high bullet spread and damage falloff)
+}}
+
+== Available Modifications ==
+<tabber>
+Barrel Extension=
+{{UniExtPis}}
+
+|-|Magazine=
+{{UniMagWpn|T32|T32|a custom 17-round magazine for the MPA30DMG|a custom 45-round magazine for the MPA30DMG|the Magpul SpeedPlate 9x19mm basepad attached onto the default MPA30DMG magazine|33|330|17|340|45|270}}
+
+|-|Sight=
+{{UniSigPis}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Overline Stock
+|image        = T32 Overline Stock.png
+|source       = Base Game
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -10
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|comp         = <small>'''Pistols:'''</small><br>[[Tribune 32|{{color|white|Tribune 32}}]]
+|trivia       = *The Overline Stock is based on the JMac SS-8RP Skeleton Stock.
+|int_name     = Stock_T32_Stock2
+|}}
+{{Infobox weapon mod pd3
+|name         = Underline Stock
+|image        = T32 Underline Stock.png
+|source       = Base Game
+|stat_1       = Overall Swap Speed
+|stat_1_value = 10
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 10
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|stat_4       = Overall Recoil
+|stat_4_value = -5
+|comp         = <small>'''Pistols:'''</small><br>[[Tribune 32|{{color|white|Tribune 32}}]]
+|trivia       = *The Underline Stock is based on the SIG MPX/MCX Visor Folding Stock.
+|int_name     = Stock_T32_Stock1
+|}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+Miami Decadence Icon.png|{{color|white|'''{{Tooltip|Miami Decadence|If you are planning to mow down countless enemies in your monomaniacal quest for vengeance, then you're going to need ammo. Lots and lots of ammo. This juiced-up machine pistol comes with a larger clip and modified stock, providing extra bullets without throwing off your aim. Slaughter your foes in style. Miami style! This is Jacket's custom hardware.}}'''}}<br>'''[[Jacket Character Pack (Payday 3)|{{color|dlc|Jacket Character Pack}}]]'''<br><br>[[File:Icon Magazine Mod.png|24px]]Extended Mag<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Trigger Happy|For every shot you fire, your damage increases by 4% until you stop firing.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Miami Decadence
+|ammo_base=33 / 330
+|accuracy_base=74
+|handling_base=84
+|recoil_base=94
+|stability_base=40
+|ammo_preset=45 / 270
+|accuracy_preset=74
+|handling_preset=84
+|recoil_preset=94
+|stability_preset=40
+|ammo_diff={{color|positive|+12}} / {{color|negative|-60}} 
+|accuracy_diff={{color|gray|0}}
+|handling_diff={{color|gray|0}}
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|gray|0}}
+|positive_stats={{color|positive|+12}} Magazine Size
+|negative_stats={{color|negative|-60}} Ammo Capacity<br>{{color|negative|-10}} Overall Reload Speed
+}}
+</tabber>
+
+== Trivia ==
+* The Tribune 32 is based on the MasterPiece Arms MPA30DMG.
+* The first sentence of the weapon description is a reference to the opening lyrics of the song ''Tribute'' by Tenacious D.
+* The "Miami Decadence" is the only character tied Iconic to not be based on a different weapon model. As there are elements of Jacket's original MAC/Cobray 11 (Barrel, Front Strap and Folding Stock) but the receiver remains the MPA30DMG.
+
+==Gallery==
+<gallery>
+File:Tribune 32 Preview.jpg|Inventory preview of the Tribune 32.
+File:T32 Miami Decadence Preview.jpg|Inventory preview of the Miami Decadence Iconic.
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:Secondary weapons (Payday 3)]]

@@ -1,0 +1,71 @@
+{{Pd3interceptorinfo
+|image=Interceptor Icon.png
+|slot         = 1
+|wtype        = 1
+|type         = 1
+|damage       = 1
+|purchase     = 10,000
+|variant      = 300,000
+|duration     = 45 Seconds 
+|int_name     = Operator}}{{Description|You can intercept and take over the transmissions and functions of cameras, phones, and radios on a large scale. You can also keep tabs on enemies, mess with transmissions, distract, or just shut systems down—dealer’s choice.}}
+The '''Interceptor''' is an OVERKILL equipment in ''[[PAYDAY 3]]'', added as a part of Update 2.0.1.
+
+==Overview==
+The first of its kind, the Interceptor serves as a stealth-exclusive OVERKILL equipment that aids the players in reconnaissance. Unlike its contemporaries, the Interceptor cannot be equipped and is immediately used upon activation, and cannot be used when heists go loud. The Interceptor can be used once the OVERKILL meter has reached 25%.
+
+Upon activation at its base level, the Interceptor temporarily disables all cameras for a short period of time. When reaching to Level 4 on its Overskill line, it will take the Interceptor far longer to drain and gains the ability to mark all guards and cameras while also preventing [[Stealth (Payday 3)#Radios (Pagers)|radios]] from becoming active, though radios from guards who were taken hostage or eliminated will be automatically answered once the Interceptor goes offline.
+
+Its most powerful and useful feature activates upon achieving the final Overskill level. It is essentially the [[Radio Star]] skill from the Hacker skill line, but rather than applying to one guard for a short period of time, activating the Interceptor will cause '''all guards''' to be distracted by their radio. The Interceptor's distraction time is entirely dependent on how much the OVERKILL meter has been filled, so the guards will be completely distracted for the entire duration the Interceptor has gone off, allowing players to run freely across [[Stealth (Payday 3)#Public, Private & Secure Areas|Secure Areas]] with impunity as long as the Interceptor is still active.
+
+However, the Interceptor's drawbacks are immensely crippling. As a stealth-oriented OVERKILL gadget, it cannot be used in loud and is a one-time use, forcing players to strategize when to use the Interceptor effectively as to not let it go to waste. Additionally, the Interceptor's usefulness and duration is questionable without the final Overskill level, making its benefits of marking guards and disabling cameras only mildly useful compared to the immensely valuable radio distraction. Filling the Interceptor's OVERKILL meter can also prove to be annoying, as it requires progressing the heist's objectives or grabbing collectibles (most of which are marked as illegal actions) in order to fill the meter.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*Immensely useful for difficult stealth heists
+*Disables cameras
+*Can mark all threats
+|cons=
+*One-time use
+*Completely useless on loud
+*Filling the OVERKILL meter to lengthen its duration may prove to be annoying
+*Limited customization
+}}
+
+==Customization==
+<tabber>
+Perk 1=
+{{Pd3weaponperks
+|name=Threat Mapping
+|image=Interceptor Perk 1
+|description=This skill now also marks all guards and cameras while active.
+}}
+
+{{Pd3weaponperks
+|name=Power Efficiency
+|image=Interceptor Perk 1
+|description=Decrease the rate at which your OVERKILL meter drains by {{color|skillpd3|25%}}.
+}}
+|-|Perk 2=
+{{Pd3weaponperks
+|name=Signal Block
+|image=Interceptor Perk 2
+|description=While this skill is active, radios can’t go off, and any currently active radios will not expire. Once this skill’s effect ends, any pending radios will activate, and any active radios will expire.
+}}
+
+{{Pd3weaponperks
+|name=Spam Call
+|image=Interceptor Perk 2
+|description=While this skill is active, every guard’s phone will activate, distracting them from their actions. If a guard is escorting a player, the guard will return to patrolling after this effect ends. If the guard is about to detain a player, the guard will go into Search mode instead.
+}}
+
+{{Pd3weaponperks
+|name=Backup Power
+|image=Interceptor Perk 2
+|description=Decrease the rate at which your OVERKILL meter drains by {{color|skillpd3|40%}}.
+}}
+</tabber>
+
+==Trivia==
+* The Interceptor is ''PAYDAY 3''<nowiki/>'s first ever OVERKILL gadget that can only be used exclusively in stealth.
+{{Navbox PD3 Weapons}}

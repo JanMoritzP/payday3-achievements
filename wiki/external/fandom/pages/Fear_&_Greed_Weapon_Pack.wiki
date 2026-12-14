@@ -1,0 +1,88 @@
+{{Quote|The Fear & Greed Weapon Pack contains three brand new weapons, each coming with unique new mods in addition to sharable mods.|Steam Store Description}}
+{{Pd3dlc
+|name       = Fear & Greed Weapon Pack
+|image      = File:F&G Weapon.jpg
+|caption    = Fear & Greed Weapon Pack keyart.
+|devs       = Starbreeze Studios
+|publish    = Starbreeze Entertainment
+|platform   = Microsoft Windows<br>Linux<br>PlayStation 5<br>Xbox Series X/S
+|release    = September 16, 2024
+|price      = $3.99 USD
+|type       = 2
+|store      = [https://store.steampowered.com/app/3171990/PAYDAY_3_Fear__Greed_Weapon_Pack/?gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Steam Store]<br>[https://store.epicgames.com/p/payday-3--fear-and-greed-weapon-pack?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=fearandgreed&utm_term=epic-store-weapon-pack&utm_content=website&gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Epic Games Store]<br>[https://store.playstation.com/en-us/product/UP8268-PPSA14410_00-PD3WEAPONCHAP4US?gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 PlayStation Store]<br>[https://www.xbox.com/en-us/games/store/payday-3-fear-greed-weapon-pack/9nfr4t095h60 Xbox Store]
+}}
+The '''Fear & Greed Weapon Pack''' is the fifth paid [[Downloadable Content (Payday 3)|DLC]] pack for ''[[PAYDAY 3]]''. Released on September 16th, 2024, alongside the [[Downloadable Content (Payday 3)#Fear_&_Greed_Heist|Fear & Greed heist]] and [[Fear & Greed Tailor Pack]], it is a part of the [[Downloadable Content (Payday 3)#Chapter_4_-_Fear_&_Greed|Chapter 4 - Fear & Greed]] bundle.
+
+Once purchased, {{color|skillpd3|1}} blank variant of each weapon and cosmetic will be added to the player's inventory, with further weapon variants able to be purchased.
+==[[Weapons (Payday 3)|Weapons]]==
+<tabber>Primary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+TAS-12 Icon.png|link=TAS-12|'''[[TAS-12|{{color|dlc|TAS-12}}]]'''
+</gallery>
+|-|Secondary=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Garstini Viper .50AE Icon.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE|{{color|dlc|Garstini Viper .50AE}}]]'''
+Jackknife SE5 Icon.png|link=Jackknife SE5|'''[[Jackknife SE5|{{color|dlc|Jackknife SE5}}]]'''
+</gallery>
+</tabber>
+===Weapon Modifications===
+<tabber>Universal=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Coronet Muzzle.png|link=Coronet Muzzle|'''[[Coronet Muzzle|{{color|dlc|Coronet Muzzle}}]]'''
+Voyeur Scope.png|link=Voyeur Scope|'''[[Voyeur Scope|{{color|dlc|Voyeur Scope}}]]'''
+Crated Muzzle.png|link=Crated Muzzle|'''[[Crated Muzzle|{{color|dlc|Crated Muzzle}}]]'''
+</gallery>
+|-|TAS-12=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+TAS12 CQC Barrel.png|link=CQC Barrel|'''[[CQC Barrel|{{color|dlc|CQC Barrel}}]]'''
+TAS12 Diamond Friction.png|link=Diamond Friction|'''[[Diamond Friction|{{color|dlc|Diamond Friction}}]]'''
+TAS12 Friction Wrapped.png|link=Friction Wrapped|'''[[Friction Wrapped|{{color|dlc|Friction Wrapped}}]]'''
+TAS12 Patterned Friction.png|link=Patterned Friction|'''[[Patterned Friction|{{color|dlc|Patterned Friction}}]]'''
+TAS12 Skeleton Folding Stock.png|link=Skeletonized Folding Stock|'''[[Skeletonized Folding Stock|{{color|dlc|Skeletonized Folding Stock}}]]'''
+TAS12 Widened Breach Stock.png|link=Widened Breach Stock|'''[[Widened Breach Stock|{{color|dlc|Widened Breach Stock}}]]'''
+</gallery>
+|-|Garstini Viper .50AE=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+GV50AE Force Vent Cut.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE#Available Modifications|{{color|dlc|Force Vent Cut}}]]'''
+GV50AE Lead Reach.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE#Available Modifications|{{color|dlc|Lead Reach}}]]'''
+GV50AE S-Ballers.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE#Available Modifications|{{color|dlc|S-Ballers}}]]'''
+GV50AE Whittled Fit.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE#Available Modifications|{{color|dlc|Whittled Fit}}]]'''
+GV50AE Coarse Ergo.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE#Available Modifications|{{color|dlc|Coarse Ergo}}]]'''
+GV50AE Redwood Classic.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE#Available Modifications|{{color|dlc|Redwood Classic}}]]'''
+GV50AE Extended Mag.png|link=Garstini Viper .50AE|'''[[Garstini Viper .50AE#Available Modifications|{{color|dlc|Extended Mag}}]]'''
+</gallery>
+|-|Jackknife SE5=
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+JSE5 Shock Panel.png|link=Jackknife SE5|'''[[Jackknife SE5#Available Modifications|{{color|dlc|Shock Panel}}]]'''
+JSE5 Sigma Pane.png|link=Jackknife SE5|'''[[Jackknife SE5#Available Modifications|{{color|dlc|Sigma Pane}}]]'''
+JSE5 Strafed Handle.png|link=Jackknife SE5|'''[[Jackknife SE5#Available Modifications|{{color|dlc|Strafed Handle}}]]'''
+JSE5 Extended Mag.png|link=Jackknife SE5|'''[[Jackknife SE5#Available Modifications|{{color|dlc|Extended Mag}}]]'''
+JSE5 Quick-Pull Mag.png|link=Jackknife SE5|'''[[Jackknife SE5#Available Modifications|{{color|dlc|Quick-Pull Mag}}]]'''
+JSE5 Trench Iron.png|link=Jackknife SE5|'''[[Jackknife SE5#Available Modifications|{{color|dlc|Trench Iron}}]]'''
+</gallery>
+</tabber>
+==Cosmetics==
+<gallery spacing="small" columns="dynamic" captionalign="center" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Lil' Jonah Charm.png|link=Charms (Payday 3)#DLC|'''[[Charms (Payday 3)#|{{color|dlc|Lil' Jonah}}]]'''
+Moneybags Sticker.png|link=Stickers#DLC|'''[[Stickers#DLC|{{color|dlc|Moneybags}}]]'''
+</gallery>
+
+==Gallery==
+<gallery>
+File:F&G WP TAS-12.jpg|Render of the TAS-12 from the store page.
+File:F&G WP Garstini Viper .50AE.jpg|Render of the Garstini Viper .50AE from the store page.
+File:F&G WP Jackknife SE5.jpg|Render of the Jackknife SE5 from the store page.
+</gallery>
+==Videos==
+<gallery>
+File:PAYDAY 3- Chapter 4 - Fear & Greed - Weapon Pack|Video showcase of the DLC contents.
+</gallery>
+==Trivia==
+*Although the common theme of included weapons is less defined than other weapon packs, the most likely theme is popular weapons from forms of media and pop culture, due to the Fear & Greed bundle's common theme of referencing movies and pop culture.
+**The TAS-12 - based on the Franchi SPAS-12 - is most famously associated from being used in ''Jurassic Park'' and ''Terminator''.
+**The Garstini Viper .50AE - based on the IMI Desert Eagle Mark XIX - is most famously associated in video games like ''Counter Strike: Global Offensive''.
+**The Jackknife SE5 - based on the Browning Hi-Power Mark III - is overall a famous weapon, and often seen numerous pieces of media.
+==External Links==
+*[https://www.paydaythegame.com/payday3/updates/fearandgreed/?utm_source=pdtgwebsite&utm_medium=webpage&utm_campaign=fearandgreed&utm_term=webpage-fear-greed&utm_content=website&gsid=1f0f2f0e112d6984aec25a727fcaf995&gsc=1 Announcement Page]
+{{Payday 3 DLC}}
+[[Category:PAYDAY 3]][[Category:Paid DLC (Payday 3)]][[Category:Weapons (Payday 3)]][[Category:Fear & Greed DLC]]

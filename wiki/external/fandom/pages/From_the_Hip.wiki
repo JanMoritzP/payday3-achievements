@@ -1,0 +1,14 @@
+{{SkillPD3
+|name = From the Hip
+|image = From The Hip
+|tree = Gunslinger
+|tier = 2
+|exp  = 500
+|basic=  As long as you have {{color|edge|EDGE}}, your hipfire spread is decreased.}}
+==Mechanics==
+While {{color|edge|EDGE}} active, the overall spread of weapons fired while hipfiring is decreased by {{color|positive|30}}%.
+
+== Strategy ==
+With {{color|edge|EDGE}} more than likely already active, having decreased hipfire spread is great overall, but having a decreased spread works best with single shot weapons, such as the [[J&M Castigo 44]] and [[Spearfish 1895]].
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,11 @@
+{{SkillPD3New
+||image=Hypersensitive Icon.png|Hacker|Flashpoint|3|1|1|If your Flashbang Grenade hits an enemy before colliding with an object or surface, it will detonate on impact.|If your Flashbang Grenade detonates on impact with an enemy, the Flashbang's stun duration will last twice as long.}}
+==Mechanics==
+The Basic version gives Flashbang Grenades the ability to instantly detonate on impact '''with an enemy.'''
+
+The Aced version will double the stun duration on any Flashbang Grenade that detonates on impact with an enemy.
+==Strategy==
+The Basic version of this skill's most prominent use is catching Shield units off-guard. Since they can't turn to deflect the blast, it's possible to stun Shields utilizing this. However, the Aced version is much more prominent in its effect to double the stun duration of '''every''' enemy afflicted by a Flashbang Grenade, so long as it directly contacts and detonates on an enemy. It should be noted that a heister utilizing these skills may find themselves being caught in the blast radius much more often as per the effects of said skills.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

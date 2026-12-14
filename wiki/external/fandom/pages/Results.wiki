@@ -1,0 +1,30 @@
+{{Game-Tabs|pd2=Payday (Gameplay)|pd3=Results}}
+'''Results''' are displayed at the end of a heist in ''[[PAYDAY 3]]''. Either succeeded or failed, appear at the end of a heist, showing player data and rewards gained from the heist.
+
+==Rewards==
+
+===Payout===
+Heists reward both in-game money and [[Infamy Points]] for completing various heists in a certain method. [[Loot (Payday 3)|Bagged and loose loot]] IP payouts are typically given into the following categories.
+*Heist Completion
+*Loud Completion
+*Stealth Completion
+*All Loot Bonus
+
+The general completion can be increased based on how much bagged loot is secured.
+
+===Data===
+Heists displayed various of player data completed during a heist. The following is recorded:
+*Bagged Loot Amount
+*Loose Loot Amount
+*[[Enemies (Payday 3)|Enemies]] Killed
+*Headshot Kills
+*[[Locks & Safes|Locks Picked]]
+
+===Gameplay/Cosmetics===
+Rewards either tied to [[Infamy Levels]] and [[Renown]] are displayed.
+
+[[Favors]] are given based on their associated heist-group, and always rewarded upon heist completion.
+
+Additionally, weapon levels, unlocked weapon modifications, and [[OVERKILL Weapons#OVERKSILLS|OVERSKILLS levels]] are displayed.
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 3]]

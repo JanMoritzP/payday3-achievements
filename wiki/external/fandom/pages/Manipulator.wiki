@@ -1,0 +1,9 @@
+{{SkillPD3|name=Manipulator|basic=You tie and trade hostages 50% faster.|ace=Whenever you trade a hostage, they count as one additional hostage.|image=Manipulator}}
+
+== Mechanics ==
+The base skill allows you to more quickly tie and trade [[Civilians (Payday 3)|hostages]], cutting the usual time in half. The aced variant makes it so, when trading hostages during a certain phase, be it the negotation or control phase, each hostage traded is counted as one additional more, decreasing the amount of hostage trades needed to extend the negotiation phase or to obtain one additional [[consumables]].
+
+== Strategy ==
+This skill is best combined with [[Silver Tongue]] and [[Negotiator]], as all three skills' benefits stack with each other (under certain circumstances, such as trading employees, guards or law enforcement that have surrendered through [[Menacing]]). With all three skills combined, you can get up to three times the counted hostage, and up to five consumables per traded hostage.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

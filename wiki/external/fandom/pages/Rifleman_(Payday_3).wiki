@@ -1,0 +1,13 @@
+{{SkillPD3New|image=Rifleman Icon.png|Rifleman|Soldier|Commando|1|1|2|For every skill equipped in this branch, Assault Rifles and LMGs gain an additional {{color|skillpd3|0.1}} Armor Penetration. Each Enemy wears a set number of armor layers. If your Armor Penetration is equal to or higher than that number, attacks damage their health directly. If not, attacks damage their armor layers.|Assault Rifle and LMG reload speed increases by {{color|skillpd3|2.5%}} for every skill equipped in this branch. This bonus doubles when reloading an empty magazine.}}
+
+== Mechanics ==
+The Basic version raises the total amount of Armor Penetration for Assault Rifles and LMGs by {{color|skilld3|0.1}} for every skill equipped in the Commando branch.
+
+The Aced version raises the reload speed of Assault Rifles and LMGs by {{color|skillpd3|2.5%}} for every skill equipped in the Commando branch. The bonus at that moment doubles when the heister reloads a completely emptied magazine.
+
+== Strategy ==
+The Basic version of this skill is what is says on the tin, however, the note to make is of the second section. Essentially, if a heister's weapon is equal to or higher than the number shown next to their blue Armor Bar, the weapon's damage completely ignores damage to armor and attacks the enemy's health pool directly.
+
+As for the Aced version, it is well worth consideration of use that since Update 2.5, [[Ammo Funnel]] has been slightly reduced in effectiveness. The heister will undoubtedly spend more time reloading, therefore, a decrease in time spent reloading may be a preferable choice.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

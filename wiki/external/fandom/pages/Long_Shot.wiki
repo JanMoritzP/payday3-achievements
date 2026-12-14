@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Long Shot
+|tree = Sharpshooter 
+|tier = 3
+|exp  = 1000
+|basic=  As long as you have {{color|edge|EDGE}} and are aiming down sights, distance penalties do not apply to headshot multipliers.}}
+==Mechanics==
+Damage drop off is negated for headshots while {{color|edge|EDGE|}} and aiming down sights.
+
+== Strategy ==
+Having the ability to negate damage drop off for headshots can be effective, however for weapons that this could be most beneficial, lower damage weapons, will have a harder time to at hitting headshots at greater distances. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

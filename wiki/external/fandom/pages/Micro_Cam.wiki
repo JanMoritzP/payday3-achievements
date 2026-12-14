@@ -1,0 +1,37 @@
+{{Game-Tabs|pd2=Spy Camera|pd3=Micro Cam}}
+The '''Micro Cam''' is a tool in ''[[PAYDAY 3]]''.
+{{Pd3tool
+|slot = tool
+|image = Micro Cam Icon.png
+|image hud = Micro Cam HUD.png
+|caption = Drop this spy camera anywhere, access it any time. Good for marking enemies and stalking crushes.
+|capacity = 2
+|charge = Unlimited
+|time = N/A
+|int = PhoneMicroCamera
+}}
+
+== Overview ==
+The '''Micro Cam''' can be placed on any hard surface, such as the wall, floor, and even on NPCs. Once placed, the Micro Cam can be accessed through the use of the phone. Once accessed, the Micro Cam functions exactly like the accessible security cameras.
+
+When used, a range of motion can be used to view more objects within the Micro Cam, along with being able to mark guards and civilians. When there are multiple cameras active, each camera can be switched to any other active Micro Cam.
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Placeable on most surfaces
+* Accessible at any time
+* Remotely accessible
+|cons=
+* Manual marking required
+* Unable to be moved once used
+}}
+
+== Strategy ==
+While in Stealth, Micro Cams serve as way to view an area without having to move into the sight line of civilians, guards, or cameras.
+
+Using the [[Armor Lining#Specialist_Frame|Specialist Frame]] allows for the ability to carry a total of {{color|skillpd3|3}} Micro Cams.
+
+[[Bounty Hunter]] allows for the ability to replenish tools. With its Basic version restoring {{color|skillpd3|1}} Micro Cam and its Aced version restoring {{color|skillpd3|2}} Micro Cams.
+[[Category:Tools]]
+{{Navbox PD3 Weapons}}

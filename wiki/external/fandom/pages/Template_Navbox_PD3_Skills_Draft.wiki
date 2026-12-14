@@ -1,0 +1,90 @@
+<!-- HEAVY WIP - nowhere near finished-->
+<onlyinclude>{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC;"
+|-
+!style="text-align:center;background-color: #0091e5; padding:2px;"|<div class="navbox-header">
+    <div style="float: left">{{Navbar|Payday 3 skills}}</div>
+    [[Skills|{{color|white|Skills in ''PAYDAY 3''}}]]</div>
+|-
+{| width="100%" cellspacing="0" cellpadding="0" style="border: 1px solid #CCCCCC"|}
+|-
+!style="font-size:100%; text-align: center; background-color:hsla(133, 75%, 50%, 0.2); padding:4px; vertical-align: middle" colspan="5"|[[:Template:Navbox PAYDAY 3|Gameplay]]{{•}} [[:Category:PAYDAY 3 heists|Heists]]{{•}} [[:Category:Skills_(Payday_3)|Skills]]{{•}} [[Weapons (Payday 3)|Weapons & Equipment]]{{•}} [[Downloadable content (Payday 3)|DLC]]
+<center>''Main: [[Skills]]''</center>
+{| align="center" style="width:100%; color:white"
+|- style="text-align: center; background-color:hsla(200, 100%, 50%, 0.3)"
+! width="10%" | Skill Tree
+! width="80%" | Skills
+! width="10%" | Mastery
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Medic]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Steady Hands]]{{•}}[[Extra Charge]]{{•}}[[Combat Medic]]{{•}}[[Code Blue]]{{•}}[[Triage]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Field Surgery]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Ammo Specialist]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Scrounger]]{{•}}[[Fully Loaded]]{{•}}[[Plate Up]]{{•}}[[High Grain]]{{•}}[[Mag Throw]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Top Up]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Mower]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Recoil Handling]]{{•}}[[Suppressive Fire]]{{•}}[[Ammo Funnel]]{{•}}[[Replenish]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Sprint Loaded]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Infiltrator]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Quick Fingers]]{{•}}[[Retriever]]{{•}}[[Bagger]]{{•}}[[Blade Bouncer]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Frugal Thrower]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Tank]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Hardy]]{{•}}[[Extra Plates]]{{•}}[[Armor Up]]{{•}}[[Last Man Standing]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Disengage]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Sharpshooter]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Collateral Control]]{{•}}[[Long Shot]]{{•}}[[Precision Shot]]{{•}}[[Cutting Shot]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Speed Aim]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" | [[Escapist]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Balanced]]{{•}}[[Move & Cover]]{{•}}[[Slide Tackle]]{{•}}[[Battering Ram]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Swift]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Demolitionist]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Cooker]]{{•}}[[Shell Shock]]{{•}}[[Blowback]]{{•}}[[Blast Shield]]{{•}}[[Overcooked]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Extra Munitions]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Enforcer]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Quick Reload]]{{•}}[[Face To Face]]{{•}}[[Solid]]{{•}}[[Combat Reload]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Shock & Awe]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Manipulator]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Overbearing]]{{•}}[[Silver Tongue]]{{•}}[[Negotiator]]{{•}}[[Menacing]]{{•}}[[Stockholm Syndrome]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Master Trader]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Engineer]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[AP Turret]]{{•}}[[Cooling System]]{{•}}[[Detonation]]{{•}}[[Spin Cycle]]{{•}}[[Dual Sentries]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Targeted Fire]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Gunslinger]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Quick Draw]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Grifter]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Slippery]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Hacker]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Signal Catch]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Tactician]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Scramble]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[Strategist]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Marked For Death]]
+|-
+| style="text-align: center; background-color:hsla(133, 40%, 50%, 0.35)" |[[CQC Specialist]]
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |
+! style="text-align: left; background-color:hsla(0,0%,50%,.15)" |[[Cover-Up]]
+|}
+|}</onlyinclude>
+<noinclude>
+HEAVY WIP - nowhere near finished
+[[Category:Navigational templates]]
+</noinclude>

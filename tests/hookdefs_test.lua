@@ -35,7 +35,11 @@ check(H.weaponFromClass("BP_RangedWeapon_SMG_Heavy_AI_C") == nil, "AI weapons ig
 id, tail, ovk, kind = H.weaponFromClass("BP_Throwable_FragGrenade_C")
 check(id == "frag_grenade" and kind == "throwable", "frag grenade is a throwable")
 id, tail, ovk, kind = H.weaponFromClass("BP_MeleeWeapon_OVK_ThePunch_C")
-check(id == "the_punch" and ovk and kind == "melee", "The Punch")
+check(id == "sociopath" and ovk and kind == "melee", "OVK_ThePunch is the Sociopath (wiki internal name The_Punch)")
+check(H.weaponFromClass("BP_RangedWeapon_Pistol_Yates_C") == "russell_jb9", "Yates is the Russell JB-9")
+id, tail, ovk = H.weaponFromClass("BP_RangedWeapon_Special_Bessy_C")
+check(id == "bessy" and ovk == true, "Bessy is an Overkill weapon")
+check(select(2, H.classify("CH_Tower_C")) == "tower" and select(2, H.classify("CH_Techie_C")) == "tower", "Tower = Techie")
 
 -- heisters are never enemies
 for _, cn in ipairs({ "CH_Star_C", "CH_Fool_C", "CH_Empress_C", "CH_CrewAI_Chains_C", "CH_Wolf_C" }) do

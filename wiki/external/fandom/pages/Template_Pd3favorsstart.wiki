@@ -1,0 +1,5 @@
+{| class="collapsible collapsed" align="left" style="width:55%; text-align:center; color:white"
+! class="navbox-header" style="font-size:110%; background-color:hsla(132.63,79.17%,18.82%,1); text-align:center; padding:2px 4px;" colspan="3" | {{{heist|{{PAGENAME}}}}} Favors
+|- style="background-color:hsla(0,0%,50%,.15)"
+! colspan="2" style="width:10%;" | <div style="text-align:center; padding:2px 4px; margin-left:24%;">Name</div>
+! style="width:20%; text-align:center; padding:2px 4px;" | Price

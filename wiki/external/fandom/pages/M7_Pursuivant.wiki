@@ -1,0 +1,123 @@
+{{Infobox weapon pd3
+|name           = M7 Pursuivant
+|image          = M7 Pursuivant Icon.png
+|caption        = '''{{color|dlc|THIS IS A HOUSTON BREAKOUT WEAPON PACK ITEM!}}'''
+|variant        = 225,000
+|unlock         = 2
+|slot           = 1
+|wtype          = 2
+|type           = 12
+|damage         = 43.6
+|pellets        = 10
+|armor_pen      = 0
+|rpm            = 450
+|mag            = 12
+|max_ammo       = 120
+|ammo_b_min     = 2
+|ammo_b_max     = 4
+|reload_min     = 2.400
+|reload_max     = 2.667
+|equip_time     = 0.467
+|unequip_time   = 0.667
+|falloff_1_dam  = 43.6
+|falloff_1_dist = 1000
+|falloff_2_dam  = 22
+|falloff_2_dist = 2000
+|falloff_3_dam  = 18
+|falloff_3_dist = 2500
+|crit_mult_1    = 1.50
+|crit_dist_1    = 1000
+|crit_mult_2    = 1.25
+|crit_dist_2    = 2000
+|crit_mult_3    = 1.10
+|crit_dist_3    = 2500
+|recoil         = 104
+|stability      = 67
+|accuracy       = 21
+|handling       = 40
+|int_name    = M7P}}{{Description|You know the old conundrum: Going long-range sacrifices mobility, but prioritising mobility sacrifices range. The Pursuivant solves that problem, using its bullpup design to remain compact without decreasing accuracy. Finally, you can have your cake and shoot it too.}}
+The '''M7 Pursuivant''' is a burst-fire primary shotgun in ''[[PAYDAY 3]]'', added as part of the [[Houston Breakout Weapon Pack]] DLC.
+
+== Overview ==
+The M7 Pursuivant is the first burst-fire shotgun added to ''PAYDAY 3'', and shows its power in its immense burst-fire power and damage.
+
+Shooting out 7 pellets per shot, this shotgun spits out damage at an incredibly fast rate, and with a fast aim, you can take out two enemies with headshots in one burst, making this an utterly devastating choice against crowds. [[Shield (Payday 3)|Shields]] also go down quickly, requiring only two bursts (one for the shield window, one for the unit himself). It also has a decent armor penetration rate, meaning that one burst can still reasonably take down a heavy SWAT unit. Surprisingly, the M7 Pursuivant proves to be an incredibly effective choice at taking down [[Bulldozer (Payday 3)|Bulldozers]], eating away the faceplates in just a few bursts and exposing the heavy unit's head, allowing for fast (albeit risky) takedowns.
+
+While an optimal choice against crowds, its low magazine capacity (which can be increased with an extended magazine) means more reloading than shooting. Although its ammo pickup rate is serviceable, it's not enough to stop you from constantly reloading without the aforementioned skills, so careful shot placement and targeting is needed to ensure the M7 Pursuivant doesn't fall behind. It is also not recommended for ranged attacks, as its spread - as most shotguns usually go - makes it a poor choice for killing [[Sniper (Payday 3)|Snipers]].
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* Burst-fire compliments damage per shot
+** Excellent for crowd control
+** Good choice for eliminating Bulldozers
+* Decent armor penetration
+* Good ammo pickup rates
+* Decent ammo capacity
+|cons= 
+* Terrible magazine capacity
+* Needs frequent reloading due to its low ammo capacity (without extended magazine attachments)
+* Slow reload with the extended magazine attachment
+* Poor range
+}}
+
+== Available Modifications ==
+<tabber>
+Barrel=
+{{UniBarWpn|M7P|M7P|18.5 inch barrel for the BP12|22 inch barrel for the BP12|Houston Breakout Weapon Pack|Y|Reload Speed|5|Recoil Recovery Speed|10|Overall Spread|-5|Overall Recoil|-5|||||Damage Distance|5|Overall Spread|5|Overall Gunkick|-10|||}}
+
+|-|Magazine=
+{{UniMagWpn|M7P|M7P|the BP12 9-round magazine|the MKA 1919 BP12 21-round magazine|the magazine wall mount for the AR-12|12|120|9|180|21|126|Houston Breakout Weapon Pack|Y|Quick-Pull Mag|15|This attachment does not affect the ammo pick-up rate|{{color|positive|increases}} from {{color|skillpd3|120}} to {{color|skillpd3|180}}|{{color|positive|increases}} from {{color|skillpd3|120}} to {{color|skillpd3|126}}}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Bolstered Stock
+|image        = M7P Bolstered Stock.png
+|source       = Houston Breakout Weapon Pack
+|dlcsource    = Y
+|stat_1       = Overall Recoil
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -10
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|comp         = <small>'''Shotguns:'''</small><br>[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]
+|trivia       = *The Bolstered Stock is based on the Panzer Arms EGX500 Stock.
+|int_name     = Stock_M7P_Bolstered
+|}}
+
+|-|Sight=
+{{UniSigSMG}}
+
+|-|Barrel Extension=
+{{UniExtSG}}
+
+|-|Grip=
+{{UniGriAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerSG}}
+</tabber>
+
+== Trivia ==
+* The M7 Pursuivant is based on the Turkish Panzer Arms BP12 bullpup shotgun.
+** In real-life, the BP12 is actually semi-automatic with no burst fire options.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:M7 Pursuivant Preview.jpg|Inventory preview of the M7 Pursuivant.
+</gallery>
+|-|Render=
+<gallery>
+File:HB WP M7 Pursuivant.jpg|Render of the M7 Pursuivant from the Houston Breakout Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

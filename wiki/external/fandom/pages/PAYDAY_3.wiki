@@ -1,0 +1,70 @@
+{{Game-Tabs|pdth=PAYDAY: The Heist|pd2=PAYDAY 2|pd3=PAYDAY 3|pdcw=PAYDAY: Crime War|not=Notoriety: A PAYDAY® Experience|raid=RAID: World War II|aces=PAYDAY: Aces High}}[[File:Payday3logo.png|center|640x640px|thumb]]
+{{Infobox game
+|title       = PAYDAY 3
+|image       = [[File:PD3_store_logo.jpg|340px]]
+|developer   = {{w|Starbreeze Studios}}
+|publisher   = Starbreeze Entertainment 
+|director    = 
+|producer    =
+|designer    = 
+|composer    = 
+|engine      = Unreal Engine 5
+|version     =
+|platforms   = {{w|Microsoft Windows}}<br>{{w|Linux}}<br>{{w|PlayStation 5}}<br>{{w|Xbox Series X}}<br>{{w|Xbox Series S}}
+|released    = September 21, 2023
+|genre       = First-person shooter{{•}}Movement shooter{{•}}Stealth
+|modes       = Single-player, multiplayer
+|ratings     = {{w|Entertainment Software Rating Board|ESRB}}: Mature 17+<br>{{w|Pan European Game Information|PEGI}}: 18+<br>{{w|Unterhaltungssoftware Selbstkontrolle|USK}}: 18
+|store       = [https://store.steampowered.com/app/1272080/PAYDAY_3/ Steam]<br>[https://store.epicgames.com/en-US/p/payday-3 Epic Games]<br>PlayStation<br>Xbox<br>
+}}
+
+'''''PAYDAY 3''''' is a co-operative first-person shooter action game created by {{w|Starbreeze Studios}} and originally published by [https://en.wikipedia.org/wiki/Plaion Deep Silver] before being acquired by Starbreeze Entertainment, and is the successor to ''[[PAYDAY 2]]''. ''PAYDAY 3'' was released on September 21, 2023 for PC, PlayStation 5, and Xbox Series X|S, with a 3 day early access given to those who preordered the Gold edition of the game.
+
+==Development==
+When '''''PAYDAY 3''''' was announced very little information was shared. Following their acquisition of the ''PAYDAY'' IP in May 2016, Starbreeze has confirmed the development of ''PAYDAY 3''. In 2017, they admitted that the Valhalla game engine was an incomplete product and unsuitable for active game development. The use of Valhalla was subsequently abandoned in favor of Unreal Engine 4, which was confirmed as of March 19, 2021. A [https://www.youtube.com/watch?v=UIZGW3mty8I gameplay trailer] was shown at the Xbox Games 2023 Showcase, which showed the return of numerous characters and features, as well as new gameplay mechanics.
+
+==Reception==
+The game released to overall negative reviews, most due to the frequent server issues the game had during its first week, combined with the game's online-only nature requiring players to be connected to the servers to even play singleplayer. The PlayStation 5 version released as a beta build lacking much of the content in the final game, prompting more negative reviews. The game initially reached a “Very Negative” rating on Steam at 31%, until rising a few weeks later up to a "Mixed" 40%.
+
+==Media==
+===Gallery===
+<gallery widths="200" captionalign="center">
+PAYDAY 3 Promo.jpg
+Payday 3.png|PAYDAY 3 Image from Summer Game Fest 2021
+File:Payday 3 year 1 poster.png|PAYDAY 3 Year 1 Edition artwork
+</gallery>
+===Videos===
+<gallery widths="200" captionalign="center">
+A New Criminal Dawn -PAYDAY 3 LOGO REVEAL-|thumb|PAYDAY 3 Logo Reveal
+PAYDAY 3 Teaser Trailer|thumb|PAYDAY 3 Teaser Trailer
+File:PAYDAY 3- Gameplay Trailer|thumb|PAYDAY 3 Gameplay Trailer
+File:PAYDAY 3- Stealth Gameplay Trailer|PAYDAY 3: Stealth Gameplay Trailer
+File:PAYDAY 3 - Do Time To Get Time Teaser|PAYDAY 3 - Do Time To Get Time Teaser
+PAYDAY 3- Follow The Money (Teaser)|PAYDAY 3 Live-Action Trailer Teaser
+PAYDAY 3- Follow The Money|PAYDAY 3 Live-Action Trailer
+PAYDAY 3- Gamescom Trailer|PAYDAY 3 Gamescom Trailer
+</gallery>
+
+===Development Diaries===
+<gallery widths="200" captionalign="center">
+PAYDAY 3 - Dev Diary - Episode 1- It's PAYDAY|thumb|Dev Diary #1
+PAYDAY 3 - Dev Diary - Episode 2- Platforms|thumb|Dev Diary #2
+PAYDAY 3 - Dev Diary - Episode 3- Combat|Dev Diary #3
+File:PAYDAY 3 - Dev Diary - Episode 4- Art & Animation|Dev Diary #4
+File:PAYDAY 3 - Dev Diary - Episode 5- Heists|Dev Diary #5
+PAYDAY 3 - Dev Diary - Episode 6- Skills & Progression|Dev Diary #6
+File:PAYDAY 3 - Dev Diary - Episode 7- Customization|Dev Diary #7
+File:PAYDAY 3 - Dev Diary - Episode 8- Narrative & Sounds|Dev Diary #8
+</gallery>
+{{clr}}
+
+==References==
+{{Reflist}}
+
+{{Navbox PAYDAY 3}}
+
+{{Navbox games}}
+[[ru:PAYDAY 3]]
+[[de:PAYDAY 3]]
+[[Category:PAYDAY 3|*]]
+[[Category:Gameplay (Payday 3)]]

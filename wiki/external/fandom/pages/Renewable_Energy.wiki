@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Electrician|3|1|1|Shock Grenades now pulse {{color|skillpd3|2}} additional times before expiring.|Destroying a Zapper's battery or landmine restores {{color|skillpd3|1}} Shock Grenade.|image=Field Medic I Icon.png}}
+
+== Mechanics ==
+The Base version increases the number of pulses, and therefore the length of stun, by 2 additional pulses.
+
+The Aced version allows the heister to gain 1 Shock Grenade upon destroying the Battery on a Zapper or one of a Zapper's landmines.
+
+== Strategy ==
+As with almost every skill in the Electrician branch, each skill costs the bare minimum to invest into, whether Basic or Aced. The Basic version will increase the duration of the stun effect by releasing two extra pulses, synergizing well with Electrical Tenderizer. The Aced version is fairly situationally, but for any Mechanic on the move between Sentry Turrets, it is likely that a Zapper left to their own devices for any length of time will lead to such a heister encountering one or more landmines while making their rounds. At one point cost investment, this skill is not a definitive "pass".
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

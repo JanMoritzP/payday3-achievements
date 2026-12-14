@@ -1,0 +1,67 @@
+{{Game-Tabs|pd2=Smoke Bomb|pd3=Smoke Grenade}}
+The '''Smoke Grenade''' is an explosive throwable in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''.
+{{Pd3throwable
+|name = Smoke Grenade
+|image = Smoke Grenade Icon.png
+|image hud = Smoke Grenade HUD.png
+|unlock = Level 27
+|caption = Foes caught in your cloud aim worse and move slower. And if they've got asthma, they're fucked.
+|slot = Throwable
+|damage = 0
+|arm pen = 0
+|capacity = 3
+|radius = 10m
+|fuse= Thrown
+|int = PlayerSmokeGrenade
+}}
+== Overview ==
+The Smoke Grenade is an explosive device that begins a {{color|skillpd3|3}}-second fuse upon being thrown. Upon detonation, a cloud of smoke will be created, which dissipates after {{color|skillpd3|2}} seconds and reaches up to a {{color|skillpd3|10}} meters in total volume. Once thrown, the Smoke Grenade can bounce off surfaces. By default, players can carry up to {{color|skillpd3|3}} '''Smoke Grenades'''.
+
+Against enemies, the '''Smoke Grenade''' will cause affected enemies to miss {{color|skillpd3|70%}} of their shots. The smoke cloud created will cause [[Cloaker (Payday 3)|Cloakers]] that charge through the smoke to slow down. Additionally, the smoke cloud will not affect [[Bulldozer (Payday 3)|Bulldozers]].
+
+The [[Skills (Payday 3)|Fog Machine Subtree in the Ninja Tree]] offers upgrades to the Smoke Grenade.
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Large area of effect
+* Effective area distraction
+* Crowd control against civilians
+* Can be made lethal
+|cons=
+* Obstructs the vision of players inside the smoke
+* Ineffective against Bulldozers
+* Not suited for stealth
+}}
+
+== Strategies ==
+
+== Skill Upgrades ==
+{{SkillPD3New
+|Heavy Smoker|image=Heavy Smoker Icon.png|Ninja|Fog Machine|1|1|1|For every point in this skill line, the range of Smoke Grenades increases by {{color|skillpd3|4%}}.|The duration of Smoke Grenades increases by {{color|skillpd3|6%}} for every point in this skill line.
+}}
+{{SkillPD3New
+|Brain Fog|image=Brain Fog Icon.png|Ninja|Fog Machine|2|1|1|Enemies affected by your Smoke Grenade deal {{color|skillpd3|20%}} less damage while caught in its cloud. This effect will continue for {{color|skillpd3|5}} seconds after they escape the smoke.|This damage penalty increases to {{color|skillpd3|50%}}.
+}}
+{{SkillPD3New
+|Stockpile: Smoke Grenades|image=Stockpile Smoke Grenades Icon.png|Ninja|Fog Machine|2|1|1|If your loadout contains Smoke Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Smoke Grenade.|You now gain {{color|skillpd3|3}} additional Smoke Grenades at the start of a heist.
+}}
+{{SkillPD3New
+|Poisonous Gas|image=Poisonous Gas Icon.png|Ninja|Fog Machine|3|1|1|Enemies suffer {{color|skillpd3|10}} points of health damage per second while standing in your Smoke Grenade cloud. This does not affect Dozers and Naders.|The damage from your smoke clouds increases to {{color|skillpd3|25}} health points per second.
+}}
+{{SkillPD3New
+|Smokescreen|image=Smokescreen Icon.png|Ninja|Fog Machine|3|1|1|If you have any chance to Dodge, it doubles while you are standing in a Smoke Grenade's cloud. If you have no chance to Dodge, you instead gain {{color|skillpd3|25}}% Dodge.|Your Smoke Grenade clouds apply this Dodge bonus to all crew members. Multiple instances of this skill do not stack.
+}}
+{{SkillPD3New
+|Escape Artist|image=Escape Artist Icon.png|Ninja|Fog Machine|4|2|2|If you become downed with any Smoke Grenades in your possession, deploy a Smoke Grenade instead and gain a fixed {{color|skillpd3|100%}} chance to Dodge for {{color|skillpd3|6}} seconds. This ability refreshes after {{color|skillpd3|120}} seconds, and costs {{color|skillpd3|1}} down. No other modifiers affect this Dodge chance. It does not apply to fall damage or Zapper stuns.|While this ability is active, any headshot damage you inflict while standing in a Smoke Grenade's cloud increases by {{color|skillpd3|4444%}}.
+}}
+{{SkillPD3New
+|Scavenger|image=Scavenger Icon.png|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.|The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+}}
+
+== Trivia ==
+* The Smoke Grenade is based on the M18 Smoke Grenade.
+** Despite the outward design resembling the M18 closer, the Smoke Grenade dispenses white smoke, something exclusive to the M83 model. 
+* While the Nader's bandoleer features unique models for their gas grenades, the grenade they throw reuses the model of the standard Smoke Grenade.
+{{Navbox PD3 Weapons}}
+[[Category:Throwable weapons]]

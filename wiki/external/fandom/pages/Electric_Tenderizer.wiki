@@ -1,0 +1,12 @@
+{{SkillPD3New||Mechanic|Electrician|3|1|1|For each time a Shock Grenade pulse hit the same enemy, that enemy will take {{color|skillpd3|10%}} additional damage from all sources.|The damage bonus Shock Grenades inflict on enemies increases to {{color|skillpd3|25%}}.|image=Electric Tenderizer Icon.png}}
+
+== Mechanics ==
+The Base version makes an enemy 10% more vulnerable to '''any''' damage '''per times''' the amount of Shock Grenade pulses that affect that specific enemy.
+
+The Aced version raises this bonus from 10% to 25%.
+
+== Strategy ==
+At first glance, this skill seems underwhelming. It's a higher tier skill, with minimal cost, and seemingly and equally low return on investment. However, the most important aspect of this skill that should be noted upon taking is that this damage buff '''stacks per the amount of times the shock grenade pulses on them.''' As far as current understanding goes, this would either affect the epicenter (the range that the initial explosion takes place) and not more than only once on outlying enemies. Or, this could mean that every time electricity visually arcs across an enemy, they become more and more susceptible to damage '''regardless of how they were affected by the stun.''' More testing is needed to confirm which is the case. In either case, causing an enemy to become both incapable of moving and attacking as well as more vulnerable to damage is certainly worth thinking over, especially at such low point-cost.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Bound Grip
+|image        = SAG9 Bound Grip.png
+|source       = Swedish Weapon Pack
+|sourcedfrom  = Y
+|cost         = 100,000
+|stat_1       = Targeting Speed
+|stat_1_value = 15
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 15
+|stat_3       = Gun Kick Back Distance
+|stat_3_value = -15
+|comp         = <small>'''Assault Rifles:'''</small><br> [[Skogskrigare AG-9|{{color|dlc|Skogskrigare AG-9}}]]
+|trivia       = *The Bound Grip is based on a DIY wrap added on the standard Ak 5C grip.
+|int_name     = Grip_Julius_Wrap
+|}}

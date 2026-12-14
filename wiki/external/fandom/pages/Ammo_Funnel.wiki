@@ -1,0 +1,13 @@
+{{SkillPD3New||Soldier|Commando|4|3|4|If you kill an enemy that still has armor intact with an Assault Rifle or LMG, you will automatically receive their ammo drop.|Ammo gained from this skill goes directly into your Assault Rifle or LMG's magazine.}}
+
+== Mechanics ==
+The Basic Version of this skill will give the heister the enemy's ammo pickup automatically, so long as the enemy still had armor intact upon kill. This skill is only triggered by an Assault Rifle or LMG.
+
+The Aced version redirects the ammo pickup from your total ammo stockpile, directly into your Assault Rifle or LMG's magazine.
+
+== Strategy ==
+The Basic version of this skill strongly, but not entirely, alleviates needing to physically scour the map for more ammo. 
+
+The Aced version acts as an "infinite magazine." So long as the proper conditions are met, and the heister is using less ammo to kill than what is received from the pickup, then theoretically a heister should never need to reload their Assault Rifle or LMG. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

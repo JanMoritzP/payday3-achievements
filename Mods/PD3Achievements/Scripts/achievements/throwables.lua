@@ -4,23 +4,23 @@
 local GOAL = 100
 
 local LETHAL = {
-    { id = "frag_grenade",   name = "Frag Grenade" },   -- may be called "HE Grenade" in game
+    { id = "frag_grenade",   name = "Frag Grenade" },
     { id = "throwing_knife", name = "Throwing Knife" },
     { id = "gs50_mine",      name = "GS-50 Mine" },          -- wiki list 2026-12-10
     { id = "studsgranat_s18", name = "Studsgranat S18" },    -- wiki list 2026-12-10
     { id = "tomahawk",       name = "Tomahawk" },            -- wiki list 2026-12-10
-    { id = "shock_grenade",  name = "Shock Grenade" },  -- check: may be stun-only in your version, then move to NONLETHAL
+    { id = "shock_grenade",  name = "Shock Grenade" },  -- stuns; kills Shields, Zappers and Techies outright
 }
 local NONLETHAL = {
-    { id = "flashbang",      name = "Flashbang",     verb = "Blind or stun" },
+    { id = "flashbang",      name = "Flashbang Grenade", verb = "Blind or stun" },
     { id = "smoke_grenade",  name = "Smoke Grenade", verb = "Catch" , tail = " in smoke" },
 }
 
 local function define(R)
     local ids, count = {}, 0
     -- Skills let stun/smoke grenades kill too: small 20-kill achievements (counted via enemy.killed).
-    for _, t in ipairs({ { id = "shock_grenade", name = "Shock Grenade", title = "Shocking Results" },
-                         { id = "smoke_grenade", name = "Smoke Grenade", title = "Smoke Screen Assassin" } }) do
+    -- The shock grenade kills Shields, Zappers and Techies outright (wiki); the smoke grenade deals no damage.
+    for _, t in ipairs({ { id = "shock_grenade", name = "Shock Grenade", title = "Shocking Results" } }) do
         local id = "throwable_" .. t.id .. "_kills20"
         ids[id], count = true, count + 1
         R.define{ id = id, category = "Throwables", event = "enemy.killed", goal = 20, unit = "kills", name = t.title,

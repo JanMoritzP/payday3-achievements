@@ -1,0 +1,133 @@
+{{Weapon-Tabs|pd2=SpecOps|akimbo=Akimbo SpecOps|pd3=SG Compact-7}}
+{{Infobox weapon pd3
+|name           = SG Compact-7
+|image          = SG Compact-7 Icon.png
+|purchase       = 225,000
+|variant        = 225,000
+|unlock         = 65
+|slot           = 1
+|wtype          = 4
+|type           = 1
+|damage         = 59.2
+|armor_pen      = 1.4
+|rpm            = 960
+|mag            = 30
+|max_ammo       = 300
+|ammo_b_min     = 8
+|ammo_b_max     = 11
+|reload_min     = 1.900
+|reload_max     = 1.995
+|equip_time     = 0.267
+|unequip_time   = 0.433
+|falloff_1_dam  = 59.2
+|falloff_1_dist = 2000
+|falloff_2_dam  = 38
+|falloff_2_dist = 3000
+|falloff_3_dam  = 32
+|falloff_3_dist = 4000
+|crit_mult_1    = 1.20
+|crit_dist_1    = 2000
+|crit_mult_2    = 1.10
+|crit_dist_2    = 3000
+|crit_mult_3    = 1.00
+|crit_dist_3    = 4000
+|recoil         = 77
+|stability      = 42
+|accuracy       = 64
+|handling       = 54
+|int_name    = Compact7}}{{Description|A low-recoil personal defense weapon, for when you need to personally defend all the cash you stole.}}
+The '''SG Compact-7''' is a primary submachine gun in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]'', and can be purchased from the [[Crimebonds#Stealth_Collection|Hacker Crimebond]]. 
+
+==Overview==
+The SG Compact-7 can perform decently at medium ranges, though it performs best at closer ranges. Having the highest armor penetration of all SMGs in-game, the SG Compact-7 effectively handles most enemies. The SG Compact-7 also boasts very good recoil and overall handling stats even without any attachments. 
+
+SMGs are some of the most effective against [[Bulldozer (Payday 3)|Bulldozers]], mainly due to [[Multitasker]] being able to keep Bulldozers in a perpetual staggered state. Given the SG Compact-7's high armor penetration, this allows it to chip through Bulldozers' large armor pools quickly. 
+
+The weapon's main drawback is the high spread and somewhat lower health damage compared to other SMGs. The high spread forces players to momentarily stop firing the weapon to reset the weapon's spread. This makes it harder to use as effective crowd control. Because of the lower damage too, frequent reloads may
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*High fire rate
+*Good armor penetration
+*Average ammo capacity
+*High ammo pickup rate
+*Great recoil control
+*Fast reload
+|cons=
+*May need to reload often
+*Low health damage
+*High spread 
+}}
+
+==Available Modifications==
+<tabber>
+Sight=
+{{UniSigPis}}
+
+|-|Barrel Extension=
+{{UniExtPis}}
+
+|-|Magazine=
+{{UniMagWpn|SGC7|Compact7|the HK MP7 20-round magazine|the HK MP7 45-round magazine|a custom Magpul Original 4.6x30mm mag loop attached onto the default MP7 magazine|30|300|20|400|40|240}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerSMG}}
+
+|-|Perk=
+{{UniPerSMG}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+SGC7 Lycan Icon.png|{{color|white|'''{{Tooltip|Lycan|With a howl and a roar, this close-range beast lets you go for the throat. It can tear its way through just about anything, leaving only carnage and corpses in its wake.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]100<br><br>[[File:Icon Magazine Mod.png|24px]]Quick-Pull Mag<br>[[File:Icon Sight Mod.png|24px]]Slate RDS<br>[[File:Icon Stock Mod.png|24px]]Light Frame<br>[[File:Icon Vertical Grip Mod.png|24px]]Angled Ghost Grip<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Hot Lead|Whenever you do a critical hit, reduce the weapon's armor penetration by 10% of its base (down to 0%) but increase damage by 15% (max 150%) for 7 seconds. Critical hits refresh the timer.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Lycan
+|ammo_base=30 / 300
+|accuracy_base=64
+|handling_base=54
+|recoil_base=77
+|stability_base=42
+|ammo_preset=30 / 300
+|accuracy_preset=63
+|handling_preset=58
+|recoil_preset=76
+|stability_preset=42
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|negative|-1}}
+|handling_diff={{color|positive|+4}}
+|recoil_diff={{color|negative|-1}}
+|stability_diff={{color|gray|0}}
+|positive_stats={{color|positive|+15}} Reload Speed<br>{{color|postivie|+15}} Targeting Speed<br>{{color|positive|+10}} Sprint to Fire Speed<br>{{color|positive|+5}} Horizontal Recoil<br>{{color|positive|+5}} Overall Spread
+|negative_stats={{color|negative|-10}} Hipfire Spread<br>{{color|negative|-5}} Overall Recoil<br>{{color|negative|-5}} Overall Swap Speed<br>{{color|negative|-5}} Vertical Recoil
+}}
+</tabber>
+
+==Trivia==
+[[File:SGC7 Cottonmouth Icon.png|256px|right|thumb|"Just like its namesake, the Cottonmouth Viper, this weapon is geared for fast strikes. It’s fast on the reloads and low on weight. This truly is bullet mayhem in a light package." The description and icon for the Cottonmouth Iconic.]]
+*The SG Compact-7 is based on the Heckler & Koch MP7A1.
+*The description correctly classifies the weapon as a personal defense weapon, rather than a true submachine gun. 
+*Before Update 1.4.2, the empty reload for the SG Compact-7 saw the player performing an "HK slap" on the weapon. This would be impossible as the MP7 does not use a roller-delay blowback system, and thus wouldn't have the charging handle near the barrel.
+*The name of the Lycan Iconic is derived from the Lycanthrope, a mythical creature and another name for a werewolf.
+**The Lycan features a unique reticle, being based on the jaws of a werewolf.
+***The Lycan Iconic was the first Iconic to be added after the game's launch, and the first to provide an exclusive element to a Iconic weapon without being paid DLC or being an [[Infamous Rewards|Infamous Reward]].
+*The [[Zapper]] and [[Cloaker (Payday 3)|Cloaker]] use an exclusive variant of the SG Compact-7.
+*An additional Iconic for the SG Compact-7 remains in the files named Cottonmouth.
+**The Cottonmouth was likely set to have the Quick-Pull Mag, LED RDS, Light Frame, and Stub Grip.
+**As the description states, the Cottonmouth is named after the pit viper of the same name.
+***The description also references the deadly speed of the Cottonmouth's strikes.
+
+==Gallery==
+<gallery>
+File:SG Compact-7 Preview.jpg|Inventory preview of the SG Compact-7.
+File:SGC7 Lycan Preview.jpg|Inventory preview of the Lycan Iconic.
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

@@ -1,0 +1,18 @@
+{{SkillPD3
+|name= Strategist
+|basic= You can mark {{color|positive|1}} additional target. Your marks last {{color|positive|20}}% longer.
+<br/>
+|ace= You can mark {{color|positive|1}} additional target. Your marks last {{color|positive|20}}% longer.
+}}
+==Mechanics==
+Using the base version of this skill allows for an additional NPC to be marked, with that mark lasting {{color|positive|20}}% longer.
+<br>
+
+Using the aced version of this skill also allows for an additional NPC to be marked, with that mark lasting {{color|positive|20}}% longer.
+
+==Strategy== 
+The basic and aced version of this skill increases the total number and time of manual marking. Applying to both stealth and loud. Being able to mark multiple guards or civilians of interest during stealth can make it easier to keep track of their location.
+
+On loud, because of [[Assassin]] builds, having the ability to manually mark additional enemies and to have the duration of those marks extended can be extremely useful. Having those specific manual marks extended also allows for additional skills in the Strategist tree to be utilized even more.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,171 @@
+'''Colors''' are a customization option for both masks and weapons in ''[[PAYDAY 3]]''.
+
+Each color has an unlimited amount of uses and alter the appearance of masks and weapons. Multiple colors can be applied through [[Patterns (Payday 3)|patterns]] or [[Weapon Schemes|weapon schemes]] allow for it.
+
+==Blackmarket==
+''These colors are bought from [[Pedro Vicario]] for in-game money.''
+===Matte===
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Blue Color.png|{{Pd3infotip|Blue|color=#ffffff||Well, whoever you rob is gonna feel blue, that's for sure.}}
+Bright Firebrick Color.png|{{Pd3infotip|Bright Firebrick|color=#ffffff||You'll stand out a bit. Seething rage usually does.}}
+Bright Terracotta Gloss Color.png|{{Pd3infotip|Bright Terracotta Gloss|color=#ffffff||Glossy clay built entire civilizations, so it can probably build you up. Respect earned.}}
+Dark Gold Yellow Sheen Color.png|{{Pd3infotip|Dark Gold Yellow Sheen|color=#ffffff||As we know, gold just works. This version's a bit less gaudy. A humble brag.}}
+Dark Orchid Color.png|{{Pd3infotip|Dark Orchid|color=#ffffff||Sounds like the title of a novel, but it's an actual color. And it looks pretty sweet to boot.}}
+Dark Sea Green Sheen Color.png|{{Pd3infotip|Dark Sea Green Sheen|color=#ffffff||"It comes from the depths, bearing a horrid primal visage!" Make of that what you will.}}
+Dim Gray Color.png|{{Pd3infotip|Dim Gray|color=#ffffff||At times, it's just about going with something practical.}}
+Dim Gray Gloss Color.png|{{Pd3infotip|Dim Gray Gloss|color=#ffffff||You're a sneaky one, aren't you? Yeah, you are.}}
+Gleaming Dark Orchid Color.png|{{Pd3infotip|Gleaming Dark Orchid|color=#ffffff||It's distinct, in your face, and it really stands out in an ensemble.}}
+Glossy Black Color.png|{{Pd3infotip|Glossy Black|color=#ffffff||C'mon, it just works.}}
+Green Color.png|{{Pd3infotip|Green|color=#ffffff||Green means go!}}
+Green Gloss Color.png|{{Pd3infotip|Green Gloss|color=#ffffff||Whenever you add a bit of gloss and shine, it just pops more. I'd say go for it.}}
+Light Gray Color.png|{{Pd3infotip|Light Gray|color=#ffffff||Not much to say. It's...utilitarian?}}
+Light Salmon Pink Gloss Color.png|{{Pd3infotip|Light Salmon Pink Gloss|color=#ffffff||Omega-3 aside, the color has a tasteful sophistication going for it.}}
+Light Sea Green Sheen Color.png|{{Pd3infotip|Light Sea Green Sheen|color=#ffffff||Such placid tropical waters...probably shark infested.}}
+Light Steel Blue Gloss Color.png|{{Pd3infotip|Light Steel Blue Gloss|color=#ffffff||Ain't gonna lie. Slapping this on a weapon is gonna make it look 3D printed. Modern!}}
+Lustrous Pink Color.png|{{Pd3infotip|Lustruous Pink|color=#ffffff||Pretty close to bubblegum pink. You're all fun and games!}}
+Moccasin Color.png|{{Pd3infotip|Moccasin|color=#ffffff||Apply this in the right places, and your look will be stylish and smooth.}}
+Paint Stripper Color.png|{{Pd3infotip|Paint Stripper|color=#ffffff||Removes color from the affected area.}}
+Pale Turquoise Color.png|{{Pd3infotip|Pale Turquoise|color=#ffffff||Bold for sure, and quite stylish.}}
+Polished Blue Color.png|{{Pd3infotip|Polished Blue|color=#ffffff||Its a shiny blue; it's pretty neat. You know, try it out.}}
+Red Color.png|{{Pd3infotip|Red|color=#ffffff||Let's say "Falcogini Red." Yeah, let's go with that.}}
+Red Shine Color.png|{{Pd3infotip|Red Shine|color=#ffffff||Now we're talking! We're truly getting into sports car territory.}}
+Rose Pink Color.png|{{Pd3infotip|Rose Pink|color=#ffffff||If anything, it will make you look approachable.}}
+Royal Blue Gloss Color.png|{{Pd3infotip|Royal Blue|color=#ffffff||You are the captain now! Ahoy, matey!}}
+Shiny Bright Gray Color.png|{{Pd3infotip|Shiny Bright Gray|color=#ffffff||You, adding some shine to the gray definitely helps.}}
+Shiny Yellow Color.png|{{Pd3infotip|Shiny Yellow|color=#ffffff||Now that it's shinier, maybe the people you have at gunpoint WILL appreciate this upbeat color.}}
+Silver Gray Color.png|{{Pd3infotip|Silver Gray|color=#ffffff||Not full-on gray or full-on white; a smooth in-between.}}
+Slick Dark Rosy Brown Color.png|{{Pd3infotip|Slick Dark Rosy Brown|color=#ffffff||The sci-fi horror spaceship color. Neat!}}
+Smooth Forest Green Color.png|{{Pd3infotip|Smooth Forest Green|color=#ffffff||Ah, memories of picnics in the bright forest fields. This color evokes nostalgia, and it'll make your gear look pretty damn dope.}}
+Smooth Maroon Color.png|{{Pd3infotip|Smooth Maroon|color=#ffffff||Tasty. This one's got a nice smoothness that is hard to beat.}}
+Spring Green Color.png|{{Pd3infotip|Spring Green|color=#ffffff||Ah, spring. A time of bringing in the new. I have a good guess what you're gonna bring in...}}
+Steel Blue Color.png|{{Pd3infotip|Steel Blue|color=#ffffff||Subtle, but classic and compelling. Hard to go wrong with this one.}}
+Yellow Color.png|{{Pd3infotip|Yellow|color=#ffffff||It's said that this color makes people feel happy and upbeat. You might be the only one who appreciates it, given the circumstances.}}
+Yellow Green Color.png|{{Pd3infotip|Yellow Green|color=#ffffff||Perfect for a bright summer day. Even when under fire.}}
+</gallery>
+
+===Reflective===
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Black Chrome Color.png|{{Pd3infotip|Black Chrome|color=#ffffff||Pure edginess. You have nothing to apologize for!}}
+Black Silver Chrome Color.png|{{Pd3infotip|Black Silver Chrome|color=#ffffff||Is that boss music? I definitely hear boss music!}}
+Blue Green Chrome Color.png|{{Pd3infotip|Blue Green Chrome|color=#ffffff||Perfect for a hover car. But you know, this would make anything look futuristic.}}
+Brass Varnish Color.png|{{Pd3infotip|Brass Varnish|color=#ffffff||This one is smooth. It has that luxurious feel, but with a hint of ruggedness.}}
+Copper Chrome Color.png|{{Pd3infotip|Copper Chrome|color=#ffffff||It looks badass! Ruggedness with an air of history.}}
+Copper Varnish Color.png|{{Pd3infotip|Copper Varnish|color=#ffffff||Classic clean look. And if you put it on a gun? Forget about it.}}
+Dark Orchid Purple Chrome Color.png|{{Pd3infotip|Dark Orchid Purple Chrome|color=#ffffff||Long name for a complex look. Alright, it's not that complex. It's just goddamn awesome!}}
+Deep Sea Chrome Color.png|{{Pd3infotip|Deep Sea Chrome|color=#ffffff||You can probably bet good money that if killer robots show up, this is gonna be in their color palette. Just wait and see!}}
+Firebrick Varnish Color.png|{{Pd3infotip|Firebrick Varnish|color=#ffffff||This color, with this sheen? It's downright superhero party!}}
+Forest Green Chrome Color.png|{{Pd3infotip|Forest Green Chrome|color=#ffffff||Speaking frankly, this has more of a killer insect look to it than anything "leafy". And there is something oddly alluring about that.}}
+Gold Chrome Color.png|{{Pd3infotip|Gold Chrome|color=#ffffff||Braggy, ostentatious, and definitely over the top. Perfect!}}
+Golden Varnish Color.png|{{Pd3infotip|Golden Varnish|color=#ffffff||It's gold. Enough said.}}
+Gun Blue Varnish Color.png|{{Pd3infotip|Gun Blue Varnish|color=#ffffff||This can make anything look pretty cool, but c'mon. You kind of have to try it on a gun.}}
+Gun Gray Varnish Color.png|{{Pd3infotip|Gun Gray Varnish|color=#ffffff||Not only does it look pretty damn cool, but the name alone should be a selling point.}}
+Light Bronze Chrome Color.png|{{Pd3infotip|Light Bronze Chrome|color=#ffffff||It signals sturdy stability and polished grit. And these are things we all can appreciate.}}
+Night Sky Chrome Color.png|{{Pd3infotip|Night Sky Chrome|color=#ffffff||This is serene, yet powerful and adrenaline-inducing.}}
+Olive Green Varnish Color.png|{{Pd3infotip|Olive Green Varnish|color=#ffffff||The varnish will make this one pop a bit more. Use it to get a fierce, harsh look.}}
+Purple Varnish Color.png|{{Pd3infotip|Purple Varnish|color=#ffffff||Play, and kind of a chic in a vulgar sort of way. Let's call it your fashion statement.}}
+Sienna Chrome Color.png|{{Pd3infotip|Sienna Chrome|color=#ffffff||This goes well wit just about anything. A bit of a standard chameleon. Wait, what?}}
+Vermillion Chrome Color.png|{{Pd3infotip|Vermillion Chrome|color=#ffffff||Dark, mysterious and slick beyond belief. This truly makes a statement...the jury is still out on what the hell that statement is, though.}}
+</gallery>
+==Renown==
+These '''Colors''' are only earned by progressing to the next Renown Level. Each of these '''Colors''' will be chosen at random at the pool of '''Colors'''. These '''Colors''' are given out in sets, with there being {{color|skillpd3|10}} total '''Colors''' in each set.
+===Bills Set===
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bad Print Color.png|{{Pd3infotip|Bad Print|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Blood Money Color.png|{{Pd3infotip|Blood Money|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Cash Out Color.png|{{Pd3infotip|Cash Out|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Gold Standard Color.png|{{Pd3infotip|Gold Standard|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Money Launder Color.png|{{Pd3infotip|Money Launder|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Play Money Color.png|{{Pd3infotip|Play Money|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Pocket Cash Color.png|{{Pd3infotip|Pocket Cash|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Rusted Stacks Color.png|{{Pd3infotip|Rusted Stacks|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Silver Cash Color.png|{{Pd3infotip|Silver Cash|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+Sun Bleached Color.png|{{Pd3infotip|Sun Bleached|color=#00A9ff||It's a bit on the nose, but hey, if it works, it works. Sure, you'll wear your motivation on your sleeve (or face in this instance), but there is something appealing about its brash and upfront honesty.}}
+</gallery>
+===Cloud===
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bad Wine Color.png|{{Pd3infotip|Bad Wine|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Burning Horizon Color.png|{{Pd3infotip|Burning Horizon|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Desert Echo Color.png|{{Pd3infotip|Desert Echo|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Mustard Gas Color.png|{{Pd3infotip|Mustard Gas|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Poisoned Sky Color.png|{{Pd3infotip|Poisoned Sky|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Pure Lilac Color.png|{{Pd3infotip|Pure Lilac|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Soft Mint Color.png|{{Pd3infotip|Soft Mint|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Steel Sky Color.png|{{Pd3infotip|Steel Sky|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Washed Out Color.png|{{Pd3infotip|Washed Out|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+Weird Sky Color.png|{{Pd3infotip|Weird Sky|color=#00A9ff||Soft, yet hard. There is a sway to it that speaks to you. Will you use it for camouflage, or to stand out and make a statement? It's all up to you, buddy.}}
+</gallery>
+===Digital===
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bubblegum Apocalypse Color.png|{{Pd3infotip|Bubblegum Apocalypse|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Candy Funk Color.png|{{Pd3infotip|Candy Funk|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Cracked Veneer Color.png|{{Pd3infotip|Cracked Veneer|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Desert Snake Color.png|{{Pd3infotip|Desert Snake|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight.}}
+Fractured Claret Color.png|{{Pd3infotip|Fractured Claret|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Hail & Sleet Color.png|{{Pd3infotip|Hail & Sleet|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Icy Depth Color.png|{{Pd3infotip|Icy Depth|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Mottled & Sharp Bright Color.png|{{Pd3infotip|Mottled & Sharp Bright|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Mottled & Sharp Dark Color.png|{{Pd3infotip|Mottled & Sharp Dark|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+Shifty Industrial Color.png|{{Pd3infotip|Shifty Industrial|color=#00A9ff||From city heists to desert ambushes, this camo suits every scenario with style. Ideal for stealthy raids or bold entries, it's perfect for industrial settings or casual Friday heists. This design ensures you're ready to dominate, whether hidden or in plain sight}}
+</gallery>
+===Dragon===
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Ancient One Color.png|{{Pd3infotip|Ancient One|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Bamboo Spirit Color.png|{{Pd3infotip|Bamboo Spirit||color=#00A9ff|Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Chi Guardian Color.png|{{Pd3infotip|Chi Guardian|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Fire Scaled Color.png|{{Pd3infotip|Fired Scaled|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Forest Serpent Color.png|{{Pd3infotip|Fprest Serpent|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Pond Dweller Color.png|{{Pd3infotip|Pond Dweller|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Progenitor Color.png|{{Pd3infotip|Progenitor|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Sand Wyrm Color.png|{{Pd3infotip|Sand Wyrm|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Sky King Color.png|{{Pd3infotip|Sky King|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+Warrior's Zeal Color.png|{{Pd3infotip|Warrior's Zeal|color=#00A9ff||Magical, ferocious, wise, and clandestine. The wisdom from the ancient ones should not be ignored, for they may guide your spirit, as well as your next shot. Take heed, and choose wisely.}}
+</gallery>
+===Graffiti===
+<tabber>Colors=
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Dark Phonk Color.png|{{Pd3infotip|Dark Phonk|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Desert Scribe Color.png|{{Pd3infotip|Desert Scribe|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Firehouse Color.png|{{Pd3infotip|Firehouse|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Frozen Art Color.png|{{Pd3infotip|Frozen Art|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Mango Punch Color.png|{{Pd3infotip|Mango Punch|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Strawberry Sweet Color.png|{{Pd3infotip|Strawberry Sweet|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Tropical Candy Color.png|{{Pd3infotip|Tropical Candy|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Underpass Color.png|{{Pd3infotip|Underpass|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Urban Park Color.png|{{Pd3infotip|Urban Color|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+Verdant Color.png|{{Pd3infotip|Verdant|color=#00A9ff||You can't find an overpass, tunnel, or bridge in the city that hasn't tagged. But there is something homely and familiar about it. So, why not carry that slice of the city with you? Home, sweet home.}}
+</gallery>
+|-|Trivia=
+*The '''Graffiti Color''' set features a reference to "Shadow Wizard Money Gang" meme.
+</tabber>
+
+===Patched===
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Broken Paint Color.png|{{Pd3infotip|Broken Color|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+City Breeze Color.png|{{Pd3infotip|City Breeze|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Deep Claret Color.png|{{Pd3infotip|Deep Claret|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Desert Scorpion Color.png|{{Pd3infotip|Desert Scorpion|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Icy Sleet Color.png|{{Pd3infotip|Icy Sleet|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Killer Wasp Color.png|{{Pd3infotip|Killer Wasp|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Neon Punk Color.png|{{Pd3infotip|Neon Punk|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Sprawl Shooter Color.png|{{Pd3infotip|Sprawl Shooter|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Spring Flow Color.png|{{Pd3infotip|Spring Flow|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+Winter Street Color.png|{{Pd3infotip|Winter Street Color|color=#00A9ff||Simple and clean! Classic camo always works, and as you have many color potions, you can blend in just about anywhere.}}
+</gallery>
+==Crimebonds==
+===Brute Force===
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each color can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Reckless Use Icon.png|{{Pd3infotip|Reckless Use|color=#fd6800||Heads up! Saws are potentially harmful to your health if applied to the skull.<br><br>'''{{color|crimebond|THIS IS AN ANARCHIST CRIMEBOND ITEM!}}'''}}
+</gallery>
+===Guns Blazin'===
+''Requires the [[Guns Blazin' Crimebond]] DLC. Once purchased, each color can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Spray of the Dead Icon.png|{{Pd3infotip|Spray of the Dead|color=#fd6800||Colorful, but poignant. Wrap your instruments of violence and death in the celebratory patterns of death.<br><br>'''{{color|crimebond|THIS IS A DESPERADO CRIMEBOND ITEM!}}'''}}
+</gallery>
+===Tom Clancy's Ghost Recon===
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each color can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Rattlesnake Camo Icon.png|{{Pd3infotip|Rattlesnake Camo|color=#fd6800||Coiled and ready to strike. Poke the snake, and get hit with deadly precision.<br><br>'''{{color|crimebond|THIS IS A KOZAK CRIMEBOND ITEM!}}'''}}
+</gallery>
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

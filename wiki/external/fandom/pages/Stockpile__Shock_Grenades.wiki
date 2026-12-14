@@ -1,0 +1,12 @@
+{{SkillPD3New
+||image=Stockpile Shock Grenades Icon.png|Mechanic|Electrician|2|1|2|If your loadout contains Shock Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Shock Grenade.|You now gain {{color|skillpd3|3}} additional Shock Grenades at the start of a heist.
+}}
+==Mechanics==
+The Base version raises the total amount of [[Shock Grenade|Shock Grenades]] by {{color|skillpd3|1}}.
+
+The Aced version raises the total amount of Shock Grenades by {{color|skillpd3|3}}.
+==Strategy==
+When Aced, this allows for the ability to carry {{color|skillpd3|7}} total Shock Grenades. Otherwise there is not much inheriet strategy.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

@@ -1,0 +1,9 @@
+{{SkillPD3|name=Walk the Walk|exp=1000|basic=As long as you are unmasked and have {{color|rush|RUSH}}, cameras can't detect you trespassing in private areas. (They will still detect you performing an illegal action.)|image=Walk The Walk|tree=Grifter|tier=2}}
+
+== Mechanics ==
+As long as a heister has the {{color|rush|RUSH}} buff, cameras cannot detect you trespassing [[Social Stealth|Private Areas]], which ordinarily would lead to a guard to investigate your last-seen position.
+
+== Strategy ==
+Walk The Walk is a must-have skill in stealth builds. Although only useful in unmasked stealth situations and completely useless once the heist goes loud, most heists contain sections that have more Private Areas than Secure Areas, which this skill comes into play by allowing players to walk into certain areas freely (save for the guards, who are unaffected by this skill). However, Cameras can still detect you performing illegal actions, which incldues stealing items, lockpicking doors, hacking phones (that are on a guard or employee's back pocket), or trespassing into Secure Areas.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

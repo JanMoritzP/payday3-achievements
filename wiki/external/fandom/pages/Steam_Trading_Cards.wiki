@@ -1,0 +1,277 @@
+All three games in the ''PAYDAY'' series have a number of '''[[w:c:steamtradingcards|Steam Trading Cards]]''', virtual cards earned by playing games on [http://steamcommunity.com/tradingcards Steam], that players can use to craft badges and earn rewards. Aside from random drops during initial gameplay, additional ones can be acquired through trading, opening booster packs and/or purchasing from the Steam Marketplace.
+
+==Trading Cards==
+<tabber>PAYDAY: The Heist=
+''[[w:c:steamtradingcards:PAYDAY: The Heist|PAYDAY: The Heist]]'' had Steam trading card support added on July 24th, 2013. There are 9 cards in the series, and you'll receive 5 cards at random for purchasing and playing the game.
+
+'''Regular Cards'''
+<gallery position="center" widths="125" columns="5" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+Clear the Street.png|{{Mask tooltip|Clear the Street|color=value|Clear the Street full.jpg|{{Quote|Hoxton has been doing heists since he was in his early 20's. Here he gets to show the rest of the crew how he handles himself in a downtown heist.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 1 of 9.}}
+Explosive Trading Card.png|{{Mask tooltip|Explosive|color=value|Explosive full.jpg|{{Quote|Wolf has always had a certain urge to tinker with things and then blow them up. Being a technician has made him combine his two favorite hobbies into one.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 2 of 9.}}
+High Security.png|{{Mask tooltip|High Security|color=value|High Security full.jpg|{{Quote|Not only does Wolf enjoy tinkering and blowing things up, he also is a stealth artist. Able to move around in high security areas without being noticed - it's almost like he's a ghost.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 3 of 9.}}
+Hunting Time.png|{{Mask tooltip|Hunting Time|color=value|Hunting Time full.jpg|{{Quote|Dallas shows an infectious side of himself while providing cover fire to his crew.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 4 of 9.}}
+Job Well Done.png|{{Mask tooltip|Job Well Done|color=value|Job Well Done full.jpg|{{Quote|Bain says 'Job well done' as the PAYDAY gang takes a moment and witness the destruction, mayhem and massive amounts of loot they've made for themselves.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 5 of 9.}}
+Need a Doctor.png|{{Mask tooltip|Need a Doctor|color=value|Need a Doctor full.jpg|{{Quote|The PAYDAY gang goes to heist Mercy Hospital with clinical perfection. Dressing up as doctors, the gang gets access to the infection ward where a contaminated patient needs to be drained on some blood - for science, but mostly for money.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 6 of 9.}}
+Pool Repair.png|{{Mask tooltip|Pool Repair|color=value|Pool Repair full.jpg|{{Quote|Dallas, Hoxton, Wolf and Chains take a moment to relax in the Sunshine State while doing some pool repair work. Who knows, maybe they'll go on permanent vacation after this.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 7 of 9.}}
+The Crew.png|{{Mask tooltip|The Crew|color=value|The Crew full.jpg|{{Quote|The classic montage of the PAYDAY crew - Dallas, Hoxton, Wolf and Chains.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 8 of 9.}}
+Through the Flames.png|{{Mask tooltip|Through the Flames|color=value|Through the Flames full.jpg|{{Quote|The crew fends of any remaining law enforcers, as they wait for Alex to pick up the loot by chopper. The only way out afterwards - down through the fire, into the sewers...|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 9 of 9.}}
+</gallery>
+
+'''Foil Cards'''
+
+There's a 1% chance to get a foil card instead of a regular card. A full set of these special cards can be used to craft a rare Foil badge.
+<gallery position="center" widths="125" columns="5" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+Clear the Street-Foil.png|{{color|value|'''Clear the Street'''}}
+Explosive Trading Card-Foil.png|{{color|value|'''Explosive'''}}
+High Security-Foil.png|{{color|value|'''High Security'''}}
+Hunting Time-Foil.png|{{color|value|'''Hunting Time'''}}
+Job Well Done-Foil.png|{{color|value|'''Job Well Done'''}}
+Need a Doctor-Foil.png|{{color|value|'''Need a Doctor'''}}
+Pool Repair-Foil.png|{{color|value|'''Pool Repair'''}}
+The Crew-Foil.png|{{color|value|'''The Crew'''}}
+Through the Flames-Foil.png|{{color|value|'''Through the Flames'''}}
+</gallery>
+|-|PAYDAY 2=
+''[[w:c:steamtradingcards:PAYDAY 2|PAYDAY 2]]'' had Steam trading card support added on August 16th, 2013. There are 9 cards in the series, and you'll receive 5 cards at random for purchasing and playing the game.
+
+'''Regular Cards'''
+<gallery position="center" widths="125" columns="5" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+PAYDAY 2 Card 1.png|{{Mask tooltip|Bain|color=value|PAYDAY 2 Card art 1.jpg|{{Quote|The shadowy figure behind Crime.net. No one, not even the crew, has ever met Bain, and his contact with the contacts and the crew is carefully managed to ensure minimum risk to all parties.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 1 of 9.}}
+PAYDAY 2 Card 2.png|{{Mask tooltip|Chains|color=value|PAYDAY 2 Card art 2.jpg|{{Quote|As a teenager, Chains always got into trouble. After years of jumping between foster homes and juvenile institutions , he ended up in the military. There he became an excellent soldier but he always hated being told what to do.<br><br>Chains left the military and became a soldier of fortune, offering his military expertise to the highest bidder.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 2 of 9.}}
+PAYDAY 2 Card 3.png|{{Mask tooltip|Dallas|color=value|PAYDAY 2 Card art 3.jpg|{{Quote|Experienced, cunning, methodical. At the age of 30 he tried to play two of Chicago's mob families against each other. It went south and several mob bosses ordered Dallas' head on a plate, but somehow he managed to go underground and survive. After things calmed down he worked his way back up the criminal ladder.<br><br>Now he's the face that everyone fears.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 3 of 9.}}
+PAYDAY 2 Card 4.png|{{Mask tooltip|The Elephant|color=value|PAYDAY 2 Card art 4.jpg|{{Quote|John Henry Simmons, called the Elephant by press. A dirty Republican Congressman with mysterious connections that go all the way to the top.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 4 of 9.}}
+PAYDAY 2 Card 5.png|{{Mask tooltip|Hector|color=value|PAYDAY 2 Card art 5.jpg|{{Quote|A detail-oriented former business administrator, Hector is the biggest drug trafficker on the Eastern Seaboard and next in line for leadership of the Sinaloan Cartel in Mexico.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 5 of 9.}}
+PAYDAY 2 Card 6.png|{{Mask tooltip|Hoxton|color=value|PAYDAY 2 Card art 6.jpg|{{Quote|Hoxton could never hold a job even if his life would depend on it. His life style turned him to a life of cons and burglary. His debts grew, as did his collection of enemies from years of swindlery. He needed to gather larger and larger sums of money to keep the loan sharks at bay. He committed his first major felony at the age of 24 and the stakes have only increased since.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 6 of 9.}}
+PAYDAY 2 Card 7.png|{{Mask tooltip|Torn Page of the Guide of Bain|color=value|PAYDAY 2 Card art 7.jpg|{{Quote|A torn page from the Guide of Bain. What does it mean?<br><br>"A great tailor does little cutting" - Tao te Ching, Lao Zi, 6th Century B.C.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 7 of 9.}}
+PAYDAY 2 Card 8.png|{{Mask tooltip|Vlad|color=value|PAYDAY 2 Card art 8.jpg|{{Quote|A Ukrainian who used to be a feared enforcer in the Russian motherland, Vlad's been running his own extortion and crime racket in DC out of his local bakery for years.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 8 of 9.}}
+PAYDAY 2 Card 9.png|{{Mask tooltip|Wolf|color=value|PAYDAY 2 Card art 9.jpg|{{Quote|Wolf was a law abiding citizen for most of his life. During the worldwide economic slump of the late 2000's, Wolf's company temporarily had only one client that got cold feet and wanted out. His company went bankrupt.<br><br>He now pursues a criminal career with the same determination that drove him when he used to run his company.<br><br>PAYDAY 2 is an action-packed, four-player co-op shooter that once again lets gamers don the masks of the original PAYDAY crew - Dallas, Hoxton, Wolf and Chains - as they descend on Washington DC for an epic crime spree.|Card description}}|{{color|value|'''SERIES:'''}} 1.|{{color|value|'''CARD NUMBER:'''}} 9 of 9.}}
+</gallery>
+
+'''Foil Cards'''
+
+There's a 1% chance to get a foil card instead of a regular card. A full set of these special cards can be used to craft a rare Foil badge.
+<gallery position="center" widths="125" columns="5" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+PAYDAY 2 Foil 1.png|{{color|value|'''Bain'''}}
+PAYDAY 2 Foil 2.png|{{color|value|'''Chains'''}}
+PAYDAY 2 Foil 3.png|{{color|value|'''Dallas'''}}
+PAYDAY 2 Foil 4.png|{{color|value|'''The Elephant'''}}
+PAYDAY 2 Foil 5.png|{{color|value|'''Hector'''}}
+PAYDAY 2 - Hoxton (foil).png|{{color|value|'''Hoxton'''}}
+PAYDAY 2 Foil 7.png|{{color|value|'''Torn Page of the Guide of Bain'''}}
+PAYDAY 2 Foil 8.png|{{color|value|'''Vlad'''}}
+PAYDAY 2 Foil 9.png|{{color|value|'''Wolf'''}}
+</gallery>
+|-|PAYDAY 3=
+''[[w:c:steamtradingcards:PAYDAY 3|PAYDAY 3]]'' had Steam trading card support added on June 27th, 2024. There are 12 cards in the series, and you'll receive 5 cards at random for purchasing and playing the game.
+<gallery position="center" widths="125" columns="6" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+Bulldozer Card.png|{{Mask tooltip|Bulldozer|color=skillpd3|Bulldozer Card Art.jpg|{{Quote|Excessive force is my middle name!|Card description}}|{{color|skillpd3|'''SERIES:'''}} 1.|{{color|skillpd3|'''CARD NUMBER:'''}} 1 of 12.}}
+Chains Card.png|{{Mask tooltip|Chains|color=skillpd3|Chains Card Art.jpg||{{color|skillpd3|'''SERIES:'''}} 2.|{{color|skillpd3|'''CARD NUMBER:'''}} 2 of 12.}}
+Cloaker Card.png|{{Mask tooltip|Cloaker|color=skillpd3|Cloaker Card Art.jpg|{{Quote|Have trouble getting up?|Card description}}|{{color|skillpd3|'''SERIES:'''}} 3.|{{color|skillpd3|'''CARD NUMBER:'''}} 3 of 12.}}
+Dallas Card.png|{{Mask tooltip|Dallas|color=skillpd3|Cloaker Card Art.jpg|{{Quote|Alright, guys, it's a simple job...|Card description}}|{{color|skillpd3|'''SERIES:'''}} 4.|{{color|skillpd3|'''CARD NUMBER:'''}} 4 of 12.}}
+Hoxton Card.png|{{Mask tooltip|Hoxton|color=skillpd3|Hoxton Card Art.jpg||{{color|skillpd3|'''SERIES:'''}} 5.|{{color|skillpd3|'''CARD NUMBER:'''}} 5 of 12.}}
+Joy Card.png|{{Mask tooltip|Joy|color=skillpd3|Joy Card Art.jpg||{{color|skillpd3|'''SERIES:'''}} 6.|{{color|skillpd3|'''CARD NUMBER:'''}} 6 of 12.}}
+Nader Card.png|{{Mask tooltip|Nader|color=skillpd3|Nader Card Art.jpg|{{Quote|You getting choked up!?|Card description}}|{{color|skillpd3|'''SERIES:'''}} 7.|{{color|skillpd3|'''CARD NUMBER:'''}} 7 of 12.}}
+Pearl Card.png|{{Mask tooltip|Pearl|color=skillpd3|Pearl Card Art.jpg||{{color|skillpd3|'''SERIES:'''}} 8.|{{color|skillpd3|'''CARD NUMBER:'''}} 8 of 12.}}
+S.W.A.T. Card.png|{{Mask tooltip|S.W.A.T.|color=skillpd3|S.W.A.T. Card Art.jpg|{{Quote|Where are the reinforcements!?|Card description}}|{{color|skillpd3|'''SERIES:'''}} 9.|{{color|skillpd3|'''CARD NUMBER:'''}} 9 of 12.}}
+Shield Card.png|{{Mask tooltip|Shield|color=skillpd3|Shield Card Art.jpg|{{Quote|Shield’s up. Stay behind me!|Card description}}|{{color|skillpd3|'''SERIES:'''}} 10.|{{color|skillpd3|'''CARD NUMBER:'''}} 10 of 12.}}
+Wolf Card.png|{{Mask tooltip|Wolf|color=skillpd3|Wolf Card Art.jpg||{{color|skillpd3|'''SERIES:'''}} 11.|{{color|skillpd3|'''CARD NUMBER:'''}} 11 of 12.}}
+Zapper Card.png|{{Mask tooltip|Zapper|color=skillpd3|Zapper Card Art.jpg|{{Quote|Shocked to see me!?|Card description}}|{{color|skillpd3|'''SERIES:'''}} 12.|{{color|skillpd3|'''CARD NUMBER:'''}} 12 of 12.}}
+</gallery>
+
+'''Foil Cards'''
+
+There's a 1% chance to get a foil card instead of a regular card. A full set of these special cards can be used to craft a rare Foil badge.
+<gallery position="center" widths="125" columns="6" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+Bulldozer Card Foil.png|{{color|skillpd3|'''Bulldozer'''}}
+Chains Card Foil.png|{{color|skillpd3|'''Chains'''}}
+Cloaker Card Foil.png|{{color|skillpd3|'''Cloaker'''}}
+Dallas Card Foil.png|{{color|skillpd3|'''Dallas'''}}
+Hoxton Card Foil.png|{{color|skillpd3|'''Hoxton'''}}
+Joy Card Foil.png|{{color|skillpd3|'''Joy'''}}
+Nader Card Foil.png|{{color|skillpd3|'''Nader'''}}
+Pearl Card Foil.png|{{color|skillpd3|'''Pearl'''}}
+S.W.A.T. Card Foil.png|{{color|skillpd3|'''S.W.A.T.'''}}
+Shield Card Foil.png|{{color|skillpd3|'''Shield'''}}
+Wolf Card Foil.png|{{color|skillpd3|'''Wolf'''}}
+Zapper Card Foil.png|{{color|skillpd3|'''Zapper'''}}
+</gallery>
+|-|Booster Packs=
+<gallery position="center" widths="125" columns="2" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+Payday_booster.png|''PAYDAY: The Heist'' 3-card booster pack.
+PAYDAY_2_Booster.png|''PAYDAY 2'' 3-card booster pack.
+PD3 Booster Pack.png|''PAYDAY 3'' 3-card booster pack.
+</gallery>
+|-|Steam Events=
+
+'''Regular Cards'''
+<gallery position="center" widths="125" columns="2" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+Snow Globe 4.png|Holiday Sale 2013 - Snow Globe #4
+Bob.png|{{color|value|'''Summer Sale 2015 - Bob'''}}
+</gallery>
+
+'''Foil Cards'''
+
+<gallery position="center" widths="125" columns="2" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" spacing="small" hideaddbutton="true">
+Snow Globe 4 (foil).png|Holiday Sale 2013 - Snow Globe #4
+Bob (foil).png|{{color|value|'''Summer Sale 2015 - Bob'''}}
+</gallery>
+</tabber>
+
+==Card Artworks==
+<tabber>PAYDAY: The Heist=
+<gallery position="center" widths="125" columns="5" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+PAYDAY Card art 1.jpg|Clear the Street
+PAYDAY Card art 2.jpg|Explosive
+PAYDAY Card art 3.jpg|High Security
+PAYDAY Card art 4.jpg|Hunting Time
+PAYDAY Card art 5.jpg|Job Well Done
+PAYDAY Card art 6.jpg|Need a Doctor
+PAYDAY Card art 7.jpg|Pool Repair
+PAYDAY Card art 8.jpg|The Crew
+PAYDAY Card art 9.jpg|Through the Flames
+</gallery>
+|-|PAYDAY 2=
+<gallery position="center" widths="125" columns="5" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+PAYDAY 2 Card art 1.jpg|Bain
+PAYDAY 2 Card art 2.jpg|Chains
+PAYDAY 2 Card art 3.jpg|Dallas
+PAYDAY 2 Card art 4.jpg|The Elephant
+PAYDAY 2 Card art 5.jpg|Hector
+PAYDAY 2 Card art 6.jpg|Hoxton
+PAYDAY 2 Card art 7.jpg|Torn Page of the Guide of Bain
+PAYDAY 2 Card art 8.jpg|Vlad
+PAYDAY 2 Card art 9.jpg|Wolf
+</gallery>
+|-|PAYDAY 3=
+<gallery position="center" widths="125" columns="6" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+Bulldozer Card Art.jpg|Bulldozer
+Chains Card Art.jpg|Chains
+Cloaker Card Art.jpg|Cloaker
+Dallas Card Art.jpg|Dallas
+Hoxton Card Art.jpg|Hoxton
+Joy Card Art.jpg|Joy
+Nader Card Art.jpg|Nader
+Pearl Card Art.jpg|Pearl
+S.W.A.T. Card Art.jpg|S.W.A.T.
+Shield Card Art.jpg|Shield
+Wolf Card Art.jpg|Wolf
+Zapper Card Art.jpg|Zapper
+</gallery>
+|-|Steam Events=
+<gallery position="center" widths="125" columns="2" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+Snow Globe 4 (art).jpg|Holiday Sale 2013 - Snow Globe #4
+Bob (art).jpg|Summer Sale 2015 - Bob
+</gallery>
+'''Trivia'''
+*In the Bob card artwork, the characters McCauley, Roach, Frank, and Napier are references to the main Payday gang. ([[Dallas]], [[Wolf]], [[Houston]]/[[Hoxton]], and [[Chains]])
+</tabber>
+
+==Profile Backgrounds==
+<tabber>PAYDAY: The Heist=
+<gallery position="center" widths="125" columns="5" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+Eyes on Target.jpg|Eyes on Target<br><small style="color:#999;">Common</small>
+Support and Assault.jpg|Support and Assault<br><small style="color:#999;">Common</small>
+Technician and Sharpshooter.jpg|Technician and Sharpshooter<br><small style="color:#999;">Common</small>
+Out of the Frying Pan.jpg|Out of the Frying Pan<br><small style="color:#70b04a;">Uncommon</small>
+Geared Up.jpg|Geared Up<br><small style="color:#9e2020;">Rare</small>
+</gallery>
+|-|PAYDAY 2=
+<gallery position="center" widths="125" columns="5" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+PD2 Cards background Chains.jpg|Chains<br><small style="color:#999;">Common</small>
+PD2 Cards background Wolf.jpg|Wolf<br><small style="color:#999;">Common</small>
+PD2 Cards background Dallas.jpg|Dallas<br><small style="color:#999;">Common</small>
+PD2 Cards background Hoxton.jpg|Hoxton<br><small style="color:#70b04a;">Uncommon</small>
+The Crew.jpg|The Crew<br><small style="color:#9e2020;">Rare</small>
+</gallery>
+|-|PAYDAY 3=
+<gallery position="center" widths="125" columns="4" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+99 Boxes BG.jpeg|99 Boxes<br><small style="color:#999;">Common</small>
+Road Rage BG.jpeg|Road Rage<br><small style="color:#999;">Common</small>
+Under The Surphaze BG.jpeg|Under The Surphaze<br><small style="color:#999;">Common</small>
+No Rest For The Wicked BG.jpeg|No Rest For The Wicked<br><small style="color:#70b04a;">Uncommon</small>
+Rock The Cradle BG.jpeg|Rock The Cracdle<br><small style="color:#70b04a;">Uncommon</small>
+Touch The Sky BG.jpeg|Touch The Sky<br><small style="color:#70b04a;">Uncommon</small>
+Dirty Ice BG.jpeg|Dirty Ice<br><small style="color:#9e2020;">Rare</small>
+Gold & Sharke BG.jpeg|Gold & Sharke<br><small style="color:#9e2020;">Rare</small>
+</gallery>
+|-|Steam Events=
+<gallery position="center" widths="125" columns="2" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+Holiday Sale 2013 - Payday 2.jpg|Holiday Sale 2013 - Payday 2
+Bob, The Helldozer and Friends.jpg|Summer Sale 2015 - Bob, The Helldozer and Friends
+</gallery>
+</tabber>
+
+==Emoticons==
+<tabber>PAYDAY: The Heist=
+<gallery position="center" widths="100" columns="5" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+Emoticon chains.png|[[File:Small chains.png|18px]] <br />:chains:<br><small style="color:#999;">Common</small>
+Emoticon hoxton.png|[[File:Small hoxton.png|18px]] <br />:hoxton:<br><small style="color:#999;">Common</small>
+Emoticon wolf.png|[[File:Small wolf.png|18px]] <br />:wolf:<br><small style="color:#999;">Common</small>
+Emoticon dallas.png|[[File:Small dallas.png|18px]] <br />:dallas:<br><small style="color:#70b04a;">Uncommon</small>
+Emoticon overkill.png|[[File:Small overkill.png|18px]] <br />:overkill:<br><small style="color:#9e2020;">Rare</small>
+</gallery>
+|-|PAYDAY 2=
+<gallery position="center" widths="100" columns="5" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+A.png|[[File:Small A.png|18px]] <br />::<br><small style="color:#999;">Common</small>
+Y.png|[[File:Small Y.png|18px]] <br />:Y:<br><small style="color:#999;">Common</small>
+P.png|[[File:Small P.png|18px]] <br />:P:<br><small style="color:#999;">Common</small>
+TheD.png|[[File:Small TheD.png|18px]] <br />:TheD:<br><small style="color:#70b04a;">Uncommon</small>
+2.png|[[File:Small 2.png|18px]] <br />:2:<br><small style="color:#9e2020;">Rare</small>
+</gallery>
+|-|PAYDAY 3=
+<gallery position="center" widths="100" columns="4" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+chainspd3 Emoticon.png|[[File:chainspd3 Small.png|18px]] <br />:chainspd3:<br><small style="color:#999;">Common</small>
+dallaspd3 Emoticon.png|[[File:dallaspd3 Small.png|18px]] <br />:dallaspd3:<br><small style="color:#999;">Common</small>
+hoxtonpd3 Emoticon.png|[[File:hoxtonpd3 Small.png|18px]] <br />:hoxtonpd3:<br><small style="color:#999;">Common</small>
+joypd3 Emoticon.png|[[File:joypd3 Small.png|18px]] <br />:joypd3:<br><small style="color:#999;">Common</small>
+pearlpd3 Emoticon.png|[[File:pearlpd3 Small.png|18px]] <br />:pearlpd3:<br><small style="color:#999;">Common</small>
+wolfpd3 Emoticon.png|[[File:wolfpd3 Small.png|18px]] <br />:wolfpd3:<br><small style="color:#999;">Common</small>
+pd3 Emoticon.png|[[File:pd3 Small.png|18px]] <br />:pd3:<br><small style="color:#70b04a;">Uncommon</small>
+cashpd3 Emoticon.png|[[File:cashpd3 Small.png|18px]] <br />:cashpd3:<br><small style="color:#9e2020;">Rare</small>
+</gallery>
+</tabber>
+
+==Badges==
+<tabber>PAYDAY: The Heist=
+<gallery position="center" widths="100" columns="6" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+Badge-Easy.png|<small style="color:#999;">Level 1<br>XP: 100</small><br />Easy
+Badge-Normal.png|<small style="color:#999;">Level 2<br>XP: 200</small><br />Normal
+Badge-Hard.png|<small style="color:#999;">Level 3<br>XP: 300</small><br />Hard
+Badge-VHard.png|<small style="color:#999;">Level 4<br>XP: 400</small><br />Very Hard
+Badge-Overkill.png|<small style="color:#999;">Level 5<br>XP: 500</small><br />Overkill
+Badge-145+.png|<small style="color:#999;">Foil Badge<br>XP: 100</small><br />Overkill 145+
+</gallery>
+|-|PAYDAY 2=
+<gallery position="center" widths="100" columns="6" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+PAYDAY 2 Badge 1.png|<small style="color:#999;">Level 1<br>XP: 100</small><br />Aspiring Crook
+PAYDAY 2 Badge 2.png|<small style="color:#999;">Level 2<br>XP: 200</small><br />Guilty of Crime
+PAYDAY 2 Badge 3.png|<small style="color:#999;">Level 3<br>XP: 300</small><br />Smooth Criminal
+PAYDAY 2 Badge 4.png|<small style="color:#999;">Level 4<br>XP: 400</small><br />Armed and Dangerous
+PAYDAY 2 Badge 5.png|<small style="color:#999;">Level 5<br>XP: 500</small><br />Career Criminal
+PAYDAY 2 Badge Foil.png|<small style="color:#999;">Foil Badge<br>XP: 100</small><br />Most Wanted
+</gallery>
+|-|PAYDAY 3=
+<gallery position="center" widths="100" columns="6" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+PD3 Steam Badge 1.png|<small style="color:#999;">Level 1<br>XP: 100</small><br />Common Criminal
+PD3 Steam Badge 2.png|<small style="color:#999;">Level 2<br>XP: 200</small><br />Aspiring Crook
+PD3 Steam Badge 3.png|<small style="color:#999;">Level 3<br>XP: 300</small><br />Novice Heister
+PD3 Steam Badge 4.png|<small style="color:#999;">Level 4<br>XP: 400</small><br />Accomplished Heister
+PD3 Steam Badge 5.png|<small style="color:#999;">Level 5<br>XP: 500</small><br />Veteran Heister
+PD3 Steam Badge Foil.png|<small style="color:#999;">Foil Badge<br>XP: 100</small><br />Payday Gang Member
+
+</gallery>
+|-|Steam Events=
+<gallery position="center" widths="100" columns="4" spacing="small" bordersize="none" bordercolor="transparent" captiontextcolor="#ffffff" captionalign="center" hideaddbutton="true">
+Summer Sale 2015.png|<small style="color:#999;">Level 3</small><br />Summer Sale 2015
+Summer Sale 2015 Foil.png|<small style="color:#999;">Level 6</small><br />Summer Sale 2015 Foil
+Monster Summer Badge 1250.png|Monster Summer Badge
+Monster Summer Badge 10000.png|Monster Summer Badge
+</gallery>
+</tabber>
+
+{{Navbox PAYDAY 1}}
+{{Navbox PAYDAY 2}}
+{{Navbox PAYDAY 3}}
+[[Category:PAYDAY 2]]
+[[Category:Gameplay (Payday 2)]]
+[[Category:PAYDAY 3]]

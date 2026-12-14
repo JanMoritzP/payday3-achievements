@@ -1,0 +1,12 @@
+{{SkillPD3New
+||image=Stockpile Flashbang Grenades Icon.png|Hacker|Flashpoint|2|1|2|If your loadout contains Flashbang Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Flashbang Grenade.|You now gain {{color|skillpd3|3}} additional Flashbang Grenades at the start of a heist.
+}}
+==Mechanics==
+The Base version raises the total amount of [[Flashbang Grenade|Flashbang Grenades]] by {{color|skillpd3|1}}.
+
+The Aced version raises the total amount of Flashbang Grenades by {{color|skillpd3|3}}.
+==Strategy==
+When Aced, this allows for the ability to carry {{color|skillpd3|7}} total Flashbang Grenades. Otherwise there is not much inherit strategy.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

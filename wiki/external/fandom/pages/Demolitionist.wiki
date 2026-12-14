@@ -1,0 +1,17 @@
+{{SkillPD3
+|name= Demolitionist
+|basic= Explosions caused by your shot or throwables have their area of effect increased by {{color|postive|20}}%.
+<br/>
+|ace= Whenever you cause an explosion, gain or refresh {{color|rush|RUSH}}.
+|image=Demolitionist}}
+
+==Mechanics==
+Using the base version of this skill increases the area of effect of explosions from either the [[Frag Grenade (Payday 3)|Frag Grenade]] or [[Marcom Mamba MGL]] by {{color|positive|20}}%.
+<br>
+
+Using the aced version of this skill then allows those explosions from either the Frag Grenade or Marcom Mamba to both gain or refresh {{color|rush|RUSH}}.
+
+==Strategy== 
+While explosions from the Mamba are already quite effective in their range and power, having the a way to maintain {{color|rush|RUSH}} through it is a decent buff. If relying on Frag Grenades, then its recommended to use [[Scrounger]] to be able to have a steady supply of throwables. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

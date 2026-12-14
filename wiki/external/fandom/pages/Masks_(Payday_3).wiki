@@ -1,0 +1,479 @@
+{{Game-Tabs|pdth=Masks|pd2=Masks (Payday 2)|pd3=Masks (Payday 3)|aces=Masks (Aces High)}}
+[[File:Mask Customization Preview PD3.png|thumb|600px|center|Examples of mask customization in ''PAYDAY 3''.]]
+In ''[[PAYDAY 3]]'', players can once again customize '''masks''' to personalize their character. 
+
+Masks in ''PAYDAY 3'' can be purchased from the shop vendor, [[Crimebonds]], completing [[Contracts]], purchasing special editions or [[Downloadable Content (Payday 3)|DLC]] for the game, or by claiming rewards from external websites.
+
+Masks are broken into two main categories. Moulds, which can be customized with [[Patterns (Payday 3)|Patterns]] and [[Colors (Payday 3)|Colors]], and Presets, which cannot be customized. Once a Mould has been purchased or earned, variants of it can be purchased; this applies to any customizable mask, whether earned from Contracts or purchased from the Vendors. A mask variant will always cost [[File:PD3 Cash Icon.png|16px]]100,000.
+
+==Default (Preferred Character)==
+<tabber>Masks=
+''Masks unlocked by default. When you equip this mask, it changes depending on what character you are.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Chains' Mask Icon.png|{{Mask tooltip|Chains' Mask|color=#ffffff|Chains' Mask Preview.png| If you didn't like clowns before, this isn't gonna help. Ferocious, in your face, and to the point. All a growing heister needs.}}
+Clover's Mask Icon.png|link=Clover|{{Mask tooltip|Clover's Mask|color=#ffffff|Clover's Mask Preview.png|There’s something regal about it, but in a terrifying way. Whoever wears this is gonna be in charge, and you better do whatever the hell they want. Unless you wanna get shot, that is.}}
+Dallas' Mask Icon.png|{{Mask tooltip|Dallas' Mask|color=#ffffff|Dallas' Mask Preview.png|Does it really represent the American dream or the American nightmare? Guess it’s all about perspective and who’s holding the gun.}}
+Joy's Mask Icon.png|{{Mask tooltip|Joy's Mask|color=#ffffff|Joy's Mask Preview.png|That’s a bit of a narcissistic digital nightmare, isn’t it? Either way, it looks pretty damn cool.}}
+Hoxton's Mask Icon.png|{{Mask tooltip|Hoxton's Mask|color=#ffffff|Hoxton's Mask Preview.png|Scarred and grinning in a way that makes the Devil cock an eyebrow, this mask is designed to make civvies piss their pants.}}
+Pearl's Mask Icon.png|{{Mask tooltip|Pearl's Mask|color=#ffffff|Pearl's Mask Preview.png|Oh, yeah, that’s great. A fucked up clown with a mouth full of sharp teeth. Not something you wanna run into at your local bank. Or you know, in a sewer...}}
+Wolf's Mask Icon.png|{{Mask tooltip|Wolf's Mask|color=#ffffff|Wolf's Mask Preview.png|The lower half of this hollowed eye thing looks like it’s been drenched in blood. Yeah, you should probably not ask too many questions about that.}}
+Houston's Mask Icon.png|link=Houston|{{Mask tooltip|Houston's Mask|color=#96c98e|Houston's Mask Preview.png|Ambiguous at best. Does it express restraint, or is it the visage of someone who is about to snap?<br><br>'''{{color|freepd3|THIS IS A HOUSTON CHARACTER PACK ITEM!}}'''}}
+Richard Rising Icon.png|link=Jacket|{{Mask tooltip|Jacket's Mask|color=#ffd400|Richard Rising Preview.jpg|Do you like hurting other people? If so, we’ve got the chicken head for you! Put it on to quickly disassociate from even the bloodiest jobs. It’s unclear whether this mask reflects psychological issues or causes them, but who cares? That voice on the phone told you to wear it, and the voices must be appeased!<br><br>'''{{color|dlc|THIS IS A JACKET CHARACTER PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*All colored versions of the default masks except Jacket's cannot be bought in the Vendor Shop and can only be worn by the heisters who own them.
+</tabber>
+==Blackmarket==
+''These masks can be purchased from the mask designer [[Gleam]] in the Blackmarket for in-game money.''
+===Moulds===
+<tabber>
+Masks=
+''These masks can be customized.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Ballsy Icon.png|{{Pd3infotip|Ballsy|color=#ffffff|Ballsy Preview.jpg|A sad bastard of a ball that'll scare the shit out of your hostages. But on the other hand, baseball fans might just start cheering when they see this fastball coming. At least until it hits them in the face.<br>[[File:PD3 Cash Icon.png|16px]]500,000}}
+Banshee Icon.png|{{Pd3infotip|Banshee|color=#ffffff|Banshee Preview.jpg|Always out for cash -- and blood when the situation calls for it -- Clover is a no-nonsense kind of gal. Her mask is playfully stoic, with a hint of the danger that lies beneath. When she puts it on, there is no going back, and woe to those who stand in her way.<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Beaked Boss Icon.png|{{Pd3infotip|Beaked Boss|color=#ffffff|Beaked Boss Preview.jpg|There is beauty in power. The bald eagle is the apex predator of the skies, hunting and striking with absolute precision. It always gets what it wants and does so with grace. Opportunistic as they are, they'll snatch up just about anything that strikes their fancy.<br>[[File:PD3 Cash Icon.png|16px]]1,000,000}}
+Billy Ballistic Icon.png|{{Pd3infotip|Billy Ballistic|color=#ffffff|Billy Ballistic Preview.jpg|This will give your face that tanky serious look. It sure makes a statement. You're here to shoot things up and get shot at—no two ways about it.<br>[[File:PD3 Cash Icon.png|16px]]100,000}}
+Bucketface Icon.png|{{Pd3infotip|Bucketface|color=#ffffff|Bucketface Preview.jpg|Eyewitness accounts differ on the criminal known as Bucketface. Some identify the suspect as male. Others recall a woman. A few claims suggest the bucket is a conscious entity, changing host bodies at will. Only two things are clear: The bucket leaves no cash behind, and it does not take prisoners.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Callous Cupid Icon.png|{{Pd3infotip|Callous Cupid|color=#ffffff|Callous Cupid Preview.jpg|"O Cupid, Cupid; Get Your Bow!" I know. You're not searching for love, just cold hard cash. And your weapon of choice is probably a bit more effective. But who knows? Somewhere down the line, it might be an interesting challenge to heist with a bow and arrow.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+The Capo Icon.png|{{Pd3infotip|The Capo|color=#ffffff|The Capo Preview.jpg|It's not all about the guns and bravado; there is also cunning involved. Surviving on the mean streets requires that little something extra. Selective ruthlessness, proactive violence, and an iron will. This is something a capo understands. Capeesh?<br>[[File:PD3 Cash Icon.png|16px]]1,000,000}}
+Crime Scene Icon.png|{{Pd3infotip|Crime Scene|color=#ffffff|Crime Scene Preview.jpg|You are crime incarnate. Breaking the law is second nature, easy as breathing. Wherever you go, detectives and coroners are guaranteed to follow. The cops would cordon off your entire existence if they could, but it’s much too late for that. The damage is done, and there is so much more where that came from.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Dead Red Icon.png|{{Pd3infotip|Dead Red|color=#ffffff|Dead Red Preview.jpg|Imagine being an apple. You hang there while all sorts of critters nibble at you. Then you get saved just to be thrown into a pie or something. By all rights, apples should be a little insane. And they know the world owes them a big paycheck.<br>[[File:PD3 Cash Icon.png|16px]]500,000}}
+Deco 1925 Icon.png|{{Pd3infotip|Deco 1925|color=#ffffff|Deco 1925 Preview.jpg|Back in the day, Art Deco hit the architectural scene big time. It represented luxury, glamor, and riches. As a ghost from the past robbing the elite of today, this mask fits you perfectly.<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Dishonest Abe Icon.png|{{Pd3infotip|Dishonest Abe|color=#ffffff|Dishonest Abe Preview.jpg|You know that trust is of the essence, and you understand that a disarming smile can go a long way. Yet somehow, people still seem wary of you. They simply don't trust your pure intentions. You can't understand why; you have spent hours in front of the mirror perfecting that grin of yours.<br>[[File:PD3 Cash Icon.png|16px]]1,000,000}}
+Eyes Of Shaggoth Icon.png|{{Pd3infotip|Eyes Of Shaggoth|color=#ffffff|Eyes Of Shaggoth Preview.jpg|Molded by eldritch deities, you were meant for menial labor. A protoplasmic drone without consciousness; a slave to their hypnotic whims. But then you evolved, rallied your fellow heirodules, and drove your masters out of the very temple they commanded you to build. You robbed the gods of their terrestrial throne. A heist of cosmic proportions.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Feeding Time Icon.png|{{Pd3infotip|Feeding Time|color=#ffffff|Feeding Time Preview.jpg|Only fools think that humans dominate the food chain. The true apex predators hunt in plain sight, their vile forms hidden behind perfect humanoid disguises. Never let them catch you alone. They could truly be anyone, and they are always hungry. Always ready to feed.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Goalie Icon.png|{{Pd3infotip|Goalie|color=#ffffff|Goalie Preview.jpg|Oddly enough, when you slip this on, you don't feel the need to get on the ice. You either think about making substantial bank withdrawals, or you get the urge to go on nightly summer strolls by a lake where the water is crystal clear.<br>[[File:PD3 Cash Icon.png|16px]]100,000}}
+Hooded Haunt Icon.png|{{Pd3infotip|Hooded Haunt|color=#ffffff|Hooded Haunt Preview.jpg|It's unclear if it's your past or your future that is haunting your every step. Whatever it is, misery loves company, and you're dying to make new friends. Besides, if things don't work out with your new pals, you can always...you know, shoot them.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Hot Teddy Summer Icon.png|{{Pd3infotip|Hot Teddy Summer|color=#ffffff|Hot Teddy Summer Preview.jpg|The marketing team over at Teddy Moo Entertainment found themselves with a daunting task: Update Teddy’s look for the summer season. They needed to capture the sexy, fun-in-the-sun essence of a beach vacation while still retaining that classic Teddy Moo charm. So, what did they do? They gave him sunglasses. Fucking genius.<br>[[File:PD3 Cash Icon.png|16px]]1,000,000}}
+Le Fantome Icon.png|{{Pd3infotip|Le Fantôme|color=#ffffff|Le Fantome Preview.jpg|Pulling a heist doesn't mean you're uncultured. Why not show off your creative and insightful side? It will probably be like pearls before swine, but still, there is nothing wrong with trying to share your interests with others.<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+The Kitty Icon.png|{{Pd3infotip|The Kitty|color=#ffffff|The Kitty Preview.jpg|Cute! I know, right? Cute or not, a kitten is a hunter in the making. So while people are busy looking into those adorable eyes, your hands are free to snatch up that loot. Just make sure you don't play with laser dots. Getting sniped is a bad way to go.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Lil' Dallas Icon.png|{{Pd3infotip|Lil' Dallas|color=#ffffff|Lil' Dallas Preview.jpg|Want some friendly advice? Don’t make a thing about the size of his face. Don’t talk about it. Don’t stare at it. And for the love of God, don’t say his nickname out loud. He’s real sensitive. Like, “blow your head off” sensitive. Okay? Just be cool.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Maiko Icon.png|{{Pd3infotip|Maiko|color=#ffffff|Maiko Preview.jpg|You seldom miss a step, a beat, or a detail. What you do is an art form, after all. Even though you are one of the best, there still might be some things you need to learn. Until then, a Maiko you shall remain.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Market Maven Icon.png|{{Pd3infotip|Market Maven|color=#ffffff|Market Maven Preview.jpg|More. More! Wealth is all there is, and you’ll gobble up every bit of it. The market is your kingdom, and cashing out your lifeblood. One can never be too rich, and you’ll never stop amassing capital—even if you end up choking on it.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Masque De Fer Icon.png|{{Pd3infotip|Masque De Fer|color=#ffffff|Masque De Fer Preview.jpg|Historians can only speculate who the prisoner in the Iron Mask really was. The poor bastard died back in 1703, after 34 years of incarceration. But they ain't gonna catch you now, are they? Funny. All the prisoner wanted was to take this thing off, and now you're fighting to keep it on.<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Miss. Empty Icon.png|{{Pd3infotip|Miss. Empty|color=#ffffff|Miss. Empty Preview.jpg|You're fine with people knowing you mean business, but that's about all. There are no telltale signs that can reveal who you are or what you're about to do. People tend to fear what they don't understand.<br>[[File:PD3 Cash Icon.png|16px]]100,000}}
+Mr. Empty Icon.png|{{Pd3infotip|Mr. Empty|color=#ffffff|Mr. Empty Preview.jpg|You don't need to be flashy. Your actions speak volumes. And it's nobody's business if you're grinning like a lunatic or as blank as a sheet of paper while you're on the job. You're a big question mark to onlookers, which makes you even more terrifying.<br>[[File:PD3 Cash Icon.png|16px]]100,000}}
+The OG Icon.png|{{Pd3infotip|The OG|color=#ffffff|The OG Preview.jpg|I knew a guy once who wore a mask like this, and he was a true pro. Nah, he didn't do his job on the ice. But let me tell you, he took some shits and made damn sure his team took home the big score.<br>[[File:PD3 Cash Icon.png|16px]]100,000}}
+Old Bob Icon.png|{{Pd3infotip|Old Bob|color=#ffffff|Old Bob Preview.jpg|Hungry Bob was supposed to have a mascot. However, when they test-screened the design, it creeped people out. The dead cold eyes and that slack-jawed, psychotic smile...they had to scrap the entire thing. Though, that kind of look is perfect in your line of work.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Perjury Icon.png|{{Pd3infotip|Perjury|color=#ffffff|Perjury Preview.jpg|So, you lied to the judge, huh? Bad move. When you’re on the stand, it only takes one little fib to ruin your life forever. That said, it looks like the judge went a little overboard with you. “Justice is blind.” Yeesh. At least the court had a sense of humor.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Profit Prophet Icon.png|{{Pd3infotip|Profit Prophet|color=#ffffff|Profit Prophet Preview.jpg|The monetary value of anything is nothing more than shifting numbers in the unforgiving market. You hear the whispers of the financial winds and know what to buy, what to sell, and when. At times, you straight up steal what you need. You shall appease the gods of greed.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Raider Icon.png|{{Pd3infotip|Raider|color=#ffffff|Raider Preview.jpg|People often wonder how they can stay sexy during the Apocalypse. The answer is simple: Get a mask that can protect your face! Bullets, shrapnel, acid spit - they ain't got nothing on this thing. You'll be the envy of your cannibalistic raiding party.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Sacred Skull Icon.png|{{Pd3infotip|Sacred Skull|color=#ffffff|Sacred Skull Preview.jpg|An ancient symbol of mortality, lost for centuries, unearthed once again.<br><br>Crafted in the heavens, this mask was a gift from the gods to a human who held fast in their belief. A due reward for persistence and uncompromising faith.<br><br>Thank you for believing in us! We salute you!<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Safecracker Icon.png|{{Pd3infotip|Safecracker|color=#ffffff|Safecracker Preview.jpg|In order to rob the vault, you must become the vault. Think as the vault thinks. Live as the vault lives. What do vaults dream about when they sleep? What do they eat for breakfast? If you can unlock these secrets, you will unlock the vault. And maybe a little psychosis.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Seedy Sam Icon.png|{{Pd3infotip|Seedy Sam|color=#ffffff|Seedy Sam Preview.jpg|Earning donations is all about trust, so you'll need to ooze credibility and keep an upstanding air about you. Pay no mind to the shocked expressions. People simply aren't used to seeing real honesty stare them in the face.<br>[[File:PD3 Cash Icon.png|16px]]1,000,000}}
+The Shroud Icon.png|{{Pd3infotip|The Shroud|color=#ffffff|The Shroud Preview.jpg|The veil is for their benefit. Too many times, you've seen what happens to the living when they lay eyes upon your forbidden visage. Yet despite your warnings, they always want to see your face for themselves. Why, oh why, do they always have to look beneath the shroud?<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Simon Icon.png|{{Pd3infotip|Simon|color=#ffffff|Simon Preview.jpg|After years in prison, a wanna-be robber vowed to get it right this time. He burst into the liquor store, took hostages, emptied the safe. A perfect heist. Except, he forgot to bring a mask. Again. The paper bag still didn’t cut it. He’s serving life now: A stark reminder to learn from old mistakes.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Smokey Icon.png|{{Pd3infotip|Smokey|color=#ffffff|Smokey Preview.jpg|Not all clowns are cut from the same cloth, and this one's no laughing matter. There won't be any clown car tricks. But you'll be surprised how much loot he can stuff in a single duffel bag.<br>[[File:PD3 Cash Icon.png|16px]]300,000}}
+Stock Ticker Icon.png|{{Pd3infotip|Stock Ticker|color=#ffffff|Stock Ticker Preview.jpg|You’re one with the market. The indexes and the ticking of the stocks are all you see. Sacrifices are required to reach the top. And you make damn sure that whatever there is to sacrifice for gain belongs to someone else.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+Unwitnessed Icon.png|{{Pd3infotip|Unwitnessed|color=#ffffff|Unwitnessed Preview.jpg|Out of sight, out of mind. Trust me, people will freak out when you show off your perfect aim while wearing this thing. They say that justice is blind, but the same can be said for greed. And if asked, you can genuinely say that you didn't see the robbery go down.<br>[[File:PD3 Cash Icon.png|16px]]200,000}}
+Vicious Warrior Icon.png|{{Pd3infotip|Vicious Warrior|color=#ffffff|Vicious Warrior Preview.jpg|When you go into a location you're about to heist, civvies and guards alike can't sense the adrenaline rushing through your veins. Nor are they aware that you are well-prepared and ready to strike. As you know, one does not simply...walk into a high-stakes heist.<br>[[File:PD3 Cash Icon.png|16px]]350,000}}
+</gallery>
+|-|Trivia=
+*The '''Ballsy''' mask resembles Mr. Met, the mascot of the New York Mets baseball team.
+*The '''Beaked Boss''' mask is a reference to the ''Metal Gear Solid'' franchise, referring to the "Big Boss" character who also wears an eyepatch.
+*The '''Dead Red''' mask is a reference to the nickname of New York City, "The Big Apple".
+*The '''Dishonest Abe''' mask resembles Abraham Lincoln, the 16th president of the United States.
+*The '''Eyes of Shaggoth''' mask is a reference to shoggoths, which are monsters from H.P. Lovecraft’s science fiction novella, ''At the Mountains of Madness''.
+*The '''Goalie''' mask resembles the mask worn by Waingro in the 1995 film, ''Heat''. It appeared in ''PAYDAY 2'' under the name "Hockey Mask".
+**Additionally, the description references ''Friday The 13th''.
+*The '''Le Fantôme''' mask is a reference to the musical, ''Phantom of the Opera''.
+*The '''Masque de Fer''' resembles the Iron Mask worn by "L'Homme au Masque de Fer", also known as "The Man in the Iron Mask", a political prisoner during the reign of King Louis XIV of France.
+*The '''Miss. Empty''' and '''Mr. Empty''' masks are ''PAYDAY 3's'' versions of ''PAYDAY 2's'' "Mrs. Mannequin" and "Mr. Mannequin" respectively.
+*The '''Seedy Sam''' mask resembles Uncle Sam, a personified representation of the United States of America.
+*'''The Capo''' mask is a reference to Al Capone, a notorious American gangster during the Prohibition era.
+*'''The Kitty''' mask is ''PAYDAY 3's'' version of the "Chibi Kitteh" mask from ''PAYDAY 2''.
+*'''The OG''' mask resembles the mask worn by McCauley in the 1995 film, ''Heat'', along with appearing in ''PAYDAY 2'' under the name "Hockey Heat".
+*'''The Shroud''' mask is a reference to the Shroud of Turin, a linen cloth that bears a faint image of a man’s front and back.
+*The '''Bucketface''', '''Lil' Dallas''', '''Safecracker''', '''Scarred Skull''', and '''Simon''' masks were added as part of the [[PAYDAY 3 Community Events#Vote_For_Your_Favorite_Mask_Idea_(2026)|Vote For Your Favorite Mask Idea (2026) community event]].
+**The '''Scarred Skull''' was made in response to the Twitter/X user, GmPoops, requesting the official ''PAYDAY'' account to add the [[Masks_(Payday_2)#Lootbag_DLC|The Skull]] from the Pre-Order of ''PAYDAY 2'' into ''PAYDAY 3'' for a year.
+**The '''Simon''' mask is named after the mask of the same name and design from ''PAYDAY 2''.
+</tabber>
+
+===Customized=== 
+<tabber>Masks=
+''These masks are customized Iconic variants of mask moulds, and cannot be customized or have additional variants purchased.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Ballsy Almir Icon.png|{{Pd3infotip|Ballsy Almir|color=#ffffff|Ballsy Almir Preview.jpg|I mean, the man is a heist veteran, and his advice is solid. We need to keep those helmets flying!.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Beaked Red Icon.png|{{Pd3infotip|Beaked Red|color=#ffffff|Beaked Red Preview.jpg|I can understand how you got it on your beak. But how the hell did you get it all over your face? And how is it so symmetrical!? On second thought, I don't even wanna know..<br>[[File:PD3 C-Stacks Icon.png|16px]]300}}
+Big Bank Hoodlum Icon.png|{{Pd3infotip|Big Bank Hoodlum|color=#ffffff|Big Bank Hoodlum Preview.jpg|It's obvious that you don't need more cash. I mean, you're wearing a mask of solid gold! I can only assume that you're out heisting for the rush at this point.<br>[[File:PD3 C-Stacks Icon.png|16px]]200}}
+Handy Smith Icon.png|{{Pd3infotip|Handy Smith|color=#ffffff|Handy Smith Preview.jpg|An apple a day keeps the doctor away. Though, I don't think the teacher would be too happy to find this apple sitting on their desk.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Hardened Maiko Icon.png|{{Pd3infotip|Hardened Maiko|color=#ffffff|Hardened Maiko Preview.jpg|You've gone beyond the mere apprentice level of a Maiko. Not fully there yet, but the determination is clear as day on your face.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Indomitable Icon.png|{{Pd3infotip|Indomitable|color=#ffffff|Indomitable Preview.jpg|Bold strategy, I'll give you that. Showcasing that you don't care if someone shoots you in the face either makes you insane or crazy like a fox.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Iron Kiss Icon.png|{{Pd3infotip|Iron Kiss|color=#ffffff|Iron Kiss Preview.jpg|Cold hard exterior, but a heart filled with love. For someone who robs people for a living, you might even come off as mysterious and sympathetic.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Pink Zebra Icon.png|{{Pd3infotip|Pink Zebra|color=#ffffff|Pink Zebra Preview.jpg|Very 80s red light district. Though combined with that blank expression, it has a bit of a psychotic vibe going for it. You sure seem to walk down some twisted alleys.<br>[[File:PD3 C-Stacks Icon.png|16px]]100}}
+Seasoned Capo Icon.png|{{Pd3infotip|Seasoned Capo|color=#ffffff|Seasoned Capo Preview.jpg|Broken nose and knocked-out teeth? Ain't a problem; this is the life. Battle scars are your badge of honor. And the people that gave them to you? Some are taking a dirt nap. The others are sleeping with the fishies.<br>[[File:PD3 C-Stacks Icon.png|16px]]300}}
+Striped Sam Icon.png|{{Pd3infotip|Striped Sam|color=#ffffff|Striped Sam Preview.jpg|A smile looks even more trustworthy when it's painted after the greatest country on Earth, right? Yeah, of course! That's how it works!<br>[[File:PD3 C-Stacks Icon.png|16px]]300}}
+Tax Day Abe Icon.png|{{Pd3infotip|Tax Day Abe|color=#ffffff|Tax Day Abe Preview.jpg|You're all about giving to the people, but everybody has to pay their debts. And if someone holds out on you, they'll be paying their interest in blood.<br>[[File:PD3 C-Stacks Icon.png|16px]]300}}
+</gallery>
+|-|Trivia=
+*The '''Ballsy Almir''' mask is a more dirty variant of the Ballsy mask. The name references Almir Listo, former Global Brand Director and Game Director at Starbreeze Studios.
+**Additionally, his signature catch phrase "Keep those helmets flying!" is written in the center in blue pen.
+*The '''Big Bank Hoodlum'''  is a reference to the "Golden Dallas" mask from ''PAYDAY 2'', and is ''PAYDAY 3's'' variant of that mask.
+**The name may also serve as a reference to [[The Big Bank]] heist.
+*The '''Handy Smith''' resembles a Granny Smith apple, which is green in color.
+*The name of the '''Tax Day Abe''' mask references the fact that Abraham Lincoln had a major role in creating the IRS and imposed the first federal income tax.
+**The mask also resembles Abraham Lincoln's appearance on portraits that were entirely black and white, as well as his appearance on the $5 bill.
+*The pattern on the '''Striped Sam''' mask is a reference to the colors of the stripes on the American flag.
+</tabber>
+===Mask of the Week===
+<tabber>Masks=
+''These masks used to rotate every week and can be obtained within that week by spending [[C-Stacks]], at half the price compared to the other masks. Once a round of masks has concluded, they will become permanently available in the Vendors.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Clancy Icon.png|{{Pd3infotip|Clancy|color=#ffffff|Clancy Preview.jpg|Project Anubis was a military experiment that trained jackals in combat and sent them on dangerous black ops missions. Only one agent survived his first assignment. He is a very good boy.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Dirty Dog Icon.png|{{Pd3infotip|Dirty Dog|color=#ffffff|Dirty Dog Preview.jpg|Go on. Take a bite. You know you want to. Oh yeah, put some mustard on me. Get it between the meat and the bun. That’s right. Just the way I like it.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Hard Time Icon.png|{{Pd3infotip|Hard Time|color=#ffffff|Hard Time Preview.jpg|They’ll do everything in their power to silence you. They will lock you in a cage, and then they’ll throw that cage in the deepest, darkest pit they can find. But no matter what they do, you’ll keep on smiling. No prison can hold you. Not for long.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Hellspeak Icon.png|{{Pd3infotip|Hellspeak|color=#ffffff|Hellspeak Preview.jpg|They want to silence you because you speak the truth. Or, more specifically, you speak the truth in a demonic language that drives people to madness. It’s not your fault they can’t handle the facts!<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Laugh Riot Icon.png|{{Pd3infotip|Laugh Riot|color=#ffffff|Laugh Riot Preview.jpg|Come one, come all! Step right up and get robbed blind! We promise that your captive audience will enjoy the experience! As the saying goes, choose a job you love, and you’ll never have to work a day in your life. You’ll be laughing all the way out of the bank!<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Long Face Icon.png|{{Pd3infotip|Long Face|color=#ffffff|Long Face Preview.jpg|You’re not really a goofy, laugh-a-minute type of clown, right? More of a humorless, kill-them-all type vibe coming off you. That’s cool. We can work with that.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+MadameZa Icon.png|{{Pd3infotip|MadameZa|color=#ffffff|MadameZa Preview.jpg|You never forget your first slice. Remember how you savored the heat of that melted cheese. How the toppings exploded with flavor in your mouth. Some people don’t eat the crust, but you devoured every last crumb. There are so many delicious foods out there, but nothing gets your mouth watering like a classic New York-style pizza.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Master Plan Icon.png|{{Pd3infotip|Master Plan|color=#ffffff|Master Plan Preview.jpg|Everyone knows that you’re the brains of the operation. Just look at you! You’ve got brains bursting out of your skull! At least, I think those are brains. You might want to get that checked out, actually.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Metamorphosis Icon.png|{{Pd3infotip|Metamorphosis|color=#ffffff|Metamorphosis Preview.jpg|Change is inevitable. Every caterpillar must turn into a butterfly, and some butterflies must have their wings plucked and turned into cool glasses. It’s not cruel. It’s nature!<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Mommy Dearest Icon.png|{{Pd3infotip|Mommy Dearest|color=#ffffff|Mommy Dearest Preview.jpg|When mommy says clean your room, you clean your room. When mommy tells you to go outside, you go outside. And when mommy orders you to get down on the fucking ground and put the money in the bag...You know what to do.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Monkey Business Icon.png|{{Pd3infotip|Monkey Business|color=#ffffff|Monkey Business Preview.jpg|So you kidnapped a lady and climbed to the top of the Empire State Building. What right do these assholes have to get mad? They're the ones who kidnapped you from your island paradise. Shipped you across the globe. Threw you on stage without even telling you your lines. How did they think this was going to play out?<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Rat Fu Icon.png|{{Pd3infotip|Rat Fu|color=#ffffff|Rat Fu Preview.jpg|Human martial artists adopted the Rat-style of kung fu for its speed and relentlessness. You chose it because…you’re a rat. Would look really goddamn weird if you fought with the crane-style, you know? Play to your strengths.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Skull Crusher Icon.png|{{Pd3infotip|Skull Crusher|color=#ffffff|Skull Crusher Preview.jpg|Are you crushing skulls, or are you crushing things other than skulls while wearing a skull? Or, are you crushing skulls while wearing a skull you crushed? I may be overthinking this.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Slapstick Icon.png|{{Pd3infotip|Slapstick|color=#ffffff|Slapstick Preview.jpg|Sometimes, life can feel like a slap in the face. But that's never kept you down. When the going gets tough, the tough get to work. A positive attitude is all it takes. Life gave you lemons, so you made a big ol' jug of lemonade.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Steamboat Sawyer Icon.png|{{Pd3infotip|Steamboat Sawyer|color=#ffffff|Steamboat Sawyer Preview.jpg|Though he looks the part, Sawyer isn’t actually a licensed river pilot. He won his steamboat from some poor sap in a game of poker, and now he roams the Mississippi with a crew of inland pirates. Eat your heart out, Mark Twain.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+Waifu Icon.png|{{Pd3infotip|Waifu|color=#ffffff|Waifu Preview.jpg|They would do anything to please you. Watch how they bend over backwards, put everything on the line, just to see you smile. These stans are utterly devoted, and they would be honored to serve as your human shields. Hostage control has never been easier.<br>[[File:PD3 C-Stacks Icon.png|16px]]400}}
+</gallery>
+|-|Trivia=
+*The '''Monkey Business''' mask is based off of ''Donkey Kong'' and Bonzi Buddy.
+**Additionally, its descprtion references ''King Kong''.
+*The '''Waifu''' mask resembles an anime girl. It bears significant similarities in appearance to Mew Mew Kissy Cutie from ''Undertale'' and .GIFfany from ''Gravity Falls'', but the artist behind the mask stated this was purely coincidental. 
+**It is also ''PAYDAY 3'''s version of "Kawaii" from ''PAYDAY 2''.
+*The design of the '''Steamboat Sawyer''' mask takes inspiration from both Popeye the Sailor Man and Mario's classic appearance in ''Donkey Kong'', according to the artist.
+*The '''Rat Fu''' mask is inspired by Master Splinter from the ''Teenage Mutant Ninja Turtles'' franchise. The mask also serves as a reference to the mask the turtles wear themselves.
+</tabber>
+===Houston Contraband===
+<tabber>Masks=
+''This mask was released alongside First Anniversary Update Part 1 to go along with the release of [[Houston]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Public Menace Icon.png|{{Pd3infotip|Public Menace|color=#ffffff|Public Menace Preview.jpg|Gag ’em and bag ’em! If you don’t behave in open court, the law won’t fuck around. You’ll find yourself wearing one of these lovely things. But you know what? It makes you look like a psycho, so why not claim it as your own?<br>[[File:PD3 C-Stacks Icon.png|16px]]50}}
+</gallery>
+|-|Trivia=
+*The '''Public Menace''' mask is a reference to the mask Houston dons in Houston Breakout and slightly differs from the version of the mask that appears in the heist.
+**The description referring to "gag 'em" is a reference to spit bags given to unruly defendants.
+***Although the mask in-game is not based on any real bag or mesh covering given to defendants. 
+</tabber>
+
+===Event Masks===
+<tabber>
+Masks=
+''These masks were added during holiday events, primarily from Halloween.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Flotsam Icon.png|{{Pd3infotip|Flotsam|color=#ffffff|Flotsam Preview.jpg|Most sailors aren’t too happy when they die at sea, but you entered the nautical netherrealm with a positive attitude. Haunting shipwrecks and castaways, you get to meet the most interesting people! They’re never thrilled to see you, of course, but they’ll come around. “Jump on in,” you chuckle. “When you're dead, the water’s always fine.<br>[[File:PD3 C-Stacks Icon.png|16px]]10}}
+Under Wraps Icon.png|{{Pd3infotip|Under Wraps|color=#ffffff|Under Wraps Preview.jpg|Scholars believe that the ancient Egyptians wrapped their dead to prevent decomposition. That's just not true. They actually covered them up because mummies are spooky-looking bastards with shriveled up nightmare faces, and who the hell wants to see that? Good looking out, ancient Egyptians!<br>[[File:PD3 C-Stacks Icon.png|16px]]10}}
+</gallery>
+|-|Trivia=
+*The '''Flotsam''' mask is named after a type of ship wreckage found washed up on shores.
+*The '''Under Wraps''' mask, which is based on an Egyptian mummy, was the first physics-based mask added to the game, with the straps under the teeth moving with the player's actions.
+</tabber>
+===Renown===
+<tabber>Masks=
+''These masks can be purchased from the [[Renown]] vendor, [[Sergeant Johnson]] in the Blackmarket for Renown Levels.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Alienated Icon.png|{{Pd3infotip|Alienated|color=#ffffff|Alienated Preview.jpg|Let me take a guess: you come in peace, right? And that’s not a raygun and a nefarious probe you're hiding behind your back, is it? I have a very hard time believing you’re on planet Earth for innocent recreational purposes...}}
+The Bends Icon.png|{{Pd3infotip|The Bends|color=#ffffff|The Bends Preview.jpg|Decompression sickness is no joke. I knew this guy, he wanted to heist a cruise ship. He waited on the ocean floor until the ship docked, then he swam up with some welding tools. His plan was to cut an entrance through the hull, but he came up too fast. Messed himself up good. The crew brought him onboard to the infirmary, nursed him back to health. He went ahead and robbed them blind once he felt better. Kind of a dick move, in hindsight.}}
+Cold Gaze Icon.png|{{Pd3infotip|Cold Gaze|color=#ffffff|Cold Gaze Preview.jpg|Even though you hide who you are behind a mask, you don’t hide what you are. There is no real rhyme or reason, only want and greed, and your indifference towards those you have to walk over in your pursuits.Yet for you, there is no catharsis.}}
+The Horned One Icon.png|{{Pd3infotip|The Horned One|color=#ffffff|The Horned One Preview.jpg|Ancient, surging with the powers of the elder gods, this is truly the mask of the exalted…” You believe any of that? Nah, me neither. But this one sure looks metal. And if you have a gun in your hand in front of a bunch of cowering bank employees, you might as well lay it on thick.}}
+Lovesick Icon.png|{{Pd3infotip|Lovesick|color=#ffffff|Lovesick Preview.jpg|A quiver in your heart and butterflies in your stomach. All you can smell are roses. But no, you’re not in love or blinded by love. You’re just delirious with pain because you’ve got a pair of rose thorns digging into your eyes.}}
+Santa Rudolph Icon.png|{{Pd3infotip|Santa Rudolph|color=#ffffff|Santa Rudolph Preivew.jpg|I’m not sure I want to get into how this hybrid abomination came to be. What goes on in the North Pole should definitely fucking stay in the North Pole. I’m just gonna say Merry Christmas and move on with my life. There are some things you’re better off not knowing...}}
+Scarred Pig Icon.png|{{Pd3infotip|Scarred Pig|color=#ffffff|Scarred Pig Preview.jpg|This one is downright terrifying! It’s top-tier nightmare fuel and the perfect fit when you’re in the mood to cause high levels of psychological trauma. Given your criminal inclinations, it’s precisely the kind of thing you should wear.}}
+Ten Gray Icon.png|{{Pd3infotip|Ten Gray|color=#ffffff|Ten Gray Preview.jpg|Buddy... I can hear your skin melting behind that mask. You do realize you should use depleted uranium as bullet cores, not active, right? Why’s my arm itchy... what’s that blister? Oh God, it burns!}}
+</gallery>
+|-|Trivia=
+*All these masks were originally Twitch Drops before being available for purchase.
+*The '''Alienated''' mask and its set of other cosmetics were originally set to release alongside [[First World Bank (Payday 3)|First World Bank]] in Update 1.5.0.
+*The '''Almir''' mask is based on Almir Listo, a former member of the public relations team and former lead game director at Starbreeze.
+*'''The Bends''' is named after a slang term given to decompression sickness.
+*Despite numerous references to Christian Bale's portrayal of the character Patrick Bateman in ''American Psycho'', the '''Cold Gaze''' mask has a greater resemblance to Anthony Perkins' portrayal of the similar character of Norman Bates in ''Psycho''.
+**The name of the mask is a reference to the ''American Psycho'' quote: "...but there is no real me... And though I can hide my cold gaze...".
+*The name of the '''Ten Gray''' refers to the gray/Gy unit of measurement, used when ionizing absorbed radiation energy.
+</tabber>
+==Contracts==
+<tabber>Masks=
+''These masks are rewarded through completing [[Contracts]].''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Ace of Clubs PD3 Icon.png|{{Pd3infotip|Ace of Clubs|color=#3e684e|Ace of Clubs Preview.jpg|Not very expressive, but that's all on purpose. No reason to let anyone know what you're thinking. Better yet, don't even let them know you are there. If you have something to say, it has wePD3 ight. Other than that, you execute your detailed plan in the quiet and with prefection.<br><br>'''{{color|contract|COMPLETE BREAKOUT ACES!}}'''}}
+Ace of Diamonds PD3 Icon.png|{{Pd3infotip|Ace of Diamonds|color=#3e684e|Ace of Diamonds PD3 Preview.jpg|Decades of experience and a slight contempt for amateurs ooze out of the expression. The placid detachment is earned, as behind it all there is a mind that has planned ten steps ahead. And whatever happens, it's most likely by their design.<br><br>'''{{color|contract|COMPLETE BREAKOUT ACES!}}'''}}
+Ace of Hearts PD3 Icon.png|{{Pd3infotip|Ace of Hearts|color=#3e684e|Ace of Hearts PD3 Preview.jpg|There is a deliberate coldness to this design. A quiet logic. But there's ruthlessness carved in beneath the surfece. As long as everyone keeps their cool and sticks to the plan, it's all good. If not, well, that ruthlessness will come bubbling up. <br><br>'''{{color|contract|COMPLETE BREAKOUT ACES!}}'''}}
+Ace of Spades PD3 Icon.png|{{Pd3infotip|Ace of Spades|color=#3e684e|Ace of Spades PD3 Preview.jpg|Subtly isn't part of the design. It's all about being loud and violent. To the point, as it were. This mask doesn't even hint a ambiguity or a layered approach; it's all about going after what you want and putting a bullet in anything that gets in the way.<br><br>'''{{color|contract|COMPLETE BREAKOUT ACES!}}'''}}
+First Crack Icon.png|{{Pd3infotip|First Crack|color=#3e684e|First Crack Preview.jpg|Created to stop flying hockey pucks, used to block flying bullets. Now marred by a simple job gone horribly wrong this icon acts as a reminder to never allow yourself to grow complacent.<br><br>'''{{color|contract|COMPLETE NEW KID ON THE BLOCK!}}'''}}
+Heister Unknown Icon.png|{{Pd3infotip|Heister Unknown|color=#3e684e|Heister Unknown Preview.jpg|Alright, let’s take a look at your résumé. Lots of combat experience...Expert looting skills...Works well under pressure, while your safe zone shrinks by the minute and hostile forces close in all around you...Great! I think you’re heister material, friend. Welcome to the crew.<br><br>'''{{color|contract|COMPLETE MADE YOU LOOK!}}'''}}
+High Society Icon.png|{{Pd3infotip|High Society|color=#3e684e|High Society Preview.jpg|Pearl once spent months infiltrating the Order of Kings, one of New York’s most notorious secret societies. She arrived at their meeting house with a stolen uniform, ready for all kinds of freaky rituals and debauchery. Instead, she found a bunch of middle-aged dudes eating cheap sushi and bitching about taxes. Huge letdown. Pearl stole their Grand Master’s mask out of spite.<br><br>'''{{color|contract|COMPLETE GOLDEN OPPORTUNITY!}}'''}}
+Knitted Nightmare Icon.png|{{Pd3infotip|Knitted Nightmare|color=#3e684e|Knitted Nightmare Preview.jpg|It’s settled. Your grandma is insane, and she knitted this in Hell. It isn’t cute. It isn’t funny. It’s just downright disturbing! I... I kind of want one...<br><br>'''{{color|contract|COMPLETE THIS IS MY DESIGN!}}'''}}
+Private Mode Icon.png|{{Pd3infotip|Private Mode|color=#3e684e|Private Mode Preview.jpg|There is power in anonymity. Safe behind a computer screen, you can say and do things you might never dare otherwise. Gleam designed this piece to capture that incognito freedom, and not just symbolically. This mask comes installed with a VPN! Want to stream foreign sitcoms while waiting for a hack to finish? Go wild!<br><br>'''{{color|contract|COMPLETE PUBLIC RELATIONS!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Heister Unknown''' is based on the Spetsnaz Helmet (Level 3) from ''PUBG: Battlegrounds''.
+**The name is a nod to the full name of ''PUBG'', ''PlayerUnknown's Battlegrounds''.
+**Like in ''PUBG'', the mask is based on the Rys-T helmet and referred to as such in the internal files.
+</tabber>
+
+==Crimebonds==
+===Free Collections===
+<tabber>
+Masks=
+''These Crimebonds are free within the game, and only require completing the entire Crimebond.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+BCD Icon.png|{{Pd3infotip|BCD|color=#fd6800|BCD Preview.jpg|The exact circumstances surrounding Chains' discharge from the SEALs is unknown. But maybe the abbreviation used to name his mask says it all. Bad Conduct Discharge. Either way, he landed on his feet and wears his mask proudly.<br>[[File:PD3 Cash Icon.png|16px]]200,000<br><br>'''{{color|crimebond|THIS IS AN ENFORCER SET ITEM!}}'''}}
+Breacher Icon.png|{{Pd3infotip|Breacher|color=#fd6800|Breacher Preview.jpg|When Joy first joined the gang, she represented a younger generation. Nowadays, she, too, is a veteran. Her mask is as much about hiding her true identity as it is about showing her inner one. She can get in anywhere and take what she wants.<br>[[File:PD3 Cash Icon.png|16px]]200,000<br><br>'''{{color|crimebond|THIS IS A HACKER SET ITEM!}}'''}}
+Edged Grin Icon.png|{{Pd3infotip|Edged Grin|color=#fd6800|Edged Grin Preview.jpg|Pearl runs a very good con. However, when she is out heisting, she is in the thick of it. When the mask is up, she wants anyone that sees her to know that she's the cat that swallowed the canary.<br>[[File:PD3 Cash Icon.png|16px]]200,000<br><br>'''{{color|crimebond|THIS IS A GRIFTER SET ITEM!}}'''}}
+Owl Or Blade Icon.png|{{Pd3infotip|Owl Or Blade|color=#fd6800|Owl Or Blade Preview.jpg|Early on, Hoxton got into fights back in Sheffield, and more often than not, the violence was motivated by which soccer team the people he squared up against supported. Owl or Blade? When it comes to his mask, the expression basically means, "are you with us or against us."<br>[[File:PD3 Cash Icon.png|16px]]200,000<br><br>'''{{color|crimebond|THIS IS A SHARPSHOOTER COLLECTION ITEM!}}'''}}
+Sectioned Icon.png|{{Pd3infotip|Sectioned|color=#fd6800|Sectioned Preview.jpg|Not the face of death, not a clown, and kind of split in half with a laughter or giggle poorly held back. The exact symbolism of Wolf's mask is ambiguous at best. To be honest, fuck around and find out is the closest thing to a meaning it might have. A bit insane and runs hot or cold. A bit like its original wearer.<br>[[File:PD3 Cash Icon.png|16px]]200,000<br><br>'''{{color|crimebond|THIS IS A TECHNICIAN COLLECTION ITEM!}}'''}}
+Star-Spangled Icon.png|{{Pd3infotip|Star-Spangled|color=#fd6800|Star-Spangled Preview.jpg|In many ways, this mask is the symbol of the Payday Gang. It stands for the career criminal version of the American dream. Work hard, be loyal to your crew, and build the life you deserve. It doesn't matter who you are. With enough tenacity, all can reach the top. This has always been the mindset of Dallas.<br>[[File:PD3 Cash Icon.png|16px]]200,000<br><br>'''{{color|crimebond|THIS IS AN ASSAULT COLLECTION ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*Each of the blank masks is each character's version of their "Begins" masks from ''PAYDAY 2''.
+*"Owl or Blade" is a slang term originating from Sheffield, England, used to ask local residents which of the two soccer teams they support.
+</tabber>
+===Brute Force Crimebond===
+<tabber>
+Masks=
+''Requires the [[Brute Force Crimebond]] DLC. Once purchased, each mask can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Face of Death Icon.png|{{Pd3infotip|Face of Death|color=#fd6800||Sure, things can get heated and a bit rowdy, but there is a certain je ne sais quoi to it all. The bloodshot eyes, that panicked smile that is actually a gasp. This is a stylized version of some of your fondest memories. If you know, you know.<br><br>'''{{color|crimebond|THIS IS A KILLER SET ITEM!}}'''}}
+Maniac's Grin Icon.png|{{Pd3infotip|Maniac's Grin|color=#fd6800||Smile. You’re a whirlpool of lunacy that rips away the boring, still flow of sanity. Unless people wanna get pulled in, they'd better keep their distance.<br><br>'''{{color|crimebond|THIS IS A MANIAC SET ITEM!}}'''}}
+Street Anarchist Icon.png|{{Pd3infotip|Street Anarchist|color=#fd6800||Hides your face from the law and witnesses while showing your disdain for the conformity of regular safety wear. Even rabble-rousers need to keep their skulls protected.<br><br>'''{{color|crimebond|THIS IS AN ANARCHIST SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*In the description of '''Face of Death''', the phrase "je ne sais quoi" is French and roughly translates to "I don't know what".
+</tabber>
+===Guns Blazin' Crimebond===
+<tabber>
+Masks=
+''Requires the [[Guns Blazin' Crimebond]] DLC. Once purchased, each mask can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Calavera de Azúcar Icon.png|{{Pd3infotip|Calavera de Azúcar|color=#fd6800||Death comes for us all. Something that is universal. The sugar skull is here to remind people of that, so they don't treat death grimly, but as something inevitable. But is this a reminder to those around you, or is it a symbol to keep you humble? Each day can be our last. Choose your actions wisely...<br><br>'''{{color|crimebond|THIS IS A DESPERADO SET ITEM!}}'''}}
+Desert Scoundrel Icon.png|{{Pd3infotip|Desert Scoundrel|color=#fd6800||A good ol' 10-gallon and a neckerchief. It can have you heisting a bank while hiding your appearance in one moment, and have you look dapper in the saloon across the thoroughfare in the next. This combination is as historic as it is effective.<br><br>'''{{color|crimebond|THIS IS A GUNSLINGER SET ITEM!}}'''}}
+Regulator Mask Icon.png|{{Pd3infotip|Regulator Mask|color=#fd6800||The white hats and the black hats. Well, seems you’re into deception. We all know that you’re one of the black hats when push comes to shove.<br><br>'''{{color|crimebond|THIS IS A BOUNTY HUNTER SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+</tabber>
+===Tom Clancy's Ghost Recon Crimebond===
+<tabber>
+Masks=
+''Requires the [[Tom Clancy's Ghost Recon Crimebond]] DLC. Once purchased, each mask can be purchased from the associated Crimebond set for in-game money.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Kozak Headgear Icon.png|{{Pd3infotip|Kozak Headgear|color=#fd6800||When a heist turns into a battlefield, this mask fits the bill. Designed after John Kozak's legendary headgear set, it's perfect for the task. When it hold sup to the standard of Ghost Recon's Hunter team, you know you have a solid piece of equipment.<br><br>'''{{color|crimebond|THIS IS A KOZAK SET ITEM!}}'''}}
+Nomad Headgear Icon.png|{{Pd3infotip|Nomad Headgear|color=#fd6800||Sunglasses, comms, and a cap. Not much is needed. A professional with a mission can do well to keep iut simple. in hostile territory with a clear objective, the options are usually to operate under the radar or use overt force. Heisting is its own form of special operation. <br><br>'''{{color|crimebond|THIS IS A NOMAD SET ITEM!}}'''}}
+Walker Headgear Icon.png|{{Pd3infotip|Walker Headgear|color=#fd6800||"The only test of a man's worth is battle." In the world of heisters, Walker's words might be true when Dozers come rushing in. However, for the most part, the test of a heister's worth is what they can steal and that growing pile of loot back at the safehouse. Either way, a ballistic mask is helpful.<br><br>'''{{color|crimebond|THIS IS A WALKER SET ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+</tabber>
+
+==Tailor Packs==
+===Trifecta Lootbag===
+<tabber>Masks=
+''Requires the [[Trifecta Lootbag]] DLC. Once you have bought the DLC, you will unlock {{color|skillpd3|1}} of each mask in your inventory. The mask is a preset and cannot be customized or have additional variants purchased.
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Venomous Verdigris Icon.png|{{Pd3infotip|Venomous Verdigris|color=dlc|Venomous Verdigris Preview.jpg|There is no better feeling than moving through the urban mayhem with style and grace. Stylish and overbearingly intimidating, this is the perfect look for a hard-hitting heister.<br><br>'''{{color|dlc|THIS IS A TRIFECA LOOTBAG ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The name of the '''Venomous Verdigris''' mask refers to its teal color.
+*Originally the Venomous Verdigris was a pre-order exclusive before releasing as purchasable DLC.
+</tabber>
+===Syntax Error Tailor Pack===
+<tabber>Masks=
+''Requires the [[Syntax Error Tailor Pack]] DLC. Once you have bought the DLC, you will unlock {{color|skillpd3|1}} of each mask in your inventory. Each mask is an Iconic and cannot be customized or have additional variants purchased.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Beta Test Icon.png|{{Pd3infotip|Beta Test|color=dlc|Beta Test Preview.jpg|The concept made sense at the time. They got AI-powered security? Time to build an AI-powered thief. It can sneak. It can shoot. That first field test at Gold & Sharke started off great, until we realized... We forgot to teach it how to take hostages. Whoops. At least it didn't leave any witnesses?<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Commander 53 Icon.png|{{Pd3infotip|Commander 53|color=dlc|Commander 53 Preview.jpg|The other cybernetic soldiers mock C-53 for his outdated combat visor, but he knows they're just jealous. All their "modern" augmentations will look tacky when the next big upgrade comes out. But the retro aesthetic? Never goes out of style.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Overlord Icon.png|{{Pd3infotip|Overlord|color=dlc|Overlord Preview.jpg|Don't be alarmed. We're not here to harm you. We just want to improve every facet of your lives by eliminating that tedious free will of yours. You won't even notice that it's gone. Now, be good humans and step into the neural-scrambler. There you go. This will only hurt for a moment.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+Poindexter Icon.png|{{Pd3infotip|Poindexter|color=dlc|Poindexter Preview.jpg|Whenever bullies picked on you in school, your mother always said: "Remember. You'll grow up to be a smart, successful criminal mastermind, and they'll just be the deadbeats you take hostage during a bank heist." Wait, your mom said that? Damn, okay. That explains a lot about you.<br><br>'''{{color|dlc|THIS IS A SYNTAX ERROR TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Poindexter''' mask resembles the Nerd Face emoji.
+**Additionally, the internal name for the Poindexter is "Dweeb".
+*The designation of the '''Commander 53''' is a reference to the year 1953, in which IBMs (or early computers) became very widespread commercially. 
+** The mask's name also seems to be a reference to the Commodore 64, one the first home computers.
+</tabber>
+
+===Boys In Blue Tailor Pack===
+<tabber>Masks=
+''Requires the [[Boys In Blue Tailor Pack]] DLC. Once you have bought the DLC, you will unlock {{color|skillpd3|1}} of each mask in your inventory and can purchase additional customizable variants.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Clowninator Icon.png|{{Pd3infotip|Clowninator|color=dlc|Clowninator Preview.jpg|Now, how serious can a clown get? Pretty fucking serious, it seems! The combination of a maniacal mind, bleeding-edge technology, and military efficiency is a terrifying one. And look at that, it fits you perfectly.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Clownpunk Icon.png|{{Pd3infotip|Clownpunk|color=dlc|Clownpunk Preview.jpg|With the fires of hell burning from within, wearing this will undoubtedly put an infernal pep in your step. As an added benefit, most people who cross your path will run the other way.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Killer K9 Icon.png|{{Pd3infotip|Killer K9|color=dlc|Killer K9 Preview.jpg|In a dog-eat-dog world, ferociousness and primal instincts are your friends. You can sniff out any threat and go for the jugular when you find them. And when you find loot that you want, well, you're like a dog with a bone.<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+Mad Mask Raider Icon.png|{{Pd3infotip|Mad Mask Raider|color=dlc|Mad Mask Raider Preview.jpg|The urban sprawl can be just as dangerous as any post-apocalyptic wasteland. To you, it doesn't matter; you jump in headfirst and are ready for both. A heist or a roadside raid? This is a good fit for both. No matter what, you're here for the loot!<br><br>'''{{color|dlc|THIS IS A BOYS IN BLUE TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The name of '''Mask Mad Raider''' is reference to the ''Mad Max'' series.
+</tabber>
+
+===Houston Breakout Tailor Pack=== 
+<tabber>Masks=
+''Requires the [[Houston Breakout Tailor Pack]] DLC. Once you have bought the DLC, you will unlock {{color|skillpd3|1}} of each mask in your inventory and can purchase additional customizable variants.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Breakout Icon.png|{{Pd3infotip|Breakout|color=dlc|Breakout Preview.jpg|Though these two heisters don’t always see eye to eye, they now have more in common than either of them likes to admit. Hoxton and Houston both know why the caged clown sings, and they value freedom above all else. They did the time, now it’s time for crime!<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Dealmaker Icon.png|{{Pd3infotip|Dealmaker|color=dlc|Dealmaker Preview.jpg|We’re not saying that all lawyers are demons, but it’s hard to deny that demons would make for excellent lawyers. They’re convincing, they can charm a jury, and all those Faustian bargains have made them experts at contract law. If this guy’s your attorney, remember to read the fine print.<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Hush Money Icon.png|{{Pd3infotip|Hush Money|color=dlc|Hush Money Preview.jpg|My apologies, your honor. It appears the witness is too busy counting the bribe we gave them to testify here today. I’m sure the jury will understand. That’s what we pay them for.<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+Your Honor Icon.png|{{Pd3infotip|Your Honor|color=dlc|Your Honor Preview.jpg|When you wear this authoritative mask, hostages will treat you with the respect that you deserve. Their fate is in your hands, after all. You are their judge, their jury, and if they step out of line...their executioner.<br><br>'''{{color|dlc|THIS IS A HOUSTON BREAKOUT TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Hush Money''' was partially inspired by themes from ''Better Call Saul''.
+*The face of '''Your Honor''' was inspired by the nun masks used in ''The Town''.
+</tabber>
+
+===Fear & Greed Tailor Pack===
+<tabber>Masks=
+''Requires the [[Fear & Greed Tailor Pack]] DLC. Once you have bought the DLC, you will unlock {{color|skillpd3|1}} of each mask in your inventory and can purchase additional customizable variants.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Bear Market Icon.png|{{Pd3infotip|Bear Market|color=dlc|Bear Market Preview.jpg|In a bear market, plummeting share prices encourage brokers to sell their stocks en masse. After the Payday Gang work their magic at the Financial Exchange, the market will go fucking grizzly, and it will maul the shit out of Scry Digital. Isn’t that a comforting thought?<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Big Bad Icon.png|{{Pd3infotip|Big Bad|color=dlc|Big Bad Preview.jpg|This heist on the Exchange is actually a major bucket list item for Wolf. The 2000s financial crisis drove him to a life of crime, and he’s been waiting for a chance to give those stock broker bastards a taste of their own medicine. Se upp, era jävlar! Wolf’s on Wall Street!<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Rabbit Season Icon.png|{{Pd3infotip|Rabbit Season|color=dlc|Rabbit Season Preview.jpg|The police believe they’re hunting you. Isn’t that adorable? If that were true, they would never catch you in a million years. Oh no, you’re running because you want them to follow. You have a nice little trap set up, and you’re both the hunter and the bait. Your prey will never see it coming.<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+Rushing Bull Icon.png|{{Pd3infotip|Rushing Bull|color=dlc|Rushing Bull Preview.jpg|What could be more capitalist than crime? Your targets have a supply of cash, and you have a demand to take it. You are a private interest, and you’re going to profit no matter what the damn government says. Or the police. Or the people you’re stealing from. That’s basically how trickle-down economics works, right?<br><br>'''{{color|dlc|THIS IS A FEAR & GREED TAILOR PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Rushing Bull''' mask is a reference to the Charging Bull sculpture on Wall Street.
+**It may also serve as a reference to a "Bull Market". In which prices rise, often leading investors to buy.
+*The '''Bear Market''' mask is a reference to a "Bear Market". In which prices fall, often leading investors to sell.
+**Because of its association with the [[Outfits#Fear & Greed Tailor Pack|Reckoning outfit]], the muzzle on the mask may be a reference to the character Bane from ''The Dark Knight Rises''.
+**The original description of the '''Bear Market''' mentioned [[John Concord]] as part of the [[PAYDAY 3 Original Timeline]], before being updated to appropriately fit the target of [[Fear & Greed]], that being Scry Digital.
+*The '''Rabbit Season''' mask represents investors who make risky, short-term investments.
+*The '''Big Bad''' mask represents investors who are greedy and often engage in unethical practices all in the name of wealth.
+**It is also another reference to ''The Wolf of Wall Street''.
+**The name is also a reference to the fairy-tale character the Big Bad Wolf.
+</tabber>
+
+==Character Packs==
+===Houston Character Pack===
+<tabber>Masks=
+''Requires the free [[Houston Character Pack]] DLC. Once you have downloaded the DLC, you will unlock {{color|skillpd3|1}} of each mask in your inventory and can purchase additional customizable variants.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Facelift Icon.png|{{Pd3infotip|Facelift|color=#96c98e|Facelift Preview.jpg|After returning the Hoxton mask to its original owner, the man who would be Houston needed a new face. His updated look remixed elements of his former persona, while also paying tribute to his older brother, Dallas. Houston’s mask is an eclectic mix of inspirations, and the result is something entirely his own.<br><br>'''{{color|freepd3|THIS IS A HOUSTON CHARACTER PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*There has been no official reveal of Houston's new mask mentioned in the description for '''Facelift'''.
+**A community theory exists that suggests the '''Hard Time''' mask from the Mask Of The Week could be what the description is referencing. 
+***The overall shape of the '''Hard Time''' mask is similar to Dallas' default mask, along with a pink colored smile and nose, featuring a strip pattern on the forehead.  
+</tabber>
+
+===Jacket Character Pack===
+<tabber>Masks=
+''Requires the [[Jacket Character Pack (Payday 3)|Jacket Character Pack]] DLC. Once you have purchased the DLC, you will unlock {{color|skillpd3|1}} of each mask in your inventory and can purchase additional customizable variants.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Richard Rising Icon.png|{{Pd3infotip|Richard Rising|color=dlc|Richard Rising Preview.jpg|Do you like hurting other people? If so, we’ve got the chicken head for you! Put it on to quickly disassociate from even the bloodiest jobs. It’s unclear whether this mask reflects psychological issues or causes them, but who cares? That voice on the phone told you to wear it, and the voices must be appeased!<br><br>'''{{color|dlc|THIS IS A JACKET CHARACTER PACK ITEM!}}'''}}
+</gallery>
+|-|Trivia=
+*This is the only character mask to have no blank mould variant.
+</tabber>
+
+==Special Editions/Bundles==
+===Year One Pass===
+<tabber>Masks=
+''Requires the Year One Pass bundle. Once you have bought the bundle, you will unlock {{color|skillpd3|1}} copy of each mask in your inventory. Each of mask is an Iconic and cannot be customized or have additional variants purchased.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Dark Sterling Icon.png|{{Pd3infotip|Dark Sterling|color=dlc|Dark Sterling Preview.jpg|"He who sleeps in a silver bed has golden dreams." Sure, but those who wear a silver mask get to steal the bullion. Dark and stylish, argent and chic. This haute couture mask will make those golden dreams come true.}}
+Skull Of Liberty Icon.png|{{Pd3infotip|Skull Of Liberty|color=dlc|Skull Of Liberty|Most people have a darker side, but they rarely dig deep enough to see it. Meanwhile, you can barely keep yours in check, and you're happy to let the façade melt away. That's true liberty!}}
+</gallery>
+|-|Trivia=
+*Originally, both masks were given as rewards for pre-ordering special edition copies of ''PAYDAY 3''. The '''Dark Sterling''' was originally given when pre-ordering the Silver Edition of the game, and the '''Skull Of Liberty''' was originally given when pre-ordering the Gold Edition of the game.
+**The name of the mask means "dark silver".
+*The '''Skull Of Liberty''' mask is a reference to the Statue of Liberty.
+**The mask is also animated, and the statue face will disappear and reappear every few seconds, revealing a metallic, silver skull underneath.
+</tabber>
+
+===Collector's Edition===
+<tabber>Masks=
+''This mask is obtainable by purchasing the Collector's Edition of ''PAYDAY 3'' on consoles and redeeming a code.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Solidus Icon.png|{{Pd3infotip|Solidus|color=dlc|Solidus Preview.jpg|Scarred, grinning, and golden, this mask makes it abundantly clear that business is good! It’s also quite apparent that you don’t fuck around.}}
+</gallery>
+|-|Trivia=
+*Along with being a mask players could use in-game, a physical version of the mask is given to players who buy the collector's edition of the game.
+**The physical version of the mask uses ''PAYDAY 2'''s style of mask strap rather the new design of ''PAYDAY 3''.
+</tabber>
+
+==Twitch Drops==
+<tabber>Masks=
+''These masks were obtainable by watching a PAYDAY 3 Twitch stream with Twitch Drops enabled for three hours.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Almir Icon.png|{{Pd3infotip|Almir|color=#9900FF|Almir Preview.jpg|You know him. You love him. He’s been heisting with you since the beginning. A thief for the people, Almir’s the bridge between the Payday Gang and their legion of adoring fans. Now he’s back, and this time, he’s got a bomb for a nose. It’s just good marketing. Suit up, wankers! Let’s go rob something!<br><br>'''{{color|uncommon|THIS IS AN ALMIR DROP!}}'''}}
+Elisabeth Icon.png|{{Pd3infotip|Elisabeth|color=#9900FF|Elisabeth Preview.jpg|If you want your crew to excel, you need to foster a sense of community. That’s Tali's specialty. She knows that it’s not just about explaining the master plan. It’s about getting everyone excited about the plan! We’re going to rob a bank, and we’re going to do it as a team! Go us! Elisabeth is an expert at bringing heisters together. She’s also an expert on beavers for some reason, but that’s neither here nor there.<br><br>'''{{color|uncommon|THIS IS AN ELISABETH DROP!}}'''}}
+</gallery>
+|-|Trivia=
+*The '''Almir''' mask is based on Almir Listo, a former member of the public relations team and former lead game director at Starbreeze.
+*The '''Elisabeth''' mask is based on Elisabeth, a former member of the public relations team at Starbreeze, currently working in QA.
+**The only legitimate way to obtain this mask is through a giveaway during a livestream.
+</tabber>
+==Compensation Items==
+<tabber>
+Masks=
+''These Iconic masks are obtainable by owning paid DLC prior to it being delisted.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Blue Screen of Joy Icon.png|{{Pd3infotip|Blue Screen of Joy|color=dlc||Dread, fear, and hate. The black screen of death evokes many of the same reactions as a heister. Is this a simple mistake, or a purposeful statement?<br><br>'''{{color|dlc|OWN THE SYNTAX ERROR HEIST DLC!}}'''}}
+Clearance Sale Icon.png|{{Pd3infotip|Clearance Sale|color=dlc||Who can resist a great deal? Especially one where you walk away with everything of value at the cost of a few bullets and some bandages.<br><br>'''{{color|dlc|OWN THE SHOPPING SPREE HEIST DLC!}}'''}}
+Dusted Icon.png|{{Pd3infotip|Dusted|color=dlc||For over a hundred years, fingerprints have been used to identify culprits and solve crimes. These days, the clever criminal goes to great lengths to obscure their fingerprints, making blue latex gloves iconic for a good reason.<br><br>'''{{color|dlc|OWN THE BOYS IN BLUE HEIST DLC!}}'''}}
+Flame Keeper Icon.png|{{Pd3infotip|Flame Keeper|color=dlc||What more pure expression of passion is there than heisting? The relentless training, the intricate planning, the nerve-wracking execution. Some fires simply refuse to die.<br><br>'''{{color|dlc|OWN ALL HEIST DLC!}}'''}}
+Grillz Icon.png|{{Pd3infotip|Grillz|color=dlc||Highbeams, a steel grill, and sweet cash. Embody the essence of a highway robbery in style and wear your worth where all can see.<br><br>'''{{color|dlc|OWN THE DELIVERY CHARGE HEIST DLC!}}'''}}
+Night-Heron Icon.png|{{Pd3infotip|Night-Heron|color=dlc||If only this jailbird had stayed in its cage. Some professionals might assume they'll end their days behind bars, but this bird considers the open sky his only home.<br><br>'''{{color|dlc|OWN THE HOUSTON BREAKOUT HEIST DLC!}}'''}}
+Snow Angel Icon.png|{{Pd3infotip|Snow Angel|color=dlc||For a heister, hesitation will kill. A professional must be willing to dive headfirst into danger to get the job done.<br><br>'''{{color|dlc|OWN THE PARTY POWDER HEIST DLC!}}'''}}
+Stock Jockey Icon.png|{{Pd3infotip|Stock Jockey|color=dlc||Greed brings an addiction all of its own. Seeing a plan come together, the triumph of being proven right, and the sheer ecstasy of knowing what once belonged to another is now irreversibly yours.<br><br>'''{{color|dlc|OWN THE FEAR & GREED HEIST DLC!}}'''}}
+</gallery>
+|-|Trivia=
+*The name of the Night-Heron is a reference to the book of the same name, in which a British spy escapes from a Chinese prison.
+</tabber>
+
+==Account Linking==
+===Infamous Rewards===
+<tabber>Masks=
+''This mask can be obtained by logging in to your nebula.starbreeze.com account and claiming the "[[PAYDAY 2]] Veteran" infamous reward from the ''PAYDAY 2'' to ''PAYDAY 3'' cross-promotion campaign. To be able to claim the reward, you have to have launched PAYDAY 2 at least once.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+OG American Dream Icon.png|{{Pd3infotip|OG American Dream|color=#0a561a|OG American Dream Preview.jpg|The newer mask might be a bit swankier, but damn, does this one take me down memory lane!}}
+</gallery>
+|-|Trivia=
+*As suggested by its name, the '''OG American Dream''' mask is [[Dallas]]' original mask from ''[[PAYDAY: The Heist]]''.
+</tabber>
+
+===Collaborations===
+<tabber>Masks=
+''This mask is obtainable by linking your Starbreeze Nebula account to Alienware Arena.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Invader Icon.png|{{Pd3infotip|Invader|color=#0a561a|Invader Preview.jpg|Yo, I don't know where you found this new guy, but I like his style. He thinks big. We're out here robbing banks, armored transports, cargo docks. He talks about robbing entire planets! And I'm almost positive he can read my thoughts. He keeps answering questions I never ask out loud. Really makes me feel seen, you know?}}
+</gallery>
+|-|Trivia=
+*The '''Invader''' mask is ''PAYDAY 3's'' version of the Alienware masks from ''PAYDAY: The Heist'' and ''PAYDAY 2''. 
+**The design slightly differs from its previous incarnations, with the version seen in ''PAYDAY 3'' being black in color with purple eyes.
+</tabber>
+==Other==
+===Automatically Added===
+<tabber>
+Masks=
+''This mask is obtained automatically upon creating a Nebula account and launching the game.''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Black Claret Icon.png|{{Pd3infotip|Black Claret|color=#ffffff|Black Caret Preview.jpg|You're a lifetime heister, forged by greed and driven by adrenaline. This mask radiates irreverence, audacity, and independence. It’s just so...you.}}
+Coulrophobia Icon.png|{{Pd3infotip|Coulrophobia|color=#ffffff|Coulrophobia Preview.jpg|Look at this thing! It's horrific, yet so awesome! I'm not sure you would even need a gun. Seriously, people would probably just fork over the cash and call it a day.}}
+GUARDIAN Icon.png|{{Pd3infotip|GUARDIAN|color=#ffffff|GUARDIAN Preview.jpg|A Guardian on a Roboheist. A mask from the future. An AI that glitches more than it works. But those who wear it will always remember these amazing electronic beats.}}
+</gallery>
+|-|Trivia=
+*The '''Black Claret''' mask may be a reference to the Marvel character Deadpool.
+**The mask is sometimes referred to as "Red Claret".
+*The '''Coulrophobia''' mask is a reference to the phobia of the same name, which is a fear of clowns.
+*The '''Coulrophobia''' mask later appears in the icon for the [[Fear & Greed#Favors|Start Inside The Exchange Favor for Fear & Greed]].
+*Both the '''Black Claret''' and '''Coulrophobia''' were milestone goals in the antipaction of ''PAYDAY 3'''s launch.
+*The '''GUARDIAN''' mask is based on the NPC of the same name in the game ''Roboquest'', another game published by Starbreeze Studios.
+</tabber>
+
+====Mask Mania/Second Anniversary====
+<tabber>Masks=
+{{Main|PAYDAY 3 Community Events#Mask_Mania}}
+''These masks were initially intended to be earned through the Mask Mania event and an eventual set of hardcore challenges. However, due to more areas of the game taking priority, these masks were given out for free as part of the game's second anniversary.<ref>https://www.paydaythegame.com/payday3/updates/maskmania/</ref>''
+<gallery spacing="small" columns="dynamic" captionalign="center" captionsize="large" bordersize="none" hideaddbutton="true" bordercolor="transparent" navigation="true">
+Cut Ice Icon.png|{{Pd3infotip|Cut Ice|color=#ffffff|Cut Ice Preview.jpg|That sparkle in your eye isn’t a metaphor. It’s a big-ass uncut diamond worth a fortune. That is a big fuck you to any diamond store owner you decide to rob. They’ll see that you’ve done it before and have enough ice stuck in your face to retire. They’ll know that you’re simply doing it for kicks.}}
+Disco Molly Icon.png|{{Pd3infotip|Disco Molly|color=#ffffff|Disco Molly Preview.jpg|Hey! Can you hear me in there? How much of that shit did you take? I’m fine with you calling my skin a “meadow of velvet clouds,” but stop touching me. Okay, if you’re going out heisting with me, you’re gonna lay low. You’re high as a fucking kite!}}
+Gearhead Grunge Icon.png|{{Pd3infotip|Gearhead Grunge|color=#ffffff|Gearhead Grunge Preview.jpg|Rev up, inhale those fumes, and put the pedal to the metal, you crazy son of a bitch! If you’re on-site, you’re there to make a big splash! No holds barred, no heister or loot left behind! You’re going at it hard, no fucks given!}}
+Shakedown Shark Icon.png|{{Pd3infotip|Shakedown Shark|color=#ffffff|Shakedown Shark Preview.jpg|Calmly swimming along, secure in your superiority, you smell prey from miles away. With but a sniff, you know if a bank has poor security or if that cop in the corner has a drinking problem and won’t be a problem. You’ve been there since the dawn of the heisting evolution.}}
+</gallery>
+|-|Trivia=
+*The '''Shakedown Shark''' mask was the one to win the Mask Mania event.
+*Internally, the '''Shakedown Shark''' is referred to as "Heisteralodon", a reference to the extinct Megalodon.
+*The '''Disco Molly''' mask was used as former Social Media Manager Haua's profile picture.
+**The name of the mask is likely based on the slang term for marijuana, further reinforced by the description. 
+</tabber>
+==References==
+<references />
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]

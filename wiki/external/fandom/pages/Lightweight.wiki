@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = Lightweight
+|image        = R900S Lightweight.png
+|source       = Base Game
+|cost         = 10,000
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = 10
+|stat_3       = Overall Recoil
+|stat_3_value = -5
+|stat_4       = Hipfire Spread
+|stat_4_value = -10
+|comp         = <small>'''Marksman Rifles:'''</small><br>[[Reinfeld 900S|{{color|white|Reinfeld 900S}}]]
+|trivia       = *The Lightweight is based on the WOOX Furiosa Micarta Rifle Chassis.
+|int_name     = Stock_900S_LightWeight
+|}}

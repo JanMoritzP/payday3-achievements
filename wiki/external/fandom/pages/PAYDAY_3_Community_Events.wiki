@@ -1,0 +1,141 @@
+'''Community Events''' are periods of time typically a little over a week long in length, during which various content for ''[[PAYDAY 3]]'' is released for the community to unlock. In some events, the event's content had to be unlocked before or during the event by the playerbase.
+==Mask Mania==
+[[File:Mask mania.jpg|thumb|351x351px]]
+Mask Mania<ref>https://www.paydaythegame.com/payday3/updates/maskmania/</ref> was a 2024 event running from July 16th to July 21st. Four masks were to be given depending on which heist each mask was allocated to. Earning these masks tasked players in fulfilling a meter that only filled when loot from a corresponding heist was collected. The four masks that could be obtained were as follows:
+
+# Gearhead Grudge ([[99 Boxes]], [[Road Rage]])
+# Cut Ice ([[Dirty Ice]], [[Touch The Sky]])
+# Shakedown Shark ([[No Rest For The Wicked]], [[Gold & Sharke]])
+# Disco Molly ([[Rock The Cradle]], [[Under The Surphaze]])
+
+Due to poor management, data collection issues and terrible player turnout rates, only one mask (Shakedown Shark) was successfully obtained<ref>https://www.paydaythegame.com/news/payday3/2024/07/medicbag-update23/</ref>, though remarkably, the other three masks had reached 50% completion. Players who participated in the event were given the Shakedown Shark mask while the other three masks were originally going to be made available in future [[Challenges (Payday 3)|Challenges]], before being made available for free during the game's second anniversary. 
+
+==Stocked & Loaded==
+[[File:Stocked and Loaded.jpg|thumb|351x351px]]
+Stocked & Loaded<ref>https://www.paydaythegame.com/news/payday3/2024/09/stockednloaded/?lang=cs</ref> was an event from September 5th up to the release of the [[Fear & Greed]] DLC. Players are given the task to invest in various '''(fictitious)''' stocks with '''(fake)''' money into [[Companies|various companies from the PAYDAY series]], such as GenSec and Scry Digital. Players start with $10,000 to invest in various stocks. The stock exchange only opens during certain periods of the day.
+[[File:Stocked and loaded official stats.jpeg|thumb|Stocked & Loaded community event official statistics|408x408px]]
+The following trading options available were of the following companies:
+
+# Almendia
+# Scry Digital
+# Binecom
+# Tech-Sife
+# Quantz
+# Wixia
+# International Diamond Enterprises (IDE)
+# Buffler
+# Lynxguard
+# Vialock
+# Secure Capital Bank (SCB)
+# Gold & Sharke
+# Morsley
+# CenNive
+# Titan
+# HAAB
+# Flatkeep
+# Rydfly
+# Gixell
+
+While the stock trends were randomised and does not follow actual real-life market trends, many of the fluctuating stocks were predicted through the publishing of several news article on [[The Gateway Report]] website (which itself is tied to the Dragan Files ARG), and on the in-universe Twitter/X account of Andrew Kang, who is the CEO of Scry Digital.
+
+The top 3 most traded stock options were in the following order:
+
+# Scry Digital
+# Secure Capital Bank
+# Gold & Sharke
+
+Two days prior to the event ending, the top 1st player had a total '''$10,937,290,749,011.68''' in the leaderboard. The other top 9 players have over '''a trillion''' dollars in (fictional) portfolio value. By the end of the event, the top 6 players reached the maximum of '''$99 trillion'''.
+
+The top 10 players who have gained the most returns from their investments received a signed poster of Wolf, while the top 100 players received C-Stacks in ''PAYDAY 3''. A summary of the event was published on October 4th 2024 in the official ''PAYDAY'' blog<ref>https://www.paydaythegame.com/news/payday3/2024/10/medicbag-update31/</ref>.
+
+== Don't Be A Hero ==
+[[File:Dont be a hero logo.jpeg|thumb|430x430px]]
+Don't Be A Hero was an event and standalone web browser game where players controlled a civilian in a Hotline Miami-inspired game taking place during a heist by the Payday gang. The event was held shortly after [[Jacket|Jacket's]] return to ''PAYDAY 3'' was announced in late January 2025.
+
+The Don't Be A Hero game entails a civilian named Milton's attempt to escape a building getting robbed by the Payday gang, who have successfully managed to rob the place and taken the rest of the staff hostage. The player must avoid the Payday gang and obtain the codes needed to gather items necessary to escape the building, and have the optional goal of freeing hostages as well as collecting as much cash as they can (which the Payday gang drops). However, while the main four Payday gang members are in the premises, Jacket is the main threat against the player; the Payday gang will simply catch and tie down the player, while Jacket will kill the player and force a restart.
+
+If Milton is successful in escaping the building, a police car will accidentally run Milton and the Payday gang will escape without punishment regardless of how many hostages were freed. According to the game ending screen, Milton was later fired from his job.
+
+Don't Be A Hero also included a scoreboard where players competed to get the best score possible. The competition contributed towards a collective effort to unlock Jacket's DLC trailer early, requiring a total amount of 20,000,000 points accumulated before the video could be unlocked. The goal was reached on 26th January 2025, with the web browser game becoming a permanent fixture and a possibility of it becoming a full standalone game available on various platforms in the future.
+
+== Walking Down Memory Lane ==
+[[File:Walking down memory lane.jpg|thumb|337x337px]]
+Walking Down Memory Lane<ref>[https://x.com/PAYDAYGame/status/1932785254219006358/photo/1 https://x.com/PAYDAYGame/status/1932785254219006358/]</ref> was an event commemorating Almir Listo, Overkill Software and Starbreeze Studios' past decade with the ''PAYDAY'' series. Almir Listo announced his departure from the company and the ''PAYDAY'' series in search for new career opportunities after spending 13 years on the series, leading to Almir Listo's last official ''PAYDAY'' livestream. Those who attended the livestream were able to obtain the [[Masks (Payday 3)|Almir mask]] in ''PAYDAY 3'' as exclusive Twitch Drop cosmetics if they had not been able to obtain it in previous ''PAYDAY 3'' Twitch Drop events.
+
+Various details of ''PAYDAY''<nowiki/>'s development history were revealed and an official ''PAYDAY'' email account was opened dedicated to reading fanmail, which will be repurposed for anniversary events. Additionally, the unreleased [[Sokol]] trailer previously hinted at in 2022 was finally revealed on the stream.
+{{clr}}
+== PAYDAY: Advent Calendar 2025 ==
+[[File:Advent Calendar 2025 Preview.jpg|thumb|360px]]
+The PAYDAY: Advent Calendar 2025<ref>[https://www.paydaythegame.com/payday3/updates/holiday2025/ https://www.paydaythegame.com/payday3/updates/holiday2025/]</ref> was a multi-week event, starting from December 1st to December 25th, 2025. 
+
+As the name suggests, each day during the event reveals a new piece of ''PAYDAY'' related content behind a safe, the most notable being a purchasable plushie of the famed Teddy Moo from [[No Mercy]] and teasing heavily [[Shopping Spree]].
+{{clr}}
+<tabber>
+Days 1-5=
+<gallery columns="5">
+AC25 Day 1.png|A 10% discount for the official Starbreeze Merch Store.
+File:PAYDAY 3- Teddy Moo Dance|Teddy Moo Dance
+File:PAYDAY 3- Teddy Moo Winterland|Teddy Moo Winterland 
+AC25 Day 4.png|Concept art for [[Fear & Greed]].
+AC25 Day 5.png|Concept art for [[Masks (Payday 3)|mask customization]]. 
+</gallery>
+|-|Days 6-10=
+<gallery columns="5">
+AC25 Day 6.png|The first teaser image for Shopping Spree, showing Nobleman Galleria's storage.
+AC25 Day 7.png|An in-universe poster of the first Gator Cop movie, with the car being within the mall and being Pietro Palatucci's favorite.
+AC25 Day 8.png|Concept art of the original 4.
+AC25 Day 9.png|Another heist teaser image showing more areas of the Nobleman Galleria.
+AC25 Day 10.png|A 15% discount for the Teddy Moo plushie.
+</gallery>
+|-|Days 11-15=
+<gallery columns="5">
+File:What Happened When Gene Simmons Visited?|Dev Cast Podcast - Episode 1 with Martin Waern
+File:The Gateway Live - Season's Greetings - 12.12.25|The Gateway Live - Season's Greetings
+AC25 D13 Preview.gif|A short clip of [[Wolf]], [[Dallas]], and [[Chains]] in reference to the Swedish Lucia tradition.
+AC25 Day 14.png|Another heist teaser image depicting various Teddy Moo plushies.
+AC25 Day 15.png|Another heist teaser depicting Wolf roaming the Nobleman Galleria.
+</gallery>
+|-|Days 16-20=
+<gallery>
+AC25 Day 16.png|An image showing [[Minor characters (Payday 3)#Robert_Banks|Robert Banks]] passed out.
+File:Merry Christmas from the Starbreeze Crew|A seasonal greeting from the employees at Starbreeze Studios.
+File:Corvo's Holiday Greeting|Another heist teaser for an in-universe festive advertisement for the Corvo store.
+AC25 Day 19.png|A pixel-art holiday-themed image.
+AC25 Day 20.png|Another heist teaser showcasing Dallas, Wolf, and Chains reigning havoc against Teddy Moo.
+</gallery>
+|-|Days 21-25=
+<gallery>
+File:Nobleman Galleria Jingle|Another heist teaser showing the jingle for the Nobleman Galleria mall.
+AC25 D22 Preview.gif|A clip of Pietro scolding Joey Capucci for his continued incompetence. 
+AC25 Day 23.png|Another heist teaser which shows Dallas, Wolf, Chains, and [[Clover]] in front of the Corvo Store, showcasing the [[Bessy]] as well.
+AC25 Day 24.png|A festive image depicting the previous four in Santa hats. 
+AC25 Day 24 Alt.png|An alternate version of Day 24 art. 
+File:Make A Moo Teaser Trailer|A teaser for a promotional game released in January.
+</gallery>
+|-|Video Files=
+{| style="border:none; margin:0;"
+|-
+| style="text-align:left; vertical-align:top;" | [[File:AC25 Day 13.mp4|thumb|Day 13]]
+| style="text-align:left; vertical-align:top;" | [[File:AC25 Day 22.mp4|thumb|Day 22]]
+|}
+</tabber>
+{{clr}}
+== Make A Moo ==
+[[File:Make A Moo.jpg|thumb|300px]]
+Make A Moo is a web browser game where players control a civilian working for the Palatucci Mob. While it was likely meant to tease Shopping Spree, it was released a week after Shopping Spree.
+
+Joey Capucci enlists the help of his debt-ridden nephew in Pietro's operation of stuffing pure meth inside Teddy Moo dolls. The gameplay follows a required quota each day for Teddy Moos containing meth within a set amount of time, or fixing Teddy Moos with defects. The player will need to follow specific rules on when to put meth into the Teddy Moo (such as the color) without making any errors. An error could be either not fulfilling the quota in time, placing a Teddy Moo with a defect, or putting meth into the wrong Teddy Moo. As the days increase, so does the difficulty. 
+
+The number of days worked also fills the total amount of "debt repaid", with a leaderboard showcasing the top scores.
+
+== Vote For Your Favorite Mask Idea (2026) ==
+[[File:VFYFMI Concept.png|thumb|600px]]
+Vote For Your Favorite Mask Idea<ref>[https://www.paydaythegame.com/news/payday3/2026/02/mask-vote/ https://www.paydaythegame.com/news/payday3/2026/02/mask-vote/]</ref> was a 5-day-long event, going from February 27th to March 3rd.
+
+A total of 25 mask designs are eligible to be chosen, with the 5 most voted masks being added to in Update 3.4. The rest of the designs are likely to be implemented at a later date.
+
+The winning masks - GmPoops, Bucket, Paperbag, Smallface, and Safe - were eventually added as the: [[Masks (Payday 3)#Moulds|Bucketface, Lil' Dallas, Sacred Skull, Simon, and Safecracker.]]
+{{clr}}
+==References==
+<references />
+[[Category:PAYDAY 3]]

@@ -1,0 +1,13 @@
+{{SkillPD3New
+||image=Stockpile SMG Icon.png|Ninja|Special Ops|2|1|2|Carry {{color|skillpd3|30}}% more SMG reserve ammo.|Raise your SMG ammo bonus to {{color|skillpd3|80}}%.
+}}
+==Mechanics==
+The Base version raises the total amount of reserve ammo for all SMGs by {{color|skillpd3|30}}%.
+
+The Aced version raises the total amount of ammo gained from ammo boxes by {{color|skillpd3|80}}% for all SMGs.
+==Strategy==
+SMGs that contain less ammo in exchange for higher damage, such as the [[WAR-45]], can have their total amount of ammo greatly increased. Otherwise there is not much inheriet strategy.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

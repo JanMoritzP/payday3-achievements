@@ -1,0 +1,13 @@
+{{SkillPD3
+|name= Medic
+|basic= You revive teammates {{color|positive|20}}% faster. Medic bags you deploy have {{color|positive|2}} additional charges.
+<br/>
+|ace= When you start reviving a teammate, you gain {{color|grit|GRIT}}. As long as you have {{color|grit|GRIT}}, you take {{color|positive|40}}% less damage when reviving a teammate.|image=Medic (Skill)}}
+==Mechanics==
+Using the base version of this skill increases your [[Medic Bag]] charges to {{color|positive|4}}, however using [[Extra Charge]] and [[Stockpile]] increases the charges to a maximum of {{color|positive|8}}. Using [[Extra Charge]], [[Stockpile]] and [[Deep Pockets]] you are able to have {{color|positive|2}} Medic Bags with {{color|positive|6}} charges each. <br>
+
+Using the aced version of this skill decreases the amount of damage taken when reviving a team by {{color|positive|40}}%, as long as you have {{color|grit|GRIT}} active. 
+==Strategy== 
+This skill is very useful for adrenaline builds due to it giving you {{color|positive|2}} extra charges for your Medic Bag(s). When combined with skills that give you even more Medic Bags/charges for your Medic Bags it can make if far easier to obtain adrenaline. It also has good synergy with the fortitude skill tree which makes adrenaline even more powerful. Using skills that gain/refresh {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}} along with this skill, other Medic Bag skills and [[Pain Asymbolia]] allows you to get adrenaline easier while also doubling the effects of {{color|edge|EDGE}}, {{color|grit|GRIT}} and {{color|rush|RUSH}} and reducing damage done to your adrenaline by {{color|positive|10}}% while buffed with {{color|edge|EDGE}}, {{color|grit|GRIT}} or {{color|rush|RUSH}} and adrenaline.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

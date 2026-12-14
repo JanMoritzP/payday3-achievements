@@ -1,0 +1,17 @@
+{{Infobox weapon mod pd3
+|name         = {{{7|Tac Grip}}}
+|image        = {{{2|Tac Grip}}}.png
+|source       = {{{5|Base Game}}}
+|sourced      = {{{6|}}}
+|cost         = {{{1|100,000}}}
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         =
+<small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[KU-59|{{color|white|KU-59}}]]{{•}}[[Northwest B-9|{{color|white|Northwest B-9}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|white|Blyspruta MX63}}]]{{•}}[[Zokas-17|{{color|white|Zokas-17}}]]<br><small>'''Marksman Rifles:'''</small><br>[[SA A144|{{color|white|SA A144}}]]{{•}}[[FIK-22 TLR|{{color|dlc|FIK-22 TLR}}]]<br><small>'''Pistols:'''</small><br>[[Signature 40|{{color|white|Signature 40}}]]{{•}}[[Signature 403|{{color|white|Signature 403}}]]{{•}}[[SP Model 11|{{color|white|SP Model 11}}]]{{•}}[[Picchio Duro 5|{{color|dlc|Picchio Duro 5}}]]<br><small>'''Revolvers:'''</small><br>[[J&M Castigo 44|{{color|white|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|white|Sforza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]<br><small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]<br><small>'''SMGs:'''</small><br>[[FIK PC9|{{color|white|FIK PC9}}]]{{•}}[[WAR-45|{{color|dlc|WAR-45}}]]
+|trivia       = Tac Grip is based on the {{{3|HERA Arms H15G Pistol Grip}}}.
+|int_name     = Grip_{{{4|}}}_Tac
+|}}

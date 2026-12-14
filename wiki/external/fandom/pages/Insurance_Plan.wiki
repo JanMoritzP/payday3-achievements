@@ -1,0 +1,15 @@
+{{SkillPD3New||Professional|Insurance Plan|4|3|4|Your crew gains a {{color|skillpd3|3%}} damage reduction for every tied hostage within {{color|skillpd3|15}} meters, capping at 25%. Multiple instances of this skill will not stack.|Your damage reduction from tied hostages to {{color|skillpd3|5%}}. The cap raises to {{color|skillpd3|50%}}.|image=Insurance Plan Icon.png}}
+
+== Mechanics ==
+The Base version grants a 3% damage reduction per hostage taken up to 25% to any heister within 15 meters of them.
+
+The Aced version raises the 3% bonus per hostage to 5% and the total damage reduction cap doubles from 25% to 50%.
+
+== Strategy ==
+Although this could be potentially helpful, the usefulness in both the base and aced version of the skill is entirely dependent on how many hostages are near your team. It is greatly beneficial in a heist such as [[Dirty Ice]], [[No Rest For The Wicked]], [[Rock The Cradle]] and potentially [[Cook Off]] (if you can secure hostages using favors or [[Scare Tactics]]), but the usefulness diminishes greatly on heists with unique layouts or a lack of hostages, such as [[Touch The Sky]], [[Delivery Charge]], [[Party Powder]], [[99 Boxes]], and [[Syntax Error]]. These heists have particularly large and/or unique geometry, in addition to a noticeable lack of civilians and guards that could be taken hostage, making it less likely a team could benefit from this skill. 
+
+Additionally, the benefits of trading hostages during negotiation or control phases to delay the first assault wave or to collect consumables may completely render this skill useless, as although the damage reduction is nice, resources may be of higher importance to many players.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

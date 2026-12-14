@@ -1,0 +1,2 @@
+|-
+! colspan="3" style="background-color:hsla(133,75%,50%,0.2); padding:2px 4px;" | {{#switch:{{{1|{{{section|1}}}}}}|2=Heist Specific|Generic}}

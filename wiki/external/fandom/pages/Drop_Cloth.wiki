@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Drop Cloth
+|image = DropCloth
+|tree = Assassin
+|tier = 3
+|exp  = 1000
+|basic=  Whenever you kill a guard with a suppressed weapon, their body can't be detected during the first {{color|positive|10}} seconds. Any radios from guards you kill this way won't activate until the {{color|positive|10}} seconds have passed.
+}}
+==Mechanics==
+Killing a guard with a suppressed weapon will then start a ten second timer that will both prevent their body from being detected along with their radio not being activated. 
+
+== Strategy ==
+This is an absolute must-have for stealth builds. With it only needing a suppressed weapon to be activated (which is something that should already be equipped), this safety net will work wonders for all types of players. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

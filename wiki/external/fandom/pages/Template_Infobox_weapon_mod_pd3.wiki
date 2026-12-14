@@ -1,0 +1,93 @@
+{| cellpadding=2 style="float: left; background-color:transparent; width: 576px;"
+|- 
+! class="noticebg" width="256px" colspan="1" style="font-weight: normal; background-color:hsla(133, 79%, 19%, 0.5); text-align: left; text-indent: 3px; height: 36px; line-height: 36px;" | <span class="modbox-header" style="font-size: 0.95em; vertical-align: middle;">'''{{{name|MISSING}}}'''</span>
+! width="320px" colspan="4" style="font-weight: normal; background-color: black; height: 36px; line-height: 36px; text-align: center; padding-right: 5px;" | <div style="float: right; font-weight: normal; font-size: 0.8em; margin-top: 1px;">{{Navbar|Infobox weapon mod pd3}}</div>{{#if:{{{source|}}}|<span class="source-header" style="font-weight: bold; font-size: 0.95em; margin-left: 35px;">{{#if:{{{dlcsource|}}}|[[{{{source}}}|{{color|dlc|{{{source}}}}}]]|{{color|white|{{{source}}}}}}}</span>}}
+|-
+! width="100%" colspan="5" style="font-weight: normal; background-color:transparent; margin-top:-2px" |<div style="margin-left:-2px; margin-top:-4px; border: 1px solid #0a571b; font-size: small; margin-bottom: 0.1em; width: 576px"></div>
+|-
+! class="weaponmodbg-pd3" width="256px" colspan="1" rowspan="4" style="font-weight: normal; background-color:transparent" | <div width="256px" style="float: none; text-align: center">
+[[File:{{{image|Placeholder.jpg}}}|230px]]</div>
+! width="90%" rowspan="1" colspan="3" style="float: none; text-align: center" | {{{stat_1|Stat}}}
+| width="10%" colspan="1" style="background-color:hsla(0,0%,50%,.15); text-align:center" | {{#ifexpr:{{{stat_1_value|0}}} > 0|{{color|positive|+{{{stat_1_value| }}}}}|{{color|negative|{{{stat_1_value| }}}}}}}
+|-
+{{#if:{{{stat_2|}}}| {{!}} colspan="3" width="90%" style="float: none; text-align: center" {{!}} '''{{{stat_2|}}}'''
+{{!}} width="10%" colspan="1" style="background-color:hsla(0,0%,50%,.15); text-align:center" {{!}}  {{#ifexpr:{{{stat_2_value}}} > 0|{{color|positive|+{{{stat_2_value}}}}}|{{color|negative|{{{stat_2_value}}}}}}}|{{!}} colspan="4"{{!}} ⠀}}
+|-
+{{#if:{{{stat_3|}}}| {{!}} colspan="3" width="90%" style="float: none; text-align: center" {{!}} '''{{{stat_3|}}}'''
+{{!}} width="10%" colspan="1" style="background-color:hsla(0,0%,50%,.15); text-align:center" {{!}}  {{#ifexpr:{{{stat_3_value}}} > 0|{{color|positive|+{{{stat_3_value}}}}}|{{color|negative|{{{stat_3_value}}}}}}}|{{!}} colspan="4"{{!}} ⠀}}
+|-
+{{#if:{{{stat_4|}}}| {{!}} colspan="3" width="90%" style="float: none; text-align: center" {{!}} '''{{{stat_4|}}}'''
+{{!}} width="10%" colspan="1" style="background-color:hsla(0,0%,50%,.15); text-align:center" {{!}}  {{#ifexpr:{{{stat_4_value}}} > 0|{{color|positive|+{{{stat_4_value}}}}}|{{color|negative|{{{stat_4_value}}}}}}}|{{!}} colspan="4"{{!}} ⠀}}
+|-
+! width="35%" colspan="1" style="font-weight: normal; line-height: 20px; background-color:transparent; text-align:center" | {{#switch:{{{cost|0}}}|0='''Free'''|'''Cost:''' [[File:PD3 Cash Icon color.png|18px]]{{{cost}}}}}
+{{#if:{{{stat_5|}}}|
+{{!}} colspan="3" width="90%" style="float: none; text-align: center" {{!}} '''{{{stat_5|}}}'''
+{{!}} width="10%" colspan="1" style="background-color:hsla(0,0%,50%,.15); text-align:center" {{!}} {{#ifexpr:{{{stat_5_value|0}}} > 0|{{color|positive|+{{{stat_5_value}}}}}|{{color|negative|{{{stat_5_value}}}}}}}
+|
+{{!}} colspan="4" {{!}} ⠀
+}}
+|-
+{{#if: {{{stat_6|}}}{{{special|}}} |
+{{!}} width="35%" colspan="1" style="font-weight: normal; line-height: 20px; background-color:transparent; text-align:left; text-indent: 5px; padding-top: 6px;" {{!}} {{#if:{{{special|}}}|<small>{{#iferror:{{#expr: {{{special}}} = {{{special}}}}}|'''Special Effect:''' {{color|skillpd3|Silenced Weapon}}|'''Sight Magnification:''' '''{{color|skillpd3|{{{special|1}}}x}}}}'''</small>|⠀}}
+  {{#if:{{{stat_6|}}}|
+    {{!}} colspan="3" width="90%" style="float: none; text-align: center" {{!}} '''{{{stat_6|}}}'''
+    {{!}} width="10%" colspan="1" style="background-color:hsla(0,0%,50%,.15); text-align:center" {{!}} {{#ifexpr:{{{stat_6_value|0}}} > 0|{{color|positive|+{{{stat_6_value}}}}}|{{color|negative|{{{stat_6_value}}}}}}}
+  |
+    {{!}} colspan="4" {{!}} ⠀
+  }}
+|}}
+|-
+! width="100%" colspan="5" |
+{| class="mw-collapsible mw-collapsed" width="100%" cellpadding="2" style="margin-left:-0.25em; margin-top:-0.2em; margin-bottom:-0.25em; margin-right:-0.4em"
+|-
+! colspan="7" style="text-align:center;background-color:transparent; padding:2px;" | More Info.
+|-
+{{#if:{{{note<includeonly>|</includeonly>}}} |
+{{!}} class="noticebg" width="x90px" colspan="1" style="font-weight: normal; background-color:hsla(133, 79%, 19%, 0.5); text-align:center" {{!}} '''Notes'''
+{{!}} width="70.5%" colspan="6" style="font-weight: normal; background-color:hsla(0,0%,50%,.15); text-align: left" {{!}} <p style="margin-left:3px; margin-right:5px"><small>{{{note|N/A}}}</small></p>}}
+|-
+{{!}} class="noticebg" width="x90px" colspan="1" style="font-weight: normal; background-color:hsla(133, 79%, 19%, 0.5); text-align:center; max-height:200px" {{!}} '''Compatible Weapons'''
+{{!}} width="70.5%" colspan="6" style="font-weight: normal; background-color:hsla(0,0%,50%,.15); text-align: left" {{!}} <div style="overflow:auto; max-height:200px"><p style="margin-left:3px; margin-right:5px">{{{comp|N/A ''(Weapon Exclusive)''}}}</p></div>
+|-
+{{!}} class="noticebg" width="x90px" colspan="1" style="font-weight: normal; background-color:hsla(133, 79%, 19%, 0.5); text-align:center; max-height:200px" {{!}} '''Trivia'''
+{{!}} width="70.5%" colspan="6" style="font-weight: normal; background-color:hsla(0,0%,50%,.15); text-align: left" {{!}} <div style="overflow:auto; max-height:200px; padding-left:3px; padding-right:5px">
+{{{trivia|N/A}}}
+</div>
+|-
+! class="noticebg" width="x90px" colspan="1" style="font-weight: normal; background-color:hsla(133, 79%, 19%, 0.5)" | '''Internal Name'''
+! width="70.5%" colspan="6" style="font-weight: normal; background-color:hsla(0,0%,50%,.15)" | <code>{{{int_name|N/A}}}</code>
+|}
+|-
+! width="100%" colspan="5" style="font-weight: normal; background-color:transparent; margin-top:-2px" |<div style="margin-left:-2px; margin-top:1px; border: 1px solid #0a571b; font-size: small; margin-bottom: -3em; width: 576px"></div>
+|}<div style="clear: both; height: 0px; line-height: 0px; overflow: hidden;"></div>
+{{#ifeq:{{{name}}}|{{#sub:{{PAGENAME}}|0|{{#len:{{{name}}}}}}}|[[Category:Weapon mod (Payday 3)]]}}
+<noinclude>
+{{clr}}
+==Usage==
+<pre>
+{{Infobox weapon mod pd3
+|name         = 
+|image        = 
+|source       = 
+|sourcedfrom  = 
+|cost         = 
+|stat_1       = 
+|stat_1_value = 
+|stat_2       = 
+|stat_2_value = 
+|stat_3       = 
+|stat_3_value = 
+|stat_4       = 
+|stat_4_value = 
+|stat_5       = 
+|stat_5_value = 
+|stat_6       = 
+|stat_6_value = 
+|special      = 
+|note         = 
+|comp         = 
+|trivia       = 
+|int_name     = 
+|}}
+</pre>
+[[Category:Infobox templates]]</noinclude>

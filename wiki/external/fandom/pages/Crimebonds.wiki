@@ -1,0 +1,20 @@
+'''Crimebonds''' are themed collection of items in ''[[PAYDAY 3]]''.
+
+==Overview==
+Each Crimebond holds a themed collection of player gear, ranging from weapons and utilities to cosmetics. Gear from Crimebonds is primarily purchased through in-game money; however, some items tied to paid DLC can be purchased through the use of [[Renown|Renown Levels]].
+
+Inside each Crimebond is a piece of gear that can only be purchased once all other pieces of gear are purchased from the Crimebond. These items are indicated by a '''{{color|crimebond|*}}''' next to their name.
+
+==Collections==
+{{:Crimebonds/List}}
+
+==Trivia==
+*Crimebonds are likely based on [https://helldivers.fandom.com/wiki/Warbonds ''Helldiver 2''<nowiki>'</nowiki>s Warbonds system.]
+*The Brute Force Collection was the first Crimebond to be launched as a paid DLC.
+*The names tied to specific characters in the Armed Robbery and Master Plan collections are named after the character's role, either previous or current. 
+**The Assault, Sharpshooter, and Technician are named after the roles held by [[Dallas]], [[Hoxton]], and [[Wolf]] in ''[[PAYDAY: The Heist]]''.
+**The Enforcer and Hacker are named after the [[Perk Decks]] tied to [[Chains]] and [[Joy]] in ''[[PAYDAY 2]]''.
+**The Grifter is named after the [[Legacy Skills (Payday 3)|skill line from ''PAYDAY 3''<nowiki>'</nowiki>s previous skill system]] tied to [[Pearl]].
+*The Ghost Recon Crimebond is primarily based on ''Tom Clancy's Ghost Recon Wildlands''.
+*The soon to be released High Tech Crimebond will be the first Crimebond to contain a [[Corazón|playable character]], along with roles and skills for Skills 3.0.
+{{Navbox PAYDAY 3}}

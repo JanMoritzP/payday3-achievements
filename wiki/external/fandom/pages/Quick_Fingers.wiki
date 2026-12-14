@@ -1,0 +1,12 @@
+{{SkillPD3
+|name= Quick Fingers
+|tree= Infiltrator
+|tier= 2
+|exp= 500
+|basic= As long as you have {{color|rush|RUSH}}, a successful lockpick jiggle will immediately pick the lock.}}
+==Mechanics==
+While {{color|rush|RUSH}} is active and lockpicking, the pin will only need to be lined up once to successfully pick the lock. This only works on doors and not safes.
+==Strategy==
+On heists that heavily feature metal doors, this becomes the main method of entering them quickly. Additionally, this skills makes searching lockboxes on heists like [[No Rest For The Wicked]] and [[Road Rage]] much faster.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

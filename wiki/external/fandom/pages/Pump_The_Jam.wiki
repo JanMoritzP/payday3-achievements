@@ -1,0 +1,12 @@
+{{SkillPD3New||Hacker|Black Hat|2|1|2|Active ECM Jammers mark cameras, FBI vans, and all Special-type enemies for your crew.|If your starting loadout contains ECM Jammers, receive {{color|skillpd3|1}} additional ECM Jammer.|image=Pump The Jam Icon.png}}
+== Mechanics ==
+The Basic version of this skill gives ECM Jammers extra utility in providing recon to the team to detect cameras, FBI vans, and any Special-type enemy present on the map.
+
+The Aced version simply gives the heister an extra ECM Jammer, provided it's part of their loadout.
+== Strategy ==
+The Basic version of this skill gives massive utility to ECM Jammers that synergizes well with other skills in the Hacker tree, marking cameras (particularly useful in stealth), FBI vans (which makes finding where they spawn much easier for newer players), and all Special-type enemies (which will play into Hacker's other skills and generally provides valuable information. 
+
+The Aced version is very simple: more ECM Jammers, more room to cause chaos in stealth and perform recon without endangering any crewmates when things go loud.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

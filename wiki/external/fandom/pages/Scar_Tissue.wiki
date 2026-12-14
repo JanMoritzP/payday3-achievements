@@ -1,0 +1,11 @@
+{{SkillPD3New||Conman|Pill Pusher|3|2|3|Your maximum health increases by {{color|skillpd3|20}} for each down you still have left.|Increase your maximum health bonus for each down to {{color|skillpd3|40}}.|image=Scar Tissue Icon.png}}
+
+== Mechanics ==
+The Basic version grants the player a boost to maximum health, 20 points for each down they have at that current moment.
+
+The Aced version increases the bonus from 20 to 40 per down.
+
+== Strategy ==
+This skill actually affects both max health and Adrenaline. Since Adrenaline is a secondary health bar that is equal to the amount of total health that the heister has, they also gain an increase to their max Adrenaline limit equal to this bonus as well. A heister that specs into high amounts of downs can see up to a 200 maximum health '''and''' Adrenaline bonus with this skill Aced.{{Payday 3 skills}}
+[[Category:Conman Skills]]
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,29 @@
+{{Quote|Step 1: Get In, Step 2: Grab The Loot, Step 3: Get The F*ck Out|How To Smash & Grab}}
+'''Smash & Grab''' heists are a type of ''[[PAYDAY 3]]'' heist introduced in Update 2.1.4. As the name suggests, these heists are designed to be a fast-paced, "in-and-out" experience, primarily suitable for new players.
+
+[[File:S&G Art.png|right|thumb|450px|'''Smash & Grab''' keyart.]]
+<br>
+==Overview==
+{{Quote|Hey there, heister! Welcome to your life of crime. Before you dive into the big leagues, try your hand at some Smash & Grab heists! These high-octane robberies will get you warmed up for tackling more advanced jobs, and you'll walk away with some serious cash in your pocket.|Seen when first opening to the heist menu}}
+Being able to be done in loud and stealth, the main objective of '''Smash & Grade''' heists is to offer new players a more interactive early game experience that rewards success without too much risk. When first opening the menu, players will be recommended to complete '''Smash & Grab''' heists first. While not specially tailored for more seasoned players, higher difficulties will feature more loot spawns across the map and different ways of progressing objectives.
+
+Heists with '''Smash & Grab''' versions will have some features limited, such as the size of the accessible area downsized, along with removing both heist specific [[Favors]] and [[Modifiers (Payday 3)|Modifiers]]. '''Smash & Grab''' heists also do not allow for negotiation phases, and on lower difficulties, will limit special enemy spawns to just the first wave. 
+
+Owning DLC heists is not required to play their '''Smash & Grab''' version.
+
+==Heists==
+<gallery captionalign="center" position="center" hideaddbutton="true" bordercolor="transparent">
+File:S&GBW Select.png|'''[[Bank Withdrawal]]'''
+File:S&GSAS Select.png|'''[[Search And Seizure]]'''
+</gallery>
+
+==Trivia==
+*The development of '''Smash & Grab''' was as a result of consulting from GoTestify, a company based in the UK that aids developers in evaluating the effectiveness of their tutorials.<ref>https://www.paydaythegame.com/news/payday3/2025/06/onboarding-complexity/</ref>
+*Files show that [[Diamond District]] was planned to have a '''Smash & Grab''' variant. 
+*The announcement trailer for '''Smash & Grab''' leaked the [[Zokas-17]] a little under a year before its release. 
+*Pre and post heist dialogue, along with the loading cutscenes, suggest that the '''Smash & Grab''' versions of heists are revisits to the exact same location.
+==References==
+<references />
+{{Navbox PD3 Heists}}
+[[Category:PAYDAY 3]]
+[[Category:PAYDAY 3 heists]]

@@ -1,0 +1,13 @@
+{{SkillPD3New
+||image=Stockpile Smoke Grenades Icon.png|Ninja|Fog Machine|2|1|2|If your loadout contains Smoke Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Smoke Grenade.|You now gain {{color|skillpd3|3}} additional Smoke Grenades at the start of a heist.
+}}
+==Mechanics==
+The Base version raises the total amount of [[Smoke Grenade|Smoke Grenades]] by {{color|skillpd3|1}}.
+
+The Aced version raises the total amount of Smoke Grenades by {{color|skillpd3|3}}.
+==Strategy==
+When Aced, this allows for the ability to carry {{color|skillpd3|7}} total Smoke Grenades. Otherwise there is not much inherit strategy.
+
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

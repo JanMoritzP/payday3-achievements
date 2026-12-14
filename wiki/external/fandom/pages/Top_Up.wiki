@@ -1,0 +1,14 @@
+{{SkillPD3
+|name= Top Up
+|tree= Ammo Specialist
+|tier= 8
+|exp= 10000
+|basic= Interacting with any ammo bag will restore an additional {{color|positive|20}}% ammo and fully restock your throwables.}}
+==Mechanics==
+Interacting with an [[Ammo Bag (Payday 3)|Ammo Bag]] will yield an additional {{color|positive|20}}% of ammo, along with fully restocking a maximum of 5 throwables.
+==Strategy== 
+Because this skill is at the end of the tree, this allows for it to be equipped without needing to put a point into [[Ammo Specialist]]. 
+
+Most notably is being able to fully restock 5 throwables along with the increased ammo. The base version of the Ammo Bag only refuels 2 thorwables, but being able to fully restore throwables can be useful with [[Extra Munitions]], along with the reliance of throwables the [[Assassin]] skill line has. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

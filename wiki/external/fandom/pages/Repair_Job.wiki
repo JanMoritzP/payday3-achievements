@@ -1,0 +1,14 @@
+{{SkillPD3New||Mechanic|Engineer|2|1|2|Perform a quick melee on your Sentry Turret to reduce its heat buildup by {{color|skillpd3|5%}}.|Your quick melee now reduces the Sentry Turret's heat buildup by {{color|skillpd3|20%}}. Zap your turret with a Shock Grenade to cool it down completely.|image=Repair Job Icon.png}}
+
+== Mechanics ==
+The Basic version of this skill allows the heister to use the quick melee attack to instantly reduce the heat built up by 5%
+
+The Aced version raises the amount cooled down from 5% up to 20% per quick melee attack. Shock Grenades also gain the ability to zero out any amount of built up heat.
+
+<nowiki>*</nowiki>Note: if the Sentry Turret is '''completely disabled''', then it still must be picked up and placed back down. Hitting it (tested) or using a Shock Grenade (untested) will not fix it.
+
+== Strategy ==
+The Basic version of this skill does not provide a strong bonus. If a Sentry Turret were at 99% heat buildup, the heister in question would have to quick melee the Sentry Turret 20 times to fully set it back to zero. However, the Aced version would only require 5 quick melees to reset it. As mentioned, the cooldown effects of melee and Shock Grenades '''do not''' fix a completely disabled Sentry Gun. The heister must still pick up and place down the Sentry Turret to have it operate once again. While Shock Grenades being able to instantly cool down a Sentry Turret is appealing on paper, one may find it more beneficial to reserve their Shock Grenades for their intended purposes.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Mechanic Skills]]

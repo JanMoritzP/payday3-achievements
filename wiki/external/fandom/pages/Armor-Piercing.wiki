@@ -1,0 +1,12 @@
+{{SkillPD3New||Professional|Armor-Piercing|3|2|3|If you land a headshot with a Sniper or Marksman rifle that break an enemy's armor layer, it will remove {{color|skillpd3|1}} additional layer.|While aiming down sights with a Sniper or Marksman rifle, your shots will penetrate through {{color|skillpd3|1}} additional target.|image=Armor-Piercing Icon.png}}
+
+== Mechanics ==
+The Base version allows a headshot that breaks an enemy's armor layer to remove one additional layer of armor on them as well.
+
+The Aced version allows a shot to penetrate one additional target, so long as the heister is aiming down sights.
+
+== Strategy ==
+Considering the nature, skill requirements, and general habits of using Sniper/Marksman Rifle, the Basic version of this skill is not very noteworthy. The idea with these weapons is to eliminate the target in one shot. A heister will either do this, or not (excluding the Dozer's Armor) with almost all current arsenal available on a headshot. The idea here is to soften up the target, but the real goal is to eliminate them, which is feasible as is. The Aced version is a little underwhelming as well, especially when a heister would very likely consider the Ricochet perk, which results in a better version of what Armor-Piercing can accomplish.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Professional Skills]]

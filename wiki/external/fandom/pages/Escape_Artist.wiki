@@ -1,0 +1,17 @@
+{{SkillPD3New||Ninja|Fog Machine|4|2|2|If you become downed with any Smoke Grenades in your possession, deploy a Smoke Grenade instead and gain a fixed {{color|skillpd3|100%}} chance to Dodge for {{color|skillpd3|6}} seconds. This ability refreshes after {{color|skillpd3|120}} seconds, and costs {{color|skillpd3|1}} down. No other modifiers affect this Dodge chance. It does not apply to fall damage or Zapper stuns.|While this ability is active, any headshot damage you inflict while standing in a Smoke Grenade's cloud increases by {{color|skillpd3|4,444%}}.|image=Escape Artist Icon.png}}
+
+== Mechanics ==
+The Basic version grants the heister the ability, once every 120 seconds, to ignore downed status, automatically deploy a Smoke Grenade, and gain 100% Dodge chance for 6 seconds '''while within the smoke.''' This ability does not trigger if the heister downs due to fall damage or being stunned down by a Zapper.
+
+The Aced version grants a ludicrous damage buff of 4,444% to any headshot damage done while also being within that specific Smoke Grenade's cloud that was auto-deployed.
+
+== Strategy ==
+The general mechanics of this skill at its base form are simple:
+
+# When this effect deploys, it consumes one of your remaining downs, so it does not give you a complete "get out of jail" free card. '''It will still count one down on your total active downs'''. However, it also does not cost an additional down, so you don't lose an extra down immediately when the skill procs.
+# It may help to stay within this ability's smoke cloud to allow for armor to regenerate, as with Impact Plates. Likely, the heister in question is running lower amounts of armor, so safety upon exiting the smoke cloud '''is not guaranteed.''' Having an exit path/strategy is crucial since one only has 6 seconds of quintessential invulnerability '''within''' the cloud.
+# This skill's purpose to clear the unfortunately positioned area of enemies swiftly and then exit to safety. Since the skills cooldowns once every 120 seconds, the heister in question '''can and will''' be actually downed if swift and decisive action is not taken (hence the absolutely diabolical headshot buff.)
+
+The aced version is not that useful, as it requires you to be within the smoke cloud to take effect for increased headshot damage. While [[Heavy Smoker]] can make larger smoke clouds, it is likely you would struggle seeing enemies within or outside the smoke clouds either way (unless [[Brain Fog]] aced is used). That being said, when combined with [[Under Pressure]] aced, the 100% dodge chance activating in a room full of enemies '''will heal immense amounts of health and give you a ridiculous amount of adrenaline on short notice''', making this a powerful addition to dodge builds.{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Ninja Skills]]

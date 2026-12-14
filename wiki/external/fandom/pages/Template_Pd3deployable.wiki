@@ -1,0 +1,36 @@
+{| cellpadding=2 style="background-color:hsla(0,0%,50%,.25); width:300px; float:right; clear:right; margin-left:.5em; font-size:85%; line-height:1.5em"
+! colspan=3 style="background-color:hsla(133, 79%, 19%, 0.5); text-align:center; font-size:120%; padding:0.4em;" | <span class="infobox-header">{{{name|{{PAGENAME}}}}}</span>
+|-
+| colspan="3" style="padding:0em;" | {{#tag:tabber|
+{{{left tab|Inventory}}}=[[File:{{{image}}}|256px|center]]
+{{!}}-{{!}}
+{{{right tab|HUD}}}=[[File:{{{imagehud}}}|64px|center]]
+}}<div style="line-height:1.4em; text-align:center;"><small>{{{caption}}}</small></div>
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Gameplay
+|-
+| style="width:35%;" | '''Price'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | [[File:PD3 Cash Icon.png|18px]]{{{price}}}
+|-
+| '''Inventory Slot'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{#switch:{{lc:{{{slot|}}}}}
+ | deployable = [[:Category:Deployables (Payday 3)|Deployable]]
+ | #default = {{{slot|Unknown}}}
+}}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Statistics
+|-
+| '''Capacity'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{capacity|0}}}
+|-
+| '''Charges'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{charge|0}}}
+|-
+| '''Refill Type'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{refill|0}}}
+|-
+! colspan=3 style="background-color:hsla(133, 90%, 40%, 0.3); text-align:left;" | Other
+|-
+| '''Internal Name'''
+| colspan=2 style="width:65%; background-color:hsla(141, 60%, 14%, 0.25); padding-left:4px;" | {{{int|N/A}}}
+|}

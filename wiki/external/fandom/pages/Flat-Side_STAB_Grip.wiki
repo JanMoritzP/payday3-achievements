@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Flat-Side STAB Grip
+|image        = Flat-Side_STAB_Grip.png
+|source       = Syntax Error Weapon Pack
+|sourcedfrom  = 1
+|cost         = 100,000
+|stat_1       = Hipfire Spread
+|stat_1_value = 10
+|stat_2       = Vertical Recoil
+|stat_2_value = 10
+|stat_3       = Horizontal Recoil
+|stat_3_value = -15
+|comp         = <small>'''Shotguns:'''</small><br>[[FSA-12G|{{color|dlc|FSA-12G}}]]
+|trivia       = *The '''Flat-Side STAB Grip''' is based on the ZenitCo RK-1 Tactical Front Grip.
+|int_name     = VerticalGrip_FlatSide
+|}}

@@ -1,0 +1,77 @@
+{{Game-Tabs|pd2=Concussion Grenade|pd3=Flashbang Grenade}}
+The '''Flashbang Grenade''' is a non-lethal stun throwable in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]''.
+{{Pd3throwable
+|name = Flashbang Grenade
+|image = Flashbang Grenade Icon.png
+|image hud = Flashbang Grenade HUD.png
+|unlock = Level 7
+|caption = Stun your enemies with a blinding light! Flashbanged cops make the best human shields.
+|slot = Throwable
+|damage = 0
+|arm pen = 0
+|capacity = 3
+|radius = 8m
+|time = 3s
+|int = Flashbang
+}}
+== Overview ==
+The Flashbang Grenade is a non-lethal stun and explosive device that, once thrown, will start a {{color|skillpd3|3}}-second fuse that will go when it runs out. Upon detonation, it stuns enemies in an area of an {{color|skillpd3|8}}-meter radius. Once thrown, the Flashbang Grenade can bounce off surfaces. By default, players can carry up to {{color|skillpd3|3}} Flashbang Grenades.
+
+Against enemies, the '''Flashbang Grenade''' will stun all SWAT and specials except [[Bulldozer (Payday 3)|Bulldozers]], with [[Cloaker (Payday 3)|Cloakers]] suffering the most from the effects. When thrown at [[Shield (Payday 3)|Shields]], they will face the direction of the Flashbang Grenade in an attempt to block the blast. Standard SWAT stunned by the Flashbang Grenade can be taken as a human shield and used; they will not act as a hostage and will return to a hostile state once released from being a human shield. Against civilians, they will become intimidated once flashed and will stay in place.
+
+The [[Skills (Payday 3)|Flashpoint Subtree in the Hacker Tree]] offers upgrades to the Flashbang Grenade.
+
+== Summary ==
+{{Pros&Cons
+|pros=
+* Effective area denial
+* Effective civilian crowds
+* Distracts Shields
+* Staggers enemies not initially killed
+* Effective Stealth tool with the right skills
+|cons=
+* Non-lethal
+* Ineffective against Bulldozers
+}}
+
+== Strategies ==
+Additionally, Flashbang Grenades can be used as a method of large-scale civilian crowd control. Assuming the player doesn't have [[Human Resources]] aced, throwing a single Flashbang Grenade will already cause civilians in the area of effect to become intimidated.
+
+Stunning unaware guards in [[Social Stealth]] will allow you to walk past them undetected. However, they will still be able to see you doing illegal interactions even when they're stunned.
+
+With every skill in the Flashpoint skill tree aced, any enemies caught in the blast radius will be stunned for approximately {{color|skillpd3|19}} seconds.
+
+Notably, both standard and heavy SWAT can be taken as a human shield when they are stunned. This allows for a quick human shield to be used and killed once no longer of use.
+
+== Skill Upgrades ==
+{{SkillPD3New
+|Shine On|image=Shine On Icon.png|Hacker|Flashpoint|1|1|1|For each point in this skill line, the stun duration of Flashbang Grenades increases by {{color|skillpd3|7.5%}}.|The range of Flashbang Grenades increases by {{color|skillpd3|4%}} for every point in this skill line.
+}}
+{{SkillPD3New
+|Flash Mob|image=Flash Mob Icon.png|Hacker|Flashpoint|2|1|1|Flashbang Grenades are silent, making them undetectable to anyone outside the flash radius.|Civilians caught by your Flashbang Grenades cannot flee or receive help from Hostage Rescue for {{color|skillpd3|120}} seconds.
+}}
+{{SkillPD3New
+|Stockpile: Flashbang Grenades|image=Stockpile Flashbang Grenades Icon.png|Hacker|Flashpoint|2|1|1|If your loadout contains Flashbang Grenades at the start of a heist, receive {{color|skillpd3|1}} additional Flashbang Grenade.|You now gain {{color|skillpd3|3}} additional Flashbang Grenades at the start of a heist.
+}}
+{{SkillPD3New
+|Spotlight|image=Spotlight Icon.png|Hacker|Flashpoint|3|1|1|Enemies caught by your Flashbang Grenades are marked for the entire crew.|If you kill a marked enemy while they are stunned by your Flashbang Grenade, they will drop an additional ammo box.
+}}
+{{SkillPD3New
+|Hypersensitive|image=Hypersensitive Icon.png|Hacker|Flashpoint|3|1|1|If your Flashbang Grenade hits an enemy before colliding with an object or surface, it will detonate on impact.|If your Flashbang Grenade detonates on impact with an enemy, the Flashbang's stun duration will last twice as long.
+}}
+{{SkillPD3New
+|Sunburn|image=Sunburn Icon.png|Hacker|Flashpoint|4|2|2|Enemies affected by your Flashbang Grenades take {{color|skillpd3|10%}} more damage for every skill equipped in this branch.|Enemies affected by your Flashbang Grenades will lose half their armor layers. This effect can only happen once per enemy.
+}}
+{{SkillPD3New
+|Scavenger|image=Scavenger Icon.png|Soldier|Grenadier|3|1|1|Ammo pickups offer a {{color|skillpd3|2%}} chance to restore {{color|skillpd3|1}} Throwable.|The chance to restore a throwable from an ammo pickup raises to {{color|skillpd3|5%}}.
+}}
+
+== Trivia ==
+*The '''Flashbang Grenade''' is based on the M84 Stun Grenade.
+*The visceral reaction from Cloakers when flashbanged can be explained by their night-vision goggles and highly specialized hearing equipment, making them more sensitive to things like the '''Flashbang Grenade'''.
+**Cloakers will have a similar reaction when a Nader drops their own flashbang near them.
+*Flashbang Grenades thrown by the players and SWAT have noticeably different effects.
+**Flashbang Grenades thrown by players will not affect their own hearing or vision, but will show a spark particle going off.
+**Flashbang Grenades thrown by SWAT will affect player hearing and vision, while not displaying that same particle effect.
+{{Navbox PD3 Weapons}}
+[[Category:Throwable weapons]]

@@ -1,0 +1,138 @@
+{{Game-Tabs|pd2=OVE9000|pd3=OVE9050}}
+{{Infobox weapon pd3
+|name           = OVE9050
+|image          = OVE9050 Icon.png
+|purchase       = 2,400,000 / [[File:Renown Icon.png|18px]]100
+|variant        = 300,000
+|slot           = 3
+|wtype          = 0
+|type           = 1
+|mag            = 300
+|max_ammo       = 0
+|damage         = 60
+|rpm            = 720
+|armor_pen      = 0
+|ammo_b_min     = 0
+|ammo_b_max     = 0
+|reload_min     = 2.3333333
+|reload_max     = 2.6666667
+|equip_time     = 1.144933
+|unequip_time   = 0.9
+|falloff_1_dam  = 60
+|falloff_1_dist = 1000000.0
+|crit_mult_1    = 2.0
+|crit_dist_1    = 1000000.0
+|recoil         = N/A
+|stability      = N/A
+|accuracy       = N/A
+|handling       = N/A
+|int_name=Saw}}{{Description|Everyone's a hero until they hear the whirr of this monster from around the corner. Able to chew through most reasonably sized obstacles, this baby will turn closed to open before you have the time to say vroom-vroom.}}
+The '''OVE9050''' is an OVERKILL weapon in ''[[PAYDAY 3]]'', available either through Renown or the [[Crimebonds#Brute Force|Brute Force Crimebond]] collection.
+
+== Overview ==
+The OVE9050, similar to its [[OVE9000|previous incarnation in ''PAYDAY 2'']], is an extremely potent melee Overkill weapon serving a multi-functional purpose.
+
+Through its customization and attachments, the OVE9050 can be used either as a shortcut for performing various objectives, or as a way to cut down swarms of enemies or even a [[Bulldozer (Payday 3)|Bulldozer]]. Objectives that require lockpicking display cases, lockers or deposit boxes, such as No Rest For The Wicked, Dirty Ice and Diamond District, can be easily broken open by the OVE9050, making this Overkill weapon a quality-of-life addition to your arsenal while still having decent killing potential.
+
+Its greatest flaw comes from its high specialization. By itself, it isn't the most impressive weapon and thus can be customized to either deal more damage to environmental targets (loot/heist objectives) or enemies, but it sacrifices one for another. Additionally, the OVE9050 is obviously not a silent weapon; if one desires to bring this to a stealth heist, the Silent Blade attachment is necessary, but consequently will drain its "magazine" faster.
+
+Arguably, another flaw would be the OVE9050 being a melee weapon, but this can be mildly alleviated with the Blade Slinger attachment that let heisters launch the sawblade, ricocheting up to three times and even having the possibly to kill long-distance targets (such as snipers) if a heister is skilled enough.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+* TBA
+|cons= 
+* TBA
+}}
+
+==Customization==
+<tabber>
+Blade=
+{{Pd3weaponperks
+|name=Diamond Blade
+|image=OVE9050 Diamond Blade
+|price=500,000
+|description=Deals {{color|skillpd3|150%}} to environmental targets, but {{color|skillpd3|50%}} to enemies. For every object cut, your Overkill bar gets a small recharge.
+}}
+{{Pd3weaponperks
+|name=Silent Blade
+|image=OVE9050 Silent Blade
+|price=500,000
+|description=The saw is silent, but drains ammo faster while in use. The Overkill weapon is carried with you and can be pulled out when the Overkill bar is full.
+}}
+{{Pd3weaponperks
+|name=Shredder Blade
+|image=OVE9050 Shredder Blade
+|price=500,000
+|description=Deals {{color|skillpd3|150%}} to enemies, but {{color|skillpd3|50%}} to environmental targets. While the saw is equipped you are immune to being staggered.}}
+|-|Perk 1=
+{{Pd3weaponperks
+|name=Revving Hard
+|image=OVE9050 Perk 1
+|price=500,000
+|description=Each object destroyed or enemy killed increases the damage by {{color|skillpd3|20%}} up to {{color|skillpd3|200%}} while the saw is spinning at speed, otherwise it decreases with {{color|skillpd3|10%}} every second.
+}}
+{{Pd3weaponperks
+|name=High Voltage
+|image=OVE9050 Perk 1
+|price=500,000
+|description=OVE9050 Saw spawns with {{color|skillpd3|300}} extra battery. Passively recharging the Overkill bar automatically over time is {{color|skillpd3|50%}} of the normal rate. Actions that recharge the bar do so even if the Overkill weapon is equipped.
+}}
+{{Pd3weaponperks
+|name=Blade Slinger
+|image=OVE9050 Perk 1
+|price=500,000
+|description=While spinning the saw at speed, you can launch the blade as a projectile by pressing the melee input, consuming a large part of the battery. The blade will deal massive damage to any enemy it hits, within a {{color|skillpd3|5}} meter radius, ricocheting up to {{color|skillpd3|3}} times.
+}}
+|-|Perk 2=
+{{Pd3weaponperks
+|name=A Slice to Go
+|image=OVE9050 Perk 2
+|price=500,000
+|description=Spinning up the saw takes {{color|skillpd3|50%}} of the normal rate, and you have no movement speed penalty and can sprint while spinning the saw at speed.
+}}
+{{Pd3weaponperks
+|name=PTSD
+|image=OVE9050 Perk 2
+|price=500,000
+|description=If an enemy dies from being dealt damage by the saw, a random enemy within {{color|skillpd3|5}} meters will become marked and paralyzed, stopping all their actions for {{color|skillpd3|10}} seconds.
+}}
+{{Pd3weaponperks
+|name=Grave Robber
+|image=OVE9050 Perk 2
+|price=500,000
+|description=If an enemy dies by the saw, they have a high chance to drop Armor Repair Kits, First Aid Kits, or Ammo Packs.
+}}
+</tabber>
+
+==Skin==
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+OVE9050 Sabot 9050 Icon.png|{{color|white|'''{{Tooltip|Sabot 9050|There is beauty in rugged simplicity. It's efficient and straight to the point. When the machinery of the law comes crashing down on you, this thing does wonders to stop those damn cogs of “justice” dead in their tracks.}}'''}}<br>'''[[Crimebonds#Brute_Force|{{color|crimebond|Killer Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,200,000
+OVE9050 Iconoclast 9050 Icon.png|{{color|white|'''{{Tooltip|Iconoclast 9050|Some destroy monuments and symbols, and in a way, you do too. It just happens that those police badges you cut in half tend to be attached to a cop. That makes the styling of this thing perfect. Blood barely shows.}}'''}}<br>'''[[Crimebonds#Brute_Force|{{color|crimebond|Anarchist Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,200,000
+OVE9050 Maniac's 9050 Icon.png|{{color|white|'''{{Tooltip|Maniac's 9050|When style meets function, this beauty might just be the result. Sleek, elegant, and with the power to chew through reinforced concrete, what's not to love?}}'''}}<br>'''[[Crimebonds#Brute_Force|{{color|crimebond|Maniac Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,200,000
+</gallery>
+
+== Trivia ==
+* Unlike its previous incarnation in ''[[PAYDAY 2]]'', the OVE9050 is not equipped via the primary slot nor does it require a skill to equip it as a secondary.
+
+== Gallery ==
+<tabber>In-Game=
+<gallery>
+File:OVE9050 Preview.jpg|Inventory preview of the OVE9050.
+File:Sabot 9050 Preview.jpg|Inventory preview of the Sabot 9050 skin.
+File:Iconoclast 9050 Preview.jpg|Inventory preview of the Iconoclast 9050 skin.
+File:Maniac's 9050 Preview.jpg|Inventory preview of the Maniac's 9050 skin.
+</gallery>
+|-|Render=
+<gallery>
+File:BF CB OVE9050.jpg|Render of the OVE9050 from the Brute Force Crimebond collection's store page.
+File:BF CB Sabot 9050.jpg|Ditto, with the Sabot 9050 skin.
+File:BF CB Iconoclast 9050.jpg|Ditto, with the Iconoclast 9050 skin.
+File:BF CB Maniac's 9050.jpg|Ditto, with the Maniac's 9050 skin.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:PAYDAY 3]]
+[[Category:Overkill weapons]]
+[[Category:Weapons (Payday 3)]]

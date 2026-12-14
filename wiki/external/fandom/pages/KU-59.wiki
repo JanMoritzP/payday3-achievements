@@ -1,0 +1,201 @@
+{{Game-Tabs|pdth=AK|pd2=AK (Payday 2)|pd3=KU-59|pdcw=AK (Crime War)}}
+{{Infobox weapon pd3
+|name           = KU-59
+|image          = KU-59 Icon.png
+|purchase       = 225,000
+|variant        = 225,000
+|unlock         = 35
+|slot           = 1
+|wtype          = 1
+|type           = 1
+|damage         = 120.0
+|armor_pen      = 1.75
+|rpm            = 600
+|mag            = 30
+|max_ammo       = 300
+|ammo_b_min     = 5
+|ammo_b_max     = 6
+|reload_min     = 2.333
+|reload_max     = 2.835
+|equip_time     = 0.400
+|unequip_time   = 0.533
+|falloff_1_dam  = 120
+|falloff_1_dist = 1000
+|falloff_2_dam  = 100
+|falloff_2_dist = 3000
+|falloff_3_dam  = 90
+|falloff_3_dist = 5000
+|falloff_4_dam  = 80
+|falloff_4_dist = 10000
+|crit_mult_1    = 3.50
+|crit_dist_1    = 2000
+|crit_mult_2    = 2.45
+|crit_dist_2    = 3000
+|crit_mult_3    = 2.10
+|crit_dist_3    = 4000
+|recoil         = 69 
+|stability      = 47 
+|accuracy       = 60 
+|handling       = 38 
+|int_name    = KU59}}{{Description|A Soviet classic, these bad boys are still popular even now. Effective, reliable, and they hit like hell.}}
+The '''KU-59''' is a primary assault rifle in ''[[PAYDAY 3]]''. It can be purchased from the [[Crimebonds#Loud Collection|Assault Crimebond]].
+
+== Available Modifications ==
+<tabber>
+Barrel Extension=
+{{UniExtAR}}
+
+|-|Barrel=
+{{Infobox weapon mod pd3
+|name         = Trad Grip Barrel
+|image        = KU59 Trad Grip Barrel.png
+|source       = Base Game
+|stat_1       = Overall Swap Speed
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = 10
+|stat_3       = Damage Distance
+|stat_3_value = -5
+|stat_4       = Overall Spread
+|stat_4_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]
+|trivia       = *The Trad Grip Barrel is based on the PSAK-47 GF3-R Romanian With Wood Dong.
+|int_name     = Barrel_KU59_TradGrip
+|}}
+{{Infobox weapon mod pd3
+|name         = Rail Barrel
+|image        = KU59 Rail Barrel.png
+|source       = Base Game
+|stat_1       = Damage Distance
+|stat_1_value = 10
+|stat_2       = Overall Spread
+|stat_2_value = 5
+|stat_3       = Targeting Speed
+|stat_3_value = -5
+|stat_4       = Overall Gunkick
+|stat_4_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]
+|trivia       = *The Rail Barrel is based on the Zenitco B-19 AK Gas Tube Cover and B-10M Rail.
+|int_name     = Barrel_KU59_Rail
+|}}
+
+|-|Grip=
+{{Infobox weapon mod pd3
+|name         = Biofit Grip
+|image        = KU59 Biofit Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Vertical Recoil
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 5
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Biofit Grip is based on the ERGO Grips SureGrip Rubber Pistol Grip.
+|int_name     = Grip_KU59_Biofit
+|}}
+{{Infobox weapon mod pd3
+|name         = Perforated Grip
+|image        = KU59 Perforated Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Targeting Speed
+|stat_1_value = 5
+|stat_2       = Sprint to Fire Speed
+|stat_2_value = 5
+|stat_3       = Overall Gunkick
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Perforated Grip is based on the Tyrant Designs Skeletonized MOD V2 Pistol Grip.
+|int_name     = Grip_KU59_Perforated
+|}}
+{{Infobox weapon mod pd3
+|name         = Tac Grip
+|image        = KU59 Tac Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Overall Recoil
+|stat_1_value = 5
+|stat_2       = Overall Swap Speed
+|stat_2_value = 5
+|stat_3       = Hipfire Spread
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *Tac Grip is based on the HERA Arms H15G Pistol Grip.
+|int_name     = Grip_KU59_Tac
+|}}
+{{Infobox weapon mod pd3
+|name         = Revenant Grip
+|image        = Z17 Revenant Grip.png
+|source       = Base Game
+|cost         = 200,000
+|stat_1       = Targeting Speed
+|stat_1_value = 10
+|stat_2       = Overall Gunkick
+|stat_2_value = 5
+|stat_3       = Sprint To Fire Speed
+|stat_3_value = -10
+|comp         = <small>'''Assault Rifles:'''</small><br>[[KU-59|{{color|crimebond|KU-59}}]]<br><small>'''LMGs:'''</small><br>[[Zokas-17|{{color|white|Zokas-17}}]]
+|trivia       = *The Revenant Grip is based on the FAB Defense Gradus Ergo AK Grip.
+|int_name     = Grip_PFLK_Revenant
+|}}
+
+|-|Magazine=
+{{UniMagWpn|KU59|KU59|the KCI AK-74 20 round magazine|the Russian Bakelite AK-74 45 round magazine|a Magpul Mag Assist for magazines chambered in 7.62}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Sight=
+{{UniSigAR}}
+
+|-|Vertical Grip=
+{{UniVerAR}}
+
+|-|Perk=
+{{UniPerAR}}
+</tabber>
+
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+KU59 Ruthless Icon.png|{{color|white|'''{{Tooltip|Insurgent|Repaired, jury-rigged, and battle-scarred. This thing has been Hell and back, and that's what gives it that deadly old-school charm.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]200<br><br>[[File:Icon Barrel Mod.png|24px]]Rail Barrel<br>[[File:Icon Stock Mod.png|24px]]TQ<br>[[File:Icon Sight Mod.png|24px]]Lined Sight<br>[[File:Icon Perk Mod.png|24px]]{{Tooltip|Knockback|Every shot has a 50% higher chance to trigger a Stunning/medium hurt reaction. Every shot has a minimum of 10% to trigger a stunning hurt reaction.}}</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Insurgent
+|damage_base=120 / 1.75
+|ammo_base=30 / 300
+|recoil_base=69
+|stability_base=47
+|accuracy_base=60
+|handling_base=38
+|damage_preset=120 / 1.75
+|ammo_preset=30 / 300
+|recoil_preset=77
+|stability_preset=48
+|accuracy_preset=62
+|handling_preset=28
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|recoil_diff={{color|positive|+8}}
+|stability_diff={{color|positive|+1}}
+|accuracy_diff={{color|positive|+2}}
+|handling_diff={{color|negative|-10}}
+|positive_stats={{color|positive|+10}} Damage Distance<br>{{color|positive|+5}} Overall Spread<br>{{color|positive|+5}} Screen Shake Amplitude<br>{{color|positive|+15}} Sprint to Fire Speed
+|negative_stats={{color|negative|-10}} Hipfire Spread<br>{{color|negative|-5}} Overall Gunkick<br>{{color|negative|-5}} Overall Swap Speed
+|notes=
+*{{color|skillpd3|1.8x}} sight magnification
+*Damage falloff ranges {{color|positive|increased}} by {{color|skillpd3|1.5m}}
+}}
+</tabber>
+
+== Trivia ==
+* The KU-59 is based on the Izhmash AKM.
+** Equipping the Trad Grip Barrel turns the AKM into the Romanian PM md. 63
+* The "59" in the name is reference to the year 1959, the year the AKM was created and introduced into the Soviet Army.
+* When equipped with the Trad Grip Barrel, Foregrip mods can still be equipped and affect stats even though they are not visible.
+{{Navbox PD3 Weapons}}
+[[Category:Assault Rifles (Payday 3)]]
+[[Category:Primary weapons (Payday 3)]]

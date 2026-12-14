@@ -1,0 +1,89 @@
+{{Quote|Give 'em hell.|[[Bain]] upon the beginning of an assault wave.}}
+In all games of the series, an '''Assault Wave''' is a period of time in which law enforcers deploy at a much higher rate and the AI behaviour is more aggressive than usual. Assault waves occurs periodically during the length of a heist after an alarm has been raised and are heralded by the change in music and a verbal warning by Bain. 
+
+==Gameplay==
+===General===
+After an alarm has been sounded and law enforcers begin deploying in force on the scene, an assault wave will inevitably occur, seeking to overwhelm the crew in massive numbers. The length and downtime between assault waves varies depending on the chosen difficulty. Having 1 or more hostage will increase the delay of waves by 30s on Overkill and below, or 10s above that.
+
+The ending of a wave, also known as the '''Fade''' phase, can be noted by the assault wave banner disappearing. After the wave timer ends, enough enemies must be killed and all players must avoid taking serious damage for thirty seconds in order to actually end the wave. See below for details.  
+
+'''To end an assault wave:''' 
+
+Basically: wait a few minutes, then shoot every cop you can see whilst trying not to take serious damage. See more detailed instructions below. 
+
+Negotiations for a teammate's release will not occur during an assault wave; however, players can still make a [[Police Custody#Hostage Trade|hostage trade]] if it was triggered before the assault, and below Hard difficulty, the release timer will continue to run, which means the teammates in custody will usually be released before other players can trade them.
+
+=== Assault wave stages ===
+#'''Control, or (in later assault waves) Recon:''' This is when first responders will come to the incident and check for civilians, hostages, and criminals. First, they will try to arrest. If the criminal refuses, the police and/or security will open fire. After a few minutes, or some time, they will bring in SWAT Units. In recon stages, hostage rescue teams will come if 1 civilian hostage or loot bag is on map. Hostage rescue teams are not part of the main assault wave.
+#'''Anticipation (Pre-assault wave):''' This lasts 30s and is the starting point of the Assault wave. If you have 1 hostage or more, this phase will last 30 seconds longer on Overkill and below, or 10 seconds on Mayhem and above. Music will become louder. In this point, SWAT Units are deployed, and regular police will start to retreat, unless spawned by on-site police cruisers. After some time, Build phase will start, and music will begin to ramp up with a Police Assault In Progress banner appearing at the top of the screen.
+#'''Build:''' SWAT units will begin to move in and may use flashbangs and smoke grenades. Usually lasts 35 seconds.
+#'''Sustain (<u>THE</u> assault wave):''' Enemies are at full potential and will constantly respawn to attack the player(s). There is both a spawn limit and constant limit, but both are high enough (100s - 1000s of enemies) that it's usually not worth trying to kill them all, and it's best to wait out the assault wave and survive. '''The Time limit''' is in 3 stages. Stage 1 and 2 are first stages and stage 3 is used later into a heist, usually. It also depends on the number of players (1 player, 2 players, 3 players, 4 players).  
+##50% assault - (120s, 132s , 144s, 156s)
+##75% assault -  (140s, 154s, 168s, 182s)
+##100% assault - (160s, 176s, 192s,  209s)
+#'''Fade (Assault wave ends):''' SWAT will stop spawning and begin to retreat if fewer than 50 enemies are left or you wait a long time and no players are taking serious damage, keeping "Drama" low, and if '''Captain Winters''' is not present.
+For more info, see [https://steamcommunity.com/sharedfiles/filedetails/?id=267214370 here]
+
+===PAYDAY: The Heist===
+[[File:Assault PDTH.png|thumb|180x180px|The Assault wave indicator in PAYDAY: The Heist.]]
+*Bain will periodically warn the crew of an impending assault when 45, 30, 20, and 10 seconds remain before the assault starts. The playing soundtrack will also audibly change and the current enemy presence will be much greater in preparation for the wave.
+*Anticipation in PAYDAY: The Heist has three possible starting timers: 60% for 45 seconds, 30% for 35 seconds and 10% for 25 seconds.
+*The spawn rate of special units also increases briefly before and during an assault.
+*Law enforcers will not surrender during an assault no matter how many times they are shouted at.
+*The final objective of a heist will always entail a never-ending assault wave with an escape time limit, significantly bumping up the difficulty. the only exception to this is Diamond Heist.
+
+===PAYDAY 2===
+[[File:AssaultPD2.jpg|thumb|250px|PAYDAY 2's Assault wave indicator]]
+*Bain and Locke will periodically warn the crew of an impending assault when 30, 20, and 10 seconds remain before the assault starts. The playing soundtrack will also audibly ramp-up and the current enemy presence will be much greater in preparation for the wave.
+*Hostages can be tied down with [[Civilians#Cable_Ties|cable ties]] and held to delay a wave. As long as there is a hostage, the assault wave will be delayed by 30 seconds (10 on Mayhem and above), though any additional hostages do not affect this.
+*Law enforcers can be dissuaded from attacking the crew with by [[Shout|dominating]] them, and thus will surrender whether a wave is in progress or not.
+*[[Cloaker (Payday 2)|Certain special units]] will spawn in increased numbers '''after''' a wave has ended, while most will still conform to the standard rule.
+*Only a handful of heists features unending assault waves. This mechanic has been revised into escape scenarios.
+**When [[Captain Winters]] is in the field, an assault cannot end until he's been defeated.
+**Some heists are scripted to either end an assault wave or keep it ongoing. For example, in [[Beneath the Mountain]], an active assault wave will end upon moving to a new area, and upon refueling the Blackhawk, a never-ending wave will commence.
+*The assault wave indicator now displays the level of difficulty (example, five skulls represents Death Wish).
+*If at least one [[Mutators|mutator]] is active, the color of the assault wave will be violet instead of yellow.
+
+=== ''PAYDAY 3'' ===
+{{Quote|Alright people, here come the cops.|[[Shade]] upon the beginning of an assault wave.}}
+[[File:PD3 Assault.jpg|thumb|300px|PAYDAY 3's Assault wave indicator]]
+* An endless assault can occur, either in the form of the arrival of the [[FBI Van]] or the start of the Final Charge.
+** The Final Charge typically starts near the end of a heist, near when the required amount of loot or last objective is reached. 
+* Specific assault stages dictate which enemies spawn. These progress through either objectives or by the amount of loot secured.
+** Stage one features all standard SWAT, [[Sniper (Payday 3)|Snipers]], [[Shield (Payday 3)|Shields]], and [[Zapper|Zappers]].
+** Stage two features the addition of [[Nader|Naders]].
+** Stage three features the addition of both [[Cloaker (Payday 3)|Cloakers]] and [[Techie|Techies]].
+** Stage four features [[Bulldozer (Payday 3)|Bulldozers]] and Heavy SWAT.
+* Each assault has a HEAT Meter system, in which killing enemies progresses a fillable bar that, once filled, will end the assault.
+** On Very Hard and Overkill, the HEAT Meter will begin to decay its progress until another enemy is killed.
+* The initial assault wave during a heist can be temporarily delayed during the hostage negotiation phase. Hostages may be traded to delay the assault; the hostages needed to reach the delay threshold will continually increase until the amount of hostages needed to delay exceeds the amount of hostages currently available for trade.
+** The negotiation phase can end in three ways:
+*** The negotiation phase can also end if an unsilenced weapon is fired or a grenade throwable is used.
+*** A hostage that is killed will immediately end the negotiation phase.
+* Shade will warn of an incoming assault, both standard and FBI, 30 seconds ahead of time.
+* Law enforcers can be dissuaded from attacking the crew by [[Scare Tactics|dominating]] them, and thus will surrender whether a wave is in progress or not.
+** Multiple first responder cops can be taken hostage, but only one SWAT hostage can be taken at a time per player.
+
+==[[Achievement]]==
+
+=== ''PAYDAY: The Heist'' ===
+{{Achievement|I ain't afraid no more|png|Gain a level in the Assault tree during an assault.}}
+
+=== ''PAYDAY 3'' ===
+{{Achievement|Afterparty|jpg|Complete Rock The Cradle after surviving 4 full assaults on Very Hard or above.}}
+==Trivia==
+*When playing the '''Crimewave Edition''' of ''PAYDAY 2'' on PlayStation 4, the light bar on the DualShock 4 controller will glow from red to blue when an assault is in progress.
+*The maximum duration of ''PAYDAY 2''<nowiki>'</nowiki>s assault wave fades was shortened to 35 seconds in [[PC update history (Payday 2, 2018)#Update #181|Update #181]].
+**Prior to this, the assault wave fade could last for 355 seconds.
+*The HEAT Meter in ''PAYDAY 3'' is heavily inspired by the drama system from ''PAYDAY 2''.
+**Internally, the HEAT Meter is referred to as "drama2".
+
+==Gallery==
+<gallery hideaddbutton="true">
+2014-11-06_00002.jpg|A PAYDAY: The Heist Assault Wave in progress.
+2014-12-19_00003.jpg|A PAYDAY 2 Assault Wave in progress.
+</gallery>{{Navbox PAYDAY 1}}
+{{Navbox PAYDAY 2}}
+{{Navbox PAYDAY 3}}
+[[Category:Gameplay]]
+[[Category:Gameplay (Payday 2)]]

@@ -1,0 +1,129 @@
+{{Weapon-Tabs|pd2=Micro Uzi|akimbo=Akimbo Micro Uzi|pd3=Ziv Commando}}
+{{Infobox weapon pd3
+|name           = Ziv Commando
+|image          = Ziv Commando Icon.png
+|purchase       = 565,000
+|variant        = 225,000
+|unlock         = 29
+|slot           = 1
+|wtype          = 4
+|type           = 1
+|damage         = 60.0
+|armor_pen      = 0.9
+|rpm            = 1100
+|mag            = 25
+|max_ammo       = 250
+|ammo_b_min     = 8
+|ammo_b_max     = 11
+|reload_min     = 1.500
+|reload_max     = 1.833
+|equip_time     = 0.167
+|unequip_time   = 0.333
+|falloff_1_dam  = 60
+|falloff_1_dist = 1000
+|falloff_2_dam  = 55.2
+|falloff_2_dist = 2000
+|falloff_3_dam  = 42
+|falloff_3_dist = 3000
+|falloff_4_dam  = 36
+|falloff_4_dist = 3500
+|crit_mult_1    = 1.30
+|crit_dist_1    = 2000
+|crit_mult_2    = 1.15
+|crit_dist_2    = 3000
+|crit_mult_3    = 1.00
+|crit_dist_3    = 3500
+|recoil         = 80 
+|stability      = 32 
+|accuracy       = 49 
+|handling       = 63 
+|int_name    = Commando}}{{Description|Want handleability? Want portability? Want a-fuck-ton-of-bullets-ity? Here's the SMG for you!}}
+The '''Ziv Commando''' is a primary SMG in ''[[PAYDAY 3]]''. It can be purchased from [[Gage]] in the Vendors menu.
+
+== Overview ==
+Originally a somewhat unremarkable if not terrible gun, the Ziv Commando over time has become a much more reliable and easy weapon to use.
+
+The Ziv Commando boasts one of the fastest reloading speed out of all the weapons currently available, coupled with great recoil control, stability, accuracy, handling and damage. The Ziv Commando is quick to disrupt groups of enemies at once with a hyper-fast firing rate.
+
+Although nimble, the Ziv Commando suffers greatly from a terrible armor penetration stat, making it a poor choice to use against stronger units (such as [[Bulldozer (Payday 3)|Bulldozers]] and [[Shield (Payday 3)|Shields]]). Coupled with its low magazine capacity and high firerate, you will be reloading quite frequently.
+{{clear}}
+== Summary ==
+{{Pros&Cons
+|pros= 
+*Fast reload
+*Good damage
+*Great recoil and stability control
+*Fast weapon swap time
+*Fast firing speed
+|cons=
+*Terrible magazine capacity causing frequent reloads
+*Terrible armor penetration stat}}
+
+== Available Modifications ==
+<tabber>
+Sight=
+{{UniSigPis}}
+
+|-|Barrel Extension=
+{{UniExtPis}}
+
+|-|Magazine=
+{{UniMagWpn|ZC|Commando|the 20 round magazine for the UZI Pro|the 45 round magazine for the UZI Pro|the Magpul Mag Assist for magazines chambered in 9x19 attached to the default Ziv Commando magazine|25|250|20|400|35|210}}
+
+|-|Stock=
+{{UniStoAR}}
+
+|-|Vertical Grip=
+{{UniVerSMG}}
+
+|-|Perk=
+{{UniPerSMG}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+Kick-Murder Icon.png|{{color|white|'''{{Tooltip|Kick-Murder|Quick, nimble, and lethal. With a pocket-sized weapon capable of full auto, you'll be prepared for any spur-of-the-moment action that might be around the corner.}}'''}}<br>[[File:PD3 C-Stacks Icon.png|18px]]200<br><br>[[File:Icon Magazine Mod.png|24px]]Compact Mag<br>[[File:Icon Barrel Ext Mod.png|24px]]Obelisk Silencer<br>[[File:Icon Perk Mod.png|24px]]{{tooltip|Haymaker|Meleeing a SWAT or Heavy SWAT allows you to take them as a human shield.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Kick-Murder
+|ammo_base=25 / 250
+|recoil_base=80
+|stability_base=32
+|accuracy_base=49
+|handling_base=63
+|ammo_preset=20 / 400
+|recoil_preset=80
+|stability_preset=32
+|accuracy_preset=52
+|handling_preset=64
+|ammo_diff={{color|negative|-5}} / {{color|positive|+150}} 
+|recoil_diff={{color|gray|0}}
+|stability_diff={{color|gray|0}}
+|accuracy_diff={{color|positive|+3}}
+|handling_diff={{color|positive|+1}}
+|positive_stats={{color|positive|+5}} Overall Spread<br>{{color|positive|+5}} Reload Speed
+|negative_stats={{color|negative|-5}} Damage Distance
+|notes=
+*Silenced weapon.
+*Damage falloff ranges {{color|negative|decreased}} by {{color|skillpd3|0.92m}}.
+}}
+</tabber>
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Ziv Commando Preview.jpg|Inventory preview of the Ziv Commando.
+File:ZC Kick-Murder Preview.jpg|Inventory preview of the Kick-Murder Iconic.
+</gallery>
+</tabber>
+
+==Trivia==
+[[File:Hell's Helper Icon.png|256px|right|thumb|"If you want to cut down all who stand in your way, this one's for you. Built for sustained fire and stability, Hell’s Helper is essential for both aggressive pushes and aggressively covered retreats. This thing’s as vicious as it looks." The description and icon for the Hell's Helper Iconic.]]
+*The '''Ziv Commando''' is based on the '''IWI Uzi pro''', an updated variant of the Micro Uzi.
+*An additional Iconic for the Ziv Commando remains in the files named Hell's Helper.
+**The Hell's Helper was likely set to have the Box RDS, Parted Compensator, Stub Grip, and TQ.
+{{Navbox PD3 Weapons}}
+[[Category:Primary weapons (Payday 3)]]

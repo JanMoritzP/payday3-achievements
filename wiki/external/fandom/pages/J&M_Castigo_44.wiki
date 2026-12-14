@@ -1,0 +1,152 @@
+{{Weapon-Tabs|pd2=Castigo .44|akimbo=Akimbo Castigo .44|pd3=J&M Castigo 44|spacing=0}}
+{{Infobox weapon pd3
+|name           = J&M Castigo 44
+|image          = J&M Castigo 44 Icon.png
+|purchase       = 75,000
+|variant        = 75,000
+|unlock         = 10
+|slot           = 2
+|wtype          = 7
+|type           = 2
+|damage         = 160.1
+|ap             = 2
+|armor_pen      = 2
+|rpm            = 300
+|mag            = 6
+|max_ammo       = 60
+|ammo_b_min     = 2
+|ammo_b_max     = 3
+|reload_min     = 2.500
+|reload_max     = 2.500
+|equip_time     = 0.467
+|unequip_time   = 0.567
+|falloff_1_dam  = 160.1
+|falloff_1_dist = 1500
+|falloff_2_dam  = 102
+|falloff_2_dist = 2000
+|falloff_3_dam  = 77
+|falloff_3_dist = 2500
+|crit_mult_1    = 4.00
+|crit_dist_1    = 1500
+|crit_mult_2    = 3.20
+|crit_dist_2    = 2000
+|crit_mult_3    = 2.40
+|crit_dist_3    = 2500
+|recoil         = 24
+|stability      = 36
+|accuracy       = 54
+|handling       = 38
+|int_name    = Castigo44}}{{description|Do you feel lucky, punk? Well, you should. This handgun's the apex of firepower, and it's all yours.}}
+
+The '''J&M Castigo 44''' is a revolver ''[[PAYDAY 3]]'', returning from ''[[PAYDAY 2]]'', and can be purchased from the [[Crimebonds#Stealth_Collection|Grifter Crimebond]].
+
+==Overview==
+The J&M Castigo 44, much like most revolvers, is able to deal a substantial amount of damage with a high level of armor penetration. A single headshot alone is often able to kill most standard SWAT and lighter special enemies like the [[Zapper]] or [[Nader]]. The J&M Castigo 44 also possesses a high level of accuracy - even when unmodded - that makes hitting consistent headshots while hip firing much easier.
+
+The main two drawbacks of the J&M Castigo 44 are issues that most revolvers suffer from in one way or another, those being a small cylinder size and ammo pool along with high levels of recoil and gunkick. The issue of a limited ammo supply can be alleviated with the use of [[Stockpile: Handgun]]. To slightly alleviate the high amount of recoil, use the Tac Grip and Parted Compensator. While the reduction from these mods can help, overall the high recoil will also be present.
+
+==Available Modifications==
+<tabber>
+Barrel=
+{{:CQC Barrel|100,000|JMC44 CQC Barrel|Base Game||Castigo44|4 inch barrel for the Smith & Wesson Model 29}}
+{{:Ranged Barrel|100,000|JMC44 Ranged Barrel|Base Game||Castigo44|8 inch barrel with a shroud for the Smith & Wesson Model 29}}
+{{:Tac Barrel|50}}
+|-|Barrel Extension=
+{{UniExtRev}}
+|-|Grip=
+{{:Tac Grip|10,000|JMC44 Tac Grip|Hogue K or L S&W Round Butt Rubber Monogrip|Castigo44}}
+{{:Biofit Grip|100,000|JMC44 Biofit Grip|the Nill Grips Phil Hemphill J-Frame Wood Grip|Castigo44}}
+{{:Hardwood Grip|100,000|JMC44 Hardwood Grip|Model 629 Deluxe Wood Square Butt Grip|Castigo44}}
+|-|Sight=
+{{UniSigPis}}
+|-|Perk=
+{{UniPerRev}}
+</tabber>
+==Iconic==
+<tabber>
+Weapon=
+<gallery bordercolor="transparent" captionalign="center" columns="dynamic" hideaddbutton="true">
+JMC44 Tin Hammer Icon.png|{{color|white|'''{{Tooltip|Tin Hammer|Simple, reliable, and deadly. Equipped with a long barrel and hefty wood handle, the Tin Hammer has weight to it. It has an eye- catching chrome finish with select stylish highlights. This revolver is the hallmark of a confident shooter that wants some range and control.}}'''}}<br>[[File:PD3 Cash Icon.png|18px]]10,000,000<br><br>[[File:Icon Barrel Mod.png|24px]]Ranged Barrel<br>[[File: Icon Grip Mod.png|24px]]Hardwood Grip<br>[[File: Icon Perk Mod.png|24px]]{{tooltip|Pin Puller|When you use a SWAT as a human shield and shove them away, the SWAT's smoke grenade triggers when they land. Only one grenade per SWAT can be triggered. This ability goes on a cooldown for 20 seconds.}}
+JMC44 Judge's Hammer Icon.png|{{color|white|'''{{Tooltip|Judge's Hammer|Law and justice aren't always the same thing. This here revolver lets you dispense your own brand of justice on whomever you find deserving. And with all its trimmings, you can lay down your law with a lil' dramatic flair.}}'''}}<br>'''[[Crimebonds#Guns_Blazin'|{{color|crimebond|Bounty Hunter Crimebond}}]]'''<br>[[File:PD3 Cash Icon.png|18px]]1,160,000<br><br>[[File:Icon Barrel Mod.png|24px]]CQC Barrel<br>[[File: Icon Barrel Ext Mod.png|24px]]Skeletonized Compensator<br>[[File: Icon Grip Mod.png|24px]]Biofit Grip<br>[[File: Icon Perk Mod.png|24px]]{{tooltip|Bounce Back|Every critical hit has a 25% chance to deal damage to an enemy within a 5 meter radius.}}
+</gallery>
+|-|Stat Differences=
+{{Pd3presets
+|name=Tin Hammer
+|damage_base=160.1 / 2
+|ammo_base=6 / 60
+|accuracy_base=54
+|handling_base=38
+|recoil_base=24
+|stability_base=36
+|damage_preset=160.1 / 2
+|ammo_preset=6 / 60
+|accuracy_preset=54
+|handling_preset=38
+|recoil_preset=25
+|stability_preset=36
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|gray|0}}
+|handling_diff={{color|gray|0}}
+|recoil_diff={{color|positive|+1}}
+|stability_diff={{color|gray|0}}
+|positive_stats=
+{{color|positive|+10}} Damage Distance<br>
+{{color|positive|+5}} Overall Recoil 
+|negative_stats=
+{{color|negative|-5}} Vertical Recoil
+}}
+{{Pd3presets
+|name=Judge's Hammer
+|damage_base=160.1 / 2
+|ammo_base=6 / 60
+|accuracy_base=54
+|handling_base=38
+|recoil_base=24
+|stability_base=36
+|damage_preset=160.1 / 2
+|ammo_preset=6 / 60
+|accuracy_preset=54
+|handling_preset=40
+|recoil_preset=25
+|stability_preset=38
+|damage_diff={{color|gray|0}} / {{color|gray|0}} 
+|ammo_diff={{color|gray|0}} / {{color|gray|0}} 
+|accuracy_diff={{color|gray|0}}
+|handling_diff={{color|positive|+2}}
+|recoil_diff={{color|positive|+1}}
+|stability_diff={{color|positive|+2}}
+|positive_stats=
+{{color|positive|+10}} Horizontal Recoil<br>
+{{color|positive|+10}} Overall Gunkick<br>
+{{color|positive|+5}} Targeting Speed<br>
+{{color|positive|+5}} Vertical Gunkick<br>
+{{color|positive|+5}} Vertical Recoil
+|negative_stats=
+{{color|negative|-5}} Damage Distance<br>
+{{color|negative|-5}} Overall Recoil
+}}
+</tabber>
+
+==Trivia==
+*The J&M Castigo 44 is based on the Smith & Wesson Model 29.
+**The Tin Hammer and Judge's Hammer more closely resembles the Model 629, based on the stainless steel.
+*The weapon description references the movie ''Dirty Harry'', in which the titular character uses a S&W Model 29.
+**Although the description does slightly differ from the film's exact quote. As in the movie itself, the S&W Model 29 is stated to be "the most powerful handgun in the world". While at the time this was correct, handguns with a caliber larger than the S&W Model's have been designed. 
+*Despite seemingly being made up by an American company, the J&M Castigo 44 still uses the Spanish word "Castigo" as part of its model name.
+*The name, icon, and description for the Judge's Hammer Iconic were in ''PAYDAY 3''<nowiki>'</nowiki>s game files since the game's launch, prior to the release of the Guns Blazin' Crimebond.
+
+== Gallery ==
+<tabber>
+In-Game=
+<gallery>
+File:J&M Castigo 44 Preview.jpg|Inventory preview of the J&M Castigo 44.
+File:JMC44 Tin Hammer Preview.jpg|Inventory preview of the Tin Hammer Iconic.
+File:JMC44 Judge's Hammer Preview.jpg|Inventory preview of the Judge's Hammer Iconic.
+</gallery>
+|-|Render=
+<gallery>
+File:GB CB Judge's Hammer.jpg|Render of the Judge's Hammer Iconic from the Guns Blazin' Crimebond collection's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}

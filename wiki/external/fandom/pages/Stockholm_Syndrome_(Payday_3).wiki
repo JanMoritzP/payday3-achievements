@@ -1,0 +1,13 @@
+{{SkillPD3
+|name = Stockholm Syndrome
+|tree = Manipulator 
+|tier = 6
+|exp  = 10000
+|basic=  When you're downed, you can shout at a tied down or cowering hostage within range to try and reach you and revive you.}}
+==Mechanics==
+Either an intimidated or tied hostage within shouting range will revive the player if downed. 
+
+== Strategy ==
+Hunkering down in an area with a hostage is already good, but having the ability for them to review as opposed to the crew has its benefits. The crew AI would be able to provide cover, and forcing one of them out of combat can be detrimental to the other two. Additionally, SWAT won't be able to damage civilians. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

@@ -1,0 +1,22 @@
+{{Infobox weapon mod pd3
+|name         = Padded Stock
+|image        = {{{2|R880 Padded Stock}}}.png
+|source       = Base Game
+|cost         = {{{1|100,000}}}
+|stat_1       = {{{5|Overall Gunkick}}}
+|stat_1_value = {{{6|10}}}
+|stat_2       = {{{7|Overall Recoil}}}
+|stat_2_value = {{{8|5}}}
+|stat_3       = {{{9|Recoil Recovery Speed}}}
+|stat_3_value = {{{10|-5}}}
+|stat_4       = {{{11|Targeting Speed}}}
+|stat_4_value = {{{12|-5}}}
+|stat_5       = {{{13|}}}
+|stat_5_value = {{{14|}}}
+|stat_6       = {{{15|}}}
+|stat_6_value = {{{16|}}}
+|comp         =
+<small>'''Marksman Rifles:'''</small><br>[[Spearfish 1895|{{color|white|Spearfish 1895}}]]<br><small>'''Shotguns:'''</small><br>[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[Mosconi 12 Classic|{{color|white|Mosconi 12 Classic}}]]
+|trivia       = *The Padded Stock is based on {{{3|the ATI Akita Adjustable Remington Stock With Cheek Rest}}}.
+|int_name     = Stock_{{{4|R880}}}_Padded
+|}}

@@ -1,0 +1,15 @@
+{{SkillPD3
+|name = Finisher
+|tree = Gunslinger
+|tier = 4
+|exp  = 3000
+|basic=  If you have {{color|edge|EDGE}}, the last shot of your magazine will consume it to deal {{color|postive|200}}% more damage.}}
+==Mechanics==
+While {{color|edge|EDGE}} is active, the last shot of a weapon's magazine will then consume the active {{color|edge|EDGE}} and have that last shot deal {{color|postive|200}}% more damage.
+
+== Strategy ==
+While a damage increase of this size is great for any weapon, its ill advised with weapons with high capacities, such as the [[Blyspruta MX63]]. It is highly recommended for weapons that have smaller magazine sizes, such as the [[Mosconi 12 Classic]] and [[Justicar]]. 
+
+The massive damage increase can be best utilized against [[Bulldozer (Payday 3)|Bulldozers]]. With the Mosconi 12 or Justicar, the first few shots will do the normal amount of damage, with the last shot dealing the massive amount of damage. This cycle can be repeated rather quickly because of how easy {{color|edge|EDGE}} can be maintained. 
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

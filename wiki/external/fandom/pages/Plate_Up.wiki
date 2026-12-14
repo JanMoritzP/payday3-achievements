@@ -1,0 +1,14 @@
+{{SkillPD3
+|name= Plate Up
+|tree= Ammo Specialist
+|tier= 4
+|exp= 3000
+|basic= As long as you have {{color|grit|GRIT}}, ammo drops will instantly regenerate your current armor chunk.}}
+==Mechanics==
+Picking up ammo will repair any damage given to the current armor chunk.
+==Strategy== 
+Using the base skill of [[Enforcer]], {{color|grit|GRIT}} is fairly easy to gain and maintain. While this skill can work for plate types like the Adaptive and Impact plates.
+
+However this skill allows for the most use when paired with Resistant Plates. Because of their permanent trauma damage, items like [[Armor Bag (Payday 3)|Armor Bags]] and [[Consumables|Armor Repair Kits]] must be used. However, this skill allows the ability to regenerate those partially damaged chunks without needing to use other resources.     
+[[Category:Skills (Payday 3)]]
+{{Navbox PD3 Skills}}

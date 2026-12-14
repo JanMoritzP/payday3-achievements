@@ -1,0 +1,25 @@
+{{SkillPD3
+|name= Disengage
+|tree = Escapist
+|tier = 7
+|exp = 10000
+|basic= Nader gas grenades no longer prevent you from sprinting. Once per heist, you can free yourself from a Cloaker or Zapper, after which you can't be disabled by them again for 5 seconds.
+}}
+
+==Mechanics==
+
+During the entire heist, gas from a [[Nader]] will not prevent sprinting. For a single use, you can free and stagger either a [[Zapper]] or [[Cloaker (Payday 3)|Cloaker]] while they have a player immobilized. 
+
+==Strategy== 
+
+The first part of this skill will remain active throughout the whole heist, and that is being able to run through Nader gas. Depending on the situation, this can be useful for escaping dense areas full of gas.
+
+The other part allows the player a one-time use to immediately get out of the following effects from Specials.
+
+*Zapper's tasing
+*Zapper's mine
+*Cloaker's beatdown
+
+Additionally, freeing yourself from either a Zapper or Cloaker with [[Tacticatian]] basic equipped, is yet another way of gaining {{color|edge|EDGE}}.
+{{Navbox PD3 Skills}}
+[[Category:Skills (Payday 3)]]

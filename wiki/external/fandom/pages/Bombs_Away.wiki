@@ -1,0 +1,11 @@
+{{SkillPD3New||Soldier|Grenadier|1|1|2|For every skill equipped in this branch, Frag Grenades deal {{color|skillpd3|7.5%}} more damage.|The blast radius of Frag Grenades increases by {{color|skillpd3|0.25}} meters for every skill equipped in this tree.|image=Bombs Away Icon.png}}
+
+== Mechanics ==
+The Basic version increases a thrown [[Frag Grenade (Payday 3)|Frag Grenades']] damage by {{color|skillpd3|7.5%}} per skill equipped in the Grenadier Tree.
+
+The Aced version increases a thrown Frag Grenades' blast radius by {{color|skillpd3|0.25}} meters per skill equipped in the Grenadier Tree.
+
+== Strategy ==
+While the Basic and Aced skills are effective upgrades to improve the basic function of a Frag Grenade, generous precaution should be taken as the increased blast radius also means the heister in question is prone to taking more self-inflicted damage at greater ranges as well. The damage bonus however '''does not''' increase the damage dealt to the heister. 
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]][[Category:Soldier Skills]]

@@ -1,0 +1,16 @@
+{{Infobox weapon mod pd3
+|name         = Contoured Grip
+|image        = Contoured Grip.png
+|source       = Boys In Blue Weapon Pack
+|dlcsource  = Y
+|cost         = 100,000
+|stat_1       = Vertical Grip
+|stat_1_value = 10
+|stat_2       = Vertical Gunkick
+|stat_2_value = 10
+|stat_3       = Horizontal Recoil
+|stat_3_value = -5
+|comp         = <small>'''Assault Rifles:'''</small><br>[[Adelig RG5|{{color|dlc|Adelig RG5}}]]<br><small>'''SMGs:'''</small><br>[[ATK-7|{{color|dlc|ATK-7}}]]
+|trivia       = *The Contoured Grip is based on the HK G3 Steel SEF Lower Housing.
+|int_name     = Grip{{{1|_RG5}}}_Contoured
+|}}

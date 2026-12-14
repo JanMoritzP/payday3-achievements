@@ -1,0 +1,220 @@
+{{Weapon-Tabs|pd2=Blaster 9mm|akimbo=Akimbo Blaster 9mm|pd3=Russell JB-9}}
+{{Infobox weapon pd3
+|name           = Russell JB-9
+|image          = Russell JB-9 Icon.png
+|caption        = '''{{color|dlc|THIS IS A SWEDISH WEAPON PACK ITEM!}}'''
+|variant        = 75,000
+|unlock         = 0
+|slot           = 2
+|wtype          = 4
+|type           = 1
+|damage         = 48
+|armor_pen      = 0
+|rpm            = 1200
+|mag            = 30
+|max_ammo       = 300
+|ammo_b_min     = 5
+|ammo_b_max     = 10
+|reload_min     = 2.0327303
+|reload_max     = 2.8289037
+|equip_time     = 0.16666666
+|unequip_time   = 0.33333334
+|falloff_1_dam  = 48.2
+|falloff_1_dist = 1000
+|falloff_2_dam  = 25.0
+|falloff_2_dist = 1500
+|falloff_3_dam  = 18.0
+|falloff_3_dist = 2500
+|crit_mult_1    = 5.0
+|crit_dist_1    = 1000
+|crit_mult_2    = 2.5
+|crit_dist_2    = 1500
+|crit_mult_3    = 1.5
+|crit_dist_3    = 2500
+|recoil         = 31
+|stability      = 34
+|accuracy       = 12
+|handling       = 51
+|int_name    = Yates}}{{Description|Sometimes, big trouble comes in little packages. This devil's got the best rate of fire in its class, ideal for rushing a room and cleaning it out quickly. The Russell Jaktbössa-9 also has one hell of a spread, so don't be afraid to shoot faster than you can see. It's all in the reflexes.}}
+The '''Russell JB-9''' is a secondary submachine gun in ''[[PAYDAY 3]]'' and released in the [[Swedish Weapon Pack]] DLC on May 19th, 2026.
+
+==Overview==
+Compared to every other SMG, the Russell JB-9 has the fastest fire rate by a large margin. To go along with this exceptionally fast fire rate, the Russell JB-9 also has much lower damage with rather low recoil and good handling and stability. While this damage does hinder the weapon, the fast fire rate still makes quick work of most [[Enemies (Payday 3)|SWAT]] and even [[Bulldozer (Payday 3)|Bulldozers]].
+
+At longer ranges though, the Russell JB-9 struggles. A mix of damage falloff and decreased accuracy at longer ranges is where the Russell JB-9 falls behind. The total amount of ammo should also be occasionally checked, as its quite easy to burn through magazines and run out of ammo.
+
+Against Bulldozers, the Russell JB-9 handles extremely well. Since it's an SMG, the Russell JB-9 quickly breaks through Bulldozers' faceplates. To further quickly dispatch Bulldozers, using [[Multitasker]] is able to stun them in place.
+{{clear}}
+==Summary==
+{{Pros&Cons
+|pros=
+*Extremely fast fire rate
+*Low recoil
+*Extremely effective in close quarters
+*Extremely effective against Bulldozers
+*High crit multipliers
+|cons=
+*Low damage
+*Ineffective at long ranges
+}}
+
+==Modifications==
+<tabber>
+Barrel=
+{{Infobox weapon mod pd3
+|name         = Ranged Barrel
+|image        = RJB9 Ranged Barrel.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Damage Distance
+|stat_1_value = 15
+|stat_2       = Headshot Distance
+|stat_2_value = 15
+|stat_3       = Overall Swap Speed
+|stat_3_value = -10
+|stat_4       = Targeting Speed
+|stat_4_value = -10
+|comp         =
+<small>'''SMGs:'''</small><br>[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|trivia       = *The Ranged Barrel is based on the Cobray 8" Slotted Shroud.
+|int_name     = Barrel_Yates_Ranged
+|}}
+{{Infobox weapon mod pd3
+|name         = Extended Barrel
+|image        = RJB9 Extended Barrel.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Damage Distance
+|stat_1_value = 25
+|stat_2       = Headshot Distance
+|stat_2_value = 25
+|stat_3       = Overall Swap Speed
+|stat_3_value = -20
+|stat_4       = Targeting Speed
+|stat_4_value = -20
+|comp         = <small>'''SMGs:'''</small><br>[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|int_name     = Barrel_Yates_Extended
+|}}
+
+|-|Barrel Extension=
+{{Infobox weapon mod pd3
+|name         = Lo-Pan Suppressor
+|image        = RJB9 Lo-Pan Suppressor.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|stat_1       = Damage Distance
+|stat_1_value = -15
+|stat_2       = Headshot Distance
+|stat_2_value = -5
+|special      = t
+|comp         = <small>'''SMGs:'''</small><br>[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|trivia       = *The Lo-Pan Suppressor is based on the Stage 2 Fake 9mm Suppressor.
+*The Lo-Pan Suppressor is named after the character David Lo Pan from the movie ''Big Trouble In Little China''.
+|int_name     = BarrelExt_Yates_Suppressor
+|}}
+{{UniExtPis}}
+
+|-|Magazine=
+{{UniMagWpn|RJB9|Yates|the TEC-9 20-round magazine|a custom 40-round magazine for the TEC-9|the Magpul Mag Assist for magazines chambered in 9x19 attached onto the default TEC-9|30|300|20|360|40|260|Swedish Weapon Pack|Y}}
+
+|-|Sight=
+{{UniSigPis}}
+
+|-|Stock=
+{{Infobox weapon mod pd3
+|name         = Qin Frame Stock
+|image        = RJB9 Qin Frame Stock.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Overall Gunkick
+|stat_1_value = 15
+|stat_2       = Overall Recoil
+|stat_2_value = 5
+|stat_3       = Overall Swap Speed
+|stat_3_value = -10
+|comp         = <small>'''SMGs:'''</small><br>[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|trivia       = *The Qin Frame Stock is based on the fully extended Interdynamic MP-9 Stock.
+*The Qin-Frame Stock is named after the character Qin Shi Huang from the movie ''Big Trouble In Little China''.
+|int_name     = Stock_Yates_Frame
+|}}
+{{Infobox weapon mod pd3
+|name         = Shen Retracted Stock
+|image        = RJB9 Shen Retracted Stock.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Overall Gunkick
+|stat_1_value = 10
+|stat_2       = Sprint To Fire Speed
+|stat_2_value = -5
+|comp         = <small>'''SMGs:'''</small><br>[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|trivia       = *The Qin Frame Stock is based on the retracted Interdynamic MP-9 Stock.
+*The Qin-Frame Stock is named after the character Egg Shen from the movie ''Big Trouble In Little China''.
+|int_name     = Stock_Yates_Retracted
+|}}
+
+|-|Vertical Grip=
+{{Infobox weapon mod pd3
+|name         = Biofit Vertical Grip
+|image        = RJB9 Biofit Vertical Grip.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Hipfire Spread
+|stat_1_value = 30
+|stat_2       = Vertical Recoil
+|stat_2_value = 20
+|stat_3       = Horizontal Recoil
+|stat_3_value = -10
+|comp         = <small>'''SMGs:'''</small><br>[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|trivia       = *The Biofit Vertical Grip is based on a custom gangster style rubber grip.
+|int_name     = VerticalGrip_Yates_Biofit
+|}}
+{{Infobox weapon mod pd3
+|name         = Polymer Vertical Grip
+|image        = RJB9 Polymer Vertical Grip.png
+|source       = Swedish Weapon Pack
+|dlcsource    = Y
+|cost         = 100,000
+|stat_1       = Horizontal Recoil
+|stat_1_value = 20
+|stat_2       = Overall Recoil
+|stat_2_value = 10
+|stat_3       = Vertical Recoil
+|stat_3_value = -10
+|comp         = <small>'''SMGs:'''</small><br>[[Russell JB-9|{{color|dlc|Russell JB-9}}]]
+|trivia       = *The Polymer Vertical Grip is based on the vertical grip for the Interdynamic MP-9 Vertical Grip.
+|int_name     = VerticalGrip_Yates_Polymer
+|}}
+{{UniVerSMG}}
+
+|-|Perk=
+{{UniPerSMG}}
+</tabber>
+
+==Trivia==
+*The Russell JB-9 is based on the Intratec TEC-DC9.
+**Equipping the Polymer Vertical Grip and either of the Frame Stocks makes the weapon resemble the Interdynamic MP-9.
+*The Russell JB-9 and it's attachments includes various references to ''Big Trouble In Little China''.
+**The name of the weapon is named after actor Kurt Russell, who plays the protagonist Jack Burton. 
+***Additionally, the full designation of the weapon, Russell Jaktbössa-9, may be a Swedish localized version of the name Jack Burton.
+***Translated from Swedish, Jaktbössa means "hunting rifle".
+**The weapon description, the line "It's all in the reflexes" is directly lifted from a quote said by Jack Burton.
+**The Lo-Pan Suppressor, Qin Frame Stock, and Shen Retracted Stock are all named after characters from the movie.
+
+==Gallery==
+<tabber>
+In-Game=
+<gallery>
+File:Russell JB-9 Preview.jpg|Inventory preview of the Russell JB-9.
+</gallery>
+|-|Render=
+<gallery>
+File:S WP Russell JB-9.jpg|Render of the Russell JB-9 from the Swedish Weapon Pack's store page.
+</gallery>
+</tabber>
+{{Navbox PD3 Weapons}}
+[[Category:Secondary weapons (Payday 3)]]

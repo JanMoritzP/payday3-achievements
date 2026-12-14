@@ -1,0 +1,12 @@
+{{SkillPD3New||Hacker|Hitman|2|1|2|While swapping to and from a Handgun, your weapon swap speed increases by {{color|skillpd3|25%}}. Your ADS speed with Handguns increases by {{color|skillpd3|25%}}.|Your weapon swapping and ADS bonuses with Handgun increase to {{color|skillpd3|70%}}.|image=Quick Draw Icon.png}}
+
+== Mechanics ==
+The Basic version Increases the speed the heister can swap off and to a Handgun and also how quickly said heister can aim down their Handgun's sights, both boosted by 25%
+
+The Aced version retains the effects of the Basic version but increases the speed boosts from 25% to 70%.
+
+== Strategy ==
+The Basic and Aced versions of these skills are thematically appropriate, but offer little in the ways of resounding gameplay additions. Typically, a Hacker with investment in the Hitman branch is going to primarily use their secondary weapon. Since no benefits exist to promote the use of any primary weapons, there's little reason to be concerned with swapping off of a Handgun. Additionally, decreasing the amount of time it takes to aim down sights is a quality-of-life tweak that offers little incentive to actually commit to. Considering the 'Bullseye' skill already can increase hip-firing to near or literal perfect accuracy, the most universal benefit of this perk would be taking it to boost that skill's effects.
+{{Payday 3 skills}}
+[[Category:Skills (Payday 3)]]
+[[Category:Hacker Skills]]

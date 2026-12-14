@@ -1,0 +1,126 @@
+{{Game-Tabs|pd2=Music|pd3=Music (Payday 3)}}[[File:PAYDAY 3 Original Sountrack vol. 1.jpg|thumb|The official cover for Soundtrack Volume 1.]]
+Music is a mechanic in [[PAYDAY 3]]. It is the background sound for heists and menus, as well as trailers. Most of them are available in the [[PAYDAY 3 Official Soundtrack|PAYDAY 3 Official Soundtrack volumes]].
+
+==Music format==
+Music in PAYDAY 3 generally follows the following format:
+*Stealth
+**Stealth Phases 1-5
+*Control
+*Anticipation
+**Anticipation Loop
+*Assault
+Almost every track follows the 4 stage format, a few tracks may not have a stealth portion like ''Cryptoshot'' while others do have a stealth phase, its just not the full 5 phases like ''Let Them Cook'', whereas some other tracks may not have an assault portion like ''The Ghost''. Most tracks have portion intros and ends, like ''Siren Rush'' and ''Heatwave'' has a stealth intro, as well as an assault end. Tracks ''Contra'' and ''Pump and Dump'' have additional assault sections.
+
+=== Unused soundtracks ===
+In the game files exist several unused soundtracks. Some tracks such as ''Loadout'' and ''You Know The Drill'' are present in the game files, but are currently unused, yet can still be listened to in ''PAYDAY 3''<nowiki/>'s official soundtrack volumes.
+
+Some tracks have prototypes. The difference between prototypes and the final versions vary, such as the ''Ice Punch'' and ''Da Capo'' prototypes sounding very different from the final release, while the prototypes for ''Heatwave'' and ''Sky High Score'' sound very similar to the final version.
+
+==Heist Soundtracks==
+{| class="sortable wikitable"
+!Heist
+!Track
+|-
+|[[Tutorial]]
+| style="text-align:center" |Unnamed 
+|-
+|[[No Rest For The Wicked]]
+| style="text-align:center" |No Rest For The Wicked
+|-
+|[[Road Rage]]
+| style="text-align:center" |Contra
+|-
+|[[Dirty Ice]]
+| style="text-align:center" |Ruby Ruse
+|-
+|[[Rock The Cradle]]
+| style="text-align:center" |Cryptoshot
+|-
+|[[Under The Surphaze]]
+| style="text-align:center" |Masterful Deceit
+|-
+|[[Gold and Sharke]]
+| style="text-align:center" |Heatwave
+|-
+|[[99 Boxes]]
+| style="text-align:center" |Ice Punch
+|-
+|[[Touch The Sky]]
+| style="text-align:center" |Sky High Score
+|-
+|[[Turbid Station]]
+| style="text-align:center" |The Ghost/Collateral Damage
+|-
+|[[Cook Off (Payday 3)|Cook Off]]
+| style="text-align:center" |Let Them Cook
+|-
+|[[Syntax Error]] {{color|dlc|DLC}}
+| style="text-align:center" |BitCrusher
+|-
+|[[Boys In Blue]] {{color|dlc|DLC}}
+| style="text-align:center" |Siren Rush
+|-
+|[[Houston Breakout]] {{color|dlc|DLC}}
+| style="text-align:center" |Teardown Protocol
+|-
+|[[Diamond District]]
+| style="text-align:center" |Blockbuster
+|-
+|[[Fear & Greed]] {{color|dlc|DLC}}
+| style="text-align:center" |Pump and Dump
+|-
+|[[First World Bank (Payday 3)|First World Bank]]
+|style="text-align:center" |Pressure Point
+|-
+|[[Party Powder]]  {{color|dlc|DLC}}
+|style="text-align:center" |Gatecrasher
+|-
+|[[Delivery Charge]]  {{color|dlc|DLC}}
+| style="text-align:center" |Grit and Steel
+|-
+|[[Shopping Spree]]  {{color|dlc|DLC}}
+| style="text-align:center" |Price Cut
+|}
+
+==Other Soundtracks==
+{| class="sortable wikitable"
+!Type
+!Track
+|-
+|Main Menu 
+| style="text-align:center" |Da Capo
+|-
+|Heist Fail
+| style="text-align:center" |Red-Handed
+|-
+|Heist Success 
+| style="text-align:center" |Moolah
+|-
+|Jacket Character Pack Trailer Theme
+| style="text-align:center" |Harbinger of Righteous Violence 
+|-
+|Don't Be a Hero Theme
+| style="text-align:center" |Don't Be a Hero
+|-
+|Sociopath Theme 
+| style="text-align:center" |Arms Outstretched
+|}
+
+==Unused Soundtracks==
+{| class="sortable wikitable"
+!Possible Usage
+!Track
+|-
+|Stealth Tutorials 
+| style="text-align:center" |Incognito 
+|-
+|Combat Tutorial
+| style="text-align:center" |Once a Heister...
+|-
+|Preplanning
+| style="text-align:center" |You Know The Drill
+|-
+|Loadout Selection
+| style="text-align:center" |Loadout
+|}
+[[Category:PAYDAY 3]]

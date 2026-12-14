@@ -1,0 +1,43 @@
+{{Game-Tabs|pdth=Doctor bag|pd2=Doctor bag (Payday 2)|pd3=Medic Bag}}
+The '''Medic Bag''' is a deployable in ''[[PAYDAY 3]]'', returning from ''[[PAYDAY: The Heist]]'' and ''[[PAYDAY 2]]''.
+{{Pd3deployable
+|name = Medic Bag
+|image = Medic Bag Icon.png
+|image hud = Medic Bag HUD.png
+|caption = Replenishes some of your health and number of downs. You'll never need a doctor again!<br><br>If you heal beyond your maximum you gain Adrenaline, which acts as a temporary layer of extra health.
+|slot = Deployable
+|capacity = 1
+|charge = 2
+|refill = Health, Adrenaline, Downs
+|int = DoctorBag
+}}
+
+== Overview ==
+The Medic Bag is a deployable that refills both base health and adrenaline along with downs. Each Medic Bag contains an amount of charges, a base Medic Bag refills {{color|skillpd3|50%}} of your total health, and {{color|skilldp3|25%}} of adrenaline health, as well as a {{color|skillpd3|1}} down.
+
+The [[Skills (Payday 3)|Pill Pusher Subtree in the Conman Tree]] skill line focuses on upgrading the Medic Bag.
+== Skill Upgrades ==
+{{SkillPD3New
+|Doctor's Orders|image=Doctor's Orders Icon.png|Pill Pusher|Conman|1|1|1|For every skill equipped in this branch, revive crewmates {{color|skillpd3|5%}} faster.|Immediately after you revive a crewmate, both of you are immune to damage for a finite period: {{color|skillpd3|0.4}} seconds for every skill equipped in this branch.
+}}
+{{SkillPD3New
+|Field Medic I|image=Field Medic I Icon.png|Pill Pusher|Conman|2|1|2|Your Medic Bag comes with {{color|skillpd3|1}} additional charge.|Your Medic Bag gains {{color|skillpd3|2}} more charges.
+}}
+{{SkillPD3New
+|Field Medic II|image=Field Medic II Icon.png|Pill Pusher|Conman|2|1|2|Your Medic Bag comes with {{color|skillpd3|1}} additional charge.|If your loadout contains a Medic Bag at the start of a heist, receive {{color|skillpd3|1}} additional Medic Bag.
+}}
+{{SkillPD3New
+|Pain Tolerance|image=Pain Tolerance Icon.png|Pill Pusher|Conman|3|2|3|Any damage inflicted on your Adrenaline is reduced by {{color|skillpd3|10%}}.|You gain {{color|skillpd3|25}} Adrenaline when you steal loose cash, perform a takedown, kill an enemy with a Throwing Knife, revive a crewmate, or when a crewmate uses your Medic Bag.
+}}
+{{SkillPD3New
+|Scar Tissue|image=Scar Tissue Icon.png|Pill Pusher|Conman|3|2|3|Your maximum health increases by {{color|skillpd3|20}} for each down you suffer.|Increase your maximum health bonus for each down by {{color|skillpd3|40}}.
+}}
+{{SkillPD3New
+|Health Guru|image=Health Guru Icon.png|Pill Pusher|Conman|4|3|4|Your Medic Bags now heal {{color|skillpd3|100%}} of a heister's maximum health.|Whenever you deploy a Medic Bag, you and all crewmates within {{color|skillpd3|10}} meters of the bag return to full health. This effect will revive any downed heisters within range.
+}}
+== Trivia ==
+* ''PAYDAY 3'' is the first game in the series to officially use the name Medic Bag instead of Doctor Bag.
+**The internal files still refer to it by its original name.
+*Files show that the icon for the Medic Bag had it originally closed.
+[[Category:Deployables (Payday 3)]]
+{{Navbox PD3 Weapons}}

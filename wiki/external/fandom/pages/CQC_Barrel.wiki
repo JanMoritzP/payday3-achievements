@@ -1,0 +1,23 @@
+{{Infobox weapon mod pd3
+|name         = CQC Barrel
+|image        = {{{2|CAR4 CQC Barrel}}}.png
+|source       = {{{3|Base Game}}}
+|dlcsource    = {{{4|}}}
+|cost         = {{{1|100,000}}}
+|stat_1       = {{{7|Overall Gunkick}}}
+|stat_1_value = {{{8|10}}}
+|stat_2       = {{{9|Targeting Speed}}}
+|stat_2_value = {{{10|5}}}
+|stat_3       = {{{11|Damage Distance}}}
+|stat_3_value = {{{12|-5}}}
+|stat_4       = {{{13|Overall Recoil}}}
+|stat_4_value = {{{14|-5}}}
+|stat_5       = {{{15|}}}
+|stat_5_value = {{{16|}}}
+|stat_6       = {{{17|}}}
+|stat_6_value = {{{18|}}}
+|comp         =
+<small>'''Assault Rifles:'''</small><br>[[CAR-4 (Payday 3)|{{color|white|CAR-4}}]]{{•}}[[VF-7S|{{color|white|VF-7S}}]]{{•}}[[Adelig RG5|{{color|dlc|Adelig RG5}}]]{{•}}[[Chanit S3|{{color|dlc|Chanit S3}}]]<br><small>'''LMGs:'''</small><br>[[Blyspruta MX63|{{color|white|Blyspruta MX63}}]]<br><small>'''Revolvers:'''</small><br>[[J&M Castigo 44|{{color|white|J&M Castigo 44}}]]{{•}}[[Sforza Bison|{{color|white|Sforza Bison}}]]{{•}}[[Bullkick 500|{{color|dlc|Bullkick 500}}]]<br><small>'''Shotguns:'''</small><br>[[Mosconi 12 Classic|{{color|white|Mosconi 12 Classic}}]]{{•}}[[Reinfeld 880 (Payday 3)|{{color|white|Reinfeld 880}}]]{{•}}[[FSA-12G|{{color|dlc|FSA-12G}}]]{{•}}[[M7 Pursuivant|{{color|dlc|M7 Pursuivant}}]]{{•}}[[TAS-12|{{color|dlc|TAS-12}}]]
+|trivia       = *The CQC Barrel is based on the {{{6|Daniel Defense 11.5 inch barrel for the AR-15}}}.
+|int_name     = Barrel_{{{5|CAR4}}}_CQC
+|}}
