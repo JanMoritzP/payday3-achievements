@@ -52,7 +52,7 @@ E.list = {
       when = "Every shot.", fields = {} },
     { name = "throwable.affected", group = "Combat", status = "nohook",
       summary = "A non-lethal throwable (flashbang, smoke) affected enemies.",
-      when = "Once per throw.", hint = "Throw flashbangs / smoke at enemies with F10 recording on.",
+      when = "Once per throw.", hint = "Throw flashbangs / smoke at enemies (recorded automatically).",
       fields = { { "throwable", "id", "Throwable id: flashbang, smoke_grenade, ..." },
                  { "count", "int", "Number of enemies affected." } } },
     { name = "player.downed", group = "Combat", status = "verified",

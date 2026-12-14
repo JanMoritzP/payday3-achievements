@@ -16,6 +16,12 @@ local GT     = require("game.gamethread")
 local HookLog = require("game.hooklog")
 local Collect = require("game.collect")
 local Catalog = require("game.catalog")
+local Files   = require("game.files")
+
+-- Everything collected goes to data/ (see game/files.lua): files of this session carry its start time in their name.
+Files.init(modDir)
+Files.mirrorPrint(Collect.redact)   -- data/log_<time>.txt: every log line of this session, ids removed
+print("[PD3Ach] data folder: " .. Files.dir)
 
 Core.init{
     savePath = modDir .. "save.lua",
@@ -48,13 +54,14 @@ end)
 local USE_WIDGETS = true
 local umg
 if USE_WIDGETS then
-    Umg.traceTo(modDir .. "ui_trace.txt")   -- crash breadcrumbs for the first menu builds
+    Umg.traceTo(Files.session("ui_trace", ".txt"))   -- crash breadcrumbs for the first menu builds
     umg = Umg.new()
     Menu.backend, Hud.backend = umg, umg
 end
 -- Every level change (intro -> main menu -> heist -> ...) destroys our widgets. Drop them BEFORE the old level
 -- goes away and pause UI work until the new level is up; touching a destroyed widget crashed the game.
 local function dropUi(why)
+    pcall(Collect.saveAll)   -- quiet moment: nothing collected is lost if the load crashes
     GT.pause()
     if umg then pcall(umg.dropAll) end
     Hud.reset(); Menu.reset(); Menu.open = false
@@ -64,10 +71,37 @@ local okPre = pcall(RegisterLoadMapPreHook, function() dropUi("level loading") e
 local okPost = pcall(RegisterLoadMapPostHook, function() GT.resume(2.0) end)
 if not (okPre and okPost) then print("[PD3Ach] LoadMap hooks unavailable: relying on widget validity checks only") end
 HookLog.init(HookDefs.defs, modDir .. "hooks_seen.lua")
--- Live game knowledge for the DEBUG tab and the wiki (game/collect.lua); send collected.lua for the next round of work.
+-- Live game knowledge for the DEBUG tab and the wiki (game/collect.lua). Runs by itself; send the data/ folder.
 Collect.signature, Collect.context = UE.signature, HookDefs.context
-Collect.init(modDir .. "collected.lua")
-Discover.sink = Collect   -- F3 traces and the F10 catalogue feed the same file
+do  -- an older version kept collected.lua next to the mod: carry it over once
+    local merged = Files.path("collected.lua")
+    local f = io.open(merged, "r")
+    if f then f:close() else
+        local old = io.open(modDir .. "collected.lua", "r")
+        if old then
+            local text = old:read("*a"); old:close()
+            if text and #text > 0 then require("core.storage").writeFile(merged, text) end
+        end
+    end
+    Collect.init(merged, Files.session("session"))
+end
+Discover.sink = Collect   -- F3 traces and the catalogue feed the same files
+-- Automatic catalogue (game/catalog.lua): hooks the game's network events by itself, with crash protection.
+Catalog.init(Files.path("state.lua"))
+Collect.onNewMission = function(heist)   -- once per heist: which blueprint classes it loads
+    GT.later(function()
+        local ok, err = pcall(Catalog.scanClasses, UE, heist, Files.path("classes_" .. heist .. ".txt"))
+        if not ok then print("[PD3Ach] class list failed: " .. tostring(err)) end
+    end)
+end
+-- Saves run on the game thread (where everything is recorded): session file every minute, merged file every 5.
+local lastSession, lastMerged = os.clock(), os.clock()
+GT.every(function()
+    local now = os.clock()
+    if now - lastSession >= 60 then lastSession = now; Collect.saveSession() end
+    if now - lastMerged >= 300 then lastMerged = now; Collect.save() end
+end)
+Core.Events.on("heist.completed", function() GT.later(Collect.saveAll) end)
 Toast.start()
 GT.every(function() Hud.update() end)
 GT.every(function() Menu.update() end)   -- separate: a HUD error must never stop the menu
@@ -84,6 +118,17 @@ end
 Derived.start()
 Hooks.install(HookDefs.defs, UE, LoopAsync, 5000, 600000)
 statusPopup("PD3 Achievements loaded")
+-- Start the catalogue a little after startup (the mod's own hooks first).
+do
+    local waited = 0
+    LoopAsync(1000, function()
+        waited = waited + 1
+        if waited < 15 then return false end
+        local ok, err = pcall(Catalog.start, UE, GT.later, LoopAsync, Files.session("functions", ".txt"))
+        if not ok then print("[PD3Ach] catalogue start failed: " .. tostring(err)) end
+        return true
+    end)
+end
 -- The mod starts in the main menu, where the heist classes are not loaded yet, so most hooks wait. The LoopAsync retry
 -- above did NOT pick them up in-game (log of the 7f9d1f9 session), so also retry when a level starts: ClientRestart is
 -- an engine function (always loaded) that runs on the game thread whenever the local player spawns into a map.
@@ -106,33 +151,33 @@ RegisterKeyBind(Key.F8, function() if Hud.visible then Hud.hide() else Hud.show(
 RegisterKeyBind(Key.F9, function() Hooks.simulate("enemy.killed", { headshot = true }) end)
 
 -- Phase 2 tools (see game/hookdefs.lua for the workflow)
-RegisterKeyBind(Key.F2, function() Discover.scan(UE, HookDefs.keywords, modDir .. "discovery.txt") end)
+RegisterKeyBind(Key.F2, function() Discover.scan(UE, HookDefs.keywords, Files.session("discovery", ".txt")) end)
 local tracing = false
 RegisterKeyBind(Key.F3, function()
     tracing = not tracing
-    if tracing then Discover.startTrace(UE, HookDefs.traceKeywords and HookDefs.keywords or {}, HookDefs.probes, modDir .. "trace.txt", modDir .. "trace_hooked.txt")
-    else Discover.stopTrace(UE, modDir .. "trace.txt") end
+    if tracing then Discover.startTrace(UE, HookDefs.traceKeywords and HookDefs.keywords or {}, HookDefs.probes, Files.session("trace", ".txt"), Files.session("trace_hooked", ".txt"))
+    else Discover.stopTrace(UE); Collect.saveAll() end
 end)
--- F10: catalogue recorder. Hooks every game network event / notification and counts what fires (DEBUG > Catalogue).
-RegisterKeyBind(Key.F10, function()
-    local ok, err = pcall(Catalog.toggle, UE, modDir .. "catalog.txt", modDir .. "catalog_hooked.txt")
+-- Ctrl+F10: pause / resume the automatic catalogue (it records by itself; this is only an off switch).
+-- Not plain F10: UE4SS's console mod uses it, and opening the console must not pause recording.
+RegisterKeyBind(Key.F10, { ModifierKey.CONTROL }, function()
+    local ok, err = pcall(Catalog.toggle)
     if not ok then print("[PD3Ach] catalogue failed: " .. tostring(err)) end
-    Collect.save()
 end)
-RegisterKeyBind(Key.F4, function() Discover.classDump(UE, HookDefs.classPatterns, modDir .. "classes.txt") end)
+RegisterKeyBind(Key.F4, function() Discover.classDump(UE, HookDefs.classPatterns, Files.session("classdump", ".txt")) end)
 -- Ctrl+2: widget discovery (UMG classes, WBP_* screens, fonts, live widgets) -> widgets.txt
 RegisterKeyBind(Key.TWO, { ModifierKey.CONTROL }, function()
-    local ok, err = pcall(function() require("game.widgets").dump(UE, modDir .. "widgets.txt") end)
+    local ok, err = pcall(function() require("game.widgets").dump(UE, Files.session("widgets", ".txt")) end)
     if not ok then UE.log("widget dump failed: " .. tostring(err)) end
 end)
 -- Ctrl+1: arm the player inspector; it runs on the game thread when you next fire your weapon -> player.txt
 RegisterKeyBind(Key.ONE, { ModifierKey.CONTROL }, function()
-    local ok, err = pcall(function() require("game.inspect").arm(UE, modDir .. "player.txt") end)
+    local ok, err = pcall(function() require("game.inspect").arm(UE, Files.session("player", ".txt")) end)
     if not ok then UE.log("player inspect failed: " .. tostring(err)) end
 end)
 -- Ctrl+3: widget tree of the tab-menu overlay (open the tab menu first) -> overlay.txt
 RegisterKeyBind(Key.THREE, { ModifierKey.CONTROL }, function()
-    local ok, err = pcall(function() require("game.inspect").overlay(UE, modDir .. "overlay.txt") end)
+    local ok, err = pcall(function() require("game.inspect").overlay(UE, Files.session("overlay", ".txt")) end)
     if not ok then UE.log("overlay inspect failed: " .. tostring(err)) end
 end)
 RegisterKeyBind(Key.F6, function()   -- retry pending hooks now (works from the key thread, like the F3 trace) + report
@@ -150,7 +195,7 @@ end)
 Core.Events.on("tracker.changed", function() Core.saveIfDirty() end)
 
 -- Autosave every 30s (UE4SS: LoopAsync runs in ms on a worker thread).
-LoopAsync(30000, function() Core.saveIfDirty(); HookLog.save(); Collect.save(); return false end)
+LoopAsync(30000, function() Core.saveIfDirty(); HookLog.save(); return false end)
 Core.Events.on("hook.collected", function(p)
     print(string.format("[PD3Ach] hook collected: %s (%s) %d/%d", p.event, p.path, p.count, p.total))
 end)

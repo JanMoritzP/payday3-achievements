@@ -1,4 +1,4 @@
-"""Builds the Markdown wiki in wiki/ from wiki/data/*.lua (copies of collected.lua). No game needed:
+"""Builds the Markdown wiki in wiki/ from wiki/data/ (copies of the mod's data/ folder, or single collected.lua files). No game needed:
     python3 tools/build_wiki.py
 Pages are generated: change game/events.lua, game/hookdefs.lua or the achievements instead of the .md files."""
 import pathlib, shutil
@@ -17,11 +17,21 @@ Core.init{ definitions = { (require("achievements.combat")), (require("achieveme
 ''')
 W = lua.eval('(require("wiki"))')
 snaps = lua.table()
-files = sorted((out / "data").glob("*.lua"))
-for i, f in enumerate(files, 1):
+def pick(folder_files):
+    """One folder = one install. Session files add up without overlap; the merged collected.lua already contains them,
+    so it is used only when a folder has no session files (older versions of the mod)."""
+    usable = [f for f in folder_files if not f.name.endswith(".2.lua") and f.name != "state.lua" and f.name != "save.lua"
+              and f.name != "hooks_seen.lua"]
+    sessions = [f for f in usable if f.name.startswith("session_")]
+    return sessions or usable
+by_folder = {}
+for f in sorted((out / "data").rglob("*.lua")):
+    by_folder.setdefault(f.parent, []).append(f)
+files = [f for folder in sorted(by_folder) for f in pick(by_folder[folder])]
+for f in files:
     t = W.load(f.as_posix())
     if t is None:
-        print(f"skipped {f.name}: not a readable collected.lua")
+        print(f"skipped {f.relative_to(out)}: not a readable collected / session file")
         continue
     snaps[len(snaps) + 1] = t
 shutil.rmtree(out / "functions", ignore_errors=True)

@@ -52,18 +52,41 @@ function Storage.decode(text)
     return ok and type(res) == "table" and res or nil
 end
 
-function Storage.save(path, state)
+local function writeFile(path, text)
     local f, err = io.open(path, "w")
     if not f then return false, err end
-    f:write(Storage.encode(state)); f:close()
+    local ok, werr = f:write(text)
+    f:close()
+    if not ok then return false, werr end
     return true
 end
 
-function Storage.load(path)
-    local f = io.open(path, "r")
-    if not f then return nil end
-    local text = f:read("a"); f:close()
-    return Storage.decode(text)
+-- Crash-safe save: the same content goes to "<name>.2.lua" first, then to "<name>.lua". A crash while writing one
+-- of them always leaves the other one complete, and load() falls back to the copy. pretty: sorted + indented.
+function Storage.copyPath(path) return (path:gsub("%.lua$", "")) .. ".2.lua" end
+function Storage.save(path, state, pretty, header)
+    local text = (header or "") .. Storage.encode(state, pretty) .. "\n"
+    local ok2 = writeFile(Storage.copyPath(path), text)
+    local ok, err = writeFile(path, text)
+    return ok or ok2, err
 end
+
+local function loadOne(path)
+    local f = io.open(path, "r")
+    if not f then return nil, false end
+    local text = f:read("a"); f:close()
+    return Storage.decode(text), true
+end
+-- Loads "<name>.lua"; if it is missing or damaged (crash while saving), "<name>.2.lua".
+function Storage.load(path)
+    local data, existed = loadOne(path)
+    if data then return data end
+    local copy = loadOne(Storage.copyPath(path))
+    if copy and existed then print("[PD3Ach] " .. path .. " was damaged: loaded the backup copy") end
+    return copy
+end
+
+-- Plain one-file write (text files, logs).
+Storage.writeFile = writeFile
 
 return Storage

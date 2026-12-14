@@ -208,16 +208,25 @@ local function sections()
     end
     S[#S + 1] = { title = "Interactions", rows = it, done = iDone, total = #HookDefs.INTERACTIONS, what = "Interaction kinds by object class" }
 
-    -- Catalogue (everything the F10 recorder saw, rarest first)
+    -- Catalogue (everything the automatic recorder saw, rarest first)
     local ct = {}
     local entries = Catalog.entries()
-    ct[1] = row("Catalogue", "c:help", Catalog.running and "RECORDING (F10 to stop)" or "Press F10 to record",
-        "Records every game network event / notification while you play. Rarest first: rare = interesting.",
-        #entries .. " functions", Catalog.running and "hooked" or "info", Catalog.running and "REC" or "F10")
+    local st = Catalog.state or {}
+    local nb, ns = 0, 0
+    for _ in pairs(st.banned or {}) do nb = nb + 1 end
+    for _ in pairs(st.spam or {}) do ns = ns + 1 end
+    local status, label, style
+    if not Catalog.autoEnabled() then status, label, style = "Automatic recording is OFF (crashed 3 times while hooking; Ctrl+F10 starts it)", "OFF", "info"
+    elseif Catalog.running then status, label, style = "Recording " .. Catalog.hooked .. " game functions (Ctrl+F10 pauses)", "REC", "hooked"
+    elseif Catalog.hooked > 0 then status, label, style = "Recording paused (Ctrl+F10 resumes)", "PAUSED", "info"
+    else status, label, style = "Recording starts shortly after the game loads", "WAIT", "info" end
+    ct[1] = row("Catalogue", "c:help", status,
+        string.format("Every game network event / notification, rarest first (rare = interesting). %d never hooked (crash), %d ignored (too chatty).", nb, ns),
+        #entries .. " functions", style, label)
     for _, e in ipairs(entries) do
         ct[#ct + 1] = row("Catalogue", "c:" .. e.path, short(e.path), clip(e.sample or "", 150), e.n .. " calls", "info", "")
     end
-    S[#S + 1] = { title = "Catalogue", rows = ct, done = #entries, total = #entries, what = "All game events seen (F10 recorder)",
+    S[#S + 1] = { title = "Catalogue", rows = ct, done = #entries, total = #entries, what = "All game events seen (automatic recorder)",
                   noCount = true }
     return S
 end

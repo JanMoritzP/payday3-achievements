@@ -1,9 +1,12 @@
--- Live game knowledge, collected while you play and saved as `collected.lua` next to the mod (sorted + indented, so
--- snapshots diff cleanly). This file is the raw material of the wiki (wiki/, built by tools/build_wiki.py) and of the
--- DEBUG tab. Everything is merged across sessions; nothing has to be collected twice.
+-- Live game knowledge, collected automatically while you play (game/files.lua has the file names). Two stores with
+-- the same format (sorted + indented files):
+--   Collect.data     everything so far (data/collected.lua): the DEBUG tab
+--   Collect.session  only this game session (data/session_<start time>.lua): never overwritten by a later session.
+--                    Session files add up without double counting, so ALL of them can go into wiki/data/.
+-- Both are the raw material of the wiki (tools/build_wiki.py). Nothing has to be collected twice.
 --
 --   meta                      format version, first/last session date, session count
---   functions[path]           every game function that fired, from any source (mod hooks, F10 catalogue, F3 trace):
+--   functions[path]           every game function that fired, from any source (mod hooks, automatic catalogue, F3 trace):
 --       n, first, last          call count, first/last date seen ("YYYY-MM-DD")
 --       src                     { hook = true, catalog = true, trace = true }: who recorded it
 --       params                  signature from reflection: { {name, type, ret?, out?}, ... } (false = not readable)
@@ -88,29 +91,48 @@ local function migrate(old)
 end
 Collect.migrate = migrate
 
-function Collect.init(path)
-    Collect.path = path
+local HEADER = "-- PD3Achievements collected game data (format: game/collect.lua).\n"
+
+-- path: the merged file (data/collected.lua); sessionPath: this session's file (data/session_<stamp>.lua).
+function Collect.init(path, sessionPath)
+    Collect.path, Collect.sessionPath = path, sessionPath
     local saved = path and Storage.load(path)
     if saved and not (saved.meta and saved.meta.version) then saved = migrate(saved) end
     Collect.data = fresh()
     if saved then for k in pairs(Collect.data) do if type(saved[k]) == "table" then Collect.data[k] = saved[k] end end end
     local m = Collect.data.meta
-    m.version, m.sessions = Collect.VERSION, (m.sessions or 0) + 1
+    m.version, m.sessions, m.kind = Collect.VERSION, (m.sessions or 0) + 1, "cumulative"
     m.first = m.first or Collect.today(); m.last = Collect.today()
+    Collect.session = fresh()
+    Collect.session.meta.kind, Collect.session.meta.sessions = "session", 1
+    Collect.session.meta.first, Collect.session.meta.last = Collect.today(), Collect.today()
+    Collect.session.meta.started = os.date("%Y-%m-%d %H:%M:%S")
     Collect._ctx = { checked = -1e9 }
-    Collect.dirty = true
+    Collect.dirty, Collect.sessionDirty = true, true
 end
 
+-- This session's file: small, saved often.
+function Collect.saveSession()
+    if not (Collect.sessionDirty and Collect.sessionPath) then return end
+    Collect.session.meta.saved = os.date("%Y-%m-%d %H:%M:%S")
+    if Storage.save(Collect.sessionPath, Collect.session, true, HEADER .. "-- One game session. Send every session_*.lua file.\n") then
+        Collect.sessionDirty = false
+    end
+end
+-- The merged file: bigger, saved at quiet moments (mission end, level load, every few minutes).
 function Collect.save()
     if not (Collect.dirty and Collect.path) then return end
-    local f = io.open(Collect.path, "w")
-    if not f then return end
-    f:write("-- PD3Achievements: collected game data (format: game/collect.lua). Send this file.\n")
-    f:write(Storage.encode(Collect.data, true)); f:write("\n"); f:close()
-    Collect.dirty = false
+    if Storage.save(Collect.path, Collect.data, true, HEADER .. "-- Everything so far, merged (the DEBUG tab reads this).\n") then
+        Collect.dirty = false
+    end
 end
+function Collect.saveAll() Collect.saveSession(); Collect.save() end
 
-function Collect.reset() Collect.data, Collect.dirty, Collect._ctx = fresh(), false, { checked = -1e9 } end
+function Collect.reset()
+    Collect.data, Collect.session, Collect.dirty, Collect.sessionDirty, Collect._ctx = fresh(), fresh(), false, false, { checked = -1e9 }
+end
+local function stores() return Collect.session and { Collect.data, Collect.session } or { Collect.data } end
+local function touched() Collect.dirty, Collect.sessionDirty = true, true end
 
 -- ---------------------------------------------------------------- context + mission timeline
 -- Which heist are we in? Asked at most every CONTEXT_EVERY seconds, from hook callbacks (= game thread).
@@ -126,12 +148,16 @@ function Collect.where()
             c.heist, c.map = heist, map
             if heist then   -- a new mission starts: new timeline
                 c.t0, c.seen = now, {}
-                local ms = Collect.data.missions
-                ms[#ms + 1] = { heist = heist, map = map, date = Collect.today(), timeline = {} }
-                while #ms > Collect.MAX_MISSIONS do table.remove(ms, 1) end
-                c.mission = ms[#ms]
+                local mission = { heist = heist, map = map, date = Collect.today(), time = os.date("%H:%M:%S"), timeline = {} }
+                for _, d in ipairs(stores()) do
+                    local ms = d.missions
+                    ms[#ms + 1] = mission   -- the same table in both stores
+                    while #ms > Collect.MAX_MISSIONS do table.remove(ms, 1) end
+                end
+                c.mission = mission
+                if Collect.onNewMission then pcall(Collect.onNewMission, heist, map) end
             else c.mission = nil end
-            Collect.dirty = true
+            touched()
         end
     end
     return c.heist or "menu", c.heist and (now - (c.t0 or now)) or nil
@@ -148,9 +174,8 @@ end
 -- ---------------------------------------------------------------- recording
 local function count(t) local n = 0; for _ in pairs(t) do n = n + 1 end; return n end
 
--- A game function fired. src: "hook" | "catalog" | "trace". args = { self, a1, ... } (already unwrapped), n = #args.
-function Collect.call(path, src, args, n)
-    local fns = Collect.data.functions
+local function callInto(d, path, src, args, n, heist, t, params)
+    local fns = d.functions
     local f = fns[path]
     if not f then
         if count(fns) >= Collect.MAX_FUNCTIONS then return end
@@ -158,19 +183,14 @@ function Collect.call(path, src, args, n)
         fns[path] = f
     end
     f.src[src] = true
-    if f.params == nil then
-        local ok, p = pcall(Collect.signature, path)
-        f.params = (ok and type(p) == "table") and p or false
-    end
+    if f.params == nil then f.params = params end
     f.n = f.n + 1
     f.last = Collect.today()
-    local heist, t = Collect.where()
     f.heists[heist] = (f.heists[heist] or 0) + 1
-    timeline(path, t)
     -- a few samples per heist, so the wiki shows what the arguments look like in different places
     if #f.samples < Collect.MAX_SAMPLES then
         local same = 0
-        for _, s in ipairs(f.samples) do if s.heist == heist then same = same + 1 end end
+        for _, smp in ipairs(f.samples) do if smp.heist == heist then same = same + 1 end end
         if same < Collect.SAMPLES_PER_HEIST then
             local names, hasRet = {}, false
             for _, p in ipairs(f.params or {}) do
@@ -184,18 +204,38 @@ function Collect.call(path, src, args, n)
             f.samples[#f.samples + 1] = { heist = heist, t = t, args = named }
         end
     end
-    Collect.dirty = true
 end
 
--- A mod event was emitted from a hook: which fields, which types, which values?
-function Collect.event(name, payload)
-    if type(payload) ~= "table" then return end
-    local e = Collect.data.events[name]
-    if not e then e = { n = 0, heists = {}, fields = {} }; Collect.data.events[name] = e end
-    e.n = e.n + 1
+-- Signatures are read once per function and session (reflection), then shared by both stores.
+Collect._sig = {}
+-- A game function fired. src: "hook" | "catalog" | "trace". args = { self, a1, ... } (already unwrapped), n = #args.
+function Collect.call(path, src, args, n)
+    local params = Collect._sig[path]
+    if params == nil then
+        local known = Collect.data.functions[path]
+        if known and known.params then params = known.params
+        else
+            local ok, p = pcall(Collect.signature, path)
+            params = (ok and type(p) == "table") and p or false
+        end
+        Collect._sig[path] = params
+    end
     local heist, t = Collect.where()
+    timeline(path, t)
+    for _, d in ipairs(stores()) do callInto(d, path, src, args, n, heist, t, params) end
+    touched()
+end
+-- How often a function fired in this session (the catalogue drops very chatty ones).
+function Collect.sessionCount(path)
+    local f = (Collect.session or Collect.data).functions[path]
+    return f and f.n or 0
+end
+
+local function eventInto(d, name, payload, heist)
+    local e = d.events[name]
+    if not e then e = { n = 0, heists = {}, fields = {} }; d.events[name] = e end
+    e.n = e.n + 1
     e.heists[heist] = (e.heists[heist] or 0) + 1
-    timeline("event " .. name, t)
     for key, v in pairs(payload) do
         local k = tostring(key)
         local f = e.fields[k]
@@ -207,23 +247,35 @@ function Collect.event(name, payload)
         for _, x in ipairs(f.values) do if x == s then known = true; break end end
         if not known and #f.values < Collect.MAX_VALUES then f.values[#f.values + 1] = s end
     end
-    Collect.dirty = true
+end
+-- A mod event was emitted from a hook: which fields, which types, which values?
+function Collect.event(name, payload)
+    if type(payload) ~= "table" then return end
+    local heist, t = Collect.where()
+    timeline("event " .. name, t)
+    for _, d in ipairs(stores()) do eventInto(d, name, payload, heist) end
+    touched()
 end
 
--- Lookup value seen (kind = "map" | "difficulty" | "bag" | "weapon" | "interaction" | "door"). info = small table.
+-- Lookup value seen (kind = "map" | "difficulty" | "bag" | "weapon" | "interaction" | "door" | "character").
+-- Returns true the first time ever (merged store).
 function Collect.value(kind, key, info)
     key = tostring(key)
-    local k = Collect.data.values[kind]
-    if not k then k = {}; Collect.data.values[kind] = k end
-    local e = k[key]
-    if not e then
-        e = { n = 0, first = Collect.today() }
-        for a, b in pairs(info or {}) do e[a] = b end
-        k[key] = e
-        Collect.dirty = true
+    local first = false
+    for i, d in ipairs(stores()) do
+        local k = d.values[kind]
+        if not k then k = {}; d.values[kind] = k end
+        local e = k[key]
+        if not e then
+            e = { n = 0, first = Collect.today() }
+            for a, b in pairs(info or {}) do e[a] = b end
+            k[key] = e
+            if i == 1 then first = true end
+        end
+        e.n = e.n + 1
     end
-    e.n = e.n + 1
-    return e.n == 1
+    touched()
+    return first
 end
 function Collect.values(kind) return Collect.data.values[kind] or {} end
 

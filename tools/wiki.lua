@@ -208,7 +208,7 @@ local function pageFunctions(d, write)
         table.insert(byClass[c], path)
     end
     local L = { "# Game functions", "",
-        "Every game function seen firing in a play session (mod hooks, F10 catalogue, F3 trace), grouped by class, with its",
+        "Every game function seen firing in a play session (mod hooks, automatic catalogue, F3 trace), grouped by class, with its",
         "signature (from reflection), call count, where it fired and argument samples. Rare functions in one heist are the",
         "best candidates for heist-specific achievements and story-mission triggers: see [heists.md](heists.md).", "",
         "| Class | Functions | Calls |", "|---|---|---|" }
@@ -341,9 +341,9 @@ local function pageIndex(d, byClass)
         string.format("- Heists seen: %d / %d", hs, #Heists.HEISTS),
         string.format("- Mission timelines: %d", #d.missions), "",
         "## Adding data", "",
-        "1. Play with PD3Achievements installed. Press **F10** to record everything (catalogue), F10 again to stop.",
-        "2. Copy `Mods/PD3Achievements/collected.lua` to `wiki/data/<name>.lua` (one file per install; replace, don't add",
-        "   a second copy of the same install: the file is already cumulative).",
+        "1. Play with PD3Achievements installed. Everything is recorded automatically into `Mods/PD3Achievements/data/`.",
+        "2. Copy that `data/` folder to `wiki/data/<name>/` (one folder per install; copying it again later is fine:",
+        "   the `session_*.lua` files are used and add up without counting anything twice).",
         "3. Run `python3 tools/build_wiki.py`. Account ids, platform ids and e-mail addresses are redacted, but check the",
         "   samples for player names before committing.", "",
     }, "\n")

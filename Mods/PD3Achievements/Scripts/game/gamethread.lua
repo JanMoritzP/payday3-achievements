@@ -9,6 +9,9 @@ local function log(m) print("[PD3Ach] " .. m) end
 
 -- fn runs every INTERVAL seconds on the game thread.
 function GT.every(fn) GT._fns[#GT._fns + 1] = fn end
+-- fn runs once, on the next game-thread tick (not while a level is loading).
+GT._once = {}
+function GT.later(fn) GT._once[#GT._once + 1] = fn end
 
 local function run(how)
     if not GT.seen[how] then
@@ -30,6 +33,14 @@ local function run(how)
     for _, fn in ipairs(GT._fns) do
         local ok, err = pcall(fn)
         if not ok then log("game-thread task error: " .. tostring(err)) end
+    end
+    if #GT._once > 0 then
+        local list = GT._once
+        GT._once = {}
+        for _, fn in ipairs(list) do
+            local ok, err = pcall(fn)
+            if not ok then log("game-thread one-shot error: " .. tostring(err)) end
+        end
     end
     GT._running = false
 end
