@@ -9,7 +9,12 @@ lua.globals().ROOT = root.as_posix()
 ok = True
 for t in ("core_test", "hooks_test", "content_test", "ext_test", "ui_test", "wiki_test", "data_test"):
     ok = bool(lua.execute((root / f"tests/{t}.lua").read_text())) and ok
-# the text editor embeds the achievement list: it must be rebuilt when achievements change
-import subprocess
-ok = subprocess.run([sys.executable, str(root / "tools/build_editor.py"), "--check"]).returncode == 0 and ok
+# the text editor and the wiki page embed the achievement list: they must be rebuilt when achievements change
+import subprocess, shutil
+ok = subprocess.run([sys.executable, str(root / "tools/build_web.py"), "--check"]).returncode == 0 and ok
+# web app unit tests (lua parser, texts.lua, undo, wiki merge): only when the web tools are installed (cd web && npm install)
+if (root / "web/node_modules").exists() and shutil.which("npx"):
+    ok = subprocess.run("npx vitest run --reporter=dot", shell=True, cwd=root / "web").returncode == 0 and ok
+else:
+    print("web tests skipped (cd web && npm install)")
 sys.exit(0 if ok else 1)

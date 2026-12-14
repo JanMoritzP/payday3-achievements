@@ -15,3 +15,4 @@ Mods/**/texts.lua
 Mods/PD3Achievements/data/*
 !Mods/PD3Achievements/data/README.txt
 Mods/**/*.2.lua
+web/node_modules/

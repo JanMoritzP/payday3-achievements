@@ -49,9 +49,12 @@ function arguments, heist map folders, difficulty indices, bag types, weapons, i
 do in-game to collect it. The filter button switches to "in progress" (= still missing) or "completed" (= collected).
 DEBUG > Catalogue lists every function the recorder saw, rarest first.
 
-**Wiki ([wiki/](wiki/README.md)):** generated from copies of `data/` folders in `wiki/data/` plus `game/events.lua`:
-events and their payloads, every game function seen (signature, where, samples), per-heist pages (bag types,
-heist-only functions, mission timeline) and lookups. Rebuild with `python3 tools/build_wiki.py`.
+**Wiki:** open **`wiki/index.html`** (double-click, works offline): events and their payloads, every game function
+seen (signature, where, argument samples), per heist (bag types, heist-only functions, blueprint classes, mission
+timelines), lookups, achievements and the full game function list, all searchable (`/`). **Load data folder** (or drop
+`Mods/PD3Achievements/data` on the page) shows your own recordings straight away; nothing is uploaded. The built-in data
+comes from copies of `data/` folders in `wiki/data/`: `python3 tools/build_wiki.py` rebuilds it, plus Markdown pages in
+[wiki/](wiki/README.md) for reading on GitHub.
 The debug keys still work and write timestamped files to `data/` too (F2 discovery, F3 trace, F4 classes, Ctrl+1/2/3).
 
 ## Achievement ideas
@@ -71,4 +74,12 @@ empty entry keeps the default.
   warnings for texts the menu cuts off, duplicate names on the same page and characters the game font may lack.
 - `Enter` name → description → next, `Alt+↑/↓` move, `Esc` revert field, `Ctrl+H` find & replace (in the current
   view, undoable), `Ctrl+Z / Ctrl+Y` undo / redo, `Ctrl+S` export, per-field "↺ default".
-- After adding or changing achievements run `python3 tools/build_editor.py` (the tests fail while the page is stale).
+- After adding or changing achievements run `python3 tools/build_web.py` (the tests fail while the page is stale).
+
+## Web pages (source)
+
+Both pages are a small React + TypeScript app in `web/` (`src/editor`, `src/wiki`, shared Lua-file parser in
+`src/shared/lua.ts`), compiled into single HTML files that work offline. The compiled shells (`web/dist/*.html`) are
+committed, so only changing the app needs Node: `cd web && npm install && npm run build`, then
+`python3 tools/build_web.py` fills in the data (achievements, event reference, `wiki/data/`). `npm test` runs the
+unit tests (also run by `tests/run.py` when `web/node_modules` exists).
