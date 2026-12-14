@@ -1,0 +1,27 @@
+return {
+  banned = {},
+  classesDone = {
+    party_powder = 1262,
+  },
+  crashStreak = 0,
+  functionsCount = 6470,
+  spam = {
+    ["/Script/Starbreeze.SBZAIBaseCharacter:Multicast_SetCurrentTarget"] = true,
+    ["/Script/Starbreeze.SBZAIBaseCharacter:Multicast_SetInCover"] = true,
+    ["/Script/Starbreeze.SBZAICharacter:Multicast_SetBehaviorCategory"] = true,
+    ["/Script/Starbreeze.SBZAICharacter:Multicast_UpdateSuspiciousMarkers"] = true,
+    ["/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile"] = true,
+    ["/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectileSentry"] = true,
+    ["/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireWeaponBuildupEnded"] = true,
+    ["/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireWeaponEnd"] = true,
+    ["/Script/Starbreeze.SBZCharacter:Multicast_OnKill"] = true,
+    ["/Script/Starbreeze.SBZCharacter:Multicast_SetEquipStateAndIndex"] = true,
+    ["/Script/Starbreeze.SBZCharacter:Multicast_StartTargeting"] = true,
+    ["/Script/Starbreeze.SBZCharacter:Multicast_StopRecoil"] = true,
+    ["/Script/Starbreeze.SBZCharacter:Multicast_StopTargeting"] = true,
+    ["/Script/Starbreeze.SBZPawnAttributeSet:Multicast_SetArmor"] = true,
+    ["/Script/Starbreeze.SBZPawnAttributeSet:Multicast_SetHealth"] = true,
+    ["/Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetPrimaryEquippableAmmoLoaded"] = true,
+  },
+  suspects = {},
+}

@@ -1,0 +1,87 @@
+17:01:42 [PD3Ach] data folder: F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/
+17:01:42 [PD3Ach] game thread methods: ExecuteInGameThread=true ProcessEventAvailable=true EngineTickAvailable=true
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:Multicast_OnKill -> enemy.killed
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:HandleTakePointDamage -> damage.dealt
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage -> damage.dealt
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile -> player.fired
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZInteractorComponent:Multicast_CompletedInteraction -> interaction.completed
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZInteractableDoor:HandleBreachPropDamageHits -> door.shot
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.PD3HUDRoomStatusWidget:HandleHeistGoneLoud -> heist.loud
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZMissionState:Multicast_MissionResult -> heist.completed
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue -> loot.secured
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZBagManager:Multicast_SecureBag -> bag.secured
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetDownedCount -> player.downed
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZCarriedBag:BP_AttachmentComplete -> bag.carried
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:Server_ThrowBag -> bag.carried
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip -> overkill.equipped
+17:01:42 [PD3Ach] hooked /Script/Starbreeze.PD3ActionNotificationWidget:OnRevive -> player.revived
+17:01:42 [PD3Ach] enemy.killed       OK (1 hook)
+17:01:42 [PD3Ach] damage.dealt       OK (2 hook)
+17:01:42 [PD3Ach] player.fired       OK (1 hook)
+17:01:42 [PD3Ach] kill.streak        UNMAPPED (no candidates in hookdefs.lua)
+17:01:42 [PD3Ach] interaction.completed OK (1 hook)
+17:01:42 [PD3Ach] door.shot          OK (1 hook)
+17:01:42 [PD3Ach] heist.loud         OK (1 hook)
+17:01:42 [PD3Ach] heist.completed    OK (1 hook)
+17:01:42 [PD3Ach] loot.secured       OK (1 hook)
+17:01:42 [PD3Ach] bag.secured        OK (1 hook)
+17:01:42 [PD3Ach] player.downed      OK (1 hook)
+17:01:42 [PD3Ach] bag.carried        OK (2 hook)
+17:01:42 [PD3Ach] overkill.equipped  OK (1 hook)
+17:01:42 [PD3Ach] player.revived     OK (1 hook)
+17:01:43 [PD3Ach] game thread reached via ExecuteInGameThread
+17:01:43 [PD3Ach] UI root via own UserWidget (viewport)
+17:01:43 [PD3Ach] UI dropped (level loading)
+17:01:44 [PD3Ach] game-thread request lost, queueing a new one
+17:01:46 [PD3Ach] game-thread request lost, queueing a new one
+17:01:47 [PD3Ach] game-thread request lost, queueing a new one
+17:01:58 [PD3Ach] catalogue: 723 functions to record (0 suspects, 0 banned, 16 too chatty)
+17:02:08 [PD3Ach] game-thread task error: bad argument #2 to '?' (number expected, got no value)
+17:02:15 [PD3Ach] UI dropped (level loading)
+17:02:19 [PD3Ach] catalogue: recording 723 functions
+17:02:37 [PD3Ach] UI dropped (level loading)
+17:02:38 [PD3Ach] heist party_powder started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_17-02-38.lua
+17:02:38 [PD3Ach] game thread reached via hook
+17:02:39 [PD3Ach] heist party_powder ended (left, 1s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_17-02-38.lua
+17:02:39 [PD3Ach] UI dropped (player spawned)
+17:02:39 [PD3Ach] heist party_powder started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_17-02-39.lua
+17:02:39 [PD3Ach] heist party_powder ended (left, 0s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_17-02-39.lua
+17:02:39 [PD3Ach] UI dropped (player spawned)
+17:02:40 [PD3Ach] heist party_powder started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_17-02-40.lua
+17:02:43 [PD3Ach] unmapped weapon class 'AssaultRifle_NWB9' (BP_RangedWeapon_AssaultRifle_NWB9_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+17:02:44 [PD3Ach] Achievement unlocked: kill_sniper_1
+17:03:34 [PD3Ach] unmapped weapon class 'Pistol_Stryk7' (BP_RangedWeapon_Pistol_Stryk7_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+17:05:34 [PD3Ach] Achievement unlocked: downs_1
+17:05:46 [PD3Ach] Achievement unlocked: kill_dozer_1
+17:06:17 [PD3Ach] MissionResult struct props: TickingLootProgress, MissionResult, MissionTime, SecuredBags, BagTotal, ExperienceObjectiveArray, MilestoneArray, PlayerResultArray, MissionEndStatisticCodes, AllPlayerAIsResult, AllOtherCharacterResult, InstantLootArray, CompletedAssaultWaveCount, bIsFinalAssaultTriggered, bAllCiviliansAlive, IndividualSecuredDataArray
+17:06:17 [PD3Ach]   TickingLootProgress = 0.0
+17:06:17 [PD3Ach]   MissionResult = 1
+17:06:17 [PD3Ach]   MissionTime = 1751.0
+17:06:17 [PD3Ach]   SecuredBags = TArray: 000001EE763E0888
+17:06:17 [PD3Ach]   BagTotal = 19
+17:06:17 [PD3Ach]   ExperienceObjectiveArray = TArray: 000001EE763E30E8
+17:06:17 [PD3Ach]   MilestoneArray = TArray: 000001EE763E0778
+17:06:17 [PD3Ach]   PlayerResultArray = TArray: 000001EE763E0448
+17:06:17 [PD3Ach]   MissionEndStatisticCodes = TArray: 000001EE763E3638
+17:06:17 [PD3Ach]   AllPlayerAIsResult = UScriptStruct: 000001EE763E1438
+17:06:17 [PD3Ach]   AllOtherCharacterResult = UScriptStruct: 000001EE763E2868
+17:06:17 [PD3Ach]   InstantLootArray = TArray: 000001EE763E2A88
+17:06:17 [PD3Ach]   CompletedAssaultWaveCount = 2
+17:06:17 [PD3Ach]   bIsFinalAssaultTriggered = true
+17:06:17 [PD3Ach]   bAllCiviliansAlive = true
+17:06:17 [PD3Ach]   IndividualSecuredDataArray = TArray: 000001EE763E3858
+17:06:17 [PD3Ach] difficulty idx raw = 2
+17:06:17 [PD3Ach] mission result: success=true (MissionResult=1) heist=party_powder diff=veryhard stealth=true downs=2 kills=46 bags=0
+17:06:17 [PD3Ach] Achievement unlocked: heists_2
+17:06:17 [PD3Ach] Achievement unlocked: clear_party_powder_normal
+17:06:17 [PD3Ach] Achievement unlocked: clear_party_powder_hard
+17:06:17 [PD3Ach] Achievement unlocked: clear_party_powder_veryhard
+17:06:17 [PD3Ach] Achievement unlocked: stealth_party_powder
+17:06:17 [PD3Ach] Achievement unlocked: nocivs_party_powder
+17:06:17 [PD3Ach] Achievement unlocked: mod_no_civ_1
+17:06:17 [PD3Ach] difficulty idx raw = 2
+17:06:17 [PD3Ach] mission result: success=true (MissionResult=1) heist=party_powder diff=veryhard stealth=true downs=0 kills=0 bags=0
+17:06:17 [PD3Ach] Achievement unlocked: flawless_party_powder
+17:06:17 [PD3Ach] Achievement unlocked: pacifist_party_powder
+17:06:36 [PD3Ach] heist party_powder ended (completed, 237s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_17-02-40.lua
+17:06:36 [PD3Ach] UI dropped (level loading)

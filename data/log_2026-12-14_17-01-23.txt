@@ -1,0 +1,36 @@
+17:01:23 [PD3Ach] data folder: F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/
+17:01:23 [PD3Ach] game thread methods: ExecuteInGameThread=true ProcessEventAvailable=true EngineTickAvailable=true
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:Multicast_OnKill -> enemy.killed
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:HandleTakePointDamage -> damage.dealt
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage -> damage.dealt
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile -> player.fired
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZInteractorComponent:Multicast_CompletedInteraction -> interaction.completed
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZInteractableDoor:HandleBreachPropDamageHits -> door.shot
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.PD3HUDRoomStatusWidget:HandleHeistGoneLoud -> heist.loud
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZMissionState:Multicast_MissionResult -> heist.completed
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue -> loot.secured
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZBagManager:Multicast_SecureBag -> bag.secured
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetDownedCount -> player.downed
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZCarriedBag:BP_AttachmentComplete -> bag.carried
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:Server_ThrowBag -> bag.carried
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip -> overkill.equipped
+17:01:23 [PD3Ach] hooked /Script/Starbreeze.PD3ActionNotificationWidget:OnRevive -> player.revived
+17:01:23 [PD3Ach] enemy.killed       OK (1 hook)
+17:01:23 [PD3Ach] damage.dealt       OK (2 hook)
+17:01:23 [PD3Ach] player.fired       OK (1 hook)
+17:01:23 [PD3Ach] kill.streak        UNMAPPED (no candidates in hookdefs.lua)
+17:01:23 [PD3Ach] interaction.completed OK (1 hook)
+17:01:23 [PD3Ach] door.shot          OK (1 hook)
+17:01:23 [PD3Ach] heist.loud         OK (1 hook)
+17:01:23 [PD3Ach] heist.completed    OK (1 hook)
+17:01:23 [PD3Ach] loot.secured       OK (1 hook)
+17:01:23 [PD3Ach] bag.secured        OK (1 hook)
+17:01:23 [PD3Ach] player.downed      OK (1 hook)
+17:01:23 [PD3Ach] bag.carried        OK (2 hook)
+17:01:23 [PD3Ach] overkill.equipped  OK (1 hook)
+17:01:23 [PD3Ach] player.revived     OK (1 hook)
+17:01:23 [PD3Ach] game thread reached via ExecuteInGameThread
+17:01:23 [PD3Ach] UI root via own UserWidget (viewport)
+17:01:24 [PD3Ach] game thread reached via hook
+17:01:24 [PD3Ach] heist party_powder started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_17-01-24.lua
+17:01:24 [PD3Ach] catalogue: class list of party_powder written (1262 classes)

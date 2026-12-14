@@ -1,0 +1,188 @@
+15:53:19 [PD3Ach] data folder: F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/
+15:53:19 [PD3Ach] game thread methods: ExecuteInGameThread=true ProcessEventAvailable=true EngineTickAvailable=true
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:Multicast_OnKill -> enemy.killed
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:HandleTakePointDamage -> damage.dealt
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage -> damage.dealt
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile -> player.fired
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZInteractorComponent:Multicast_CompletedInteraction -> interaction.completed
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZInteractableDoor:HandleBreachPropDamageHits -> door.shot
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.PD3HUDRoomStatusWidget:HandleHeistGoneLoud -> heist.loud
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZMissionState:Multicast_MissionResult -> heist.completed
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue -> loot.secured
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZBagManager:Multicast_SecureBag -> bag.secured
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetDownedCount -> player.downed
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZCarriedBag:BP_AttachmentComplete -> bag.carried
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZCharacter:Server_ThrowBag -> bag.carried
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip -> overkill.equipped
+15:53:19 [PD3Ach] hooked /Script/Starbreeze.PD3ActionNotificationWidget:OnRevive -> player.revived
+15:53:19 [PD3Ach] enemy.killed       OK (1 hook)
+15:53:19 [PD3Ach] damage.dealt       OK (2 hook)
+15:53:19 [PD3Ach] player.fired       OK (1 hook)
+15:53:19 [PD3Ach] kill.streak        UNMAPPED (no candidates in hookdefs.lua)
+15:53:19 [PD3Ach] interaction.completed OK (1 hook)
+15:53:19 [PD3Ach] door.shot          OK (1 hook)
+15:53:19 [PD3Ach] heist.loud         OK (1 hook)
+15:53:19 [PD3Ach] heist.completed    OK (1 hook)
+15:53:19 [PD3Ach] loot.secured       OK (1 hook)
+15:53:19 [PD3Ach] bag.secured        OK (1 hook)
+15:53:19 [PD3Ach] player.downed      OK (1 hook)
+15:53:19 [PD3Ach] bag.carried        OK (2 hook)
+15:53:19 [PD3Ach] overkill.equipped  OK (1 hook)
+15:53:19 [PD3Ach] player.revived     OK (1 hook)
+15:53:19 [PD3Ach] game thread reached via ExecuteInGameThread
+15:53:19 [PD3Ach] UI root via own UserWidget (viewport)
+15:53:20 [PD3Ach] UI dropped (level loading)
+15:53:21 [PD3Ach] game-thread request lost, queueing a new one
+15:53:22 [PD3Ach] game-thread request lost, queueing a new one
+15:53:35 [PD3Ach] catalogue: game function list written (6470 functions)
+15:53:35 [PD3Ach] catalogue: 739 functions to record (0 suspects, 0 banned, 0 too chatty)
+15:53:55 [PD3Ach] catalogue: recording 739 functions
+15:54:55 [PD3Ach] menu open requested
+15:54:55 [PD3Ach] ui loop: running, last ran 76.3s ago
+15:54:58 [PD3Ach] menu closed requested
+15:54:58 [PD3Ach] ui loop: running, last ran 79.1s ago
+15:54:58 [PD3Ach] menu open requested
+15:54:58 [PD3Ach] ui loop: running, last ran 79.5s ago
+15:55:04 [PD3Ach] menu closed requested
+15:55:04 [PD3Ach] ui loop: running, last ran 84.8s ago
+15:56:41 [PD3Ach] UI dropped (level loading)
+15:56:42 [PD3Ach] heist road_rage started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_road_rage_2026-12-14_15-56-42.lua
+15:56:44 [PD3Ach] heist road_rage ended (left, 2s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_road_rage_2026-12-14_15-56-42.lua
+15:56:44 [PD3Ach] UI dropped (player spawned)
+15:56:44 [PD3Ach] game thread reached via hook
+15:56:44 [PD3Ach] heist road_rage started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_road_rage_2026-12-14_15-56-44.lua
+15:56:52 [PD3Ach] hook collected: interaction.completed (/Script/Starbreeze.SBZInteractorComponent:Multicast_CompletedInteraction) 1/15
+15:57:57 [PD3Ach] hook collected: heist.loud (/Script/Starbreeze.PD3HUDRoomStatusWidget:HandleHeistGoneLoud) 2/15
+15:58:43 [PD3Ach] hook collected: enemy.killed (/Script/Starbreeze.SBZCharacter:Multicast_OnKill) 3/15
+15:58:44 [PD3Ach] hook collected: player.fired (/Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile) 4/15
+15:58:45 [PD3Ach] hook collected: damage.dealt (/Script/Starbreeze.SBZCharacter:HandleTakePointDamage) 5/15
+15:58:45 [PD3Ach] unmapped weapon class 'Revolver_Justicar' (BP_RangedWeapon_Revolver_Justicar_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+15:59:04 [PD3Ach] hook collected: damage.dealt (/Script/Starbreeze.SBZCharacter:HandleTakeRadialDamage) 6/15
+15:59:08 [PD3Ach] unmapped weapon class 'Shotgun_M7P' (BP_RangedWeapon_Shotgun_M7P_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+15:59:22 [PD3Ach] Achievement unlocked: streak_1
+15:59:26 [PD3Ach] Achievement unlocked: wtype_shotgun_1
+15:59:26 [PD3Ach] Achievement unlocked: streak_2
+16:00:29 [PD3Ach] hook collected: overkill.equipped (/Script/Starbreeze.SBZPlayerState:Multicast_SetFirstOverkillWeaponEquip) 7/15
+16:01:06 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectile (more than 3000 calls; skipped in later sessions)
+16:02:26 [PD3Ach] hook collected: loot.secured (/Script/Starbreeze.SBZHUDLootSecureNotification:GetLootBagDisplayValue) 8/15
+16:02:26 [PD3Ach] loot arg1: type=number name=nil str=nil
+16:02:26 [PD3Ach] loot arg2: type=userdata name=SBZBagType /Game/Prototype/Blueprints/Bags/DA_RareMinerals.DA_RareMinerals str=nil
+16:02:26 [PD3Ach] loot bag type '?' on heist road_rage (value raw=UObject: 000001BC24C7EC98)
+16:02:26 [PD3Ach] hook collected: bag.secured (/Script/Starbreeze.SBZBagManager:Multicast_SecureBag) 9/15
+16:02:47 [PD3Ach] Achievement unlocked: bags_1
+16:02:56 [PD3Ach] Achievement unlocked: double_kills_1
+16:02:56 [PD3Ach] Achievement unlocked: explosive_kills_1
+16:02:56 [PD3Ach] Achievement unlocked: grenade_multi_1
+16:03:41 [PD3Ach] hook collected: heist.completed (/Script/Starbreeze.SBZMissionState:Multicast_MissionResult) 10/15
+16:03:41 [PD3Ach] MissionResult struct props: TickingLootProgress, MissionResult, MissionTime, SecuredBags, BagTotal, ExperienceObjectiveArray, MilestoneArray, PlayerResultArray, MissionEndStatisticCodes, AllPlayerAIsResult, AllOtherCharacterResult, InstantLootArray, CompletedAssaultWaveCount, bIsFinalAssaultTriggered, bAllCiviliansAlive, IndividualSecuredDataArray
+16:03:41 [PD3Ach]   TickingLootProgress = 0.0
+16:03:41 [PD3Ach]   MissionResult = 1
+16:03:41 [PD3Ach]   MissionTime = 416.0
+16:03:41 [PD3Ach]   SecuredBags = TArray: 000001BD1FA445A8
+16:03:41 [PD3Ach]   BagTotal = 10
+16:03:41 [PD3Ach]   ExperienceObjectiveArray = TArray: 000001BD1FA47358
+16:03:41 [PD3Ach]   MilestoneArray = TArray: 000001BD1FA47028
+16:03:41 [PD3Ach]   PlayerResultArray = TArray: 000001BD1FA468B8
+16:03:41 [PD3Ach]   MissionEndStatisticCodes = TArray: 000001BD1FA45BF8
+16:03:41 [PD3Ach]   AllPlayerAIsResult = UScriptStruct: 000001BD1FA45AE8
+16:03:41 [PD3Ach]   AllOtherCharacterResult = UScriptStruct: 000001BD1FA47468
+16:03:41 [PD3Ach]   InstantLootArray = TArray: 000001BD1FA45158
+16:03:41 [PD3Ach]   CompletedAssaultWaveCount = 2
+16:03:41 [PD3Ach]   bIsFinalAssaultTriggered = true
+16:03:41 [PD3Ach]   bAllCiviliansAlive = false
+16:03:41 [PD3Ach]   IndividualSecuredDataArray = TArray: 000001BD1FA47248
+16:03:41 [PD3Ach] difficulty idx raw = 2
+16:03:41 [PD3Ach] mission result: success=true (MissionResult=1) heist=road_rage diff=veryhard stealth=false downs=0 kills=69 bags=10
+16:03:41 [PD3Ach] Achievement unlocked: heists_1
+16:03:41 [PD3Ach] Achievement unlocked: loud_total_1
+16:03:41 [PD3Ach] Achievement unlocked: clear_road_rage_normal
+16:03:41 [PD3Ach] Achievement unlocked: clear_road_rage_hard
+16:03:41 [PD3Ach] Achievement unlocked: clear_road_rage_veryhard
+16:03:41 [PD3Ach] Achievement unlocked: loud_road_rage
+16:03:41 [PD3Ach] Achievement unlocked: flawless_road_rage
+16:03:41 [PD3Ach] Achievement unlocked: mod_no_overkill_1
+16:03:41 [PD3Ach] Achievement unlocked: mod_no_trade_1
+16:03:41 [PD3Ach] Achievement unlocked: mod_combo_saint
+16:03:55 [PD3Ach] heist road_rage ended (completed, 431s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_road_rage_2026-12-14_15-56-44.lua
+16:03:55 [PD3Ach] UI dropped (level loading)
+16:06:51 [PD3Ach] UI dropped (level loading)
+16:06:52 [PD3Ach] heist rock_the_cradle started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_rock_the_cradle_2026-12-14_16-06-52.lua
+16:06:55 [PD3Ach] heist rock_the_cradle ended (left, 3s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_rock_the_cradle_2026-12-14_16-06-52.lua
+16:06:55 [PD3Ach] UI dropped (player spawned)
+16:06:55 [PD3Ach] heist rock_the_cradle started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_rock_the_cradle_2026-12-14_16-06-55.lua
+16:07:13 [PD3Ach] unmapped weapon class 'Pistol_S40' (BP_RangedWeapon_Pistol_S40_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:07:37 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAICharacter:Multicast_UpdateSuspiciousMarkers (more than 3000 calls; skipped in later sessions)
+16:08:42 [PD3Ach] Achievement unlocked: lockpicks_1
+16:10:29 [PD3Ach] hook collected: door.shot (/Script/Starbreeze.SBZInteractableDoor:HandleBreachPropDamageHits) 11/15
+16:10:29 [PD3Ach] Achievement unlocked: doors_shot_1
+16:10:40 [PD3Ach] loot bag type '?' on heist rock_the_cradle (value raw=UObject: 000001BC63A42A38)
+16:10:45 [PD3Ach] unmapped weapon class 'AssaultRifle_CAR4' (BP_RangedWeapon_AssaultRifle_CAR4_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:10:45 [PD3Ach] hook collected: player.downed (/Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetDownedCount) 12/15
+16:11:03 [PD3Ach] hook collected: player.revived (/Script/Starbreeze.PD3ActionNotificationWidget:OnRevive) 13/15
+16:11:18 [PD3Ach] Achievement unlocked: wtype_ar_1
+16:12:28 [PD3Ach] Achievement unlocked: headshots_1
+16:13:01 [PD3Ach] Achievement unlocked: kills_1
+16:13:39 [PD3Ach] Achievement unlocked: kill_shield_1
+16:14:09 [PD3Ach] Achievement unlocked: doors_shot_2
+16:14:42 [PD3Ach] unmapped weapon class 'OVK_ARGES' (BP_RangedWeapon_OVK_ARGES_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:15:31 [PD3Ach] difficulty idx raw = 2
+16:15:31 [PD3Ach] mission result: success=true (MissionResult=1) heist=rock_the_cradle diff=veryhard stealth=false downs=1 kills=68 bags=18
+16:15:31 [PD3Ach] Achievement unlocked: clear_rock_the_cradle_normal
+16:15:31 [PD3Ach] Achievement unlocked: clear_rock_the_cradle_hard
+16:15:31 [PD3Ach] Achievement unlocked: clear_rock_the_cradle_veryhard
+16:15:31 [PD3Ach] Achievement unlocked: loud_rock_the_cradle
+16:15:31 [PD3Ach] Achievement unlocked: special_rock_the_cradle_afterparty
+16:15:46 [PD3Ach] heist rock_the_cradle ended (completed, 531s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_rock_the_cradle_2026-12-14_16-06-55.lua
+16:15:46 [PD3Ach] UI dropped (level loading)
+16:17:54 [PD3Ach] UI dropped (level loading)
+16:17:55 [PD3Ach] heist map:Murk started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_map:Murk_2026-12-14_16-17-55.lua
+16:18:13 [PD3Ach] heist map:Murk ended (left, 18s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_map:Murk_2026-12-14_16-17-55.lua
+16:18:13 [PD3Ach] UI dropped (player spawned)
+16:18:13 [PD3Ach] heist map:Murk started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_map:Murk_2026-12-14_16-18-13.lua
+16:20:02 [PD3Ach] unmapped weapon class 'AssaultRifle_KU59' (BP_RangedWeapon_AssaultRifle_KU59_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:20:39 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZCharacter:Multicast_StopRecoil (more than 3000 calls; skipped in later sessions)
+16:22:34 [PD3Ach] unmapped weapon class 'Pistol_S403' (BP_RangedWeapon_Pistol_S403_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:22:39 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZPawnAttributeSet:Multicast_SetHealth (more than 3000 calls; skipped in later sessions)
+16:22:39 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAIBaseCharacter:Multicast_SetCurrentTarget (more than 3000 calls; skipped in later sessions)
+16:25:10 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZPawnAttributeSet:Multicast_SetArmor (more than 3000 calls; skipped in later sessions)
+16:25:40 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZPlayerAttributeSet:Multicast_SetPrimaryEquippableAmmoLoaded (more than 3000 calls; skipped in later sessions)
+16:26:58 [PD3Ach] Achievement unlocked: wtype_pistol_1
+16:29:00 [PD3Ach] unmapped weapon class 'OVK_HET5' (BP_RangedWeapon_OVK_HET5_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:29:10 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireProjectileSentry (more than 3000 calls; skipped in later sessions)
+16:29:10 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZCharacter:Multicast_SetEquipStateAndIndex (more than 3000 calls; skipped in later sessions)
+16:29:12 [PD3Ach] unknown heist map folder 'Murk' - add it to the heist's maps in achievements/heists.lua
+16:29:12 [PD3Ach] difficulty idx raw = 2
+16:29:12 [PD3Ach] mission result: success=true (MissionResult=1) heist=murk diff=veryhard stealth=false downs=1 kills=36 bags=15
+16:29:12 [PD3Ach] difficulty idx raw = 2
+16:29:12 [PD3Ach] mission result: success=true (MissionResult=1) heist=murk diff=veryhard stealth=true downs=0 kills=0 bags=0
+16:29:12 [PD3Ach] Achievement unlocked: stealth_total_1
+16:29:25 [PD3Ach] heist map:Murk ended (completed, 672s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_map:Murk_2026-12-14_16-18-13.lua
+16:29:25 [PD3Ach] UI dropped (level loading)
+16:37:02 [PD3Ach] UI dropped (level loading)
+16:37:03 [PD3Ach] heist party_powder started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_16-37-03.lua
+16:37:05 [PD3Ach] heist party_powder ended (left, 1s): saved F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_16-37-03.lua
+16:37:05 [PD3Ach] UI dropped (player spawned)
+16:37:05 [PD3Ach] heist party_powder started: recording to F:\SteamLibrary\steamapps\common\PAYDAY3\PAYDAY3\Binaries\Win64\ue4ss\Mods\PD3Achievements\data/heist_party_powder_2026-12-14_16-37-05.lua
+16:37:36 [PD3Ach] unmapped weapon class 'Pistol_Stryk7' (BP_RangedWeapon_Pistol_Stryk7_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:37:41 [PD3Ach] unmapped weapon class 'AssaultRifle_NWB9' (BP_RangedWeapon_AssaultRifle_NWB9_C) - add it to WEAPON_BY_CLASS in hookdefs.lua
+16:39:12 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAIBaseCharacter:Multicast_SetInCover (more than 3000 calls; skipped in later sessions)
+16:39:42 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireWeaponBuildupEnded (more than 3000 calls; skipped in later sessions)
+16:41:26 [PD3Ach] Achievement unlocked: grenade_multi_2
+16:42:28 [PD3Ach] Achievement unlocked: lockpicks_2
+16:42:38 [PD3Ach] loot bag type '?' on heist party_powder (value raw=UObject: 000001BD1F447C88)
+16:43:12 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAbilitySystemComponent:Multicast_FireWeaponEnd (more than 3000 calls; skipped in later sessions)
+16:43:15 [PD3Ach] Achievement unlocked: wtype_ar_2
+16:43:30 [PD3Ach] Achievement unlocked: bags_2
+16:43:42 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZCharacter:Multicast_StartTargeting (more than 3000 calls; skipped in later sessions)
+16:43:42 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZCharacter:Multicast_StopTargeting (more than 3000 calls; skipped in later sessions)
+16:44:13 [PD3Ach] Achievement unlocked: headshots_2
+16:44:29 [PD3Ach] Achievement unlocked: kills_2
+16:44:47 [PD3Ach] Achievement unlocked: kill_taser_1
+16:51:02 [PD3Ach] Achievement unlocked: kill_cloaker_1
+16:54:06 [PD3Ach] Achievement unlocked: revives_1
+16:54:44 [PD3Ach] Achievement unlocked: kill_shield_2
+16:55:31 [PD3Ach] Achievement unlocked: streak_3
+16:59:05 [PD3Ach] Achievement unlocked: kills_3
+17:00:00 [PD3Ach] Achievement unlocked: explosive_kills_2
+17:00:15 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZCharacter:Multicast_OnKill (more than 3000 calls; skipped in later sessions)
+17:01:15 [PD3Ach] catalogue: ignoring /Script/Starbreeze.SBZAICharacter:Multicast_SetBehaviorCategory (more than 3000 calls; skipped in later sessions)
